@@ -34,7 +34,15 @@ per_run:
 
 # true  = posts are saved as DRAFTS in Buffer (and Facebook) so you approve them.
 # false = posts go live automatically.
-review_mode: true
+review_mode: false
+
+# Every video is checked before posting (src/qc.py). A video that fails is saved as a
+# Buffer DRAFT for Hamid instead of going live.
+quality:
+  min_seconds: 15
+  max_seconds: 60
+  ai_review: true        # Gemini looks at 5 frames and scores hook, visual match, polish, accuracy
+  min_score: 6           # any score below this holds the video as a draft
 
 # Mark posts as AI-generated where the platform supports the label.
 label_ai_generated: false   # stock footage + generic voice needs no AI label; never use realistic AI footage while this is off

@@ -1,0 +1,106 @@
+"""Quality gate run on every finished video before it is posted.
+
+1. Technical checks with ffmpeg: length, audio present, no long silence, no black or
+   frozen stretches.
+2. An AI reviewer (Gemini, free tier) looks at five frames plus the title and caption and
+   scores the hook, how well the pictures match the topic, and whether the claims are sound.
+
+A video that fails is still sent to Buffer, but as a draft for Hamid to check instead of
+going live. If the AI reviewer is unavailable, only the technical checks decide.
+"""
+from __future__ import annotations
+
+import subprocess
+from pathlib import Path
+
+from . import llm
+from .common import duration, log
+
+JUDGE = """You are the strict final editor of the short-video channel "{channel}".
+Decide if this vertical short is good enough to post publicly right now.
+Kind: {kind}
+Title: {title}
+Caption: {caption}
+The {n} images are frames from the start, 25%, 50%, 75% and the end of the video.
+
+Score each from 1 to 10:
+- hook: would the first frame (on-screen hook text and picture) stop someone scrolling?
+- visual_match: do the pictures fit what the captions on screen are saying?
+- polish: readable captions, nothing broken, looks professional.
+- accuracy: are the claims you can see sound and not misleading (health claims especially)?
+Return JSON only:
+{{"hook": 0, "visual_match": 0, "polish": 0, "accuracy": 0,
+  "verdict": "post" or "hold",
+  "problems": ["short reason", "..."]}}"""
+
+
+def _ffmpeg_log(path: Path, vf: str = "", af: str = "") -> str:
+    cmd = ["ffmpeg", "-hide_banner", "-nostats", "-i", str(path)]
+    if vf:
+        cmd += ["-vf", vf]
+    if af:
+        cmd += ["-af", af]
+    cmd += ["-f", "null", "-"]
+    return subprocess.run(cmd, capture_output=True, text=True).stderr
+
+
+def _has_audio(path: Path) -> bool:
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries",
+                          "stream=codec_name", "-of", "csv=p=0", str(path)], capture_output=True, text=True)
+    return bool(out.stdout.strip())
+
+
+def _frames(path: Path, total: float) -> list[bytes]:
+    out = []
+    for t in (0.6, total * 0.25, total * 0.5, total * 0.75, max(total - 1.0, 0.0)):
+        r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", str(path), "-frames:v", "1",
+                            "-vf", "scale=432:-2", "-q:v", "4", "-f", "image2", "-c:v", "mjpeg", "pipe:1"],
+                           capture_output=True)
+        if r.returncode == 0 and r.stdout:
+            out.append(r.stdout)
+    return out
+
+
+def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
+    q = cfg.get("quality", {})
+    path = Path(short["path"])
+    problems: list[str] = []
+
+    total = duration(path)
+    lo, hi = q.get("min_seconds", 15), q.get("max_seconds", 60)
+    if not lo <= total <= hi:
+        problems.append(f"length {total:.0f}s (needs {lo}-{hi}s)")
+    if not _has_audio(path):
+        problems.append("no audio")
+    else:
+        sil = _ffmpeg_log(path, af="silencedetect=n=-45dB:d=2.5")
+        if "silence_start" in sil:
+            problems.append("long silence in the voice-over")
+    vis = _ffmpeg_log(path, vf="blackdetect=d=1.2:pix_th=0.10,freezedetect=n=0.001:d=4")
+    if "black_start" in vis:
+        problems.append("black screen for over a second")
+    if "freeze_start" in vis:
+        problems.append("frozen picture for over 4 seconds")
+
+    if q.get("ai_review", True):
+        try:
+            frames = _frames(path, total)
+            if frames:
+                j = llm.ask_json(JUDGE.format(channel=cfg["channel"].get("name", ""), kind=short.get("kind", ""),
+                                              title=short.get("title", ""), caption=short.get("caption", ""),
+                                              n=len(frames)), cfg, temperature=0.2, images=frames)
+                scores = {k: int(j.get(k, 0) or 0) for k in ("hook", "visual_match", "polish", "accuracy")}
+                need = int(q.get("min_score", 6))
+                low = [f"{k} {v}/10" for k, v in scores.items() if v < need]
+                log(f"AI review: {scores} verdict={j.get('verdict')} problems={j.get('problems')}")
+                if low or str(j.get("verdict", "")).lower() == "hold":
+                    reasons = "; ".join(str(p) for p in (j.get("problems") or [])[:3])
+                    problems.append("AI review: " + ", ".join(low or ["verdict hold"])
+                                    + (f" ({reasons})" if reasons else ""))
+        except Exception as e:      # never block posting just because the reviewer is unavailable
+            log(f"AI review skipped: {e}")
+
+    ok = not problems
+    log(f"Quality check {'passed' if ok else 'FAILED'}: {short.get('title', '')}"
+        + ("" if ok else f" -> {problems}"))
+    return ok, problems

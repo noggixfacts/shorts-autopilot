@@ -1,6 +1,7 @@
 """Gemini (free tier) wrapper that always returns parsed JSON."""
 from __future__ import annotations
 
+import base64
 import json
 import re
 import time
@@ -24,8 +25,11 @@ def _parse(text: str):
         raise
 
 
-def ask_json(prompt: str, cfg: dict, temperature: float = 0.9):
+def ask_json(prompt: str, cfg: dict, temperature: float = 0.9, images: list[bytes] | None = None):
+    """images: optional JPEG frames sent with the prompt (for the quality check)."""
     key = env("GEMINI_API_KEY")
+    parts = [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(i).decode()}}
+             for i in (images or [])] + [{"text": prompt}]
     models = [cfg["llm"]["model"]] + list(cfg["llm"].get("fallback_models", []))
     last_err = ""
     for model in models:
@@ -35,7 +39,7 @@ def ask_json(prompt: str, cfg: dict, temperature: float = 0.9):
                     API.format(model=model),
                     headers={"x-goog-api-key": key},
                     json={
-                        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                        "contents": [{"role": "user", "parts": parts}],
                         "generationConfig": {
                             "temperature": temperature,
                             "responseMimeType": "application/json",

@@ -17,7 +17,7 @@ from pathlib import Path
 
 import requests
 
-from . import clip, host, publish, scratch, story
+from . import clip, host, publish, qc, scratch, story
 from .common import ROOT, State, load_config, log
 
 OUT = ROOT / "out"
@@ -120,15 +120,20 @@ def main() -> int:
         for s in shorts:
             url = urls[s["path"].name]
             log(f"Posting: {s['title']}")
-            results = publish.post_everywhere(s, url, cfg)
+            passed, problems = qc.check(s, cfg)
+            pcfg = cfg if passed else dict(cfg, review_mode=True)   # failed check -> draft for Hamid
+            results = publish.post_everywhere(s, url, pcfg)
             state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": s["kind"],
-                            "title": s["title"], "file": s["path"].name, "results": results})
+                            "title": s["title"], "file": s["path"].name, "results": results,
+                            "quality": "passed" if passed else problems})
             ok = [p for p, r in results.items() if r.startswith("ok")]
             bad = [p for p, r in results.items() if not r.startswith("ok")]
-            verb = "drafted" if cfg.get("review_mode", True) else "posted"
+            verb = "drafted" if pcfg.get("review_mode", True) else "posted"
             line = f"• {s['title']} ({s['kind']})\n  {verb}: {', '.join(ok) or 'none'}"
             if bad:
                 line += f" | failed: {', '.join(bad)}"
+            if not passed:
+                line += "\n  held as draft: " + "; ".join(problems)
             report.append(f"{line}\n  {url}")
         state.save()
     elif shorts:
