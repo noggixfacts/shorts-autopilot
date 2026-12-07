@@ -17,7 +17,7 @@ from pathlib import Path
 
 import requests
 
-from . import clip, host, publish, scratch
+from . import clip, host, publish, scratch, story
 from .common import ROOT, State, load_config, log
 
 OUT = ROOT / "out"
@@ -46,7 +46,7 @@ def notify(lines: list[str]) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip"])
+    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "imagetest"])
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
@@ -55,6 +55,13 @@ def main() -> int:
     work = ROOT / "work"
     work.mkdir(exist_ok=True)
     OUT.mkdir(exist_ok=True)
+
+    if args.mode == "imagetest":     # draw one series picture so the art style can be checked
+        pic = story.test_image(cfg, work)
+        if pic:
+            url = host.publish([pic], cfg)[pic.name]
+            log(f"Image test picture: {url}")
+        return 0 if pic else 1
 
     n_scratch = cfg["per_run"].get("scratch", 1)
     n_clips = cfg["per_run"].get("clips", 1)
@@ -65,8 +72,21 @@ def main() -> int:
         n_scratch = 0
         n_clips = max(n_clips, 1)
 
+    n_story = 1 if args.mode == "story" else 0
+    if n_story:
+        n_scratch, n_clips = 0, 0
+
     shorts: list[dict] = []
     errors: list[str] = []
+
+    for _ in range(n_story):
+        try:
+            shorts.append(story.make(cfg, state, work))
+        except Exception as e:
+            errors.append(f"story: {e}")
+            log(f"Story episode postponed: {e}")
+            traceback.print_exc()
+            n_scratch += 1          # still post something today
 
     for _ in range(n_clips):
         try:
