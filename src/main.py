@@ -44,6 +44,28 @@ def notify(lines: list[str]) -> None:
         pass
 
 
+def quality_pass(s: dict, cfg: dict, work: Path, tries: int) -> tuple[dict, bool, list[str]]:
+    """Check a video; if it fails, refurbish it (fix the script and/or new footage or pictures)
+    and check again, up to `tries` times. Returns the best version and the final verdict."""
+    passed, problems = qc.check(s, cfg)
+    for attempt in range(1, tries + 1):
+        if passed:
+            break
+        log(f"Repairing '{s['title']}' (attempt {attempt}): {problems}")
+        try:
+            mod = story if s.get("kind") == "story" else scratch
+            new = mod.remake(s, problems, cfg, work, attempt)
+            if s.get("held_item"):
+                new["held_item"] = s["held_item"]
+            s = new
+        except Exception as e:
+            log(f"Repair attempt failed: {e}")
+            traceback.print_exc()
+            break
+        passed, problems = qc.check(s, cfg)
+    return s, passed, problems
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "imagetest"])
@@ -106,6 +128,33 @@ def main() -> int:
             log(f"Scratch video failed: {e}")
             traceback.print_exc()
 
+    # Give one video that failed in an earlier run another chance (kept so nothing is wasted).
+    held = state.data.setdefault("held", [])
+    if held and not args.dry_run:
+        item = held.pop(0)
+        try:
+            log(f"Retrying a held video: {item.get('title', '')}")
+            old = {"kind": "scratch", "title": item.get("title", ""), "recipe": item["recipe"]}
+            s = scratch.remake(old, item.get("problems", []), cfg, work, int(item.get("tries", 0)) + 3)
+            s["held_item"] = item
+            shorts.append(s)
+        except Exception as e:
+            log(f"Held video could not be rebuilt: {e}")
+            item["tries"] = int(item.get("tries", 0)) + 1
+            if item["tries"] < 3:
+                held.append(item)
+
+    # Quality check every video; refurbish the ones that fail before deciding draft or live.
+    verdicts = {}
+    if not args.dry_run:
+        checked = []
+        for s in shorts:
+            tries = 1 if s.get("held_item") else int(cfg.get("quality", {}).get("max_repairs", 2))
+            s, passed, problems = quality_pass(s, cfg, work, tries)
+            checked.append(s)
+            verdicts[id(s)] = (passed, problems)
+        shorts = checked
+
     # Keep a copy of every finished video in out/ (uploaded as a workflow artifact).
     for s in shorts:
         dst = OUT / s["path"].name
@@ -120,7 +169,7 @@ def main() -> int:
         for s in shorts:
             url = urls[s["path"].name]
             log(f"Posting: {s['title']}")
-            passed, problems = qc.check(s, cfg)
+            passed, problems = verdicts.get(id(s), (True, []))
             pcfg = cfg if passed else dict(cfg, review_mode=True)   # failed check -> draft for Hamid
             results = publish.post_everywhere(s, url, pcfg)
             state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": s["kind"],
@@ -132,8 +181,22 @@ def main() -> int:
             line = f"• {s['title']} ({s['kind']})\n  {verb}: {', '.join(ok) or 'none'}"
             if bad:
                 line += f" | failed: {', '.join(bad)}"
+            if s.get("kind") == "story" and passed:
+                story.commit(state, s, cfg)            # episode counts only once it is good enough
+            if s.get("held_item") and passed:
+                line += "\n  (a repaired version of a video held earlier)"
             if not passed:
                 line += "\n  held as draft: " + "; ".join(problems)
+                item = s.get("held_item") or {"title": s["title"], "tries": 0}
+                if s.get("kind") == "scratch":           # keep the script; the next run rebuilds it
+                    item.update(recipe=s["recipe"], problems=problems,
+                                date=dt.datetime.utcnow().isoformat(timespec="minutes"),
+                                tries=int(item.get("tries", 0)) + (1 if s.get("held_item") else 0))
+                    if item["tries"] < 3:
+                        state.data["held"] = (state.data.get("held", []) + [item])[-10:]
+                        line += "\n  kept: it will be refurbished and retried next run"
+                else:
+                    line += "\n  this episode will be remade next run"
             report.append(f"{line}\n  {url}")
         state.save()
     elif shorts:

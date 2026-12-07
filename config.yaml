@@ -43,6 +43,8 @@ quality:
   max_seconds: 60
   ai_review: true        # Gemini looks at 5 frames and scores hook, visual match, polish, accuracy
   min_score: 6           # any score below this holds the video as a draft
+  max_repairs: 2         # a failed video is refurbished (script fix + new footage/pictures) up to 2 times;
+                         # if it still fails it is saved as a draft, kept, and retried in the next run
 
 # Mark posts as AI-generated where the platform supports the label.
 label_ai_generated: false   # stock footage + generic voice needs no AI label; never use realistic AI footage while this is off

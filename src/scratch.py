@@ -134,11 +134,22 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
         avoid="\n".join(f"- {t}" for t in state.recent_topics()) or "- (none yet)")
     idea = llm.ask_json(prompt, cfg)
     idea = _review(idea, cfg)
-    sentences = [s["text"].strip() for s in idea["sentences"] if s.get("text", "").strip()]
-    visuals = [s.get("visual") or ch["niche"] for s in idea["sentences"] if s.get("text", "").strip()]
     log(f"Scratch topic: {idea['topic']}")
+    short = build(idea, ep, cfg, workdir)
+    if ep:
+        state.data.setdefault("series", {})[ep["name"]] = ep["part"]
+    state.add_topic(idea["topic"])
+    return short
 
-    name = f"{dt.datetime.utcnow():%Y%m%d-%H%M}-{slug(idea['topic'])}"
+
+def build(idea: dict, ep: dict | None, cfg: dict, workdir: Path, avoid=(), suffix: str = "") -> dict:
+    """Render a finished video from a script. avoid = stock clip ids not to reuse (for remakes)."""
+    ch = cfg["channel"]
+    sentences = [s["text"].strip() for s in idea["sentences"] if s.get("text", "").strip()]
+    visuals = [s.get("visual") or idea.get("topic") or ch["niche"]
+               for s in idea["sentences"] if s.get("text", "").strip()]
+
+    name = f"{dt.datetime.utcnow():%Y%m%d-%H%M}-{slug(idea['topic'])}{suffix}"
     job = workdir / name
     job.mkdir(parents=True, exist_ok=True)
     (job / "script.json").write_text(json.dumps(idea, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -148,7 +159,8 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
     total = duration(voice) + 0.35
 
     spans = _sentence_spans(sentences, words, total)
-    used: set[int] = set()
+    used: set = set(avoid)
+    picked: list[str] = []
     parts: list[Path] = []
     for i, ((a, b), query) in enumerate(zip(spans, visuals)):
         seg_len = b - a
@@ -162,6 +174,7 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
         for k in range(pieces):
             vid_id, link = hits[k % len(hits)]
             used.add(vid_id)
+            picked.append(vid_id)
             src = job / f"stock_{vid_id}.mp4"
             if not src.exists():
                 stock.download(link, src)
@@ -174,10 +187,8 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
 
     title, caption = idea["title"], idea.get("caption", "")
     if ep:
-        state.data.setdefault("series", {})[ep["name"]] = ep["part"]
         title = f'{title} | {ep["name"]} #{ep["part"]}'
         caption = f'{caption}\n{ep["name"]}, part {ep["part"]}. Follow for part {ep["part"] + 1}.'.strip()
-    state.add_topic(idea["topic"])
     return {
         "kind": "scratch",
         "path": final,
@@ -186,4 +197,52 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
         "hashtags": idea.get("hashtags", []),
         "credit": "",
         "topic": idea["topic"],
+        "recipe": {"kind": "scratch", "idea": idea, "ep": ep, "used": sorted(set(picked) | set(avoid))},
     }
+
+
+FIX = """A short video made from the script below FAILED the final quality check for these reasons:
+{problems}
+Rewrite the script to fix exactly those problems while keeping the same topic{keep}.
+- If the hook was weak: make sentence 1 a sharper bold claim, "you" statement or question (under 10 words)
+  and make hook_text a punchier max-6-word on-screen line.
+- If accuracy was flagged: remove or soften any claim that is not well established; never overstate health claims.
+- If the pictures did not match: make every "visual" (or "scene") a concrete, literal, filmable description of
+  exactly what that sentence says.
+- If the length was wrong: keep it to 70-100 words.
+Return JSON only, with exactly the same keys and format as the script.
+Script:
+{script}"""
+
+SCRIPT_ISSUES = ("hook", "accuracy", "length", "silence", "verdict")
+
+
+def script_problem(problems: list[str]) -> bool:
+    return any(w in " ".join(problems).lower() for w in SCRIPT_ISSUES)
+
+
+def fix_script(script: dict, problems: list[str], cfg: dict, keep: str = "") -> dict:
+    """Ask Gemini to repair a script using the quality-check reasons; keep the old one if the fix is unusable."""
+    try:
+        better = llm.ask_json(FIX.format(problems="\n".join(f"- {p}" for p in problems), keep=keep,
+                                         script=json.dumps(script, ensure_ascii=False)), cfg, temperature=0.6)
+        sents = [s for s in better.get("sentences", []) if str(s.get("text", "")).strip()]
+        words = sum(len(str(s["text"]).split()) for s in sents)
+        if len(sents) >= 4 and 50 <= words <= 130 and better.get("title"):
+            for k, v in script.items():          # keep fields the fix left out (topic, sol, recap...)
+                better.setdefault(k, v)
+            log(f"Script repaired ({words} words). Hook: {sents[0]['text']}")
+            return better
+        log("Script repair unusable; keeping the script")
+    except Exception as e:
+        log(f"Script repair skipped: {e}")
+    return script
+
+
+def remake(short: dict, problems: list[str], cfg: dict, workdir: Path, attempt: int) -> dict:
+    """Refurbish a video that failed the quality check: fix the script if needed and use fresh footage."""
+    r = short["recipe"]
+    idea = r["idea"]
+    if script_problem(problems):
+        idea = fix_script(idea, problems, cfg)
+    return build(idea, r.get("ep"), cfg, workdir, avoid=r.get("used", []), suffix=f"-r{attempt}")

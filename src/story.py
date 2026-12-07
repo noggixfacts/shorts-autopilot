@@ -258,10 +258,16 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
                            next=n + 1, beat=beat, sol=prog.get("sol", 1), keys=", ".join(b["characters"]),
                            recaps="\n".join(f"- Ep {i}: {r}" for i, r in prog["recaps"][-5:]) or "- (first episode)")
     ep = llm.ask_json(prompt, cfg)
-    sents = [s for s in ep["sentences"] if str(s.get("text", "")).strip()]
     log(f"Story: {b['title']} episode {n}: {ep.get('episode_title', '')}")
+    return build(b, n, ep, cfg, workdir)
 
-    name = f"{dt.datetime.utcnow():%Y%m%d-%H%M}-{key}-ep{n:03d}"
+
+def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int = 0, suffix: str = "") -> dict:
+    """Render episode n from its script. Story progress is saved later by commit(), only once the
+    episode is good enough to post, so a failed episode is simply remade."""
+    key = slug(b["title"])
+    sents = [s for s in ep["sentences"] if str(s.get("text", "")).strip()]
+    name = f"{dt.datetime.utcnow():%Y%m%d-%H%M}-{key}-ep{n:03d}{suffix}"
     job = workdir / name
     job.mkdir(parents=True, exist_ok=True)
     (job / "script.json").write_text(json.dumps(ep, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -273,7 +279,7 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
 
     from .scratch import _sentence_spans
     spans = _sentence_spans([str(s["text"]) for s in sents], words, total)
-    seed0 = 7000 + n * 50
+    seed0 = 7000 + n * 50 + seed_shift
     ref = character_reference(b, cfg)
     images: list[Path | None] = []
     for i, s in enumerate(sents):
@@ -302,15 +308,38 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
     ass = captions.build_ass(words, job / "captions.ass", cfg, hook=ep.get("hook_text", ""), tag=tag)
     final = render.finish_scratch(silent, voice, ass, job / f"{name}.mp4", cfg)
 
-    prog["episode"] = n
-    prog["sol"] = ep.get("sol") or prog.get("sol", 1)
-    prog["recaps"] = (prog["recaps"] + [[n, ep.get("recap", ep.get("episode_title", ""))]])[-30:]
-    state.add_topic(f"{b['title']} ep {n}")
     title = f"{ep.get('title', ep.get('episode_title', ''))} | {b['title']} Ep {n}"
     caption = f"{ep.get('caption', '')}\n{b['title']}, episode {n}. Follow so you don't miss part {n + 1}.".strip()
     return {"kind": "story", "path": final, "title": title[:95], "caption": caption,
             "hashtags": ep.get("hashtags", []) + ["series", "storytime"], "credit": "",
-            "topic": f"{b['title']} ep {n}", "ai_images": True}
+            "topic": f"{b['title']} ep {n}", "ai_images": True,
+            "recipe": {"kind": "story", "n": n, "ep": ep, "seed_shift": seed_shift}}
+
+
+def commit(state: State, short: dict, cfg: dict) -> None:
+    """Record the episode as done (called once it has passed the quality check and is posted)."""
+    b = _bible(cfg)
+    r = short["recipe"]
+    n, ep = int(r["n"]), r["ep"]
+    prog = state.data.setdefault("story", {}).setdefault(slug(b["title"]), {"episode": 0, "sol": 1, "recaps": []})
+    if n <= int(prog.get("episode", 0)):
+        return
+    prog["episode"] = n
+    prog["sol"] = ep.get("sol") or prog.get("sol", 1)
+    prog["recaps"] = (prog["recaps"] + [[n, ep.get("recap", ep.get("episode_title", ""))]])[-30:]
+    state.add_topic(f"{b['title']} ep {n}")
+
+
+def remake(short: dict, problems: list[str], cfg: dict, workdir: Path, attempt: int) -> dict:
+    """Refurbish a failed episode: repair the script if needed and draw fresh pictures."""
+    from .scratch import fix_script, script_problem
+    b = _bible(cfg)
+    r = short["recipe"]
+    ep = r["ep"]
+    if script_problem(problems):
+        ep = fix_script(ep, problems, cfg, keep=", the same plot beat, characters, sol number and continuity, "
+                                               "and the cliffhanger ending")
+    return build(b, int(r["n"]), ep, cfg, workdir, seed_shift=1000 * attempt, suffix=f"-r{attempt}")
 
 
 def test_image(cfg: dict, workdir: Path) -> Path | None:
