@@ -1,0 +1,328 @@
+"""Daily story series: one new episode per day with recurring AI-drawn characters.
+
+Script: Gemini writes the next episode from the story bible plus recaps of earlier episodes.
+Pictures: Cloudflare Workers AI (free daily allowance, CF_ACCOUNT_ID + CF_API_TOKEN), then
+Pollinations (POLLINATIONS_TOKEN), then Gemini images. No real footage: if too few pictures can be
+drawn, the episode is postponed and the run makes a standalone video instead.
+Each picture gets a slow zoom/pan so it moves like a film.
+"""
+from __future__ import annotations
+
+import base64
+import datetime as dt
+import json
+import os
+import time
+import urllib.parse
+from pathlib import Path
+
+import requests
+import yaml
+
+from . import captions, llm, render, tts
+from .common import ROOT, State, duration, log, run, slug
+
+GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+LOOK = "eq=contrast=1.06:saturation=1.08,colorbalance=rm=0.04:bm=-0.03,noise=alls=5:allf=t,vignette=PI/5"
+
+PROMPT = """You write a serialized short-form story for the faceless channel {channel}.
+Story bible:
+{bible}
+
+Write EPISODE {n} now.
+This episode's planned beat: {beat}
+Story so far (most recent last):
+{recaps}
+Last sol mentioned: {sol}
+
+Rules:
+- Follow the narration style and rules in the bible exactly. Replace {{next}} with {next}.
+- 80 to 110 words in total, 7 to 11 short spoken sentences.
+- Sentence 1 is a gripping hook under 12 words, starting with the sol number.
+- Exactly one real, well-established science fact, explained simply inside the story.
+- For EVERY sentence give "scene": one clear shot for an illustrator (setting, action, camera
+  angle, mood) and "characters": the list of character keys visible in that shot
+  (from: {keys}); use [] for shots with no character. No text or writing in the picture.
+
+Return JSON only:
+{{"episode_title": "3 to 6 words",
+  "sol": 0,
+  "hook_text": "on-screen hook, max 6 words",
+  "sentences": [{{"text": "...", "scene": "...", "characters": ["maya"]}}],
+  "fact": "the real fact used, one sentence",
+  "recap": "2 sentences: what happened in this episode, for continuity",
+  "title": "max 60 characters, curiosity-driven, no hashtags",
+  "caption": "1-2 lines that tease the cliffhanger and invite people to follow the series",
+  "hashtags": ["3 to 5 specific hashtags without #"]}}"""
+
+
+def _bible(cfg: dict) -> dict:
+    path = ROOT / cfg.get("story", {}).get("bible", "series/stranded_on_mars.yaml")
+    return yaml.safe_load(path.read_text(encoding="utf-8"))
+
+
+def _image_prompt(b: dict, scene: str, chars: list[str]) -> str:
+    who = " ".join(f"Character: {b['characters'][c].strip()}." for c in chars if c in b["characters"])
+    return (f"{b['style'].strip()}. Setting: {b['setting'].strip()} {who} Scene: {scene} "
+            "Keep each character's design exactly consistent. No text, letters, captions or watermark.")
+
+
+def _is_image(data: bytes) -> bool:
+    return data[:8].startswith(b"\x89PNG") or data[:3] == b"\xff\xd8\xff" or data[8:12] == b"WEBP"
+
+
+def _gemini_image(prompt: str, models: list[str], ref: bytes | None) -> bytes | None:
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        return None
+    parts: list[dict] = []
+    if ref:
+        parts.append({"inline_data": {"mime_type": "image/png", "data": base64.b64encode(ref).decode()}})
+        prompt = "Use the same characters, designs and art style as the reference image. " + prompt
+    parts.append({"text": prompt})
+    for model in models:
+        body = {"contents": [{"parts": parts}],
+                "generationConfig": {"responseModalities": ["IMAGE", "TEXT"],
+                                     "imageConfig": {"aspectRatio": "9:16"}}}
+        for attempt in range(3):
+            try:
+                r = requests.post(GEMINI.format(model=model), json=body, timeout=180,
+                                  headers={"x-goog-api-key": key})
+            except requests.RequestException as e:
+                log(f"Image request error ({model}): {e}")
+                break
+            if r.status_code == 200:
+                for cand in r.json().get("candidates", []):
+                    for p in cand.get("content", {}).get("parts", []):
+                        blob = p.get("inlineData") or p.get("inline_data")
+                        if blob and blob.get("data"):
+                            data = base64.b64decode(blob["data"])
+                            if _is_image(data):
+                                return data
+                log(f"Image model {model} returned no picture")
+                break
+            if r.status_code in (429, 500, 503) and attempt < 2:
+                time.sleep(20 * (attempt + 1))
+                continue
+            log(f"Image model {model} unavailable: HTTP {r.status_code} {r.text[:160]}")
+            break
+    return None
+
+
+CF_RUN = "https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{model}"
+
+
+def _cf_decode(r: requests.Response) -> bytes | None:
+    """Cloudflare returns raw image bytes or JSON with a base64 'image' (maybe inside 'result')."""
+    if _is_image(r.content):
+        return r.content
+    try:
+        j = r.json()
+    except ValueError:
+        return None
+    img = (j.get("result") or {}).get("image") if isinstance(j.get("result"), dict) else None
+    img = img or j.get("image")
+    if img:
+        data = base64.b64decode(img)
+        return data if _is_image(data) else None
+    return None
+
+
+def _cloudflare(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes | None:
+    """Cloudflare Workers AI (free daily allowance). FLUX.2 klein takes a reference picture,
+    which keeps the characters looking the same; FLUX.1 schnell is the backup."""
+    acct = os.environ.get("CF_ACCOUNT_ID", "").strip()
+    token = os.environ.get("CF_API_TOKEN", "").strip()
+    if not (acct and token):
+        return None
+    head = {"Authorization": f"Bearer {token}"}
+    v = cfg["video"]
+    w, h = 768, 1344                     # 9:16, upscaled later
+    for model in cfg.get("story", {}).get("cf_models", ["@cf/black-forest-labs/flux-2-klein-4b",
+                                                        "@cf/black-forest-labs/flux-1-schnell"]):
+        url = CF_RUN.format(acct=acct, model=model)
+        try:
+            if "flux-2" in model:        # multipart form, optional reference images
+                files = {"prompt": (None, prompt[:2000]), "width": (None, str(w)), "height": (None, str(h)),
+                         "seed": (None, str(seed))}
+                if ref:
+                    files["input_image_0"] = ("ref.png", ref, "image/png")
+                r = requests.post(url, headers=head, files=files, timeout=180)
+            else:                        # square output; the centre is cropped to 9:16 later
+                r = requests.post(url, headers=head, timeout=180,
+                                  json={"prompt": prompt[:2000] + " Subject centred, tall vertical framing.",
+                                        "steps": 8, "seed": seed})
+        except requests.RequestException as e:
+            log(f"Cloudflare {model} error: {e}")
+            continue
+        if r.status_code == 200:
+            data = _cf_decode(r)
+            if data:
+                return data
+            log(f"Cloudflare {model}: no picture in reply")
+        else:
+            log(f"Cloudflare {model}: HTTP {r.status_code} {r.text[:160]}")
+    return None
+
+
+def _pollinations(prompt: str, seed: int, cfg: dict) -> bytes | None:
+    token = os.environ.get("POLLINATIONS_TOKEN", "").strip()
+    if not token:          # the anonymous tier is slow, off-prompt and watermarked: not good enough
+        return None
+    v = cfg["video"]
+    url = ("https://gen.pollinations.ai/image/" + urllib.parse.quote(prompt[:1800])
+           + f"?width=768&height=1344&seed={seed}&model=flux&nologo=true&private=true")
+    for attempt in range(3):
+        try:
+            r = requests.get(url, headers={"Authorization": f"Bearer {token}"}, timeout=180)
+            if r.status_code == 200 and _is_image(r.content):
+                return r.content
+            log(f"Pollinations HTTP {r.status_code}")
+        except requests.RequestException as e:
+            log(f"Pollinations error: {e}")
+        time.sleep(15 * (attempt + 1))
+    return None
+
+
+def image_segment(img: Path, seconds: float, out: Path, cfg: dict, index: int) -> Path:
+    """Turn a still picture into a moving shot (slow zoom in, zoom out or pan)."""
+    v = cfg["video"]
+    W, H, fps = v["width"], v["height"], v["fps"]
+    frames = max(int(seconds * fps), 2)
+    step = 0.12 / frames
+    moves = [
+        (f"min(1+{step:.6f}*on,1.12)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),           # push in
+        (f"max(1.12-{step:.6f}*on,1.0)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),         # pull out
+        ("1.12", f"(iw-iw/zoom)*on/{frames}", "ih/2-(ih/zoom/2)"),                       # pan right
+        ("1.12", f"(iw-iw/zoom)*(1-on/{frames})", "ih/2-(ih/zoom/2)"),                   # pan left
+    ]
+    z, x, y = moves[index % len(moves)]
+    # one shared "film look" on every shot (same grade, grain and vignette) so the episode
+    # feels made in one go, plus a soft fade in/out so cuts dissolve instead of jumping
+    fade = min(0.25, seconds / 4)
+    vf = (f"scale={W * 2}:{H * 2}:force_original_aspect_ratio=increase,crop={W * 2}:{H * 2},"
+          f"zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={W}x{H}:fps={fps},setsar=1,"
+          f"{LOOK},fade=t=in:st=0:d={fade:.2f}:color=0x1a0d08,"
+          f"fade=t=out:st={max(seconds - fade, 0):.2f}:d={fade:.2f}:color=0x1a0d08")
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(img), "-vf", vf, "-frames:v", str(frames),
+         "-an", *render.X264, str(out)])
+    return out
+
+
+def make_picture(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes | None:
+    sc = cfg.get("story", {})
+    models = sc.get("image_models", ["gemini-2.5-flash-image"])
+    pic = _cloudflare(prompt, seed, cfg, ref) or _pollinations(prompt, seed, cfg)
+    if not pic and sc.get("use_gemini_images", False):   # Gemini's free plan has no image quota
+        pic = _gemini_image(prompt, models, ref)
+    return pic
+
+
+REF_PATH = "series/art/reference.png"
+
+
+def character_reference(b: dict, cfg: dict) -> bytes | None:
+    """One saved picture of the main cast, reused for every scene of every episode so the
+    characters keep the same look across the whole series."""
+    p = ROOT / REF_PATH
+    if p.exists() and _is_image(p.read_bytes()):
+        return p.read_bytes()
+    prompt = _image_prompt(b, "Character line-up: the main characters stand side by side facing the camera, "
+                              "full body, clear view of faces and outfits, plain Mars plain behind them",
+                           list(b["characters"])[:2])
+    pic = make_picture(prompt, 4242, cfg, None)
+    if pic:
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_bytes(pic)
+        try:
+            from . import host
+            host.save_file(p, REF_PATH, "Save series character reference [skip ci]")
+            log("Saved a new character reference picture for the series")
+        except Exception as e:
+            log(f"Character reference not saved to the repo: {e}")
+    return pic
+
+
+def make(cfg: dict, state: State, workdir: Path) -> dict:
+    b = _bible(cfg)
+    st = state.data.setdefault("story", {})
+    key = slug(b["title"])
+    prog = st.setdefault(key, {"episode": 0, "sol": 1, "recaps": []})
+    n = int(prog["episode"]) + 1
+    beats = b.get("episodes", [])
+    beat = beats[n - 1] if n <= len(beats) else ("Continue the story naturally into a new season: a new real "
+                                                 "Mars danger, a new real science fact, same characters.")
+    bible_txt = yaml.safe_dump({k: b[k] for k in ("title", "logline", "narration", "characters", "setting",
+                                                  "rules") if k in b}, allow_unicode=True, sort_keys=False)
+    prompt = PROMPT.format(channel=cfg["channel"].get("name", "our channel"), bible=bible_txt, n=n,
+                           next=n + 1, beat=beat, sol=prog.get("sol", 1), keys=", ".join(b["characters"]),
+                           recaps="\n".join(f"- Ep {i}: {r}" for i, r in prog["recaps"][-5:]) or "- (first episode)")
+    ep = llm.ask_json(prompt, cfg)
+    sents = [s for s in ep["sentences"] if str(s.get("text", "")).strip()]
+    log(f"Story: {b['title']} episode {n}: {ep.get('episode_title', '')}")
+
+    name = f"{dt.datetime.utcnow():%Y%m%d-%H%M}-{key}-ep{n:03d}"
+    job = workdir / name
+    job.mkdir(parents=True, exist_ok=True)
+    (job / "script.json").write_text(json.dumps(ep, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    vcfg = dict(cfg, voice=dict(cfg["voice"], **cfg.get("story", {}).get("voice", {})))
+    voice = job / "voice.mp3"
+    words = tts.speak(" ".join(str(s["text"]).strip() for s in sents), voice, vcfg)
+    total = duration(voice) + 0.6
+
+    from .scratch import _sentence_spans
+    spans = _sentence_spans([str(s["text"]) for s in sents], words, total)
+    seed0 = 7000 + n * 50
+    ref = character_reference(b, cfg)
+    images: list[Path | None] = []
+    for i, s in enumerate(sents):
+        chars = [c for c in s.get("characters", []) if c in b["characters"]]
+        pic = make_picture(_image_prompt(b, str(s.get("scene", "")), chars), seed0 + i, cfg,
+                           ref if chars else None)
+        if pic:
+            img = job / f"scene_{i:02d}.png"
+            img.write_bytes(pic)
+            images.append(img)
+        else:
+            images.append(None)
+    drawn = [p for p in images if p]
+    if len(drawn) < max(3, len(sents) // 2):
+        # never fill a story with mismatched real footage: postpone the episode instead
+        raise RuntimeError(f"Only {len(drawn)} of {len(sents)} story pictures could be drawn today")
+    parts: list[Path] = []
+    for i, ((a, bnd), img) in enumerate(zip(spans, images)):
+        if img is None:          # reuse the nearest drawn picture with a different camera move
+            img = min(drawn, key=lambda p: abs(int(p.stem[-2:]) - i))
+        parts.append(image_segment(img, bnd - a, job / f"seg_{i:02d}.mp4", cfg, i))
+    log(f"Story pictures: {len(drawn)} drawn for {len(sents)} shots")
+
+    silent = render.concat(parts, job / "visuals.mp4")
+    tag = f"{b.get('short_name', b['title'])} · EP {n}"
+    ass = captions.build_ass(words, job / "captions.ass", cfg, hook=ep.get("hook_text", ""), tag=tag)
+    final = render.finish_scratch(silent, voice, ass, job / f"{name}.mp4", cfg)
+
+    prog["episode"] = n
+    prog["sol"] = ep.get("sol") or prog.get("sol", 1)
+    prog["recaps"] = (prog["recaps"] + [[n, ep.get("recap", ep.get("episode_title", ""))]])[-30:]
+    state.add_topic(f"{b['title']} ep {n}")
+    title = f"{ep.get('title', ep.get('episode_title', ''))} | {b['title']} Ep {n}"
+    caption = f"{ep.get('caption', '')}\n{b['title']}, episode {n}. Follow so you don't miss part {n + 1}.".strip()
+    return {"kind": "story", "path": final, "title": title[:95], "caption": caption,
+            "hashtags": ep.get("hashtags", []) + ["series", "storytime"], "credit": "",
+            "topic": f"{b['title']} ep {n}", "ai_images": True}
+
+
+def test_image(cfg: dict, workdir: Path) -> Path | None:
+    """Draw one character picture so the art can be checked before episodes go out."""
+    b = _bible(cfg)
+    prompt = _image_prompt(b, "Maya and Bolt stand side by side outside the white dome habitat, looking "
+                              "at a dust storm on the horizon, full body, medium-wide shot", ["maya", "bolt"])
+    pic = make_picture(prompt, 4242, cfg, None)
+    if not pic:
+        log("Image test: no image service produced a picture")
+        return None
+    out = workdir / f"{dt.datetime.utcnow():%Y%m%d}-imagetest-{int(time.time())}.png"
+    out.write_bytes(pic)
+    log(f"Image test: picture made ({len(pic)} bytes)")
+    return out
