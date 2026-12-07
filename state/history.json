@@ -83,5 +83,26 @@
       "recaps": []
     }
   },
-  "held": []
+  "held": [],
+  "last_run": {
+    "time": "2026-12-07T17:44",
+    "mode": "auto",
+    "dry_run": false,
+    "errors": [
+      "scratch: Gemini failed on all models. Last error: gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs"
+    ],
+    "report": [
+      "Shorts Autopilot run 2026-12-07 17:44 UTC",
+      "Problems: scratch: Gemini failed on all models. Last error: gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs"
+    ],
+    "log": [
+      "[17:44:07] Gemini busy/rate-limited, retrying in 15s",
+      "[17:44:23] Model gemini-flash-latest unavailable, trying next. Last error: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[17:44:24] Gemini busy/rate-limited, retrying in 15s",
+      "[17:44:40] Model gemini-flash-lite-latest unavailable, trying next. Last error: gemini-flash-lite-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[17:44:41] Model gemini-2.5-flash unavailable, trying next. Last error: gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
+      "[17:44:41] Scratch video failed: Gemini failed on all models. Last error: gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
+      "[17:44:41] Shorts Autopilot run 2026-12-07 17:44 UTC\nProblems: scratch: Gemini failed on all models. Last error: gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs"
+    ]
+  }
 }
