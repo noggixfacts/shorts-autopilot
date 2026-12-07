@@ -74,6 +74,20 @@
         "youtube": "ok:6b165a3e171fd13e2f746d59",
         "instagram": "ok:6b165a3f34ef1bbed708f14b"
       }
+    },
+    {
+      "date": "2026-12-07T23:48",
+      "kind": "story",
+      "title": "Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1",
+      "file": "20261207-2345-stranded-on-mars-ep001-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b1745d5e332f2763fb5f95e",
+        "youtube": "ok:6b1745d6445a8fbaced91d1d",
+        "instagram": "ok:6b1745d6c0d13148f7e8607e"
+      },
+      "quality": [
+        "AI review: visual_match 5/10 (Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again; Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits)"
+      ]
     }
   ],
   "story": {
@@ -85,24 +99,34 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-07T17:44",
-    "mode": "auto",
+    "time": "2026-12-07T23:48",
+    "mode": "story",
     "dry_run": false,
-    "errors": [
-      "scratch: Gemini failed on all models. Last error: gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs"
-    ],
+    "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-07 17:44 UTC",
-      "Problems: scratch: Gemini failed on all models. Last error: gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs"
+      "Shorts Autopilot run 2026-12-07 23:48 UTC",
+      "• Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1 (story)\n  drafted: tiktok, youtube, instagram\n  held as draft: AI review: visual_match 5/10 (Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again; Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits)\n  this episode will be remade next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261207-2345-stranded-on-mars-ep001-r2.mp4"
     ],
     "log": [
-      "[17:44:07] Gemini busy/rate-limited, retrying in 15s",
-      "[17:44:23] Model gemini-flash-latest unavailable, trying next. Last error: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "[17:44:24] Gemini busy/rate-limited, retrying in 15s",
-      "[17:44:40] Model gemini-flash-lite-latest unavailable, trying next. Last error: gemini-flash-lite-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-      "[17:44:41] Model gemini-2.5-flash unavailable, trying next. Last error: gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
-      "[17:44:41] Scratch video failed: Gemini failed on all models. Last error: gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs",
-      "[17:44:41] Shorts Autopilot run 2026-12-07 17:44 UTC\nProblems: scratch: Gemini failed on all models. Last error: gemini-2.5-flash: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs"
+      "[23:37:49] Story: Stranded on Mars episode 1: Left Behind on Mars",
+      "[23:40:03] Story pictures: 10 drawn for 10 shots",
+      "[23:40:28] Gemini busy/rate-limited, retrying in 15s",
+      "[23:41:38] AI review: {'hook': 6, 'visual_match': 4, 'polish': 4, 'accuracy': 6} verdict=hold problems=['Severe character inconsistency: Frame 2 completely changes the main character into a different person in a blue suit.', 'Companion asset inconsistency: Frame 4 replaces the established robot companion with a miniature rover.', 'Astronaut is shown standing outside on the surface of Mars without a helmet or visor in frames 4 and 5.']",
+      "[23:41:38] Quality check FAILED: Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1 -> ['AI review: visual_match 4/10, polish 4/10 (Severe character inconsistency: Frame 2 completely changes the main character into a different person in a blue suit.; Companion asset inconsistency: Frame 4 replaces the established robot companion with a miniature rover.; Astronaut is shown standing outside on the surface of Mars without a helmet or visor in frames 4 and 5.)']",
+      "[23:41:38] Repairing 'Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1' (attempt 1): ['AI review: visual_match 4/10, polish 4/10 (Severe character inconsistency: Frame 2 completely changes the main character into a different person in a blue suit.; Companion asset inconsistency: Frame 4 replaces the established robot companion with a miniature rover.; Astronaut is shown standing outside on the surface of Mars without a helmet or visor in frames 4 and 5.)']",
+      "[23:43:28] Story pictures: 10 drawn for 10 shots",
+      "[23:45:31] AI review: {'hook': 7, 'visual_match': 5, 'polish': 5, 'accuracy': 8} verdict=hold problems=['Severe character inconsistency: frame 2 replaces the female protagonist in the orange suit with an entirely different male astronaut in a white suit', 'Repeated static framing between frames 4 and 5 with virtually identical compositions']",
+      "[23:45:31] Quality check FAILED: Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1 -> ['AI review: visual_match 5/10, polish 5/10 (Severe character inconsistency: frame 2 replaces the female protagonist in the orange suit with an entirely different male astronaut in a white suit; Repeated static framing between frames 4 and 5 with virtually identical compositions)']",
+      "[23:45:31] Repairing 'Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1' (attempt 2): ['AI review: visual_match 5/10, polish 5/10 (Severe character inconsistency: frame 2 replaces the female protagonist in the orange suit with an entirely different male astronaut in a white suit; Repeated static framing between frames 4 and 5 with virtually identical compositions)']",
+      "[23:47:24] Story pictures: 10 drawn for 10 shots",
+      "[23:48:33] AI review: {'hook': 7, 'visual_match': 5, 'polish': 6, 'accuracy': 8} verdict=hold problems=['Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again', 'Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits']",
+      "[23:48:33] Quality check FAILED: Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1 -> ['AI review: visual_match 5/10 (Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again; Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits)']",
+      "[23:48:37] Posting: Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1",
+      "[23:48:37] Buffer channels found: tiktok, instagram, youtube",
+      "[23:48:38]   tiktok: drafted (6b1745d5e332f2763fb5f95e)",
+      "[23:48:38]   youtube: drafted (6b1745d6445a8fbaced91d1d)",
+      "[23:48:38]   instagram: drafted (6b1745d6c0d13148f7e8607e)",
+      "[23:48:38] Shorts Autopilot run 2026-12-07 23:48 UTC\n• Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1 (story)\n  drafted: tiktok, youtube, instagram\n  held as draft: AI review: visual_match 5/10 (Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again; Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits)\n  this episode will be remade next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261207-2345-stranded-on-mars-ep001-r2.mp4"
     ]
   }
 }
