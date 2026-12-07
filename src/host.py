@@ -74,3 +74,19 @@ def publish(paths: list[Path], cfg: dict) -> dict[str, str]:
             log(f"Warning: {url} not reachable yet (is the repository public?)")
         urls[p.name] = url
     return urls
+
+
+def save_file(path: Path, repo_path: str, message: str) -> None:
+    """Commit one small file (e.g. state/history.json) to the main branch through the API."""
+    repo = env("GITHUB_REPOSITORY", required=False)
+    if not repo or not env("GITHUB_TOKEN", required=False):
+        return
+    branch = env("GITHUB_REF_NAME", required=False) or "main"
+    cur = _gh("GET", f"/repos/{repo}/contents/{repo_path}", params={"ref": branch})
+    body = {"message": message, "branch": branch,
+            "content": base64.b64encode(path.read_bytes()).decode()}
+    if cur.status_code == 200:
+        body["sha"] = cur.json()["sha"]
+    r = _gh("PUT", f"/repos/{repo}/contents/{repo_path}", json=body)
+    if r.status_code not in (200, 201):
+        log(f"Could not save {repo_path}: HTTP {r.status_code} {r.text[:200]}")

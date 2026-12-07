@@ -117,6 +117,11 @@ def main() -> int:
         report.append("Problems: " + " | ".join(errors)[:1200])
     log("\n".join(report))
     notify(report)
+    try:
+        from .common import STATE_FILE
+        host.save_file(STATE_FILE, "state/history.json", "Update history [skip ci]")
+    except Exception as e:
+        log(f"History not saved: {e}")
     shutil.rmtree(work, ignore_errors=True)
     return 0 if shorts else 1
 
