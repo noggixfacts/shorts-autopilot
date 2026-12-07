@@ -23,7 +23,7 @@ channel:
     - "motivation and short inspiring stories"
     - "would-you-rather and fun quiz questions"
   # Hashtags added to every post (without #).
-  always_hashtags: ["shorts", "viral"]
+  always_hashtags: ["shorts"]   # plus 3-5 specific topic tags from the script; generic tags like viral/fyp do not help
 
 # How many shorts each run makes. The schedule (how often it runs)
 # is in .github/workflows/autopilot.yml.
