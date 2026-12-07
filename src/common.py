@@ -16,8 +16,13 @@ FONTS_DIR = ROOT / "assets" / "fonts"
 MUSIC_DIR = ROOT / "assets" / "music"
 
 
+LOG_LINES: list[str] = []      # kept so each run's log can be saved with the history
+
+
 def log(msg: str) -> None:
-    print(f"[{dt.datetime.utcnow():%H:%M:%S}] {msg}", flush=True)
+    line = f"[{dt.datetime.utcnow():%H:%M:%S}] {msg}"
+    LOG_LINES.append(line[:600])
+    print(line, flush=True)
 
 
 def load_config() -> dict:

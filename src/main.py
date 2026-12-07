@@ -205,6 +205,11 @@ def main() -> int:
         report.append("Problems: " + " | ".join(errors)[:1200])
     log("\n".join(report))
     notify(report)
+    from .common import LOG_LINES
+    state.data["last_run"] = {"time": dt.datetime.utcnow().isoformat(timespec="minutes"), "mode": args.mode,
+                              "dry_run": bool(args.dry_run), "errors": errors, "report": report,
+                              "log": LOG_LINES[-150:]}
+    state.save()
     try:
         from .common import STATE_FILE
         host.save_file(STATE_FILE, "state/history.json", "Update history [skip ci]")
