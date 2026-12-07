@@ -23,6 +23,7 @@ Audience: {audience}
 Language of the script: {language}
 Content pillars to rotate through: {pillars}
 Use this structure for this video: {structure}
+{series}
 Topics ALREADY covered (do NOT repeat or closely rephrase any of them):
 {avoid}
 
@@ -55,6 +56,56 @@ Return JSON only:
   "hashtags": ["3 to 5 specific topic hashtags without #, never fyp, viral or foryou"]}}"""
 
 
+REVIEW = """You are a strict editor for a viral facts channel. Improve this draft short so it
+performs better, then return it.
+Check and fix:
+1. Hook (sentence 1): under 10 words; a bold claim, a "you" statement or a question that would
+   make someone stop scrolling. If it is weak, rewrite it.
+2. Cut filler and repeated ideas; every sentence must add something new. Keep 70 to 100 words.
+3. Accuracy: remove or soften anything not well established. No invented numbers, studies,
+   dates or quotes.
+4. Each "visual" must be a concrete, filmable 1-3 word stock-footage query showing the literal
+   subject of its sentence (never generic scenes like city, people or street).
+5. Keep the shareable line, the loop/question ending and any series wording.
+6. hook_text: max 6 punchy words. title: max 60 characters, main keyword first.
+Return JSON only, with the same keys and format as the draft.
+Draft:
+{draft}"""
+
+
+def _pick_series(cfg: dict, state: State) -> tuple[str, dict | None]:
+    """Every Nth video is the next episode of a rotating recurring series."""
+    sc = cfg.get("series") or {}
+    lst = sc.get("list") or []
+    every = max(int(sc.get("every", 2)), 1)
+    n = len(state.data["topics"])
+    if not lst or n % every:
+        return "This is a standalone video, not part of a series.", None
+    counts = state.data.setdefault("series", {})
+    s = lst[(n // every) % len(lst)]
+    part = int(counts.get(s["name"], 0)) + 1
+    line = (f'This video is Part {part} of our recurring series "{s["name"]}": {s["brief"]}. '
+            f'Make it a complete episode on a NEW subject for this series. The final sentence may be '
+            f'"Follow for part {part + 1}." instead of a loop.')
+    return line, {"name": s["name"], "part": part, "structure": s.get("structure")}
+
+
+def _review(idea: dict, cfg: dict) -> dict:
+    """Second pass: an editor prompt tightens the hook, wording, accuracy and visuals."""
+    try:
+        better = llm.ask_json(REVIEW.format(draft=json.dumps(idea, ensure_ascii=False)), cfg)
+        sents = [s for s in better.get("sentences", []) if str(s.get("text", "")).strip()]
+        words = sum(len(str(s["text"]).split()) for s in sents)
+        if len(sents) >= 4 and 50 <= words <= 130 and better.get("title"):
+            better["topic"] = idea.get("topic", better.get("topic", ""))
+            log(f"Editor pass applied ({words} words). Hook: {sents[0]['text']}")
+            return better
+        log("Editor pass result rejected; keeping first draft")
+    except Exception as e:  # never lose a video because the editor pass failed
+        log(f"Editor pass skipped: {e}")
+    return idea
+
+
 def _sentence_spans(sentences: list[str], words: list[dict], total: float) -> list[tuple[float, float]]:
     """Map each sentence to a time span using the TTS word timings."""
     counts = [max(len(s.split()), 1) for s in sentences]
@@ -73,12 +124,16 @@ def _sentence_spans(sentences: list[str], words: list[dict], total: float) -> li
 def make(cfg: dict, state: State, workdir: Path) -> dict:
     ch = cfg["channel"]
     structure = STRUCTURES[len(state.data["topics"]) % len(STRUCTURES)]
+    series_line, ep = _pick_series(cfg, state)
+    if ep and ep.get("structure"):
+        structure = ep["structure"]
     prompt = PROMPT.format(
-        channel=ch.get("name", "our channel"), structure=structure,
+        channel=ch.get("name", "our channel"), structure=structure, series=series_line,
         niche=ch["niche"], audience=ch["audience"], language=ch["language"],
         pillars="; ".join(ch.get("content_pillars", [])),
         avoid="\n".join(f"- {t}" for t in state.recent_topics()) or "- (none yet)")
     idea = llm.ask_json(prompt, cfg)
+    idea = _review(idea, cfg)
     sentences = [s["text"].strip() for s in idea["sentences"] if s.get("text", "").strip()]
     visuals = [s.get("visual") or ch["niche"] for s in idea["sentences"] if s.get("text", "").strip()]
     log(f"Scratch topic: {idea['topic']}")
@@ -113,15 +168,21 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
             parts.append(render.stock_segment(src, seg_len / pieces, job / f"seg_{i:02d}_{k}.mp4", cfg))
 
     silent = render.concat(parts, job / "visuals.mp4")
-    ass = captions.build_ass(words, job / "captions.ass", cfg, hook=idea.get("hook_text", ""))
+    ass = captions.build_ass(words, job / "captions.ass", cfg, hook=idea.get("hook_text", ""),
+                             tag=f'{ep["name"]} #{ep["part"]}' if ep else "")
     final = render.finish_scratch(silent, voice, ass, job / f"{name}.mp4", cfg)
 
+    title, caption = idea["title"], idea.get("caption", "")
+    if ep:
+        state.data.setdefault("series", {})[ep["name"]] = ep["part"]
+        title = f'{title} | {ep["name"]} #{ep["part"]}'
+        caption = f'{caption}\n{ep["name"]}, part {ep["part"]}. Follow for part {ep["part"] + 1}.'.strip()
     state.add_topic(idea["topic"])
     return {
         "kind": "scratch",
         "path": final,
-        "title": idea["title"][:95],
-        "caption": idea.get("caption", ""),
+        "title": title[:95],
+        "caption": caption,
         "hashtags": idea.get("hashtags", []),
         "credit": "",
         "topic": idea["topic"],
