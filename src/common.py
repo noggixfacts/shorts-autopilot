@@ -1,0 +1,88 @@
+"""Shared helpers: config, logging, shell commands, state file."""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import re
+import subprocess
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+STATE_FILE = ROOT / "state" / "history.json"
+FONTS_DIR = ROOT / "assets" / "fonts"
+MUSIC_DIR = ROOT / "assets" / "music"
+
+
+def log(msg: str) -> None:
+    print(f"[{dt.datetime.utcnow():%H:%M:%S}] {msg}", flush=True)
+
+
+def load_config() -> dict:
+    with open(ROOT / "config.yaml", encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def env(name: str, required: bool = True) -> str:
+    val = os.environ.get(name, "").strip()
+    if required and not val:
+        raise RuntimeError(f"Missing secret/environment variable: {name}")
+    return val
+
+
+def run(cmd: list[str], cwd: str | Path | None = None, quiet: bool = True) -> str:
+    """Run a command, raise with its stderr tail on failure."""
+    res = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True)
+    if res.returncode != 0:
+        tail = (res.stderr or res.stdout)[-2500:]
+        raise RuntimeError(f"Command failed: {' '.join(cmd[:4])}...\n{tail}")
+    if not quiet:
+        print(res.stdout)
+    return res.stdout
+
+
+def duration(path: str | Path) -> float:
+    out = run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+               "-of", "default=nw=1:nk=1", str(path)])
+    return float(out.strip())
+
+
+def slug(text: str, n: int = 40) -> str:
+    s = re.sub(r"[^a-zA-Z0-9]+", "-", text).strip("-").lower()
+    return s[:n] or "short"
+
+
+class State:
+    """Remembers topics and source videos already used, plus a post log."""
+
+    def __init__(self) -> None:
+        if STATE_FILE.exists():
+            self.data = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+        else:
+            self.data = {}
+        self.data.setdefault("topics", [])
+        self.data.setdefault("sources_used", [])
+        self.data.setdefault("posts", [])
+
+    def recent_topics(self, n: int = 60) -> list[str]:
+        return self.data["topics"][-n:]
+
+    def add_topic(self, topic: str) -> None:
+        self.data["topics"].append(topic)
+
+    def source_used(self, source_id: str) -> bool:
+        return source_id in self.data["sources_used"]
+
+    def add_source(self, source_id: str) -> None:
+        if source_id not in self.data["sources_used"]:
+            self.data["sources_used"].append(source_id)
+
+    def add_post(self, record: dict) -> None:
+        self.data["posts"].append(record)
+        self.data["posts"] = self.data["posts"][-500:]
+
+    def save(self) -> None:
+        STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+        STATE_FILE.write_text(json.dumps(self.data, indent=2, ensure_ascii=False), encoding="utf-8")

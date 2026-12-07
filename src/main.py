@@ -1,0 +1,125 @@
+"""Shorts Autopilot: make shorts, host them, post them everywhere.
+
+Usage:
+  python -m src.main                 # what config.yaml says (per_run)
+  python -m src.main --mode scratch  # only AI-written videos
+  python -m src.main --mode clip     # only Creative Commons clips
+  python -m src.main --dry-run       # make videos but don't host or post
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import os
+import shutil
+import traceback
+from pathlib import Path
+
+import requests
+
+from . import clip, host, publish, scratch
+from .common import ROOT, State, load_config, log
+
+OUT = ROOT / "out"
+
+
+def post_text(short: dict, cfg: dict) -> str:
+    tags = list(dict.fromkeys([t.strip("# ").replace(" ", "") for t in
+                               short.get("hashtags", []) + cfg["channel"].get("always_hashtags", []) if t.strip()]))
+    parts = [short.get("caption", "").strip()]
+    if short.get("credit"):
+        parts.append(short["credit"])
+    parts.append(" ".join(f"#{t}" for t in tags[:10]))
+    return "\n\n".join(p for p in parts if p)
+
+
+def notify(lines: list[str]) -> None:
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not (token and chat):
+        return
+    try:
+        requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                      data={"chat_id": chat, "text": "\n".join(lines)[:4000]}, timeout=30)
+    except requests.RequestException:
+        pass
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip"])
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args()
+
+    cfg = load_config()
+    state = State()
+    work = ROOT / "work"
+    work.mkdir(exist_ok=True)
+    OUT.mkdir(exist_ok=True)
+
+    n_scratch = cfg["per_run"].get("scratch", 1)
+    n_clips = cfg["per_run"].get("clips", 1)
+    if args.mode == "scratch":
+        n_clips = 0
+        n_scratch = max(n_scratch, 1)
+    elif args.mode == "clip":
+        n_scratch = 0
+        n_clips = max(n_clips, 1)
+
+    shorts: list[dict] = []
+    errors: list[str] = []
+
+    for _ in range(n_clips):
+        try:
+            shorts += clip.make(cfg, state, work)
+        except Exception as e:
+            errors.append(f"clip: {e}")
+            log(f"Clip failed: {e}")
+            traceback.print_exc()
+            if cfg["per_run"].get("fallback_to_scratch", True):
+                n_scratch += 1
+
+    for _ in range(n_scratch):
+        try:
+            shorts.append(scratch.make(cfg, state, work))
+        except Exception as e:
+            errors.append(f"scratch: {e}")
+            log(f"Scratch video failed: {e}")
+            traceback.print_exc()
+
+    # Keep a copy of every finished video in out/ (uploaded as a workflow artifact).
+    for s in shorts:
+        dst = OUT / s["path"].name
+        shutil.copy2(s["path"], dst)
+        s["path"] = dst
+        s["text"] = post_text(s, cfg)
+    state.save()
+
+    report = [f"Shorts Autopilot run {dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC"]
+    if shorts and not args.dry_run:
+        urls = host.publish([s["path"] for s in shorts], cfg)
+        for s in shorts:
+            url = urls[s["path"].name]
+            log(f"Posting: {s['title']}")
+            results = publish.post_everywhere(s, url, cfg)
+            state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": s["kind"],
+                            "title": s["title"], "file": s["path"].name, "results": results})
+            ok = [p for p, r in results.items() if r.startswith("ok")]
+            bad = [p for p, r in results.items() if not r.startswith("ok")]
+            verb = "drafted" if cfg.get("review_mode", True) else "posted"
+            line = f"• {s['title']} ({s['kind']})\n  {verb}: {', '.join(ok) or 'none'}"
+            if bad:
+                line += f" | failed: {', '.join(bad)}"
+            report.append(f"{line}\n  {url}")
+        state.save()
+    elif shorts:
+        report += [f"• (dry run) {s['title']} -> out/{s['path'].name}" for s in shorts]
+    if errors:
+        report.append("Problems: " + " | ".join(errors)[:1200])
+    log("\n".join(report))
+    notify(report)
+    shutil.rmtree(work, ignore_errors=True)
+    return 0 if shorts else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

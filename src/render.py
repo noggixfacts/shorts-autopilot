@@ -1,0 +1,92 @@
+"""FFmpeg building blocks for vertical shorts."""
+from __future__ import annotations
+
+import random
+import shutil
+from pathlib import Path
+
+from .common import FONTS_DIR, MUSIC_DIR, duration, run
+
+X264 = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p"]
+
+
+def _fill(cfg: dict) -> str:
+    v = cfg["video"]
+    return (f"scale={v['width']}:{v['height']}:force_original_aspect_ratio=increase,"
+            f"crop={v['width']}:{v['height']},fps={v['fps']},setsar=1")
+
+
+def stock_segment(src: Path, seconds: float, out: Path, cfg: dict, offset: float = 0.0) -> Path:
+    """Cut a silent, vertical, exact-length segment from a stock clip (looping if short)."""
+    src_len = duration(src)
+    start = offset if src_len > seconds + offset else 0.0
+    cmd = ["ffmpeg", "-y", "-v", "error"]
+    if src_len < seconds:
+        cmd += ["-stream_loop", "-1"]
+    cmd += ["-ss", f"{start:.2f}", "-i", str(src), "-t", f"{seconds:.3f}",
+            "-vf", _fill(cfg), "-an", *X264, str(out)]
+    run(cmd)
+    return out
+
+
+def concat(parts: list[Path], out: Path) -> Path:
+    lst = out.with_suffix(".txt")
+    lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts), encoding="utf-8")
+    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
+         "-c", "copy", str(out)])
+    return out
+
+
+def _fonts_dir_for(workdir: Path) -> str:
+    """Copy bundled fonts next to the job so the ass filter path has no special characters."""
+    dst = workdir / "fonts"
+    if not dst.exists():
+        FONTS_DIR.mkdir(parents=True, exist_ok=True)
+        shutil.copytree(FONTS_DIR, dst)
+    return "fonts"
+
+
+def _music() -> Path | None:
+    tracks = sorted(MUSIC_DIR.glob("*.mp3")) if MUSIC_DIR.exists() else []
+    return random.choice(tracks) if tracks else None
+
+
+def finish_scratch(video: Path, voice: Path, ass: Path, out: Path, cfg: dict) -> Path:
+    """Burn captions, add voice (+ optional quiet music)."""
+    workdir = out.parent
+    fonts = _fonts_dir_for(workdir)
+    music = _music()
+    cmd = ["ffmpeg", "-y", "-v", "error", "-i", video.name, "-i", voice.name]
+    vf = f"[0:v]ass={ass.name}:fontsdir={fonts}[v]"
+    if music:
+        cmd += ["-stream_loop", "-1", "-i", str(music.resolve())]
+        af = (f"[2:a]volume={cfg['video'].get('music_volume', 0.08)}[m];"
+              f"[1:a][m]amix=inputs=2:duration=first:dropout_transition=0,loudnorm=I=-14:TP=-1.5[a]")
+    else:
+        af = "[1:a]loudnorm=I=-14:TP=-1.5[a]"
+    cmd += ["-filter_complex", f"{vf};{af}", "-map", "[v]", "-map", "[a]", *X264,
+            "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-shortest",
+            "-movflags", "+faststart", out.name]
+    run(cmd, cwd=workdir)
+    return out
+
+
+def render_clip(src: Path, start: float, seconds: float, ass: Path, out: Path, cfg: dict) -> Path:
+    """Cut a moment from a landscape video into a captioned 9:16 short."""
+    v = cfg["video"]
+    W, H, fps = v["width"], v["height"], v["fps"]
+    workdir = out.parent
+    fonts = _fonts_dir_for(workdir)
+    if cfg["clips"].get("layout", "blur") == "crop":
+        base = f"[0:v]{_fill(cfg)}[base]"
+    else:
+        base = (f"[0:v]split=2[a][b];"
+                f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+                f"gblur=sigma=40,eq=brightness=-0.12[bg];"
+                f"[b]scale={W}:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,fps={fps},setsar=1[base]")
+    fc = f"{base};[base]ass={ass.name}:fontsdir={fonts}[v];[0:a]loudnorm=I=-14:TP=-1.5[a]"
+    run(["ffmpeg", "-y", "-v", "error", "-ss", f"{start:.3f}", "-i", str(src.resolve()),
+         "-t", f"{seconds:.3f}", "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
+         *X264, "-c:a", "aac", "-b:a", "160k", "-ar", "44100",
+         "-movflags", "+faststart", out.name], cwd=workdir)
+    return out

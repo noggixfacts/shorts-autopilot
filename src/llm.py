@@ -1,0 +1,67 @@
+"""Gemini (free tier) wrapper that always returns parsed JSON."""
+from __future__ import annotations
+
+import json
+import re
+import time
+
+import requests
+
+from .common import env, log
+
+API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+
+
+def _parse(text: str):
+    text = text.strip()
+    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        m = re.search(r"\{.*\}", text, re.S)
+        if m:
+            return json.loads(m.group(0))
+        raise
+
+
+def ask_json(prompt: str, cfg: dict, temperature: float = 0.9):
+    key = env("GEMINI_API_KEY")
+    models = [cfg["llm"]["model"]] + list(cfg["llm"].get("fallback_models", []))
+    last_err = ""
+    for model in models:
+        for attempt in range(4):
+            try:
+                r = requests.post(
+                    API.format(model=model),
+                    headers={"x-goog-api-key": key},
+                    json={
+                        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                        "generationConfig": {
+                            "temperature": temperature,
+                            "responseMimeType": "application/json",
+                        },
+                    },
+                    timeout=180,
+                )
+            except requests.RequestException as e:
+                last_err = str(e)
+                time.sleep(10)
+                continue
+            if r.status_code == 429 or r.status_code >= 500:
+                last_err = f"{model}: HTTP {r.status_code} {r.text[:300]}"
+                wait = 20 * (attempt + 1)
+                log(f"Gemini busy/rate-limited, retrying in {wait}s")
+                time.sleep(wait)
+                continue
+            if r.status_code != 200:
+                last_err = f"{model}: HTTP {r.status_code} {r.text[:300]}"
+                break  # try the next model name
+            try:
+                data = r.json()
+                text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+                return _parse(text)
+            except Exception as e:  # malformed answer: retry
+                last_err = f"{model}: bad response {e}"
+                time.sleep(3)
+        log(f"Model {model} unavailable, trying next. Last error: {last_err}")
+    raise RuntimeError(f"Gemini failed on all models. Last error: {last_err}")
