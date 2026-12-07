@@ -1,7 +1,9 @@
 {
   "topics": [
     "Space Time Dilation",
-    "Octopus arms"
+    "Octopus arms",
+    "History of canned food",
+    "Sleep paralysis"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -9,7 +11,38 @@
     "yt:L8iZTIC8gXE",
     "yt:yHmlWMdWAfA",
     "yt:xmpjlY3SNp0",
-    "yt:1VRWiZ989XA"
+    "yt:1VRWiZ989XA",
+    "yt:11fEfYfcuME",
+    "yt:dPgxElvC9C4",
+    "yt:eZ9lHG50gRg",
+    "yt:77KXshzbdow",
+    "yt:U7M6i6xtIng",
+    "yt:QN1EeqdvIuE"
   ],
-  "posts": []
+  "posts": [
+    {
+      "date": "2026-12-07T06:41",
+      "kind": "scratch",
+      "title": "Canned Food Existed Before Can Openers",
+      "file": "20261207-0638-history-of-canned-food.mp4",
+      "results": {
+        "tiktok": "ok:6b165536a5bed0ae3e4542a3",
+        "youtube": "ok:6b165536a5bed0ae3e4542e0",
+        "instagram": "ok:6b165537d51de05ba65d1d5b",
+        "facebook": "error:Unknown route 'False' for facebook"
+      }
+    },
+    {
+      "date": "2026-12-07T06:42",
+      "kind": "scratch",
+      "title": "Why Your Brain Paralyzes You Every Night",
+      "file": "20261207-0641-sleep-paralysis.mp4",
+      "results": {
+        "tiktok": "ok:6b165537a5bed0ae3e45434d",
+        "youtube": "ok:6b16553885735df2139ee5d9",
+        "instagram": "ok:6b165538a5bed0ae3e4543a9",
+        "facebook": "error:Unknown route 'False' for facebook"
+      }
+    }
+  ]
 }
