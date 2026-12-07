@@ -1,0 +1,66 @@
+# Story bible for the daily series. The script writer reads this every episode.
+title: "Stranded on Mars"
+short_name: "STRANDED ON MARS"
+logline: >
+  A dust storm forces the crew of Hab-1 to abandon Mars in a hurry. Botanist-engineer Maya Okafor,
+  out repairing solar panels, is left behind, presumed dead. Her only company is Bolt, a stubborn
+  little repair robot. Rescue is about two years away. Every episode she survives one real Mars
+  danger using real science.
+narration: >
+  First person, present tense, as Maya's spoken mission log. Each episode starts with the sol
+  (Mars day) number, e.g. "Sol 14." Dry humour, honest fear, never gives up. Bolt only beeps,
+  blinks and acts; Maya translates his beeps. Mission Control speaks only through delayed text messages.
+characters:
+  maya: >
+    Maya Okafor, a 34-year-old Nigerian-British woman astronaut, warm brown skin, short black curly
+    hair, determined dark eyes, orange-and-white spacesuit with a small green leaf patch on the left
+    shoulder (helmet off when indoors)
+  bolt: >
+    Bolt, a knee-high boxy repair robot, white body with orange stripes, one large round glowing blue
+    camera eye, two small tank treads and two thin claw arms, scuffed with red dust
+  ellis: >
+    Commander Ellis, a tall grey-haired man astronaut in a blue-and-white spacesuit (appears only in
+    flashbacks)
+setting: >
+  Hab-1, a small white dome habitat with a greenhouse tunnel, a pressurised rover and a field of
+  solar panels on a rust-red plain in Jezero Crater, Mars.
+style: >
+  3D animated cartoon film style, expressive characters, soft cinematic lighting, warm rust-orange
+  Mars palette, rich detail, vertical 9:16 composition
+rules:
+  - Every episode is 80 to 110 words and uses exactly ONE real, well-established science fact, woven into the story.
+  - Never invent numbers or claim fake science. If unsure, keep the fact general.
+  - End every episode on a cliffhanger, then the line "Part {next} tomorrow."
+  - Keep it family-friendly. No gore.
+  - It is an original story; never reference existing films, books or characters.
+episodes:
+  - "The storm hits. The crew must launch before it gets worse. Maya is outside fixing panels when her radio dies. She wakes up alone, the ascent vehicle gone. Fact: Martian dust storms can grow to cover the whole planet."
+  - "Bolt finds her. She checks her suit: a tiny leak. Fact: Mars air is about 1% as thick as Earth's, so an unprotected human would lose consciousness in seconds."
+  - "Inventory. She counts food, water and oxygen and works out how long she can last. Fact: a Mars day, a sol, is about 24 hours and 39 minutes long."
+  - "Power is failing: the panels are coated in dust. Fact: dust storms blocked sunlight and ended NASA's Opportunity rover in 2018."
+  - "Water. She heads out to dig for ice with Bolt. Fact: Mars has large amounts of water ice at its poles and under the ground."
+  - "The greenhouse. She tries to grow food in Martian soil and something is wrong. Fact: Martian soil contains perchlorates, salts that are toxic to humans and must be washed out."
+  - "A solar flare warning on her screen. She hides in the hab's water-shielded corner. Fact: Mars lost its global magnetic field, so its surface gets far more radiation than Earth's."
+  - "The first night with the heaters on low. Fact: the average temperature on Mars is around minus 60 degrees Celsius."
+  - "She rigs a radio from old parts to reach Earth. Fact: a signal between Earth and Mars takes between about 4 and 24 minutes each way."
+  - "A reply from Earth! But the news is hard: rescue can only launch at the next planetary window. Fact: Earth and Mars line up for the shortest trip about every 26 months."
+  - "Bolt freezes mid-task: dust in his joints. Maya has to repair her only friend. Fact: Mars dust is extremely fine and clings to everything with static electricity."
+  - "A dust devil races toward the solar field. Disaster, or luck? Fact: dust devils have cleaned the solar panels of Mars rovers before."
+  - "Night sky. She sees Earth as a tiny blue dot and the two moons. Fact: Mars's moon Phobos is slowly spiralling inward and will eventually break apart."
+  - "She watches her first Martian sunset alone. Fact: sunsets on Mars glow blue, because of how fine dust scatters light."
+  - "Her muscles ache and her bones feel weak. Bolt becomes her gym coach. Fact: gravity on Mars is about 38% of Earth's."
+  - "A crop disease hits the greenhouse. Half the food could die. Fact: plants need carbon dioxide, and Mars's thin air is about 95% carbon dioxide."
+  - "The ground shakes under the hab. Fact: NASA's InSight lander detected over a thousand marsquakes."
+  - "To get spare parts she must drive to an old supply cache far away. Fact: Olympus Mons on Mars is the tallest volcano in the solar system, about two and a half times as tall as Everest."
+  - "The rover breaks down in the middle of nowhere. Fact: Mars has a canyon, Valles Marineris, long enough to stretch across the United States."
+  - "Loneliness hits hard. She talks to Bolt for hours. Fact: in the Mars-500 experiment, six people lived sealed in isolation for 520 days to simulate a Mars mission."
+  - "Earth sends an emergency supply drop. She watches it come in. Fact: landing on Mars is called 'seven minutes of terror' because the descent happens faster than a radio signal can reach Earth."
+  - "The drop misses and lands in a dangerous area. Fact: Mars has lava tubes, huge underground tunnels that could one day shelter humans."
+  - "Inside the lava tube she finds something unexpected. Fact: Mars once had rivers and lakes; Jezero Crater was an ancient lake."
+  - "A giant dust storm returns. Fact: global dust storms on Mars can last for weeks or months."
+  - "Bolt's battery is dying and there is only enough power for one of them. Fact: NASA's Curiosity rover runs on a nuclear battery, not solar panels."
+  - "The rescue ship launches from Earth. Fact: a trip from Earth to Mars takes roughly seven months."
+  - "A crack in the hab wall. Air hisses out. Fact: at Mars's low pressure, water boils at a much lower temperature than on Earth."
+  - "The rescue plan: she must launch herself into orbit in a stripped-down vehicle. Fact: escaping Mars needs about half the speed needed to escape Earth."
+  - "Launch day. She has to choose whether Bolt can come. Fact: every kilogram matters at launch; spacecraft are weighed down to the gram."
+  - "Season finale: the rendezvous in orbit, and a final surprise. Fact: from orbit, Mars's red colour comes from iron oxide, essentially rust."
