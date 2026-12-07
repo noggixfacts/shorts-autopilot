@@ -41,7 +41,10 @@ Write ONE new, original short. Rules:
 - No emojis, hashtags or stage directions inside the script.
 - For EVERY sentence give "visual": a 1-3 word English stock-footage search query for
   something a camera can film (e.g. "brain scan", "night city traffic", "octopus").
-  No people's names, brands or logos. Vary the visuals.
+  It must show the literal subject of that sentence ("stomach" for digestion, "clock ticking"
+  for time). For abstract ideas pick one concrete, filmable object tied to the topic, never a
+  generic scene like "city", "people" or "street". The first sentence's visual must be the most
+  striking, directly on-topic shot. No people's names, brands or logos. Vary the visuals.
 
 Return JSON only:
 {{"topic": "short label of the topic",
@@ -95,7 +98,10 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
     for i, ((a, b), query) in enumerate(zip(spans, visuals)):
         seg_len = b - a
         pieces = 2 if seg_len > 3.0 else 1          # new shot every 2-3 seconds
-        hits = stock.search(query, used, n=pieces) or stock.search(ch["niche"], used, n=pieces)
+        hits = (stock.search(query, used, n=pieces)
+                or stock.search(query.split()[-1], used, n=pieces)
+                or stock.search(idea["topic"], used, n=pieces)
+                or stock.search("abstract background", used, n=pieces))
         if not hits:
             raise RuntimeError(f"No stock footage found for '{query}'")
         for k in range(pieces):

@@ -13,6 +13,13 @@ PEXELS = "https://api.pexels.com/videos/search"
 PIXABAY = "https://pixabay.com/api/videos/"
 
 
+def _relevance(query: str, text: str) -> int:
+    """How many words of the query appear in the clip's tags/url."""
+    words = [w for w in query.lower().replace("-", " ").split() if len(w) > 2]
+    text = text.lower()
+    return sum(1 for w in words if w in text or w.rstrip("s") in text)
+
+
 def _pexels_best(video: dict) -> str | None:
     files = [f for f in video.get("video_files", []) if f.get("link") and f.get("width")]
     if not files:
@@ -35,7 +42,10 @@ def _pexels(query: str, used: set, n: int) -> list[tuple[str, str]]:
             log(f"Pexels error {r.status_code}: {r.text[:200]}")
             continue
         vids = r.json().get("videos", [])
-        random.shuffle(vids)
+        # keep the API's relevance order, but favour clips whose page URL names the query words
+        vids = sorted(enumerate(vids), key=lambda iv: (-_relevance(query, iv[1].get("url", "")), iv[0]))
+        vids = [v for _, v in vids][:8]
+        random.shuffle(vids[:3])
         for v in vids:
             vid = f"px{v['id']}"
             if vid in used or v.get("duration", 0) < 3:
@@ -55,7 +65,12 @@ def _pixabay(query: str, used: set, n: int) -> list[tuple[str, str]]:
         log(f"Pixabay error {r.status_code}: {r.text[:200]}")
         return []
     hits = r.json().get("hits", [])
-    random.shuffle(hits)
+    # most relevant first: tag matches, then Pixabay's own ranking; only the top few are eligible
+    ranked = sorted(enumerate(hits), key=lambda ih: (-_relevance(query, ih[1].get("tags", "")), ih[0]))
+    hits = [h for _, h in ranked][:8]
+    top = hits[:3]
+    random.shuffle(top)          # a little variety between videos
+    hits = top + hits[3:]
     results = []
     for h in hits:
         vid = f"pb{h['id']}"
