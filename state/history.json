@@ -3,7 +3,9 @@
     "Space Time Dilation",
     "Octopus arms",
     "History of canned food",
-    "Sleep paralysis"
+    "Sleep paralysis",
+    "Procrastination Psychology",
+    "The placebo effect and fake surgery"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -17,7 +19,13 @@
     "yt:eZ9lHG50gRg",
     "yt:77KXshzbdow",
     "yt:U7M6i6xtIng",
-    "yt:QN1EeqdvIuE"
+    "yt:QN1EeqdvIuE",
+    "yt:NQi0wKi0ocs",
+    "yt:rywxlgFq-Ac",
+    "yt:VoRbPxyo2uU",
+    "yt:cQJimAKbnqA",
+    "yt:7AvuMokBeDo",
+    "yt:VuOecChbwfg"
   ],
   "posts": [
     {
@@ -42,6 +50,28 @@
         "youtube": "ok:6b16553885735df2139ee5d9",
         "instagram": "ok:6b165538a5bed0ae3e4543a9",
         "facebook": "error:Unknown route 'False' for facebook"
+      }
+    },
+    {
+      "date": "2026-12-07T07:03",
+      "kind": "scratch",
+      "title": "Why procrastination is actually a brain glitch",
+      "file": "20261207-0659-procrastination-psychology.mp4",
+      "results": {
+        "tiktok": "ok:6b165a3d66486dea50ad5596",
+        "youtube": "ok:6b165a3d85735df213a1b1eb",
+        "instagram": "ok:6b165a3ed51de05ba65fc544"
+      }
+    },
+    {
+      "date": "2026-12-07T07:03",
+      "kind": "scratch",
+      "title": "Placebo Effect: Why Fake Surgery Heals Real Pain",
+      "file": "20261207-0702-the-placebo-effect-and-fake-surgery.mp4",
+      "results": {
+        "tiktok": "ok:6b165a3e171fd13e2f746d2d",
+        "youtube": "ok:6b165a3e171fd13e2f746d59",
+        "instagram": "ok:6b165a3f34ef1bbed708f14b"
       }
     }
   ]
