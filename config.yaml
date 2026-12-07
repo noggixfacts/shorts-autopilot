@@ -1,0 +1,87 @@
+# -------------------------------------------------------------
+#  Shorts Autopilot settings. Edit this file on GitHub to change
+#  what gets made and where it is posted. No code changes needed.
+# -------------------------------------------------------------
+
+channel:
+  name: "Noggix Facts"        # handle @noggixfacts on every platform
+  # What your channel is about. Be specific: a narrow niche grows faster.
+  niche: "mind-blowing science and psychology facts"
+  audience: "curious adults 18-35 worldwide"
+  language: "English"
+  # Recurring themes the AI rotates through so videos don't repeat.
+  content_pillars:
+    - "how the human brain tricks us"
+    - "strange facts about space"
+    - "everyday things explained by science"
+    - "animal superpowers"
+    - "psychology tricks people use daily"
+  # Hashtags added to every post (without #).
+  always_hashtags: ["shorts", "facts"]
+
+# How many shorts each run makes. The schedule (how often it runs)
+# is in .github/workflows/autopilot.yml.
+per_run:
+  scratch: 1          # AI-written videos made from stock footage
+  clips: 1            # clips cut from Creative Commons long videos
+  fallback_to_scratch: true   # if clipping fails, make an extra scratch video instead
+
+# true  = posts are saved as DRAFTS in Buffer (and Facebook) so you approve them.
+# false = posts go live automatically.
+review_mode: true
+
+# Mark posts as AI-generated where the platform supports the label.
+label_ai_generated: true
+
+# Where each platform is posted from:
+#   buffer = through your free Buffer account (TikTok, YouTube, Instagram)
+#   graph  = directly through Meta's API (Facebook Page only)
+#   off    = don't post there
+platforms:
+  tiktok: buffer
+  youtube: buffer
+  instagram: buffer
+  facebook: graph
+
+youtube:
+  category_id: "27"   # 27 = Education, 24 = Entertainment, 22 = People & Blogs
+
+llm:
+  # Gemini model names change over time; the fallbacks are tried in order.
+  model: "gemini-flash-latest"
+  fallback_models: ["gemini-flash-lite-latest", "gemini-2.5-flash"]
+
+voice:
+  # Free Microsoft Edge voices. Others: en-US-AndrewNeural, en-GB-RyanNeural,
+  # en-US-AvaNeural, en-AU-WilliamNeural (run `edge-tts --list-voices` for all).
+  name: "en-US-ChristopherNeural"
+  rate: "+8%"
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  caption_font: "Anton"          # downloaded automatically into assets/fonts
+  caption_words_per_line: 3
+  caption_uppercase: true
+  music_volume: 0.08             # put royalty-free .mp3 files in assets/music to enable
+
+clips:
+  # Only Creative Commons (CC BY) YouTube videos are searched, so reuse is allowed
+  # with credit, which is added automatically to the caption and the video.
+  # Leave empty to let the AI build search terms from your niche.
+  search_queries: []
+  max_age_days: 365          # only look at videos uploaded within this many days
+  min_source_minutes: 4
+  max_source_minutes: 75
+  min_clip_seconds: 25
+  max_clip_seconds: 59
+  layout: "blur"             # blur = full frame on blurred background, crop = centre crop
+  whisper_model: "base"      # tiny is faster, small is more accurate
+  use_internet_archive_fallback: true
+
+facebook:
+  graph_version: "v23.0"
+
+hosting:
+  keep_days: 14              # how long finished videos stay downloadable for Buffer
