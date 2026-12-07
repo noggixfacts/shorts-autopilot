@@ -47,9 +47,12 @@ def ask_json(prompt: str, cfg: dict, temperature: float = 0.9):
                 last_err = str(e)
                 time.sleep(10)
                 continue
+            if r.status_code >= 500 and attempt >= 1:
+                last_err = f"{model}: HTTP {r.status_code} {r.text[:300]}"
+                break  # model overloaded: move on to the next model quickly
             if r.status_code == 429 or r.status_code >= 500:
                 last_err = f"{model}: HTTP {r.status_code} {r.text[:300]}"
-                wait = 20 * (attempt + 1)
+                wait = 15 * (attempt + 1)
                 log(f"Gemini busy/rate-limited, retrying in {wait}s")
                 time.sleep(wait)
                 continue
