@@ -32,13 +32,16 @@ try:
 except Exception as e:
     report("Gemini API", False, str(e)[:300])
 
-# Pexels
+# Stock footage (Pixabay, or Pexels if that key is set)
 if has("PEXELS_API_KEY"):
     r = requests.get("https://api.pexels.com/videos/search", params={"query": "ocean", "per_page": 1},
                      headers={"Authorization": os.environ["PEXELS_API_KEY"]}, timeout=30)
     report("Pexels API", r.status_code == 200, f"HTTP {r.status_code}")
+elif has("PIXABAY_API_KEY"):
+    r = requests.get("https://pixabay.com/api/videos/", params={"key": os.environ["PIXABAY_API_KEY"], "q": "ocean", "per_page": 3}, timeout=30)
+    report("Pixabay API", r.status_code == 200, f"HTTP {r.status_code}")
 else:
-    report("Pexels API", False, "PEXELS_API_KEY secret missing")
+    report("Stock footage API", False, "PIXABAY_API_KEY secret missing")
 
 # YouTube Data API (for finding Creative Commons videos)
 if has("YOUTUBE_API_KEY"):
