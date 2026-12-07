@@ -8,32 +8,48 @@ from pathlib import Path
 from . import captions, llm, render, stock, tts
 from .common import State, duration, log, slug
 
-PROMPT = """You write viral short-form video scripts for a faceless channel.
+STRUCTURES = [
+    "Story hook + reveal: tease an odd fact, build up, reveal the payoff near the end",
+    "Countdown: 3 quick items, save the most surprising one for last",
+    "Rapid-fire: 5 quick related facts, one per sentence",
+    "Myth vs truth: state a common belief, then flip it with the real fact",
+    "POV: put the viewer inside the situation ('You are...')",
+    "Question: open with a 'why' question and answer it with a twist",
+]
+
+PROMPT = """You write viral short-form video scripts for a faceless channel called {channel}.
 Niche: {niche}
 Audience: {audience}
 Language of the script: {language}
 Content pillars to rotate through: {pillars}
+Use this structure for this video: {structure}
 Topics ALREADY covered (do NOT repeat or closely rephrase any of them):
 {avoid}
 
 Write ONE new, original short. Rules:
-- First sentence is the hook: under 12 words, creates instant curiosity.
-- 110 to 145 words in total, 7 to 11 short punchy sentences, spoken style.
-- Only well-established, verifiable facts. Never invent statistics, studies or quotes;
+- Sentence 1 is the hook, spoken in the first 2 seconds: under 10 words, no greeting or filler.
+  Start with the payoff, a bold claim, "you", or a question. Never start with "Did you know",
+  "Here's", "In this video", "Today" or "Have you ever".
+- 70 to 100 words in total (25 to 40 seconds), 6 to 10 short punchy sentences, spoken style,
+  talking to the viewer as "you".
+- Keep a curiosity gap open until near the end, then deliver a surprising, concrete payoff.
+- Only well-established, verifiable facts. Never invent statistics, studies, dates or quotes;
   if unsure of a number, leave it out.
-- End with a twist, a loop back to the hook, or a question that invites comments.
+- Include one natural shareable moment ("send this to someone who..." or a relatable line).
+- The last sentence loops back into the first sentence so the video replays seamlessly,
+  or ends on a question that invites comments.
 - No emojis, hashtags or stage directions inside the script.
 - For EVERY sentence give "visual": a 1-3 word English stock-footage search query for
   something a camera can film (e.g. "brain scan", "night city traffic", "octopus").
-  No people's names, brands or logos.
+  No people's names, brands or logos. Vary the visuals.
 
 Return JSON only:
 {{"topic": "short label of the topic",
-  "hook_text": "on-screen hook, max 6 words",
+  "hook_text": "on-screen hook, max 6 words, a bold claim or question",
   "sentences": [{{"text": "...", "visual": "..."}}],
-  "title": "max 70 characters, no hashtags",
-  "caption": "1-2 engaging lines for the post description",
-  "hashtags": ["5 to 8 relevant hashtags without #"]}}"""
+  "title": "max 60 characters, starts with the main searchable keyword, no hashtags",
+  "caption": "1-2 lines phrased like the question people would search, plus a reason to share",
+  "hashtags": ["3 to 5 specific topic hashtags without #, never fyp, viral or foryou"]}}"""
 
 
 def _sentence_spans(sentences: list[str], words: list[dict], total: float) -> list[tuple[float, float]]:
@@ -53,7 +69,9 @@ def _sentence_spans(sentences: list[str], words: list[dict], total: float) -> li
 
 def make(cfg: dict, state: State, workdir: Path) -> dict:
     ch = cfg["channel"]
+    structure = STRUCTURES[len(state.data["topics"]) % len(STRUCTURES)]
     prompt = PROMPT.format(
+        channel=ch.get("name", "our channel"), structure=structure,
         niche=ch["niche"], audience=ch["audience"], language=ch["language"],
         pillars="; ".join(ch.get("content_pillars", [])),
         avoid="\n".join(f"- {t}" for t in state.recent_topics()) or "- (none yet)")
@@ -76,7 +94,7 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
     parts: list[Path] = []
     for i, ((a, b), query) in enumerate(zip(spans, visuals)):
         seg_len = b - a
-        pieces = 2 if seg_len > 4.5 else 1          # cut long sentences into two shots
+        pieces = 2 if seg_len > 3.0 else 1          # new shot every 2-3 seconds
         hits = stock.search(query, used, n=pieces) or stock.search(ch["niche"], used, n=pieces)
         if not hits:
             raise RuntimeError(f"No stock footage found for '{query}'")
