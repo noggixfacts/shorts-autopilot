@@ -37,7 +37,7 @@ per_run:
 review_mode: true
 
 # Mark posts as AI-generated where the platform supports the label.
-label_ai_generated: true
+label_ai_generated: false   # stock footage + generic voice needs no AI label; never use realistic AI footage while this is off
 
 # Where each platform is posted from:
 #   buffer = through your free Buffer account (TikTok, YouTube, Instagram)
