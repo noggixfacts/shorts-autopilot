@@ -53,7 +53,10 @@ Return JSON only:
   "sentences": [{{"text": "...", "visual": "..."}}],
   "title": "max 60 characters, starts with the main searchable keyword, no hashtags",
   "caption": "1-2 lines phrased like the question people would search, plus a reason to share",
-  "hashtags": ["3 to 5 specific topic hashtags without #, never fyp, viral or foryou"]}}"""
+  "hashtags": ["3 to 5 specific topic hashtags without #, never fyp, viral or foryou"],
+  "platform_hashtags": {{"tiktok": ["4 tags people actually search on TikTok for this topic, including one TikTok community tag such as sciencetok, psychologytok, historytok or learnontiktok"],
+                         "youtube": ["2 specific topic tags people search on YouTube"],
+                         "instagram": ["4 specific niche tags used on Instagram Reels for this topic"]}}}}"""
 
 
 REVIEW = """You are a strict editor for a viral facts channel. Improve this draft short so it
@@ -195,6 +198,7 @@ def build(idea: dict, ep: dict | None, cfg: dict, workdir: Path, avoid=(), suffi
         "title": title[:95],
         "caption": caption,
         "hashtags": idea.get("hashtags", []),
+        "platform_hashtags": idea.get("platform_hashtags") or {},
         "credit": "",
         "topic": idea["topic"],
         "recipe": {"kind": "scratch", "idea": idea, "ep": ep, "used": sorted(set(picked) | set(avoid))},

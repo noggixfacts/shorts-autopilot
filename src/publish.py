@@ -65,7 +65,7 @@ def post_buffer(service: str, short: dict, url: str, cfg: dict) -> str:
     review = bool(cfg.get("review_mode", True))
     inp = {
         "channelId": channel_id,
-        "text": short["text"],
+        "text": (short.get("texts") or {}).get(service) or short["text"],
         "schedulingType": "automatic",
         "mode": "addToQueue" if review else "shareNow",
         "assets": [{"video": {"url": url, "metadata": {"title": short["title"][:100]}}}],
@@ -96,7 +96,7 @@ def post_facebook(short: dict, url: str, cfg: dict) -> str:
     state = "DRAFT" if cfg.get("review_mode", True) else "PUBLISHED"
     for _ in range(3):
         fin = requests.post(base, data={"upload_phase": "finish", "video_id": vid, "video_state": state,
-                                        "description": short["text"][:2000], "access_token": token},
+                                        "description": ((short.get("texts") or {}).get("facebook") or short["text"])[:2000], "access_token": token},
                             timeout=60).json()
         if fin.get("success"):
             return vid

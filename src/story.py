@@ -53,7 +53,10 @@ Return JSON only:
   "recap": "2 sentences: what happened in this episode, for continuity",
   "title": "max 60 characters, curiosity-driven, no hashtags",
   "caption": "1-2 lines that tease the cliffhanger and invite people to follow the series",
-  "hashtags": ["3 to 5 specific hashtags without #"]}}"""
+  "hashtags": ["3 to 5 specific hashtags without #"],
+  "platform_hashtags": {{"tiktok": ["4 tags people search on TikTok, e.g. a story or space community tag like storytime, spacetok, sciencetok"],
+                         "youtube": ["2 specific tags people search on YouTube"],
+                         "instagram": ["4 specific niche tags for Instagram Reels"]}}}}"""
 
 
 def _bible(cfg: dict) -> dict:
@@ -312,6 +315,7 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
     caption = f"{ep.get('caption', '')}\n{b['title']}, episode {n}. Follow so you don't miss part {n + 1}.".strip()
     return {"kind": "story", "path": final, "title": title[:95], "caption": caption,
             "hashtags": ep.get("hashtags", []) + ["series", "storytime"], "credit": "",
+            "platform_hashtags": ep.get("platform_hashtags") or {},
             "topic": f"{b['title']} ep {n}", "ai_images": True,
             "recipe": {"kind": "story", "n": n, "ep": ep, "seed_shift": seed_shift}}
 

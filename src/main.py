@@ -23,13 +23,22 @@ from .common import ROOT, State, load_config, log
 OUT = ROOT / "out"
 
 
-def post_text(short: dict, cfg: dict) -> str:
-    tags = list(dict.fromkeys([t.strip("# ").replace(" ", "") for t in
-                               short.get("hashtags", []) + cfg["channel"].get("always_hashtags", []) if t.strip()]))
+def post_text(short: dict, cfg: dict, platform: str | None = None) -> str:
+    """Caption + hashtags, following each platform's own rules (config.yaml "hashtags")."""
+    rules = cfg.get("hashtags", {}).get(platform or "", {})
+    clean = lambda t: str(t).strip("# ").replace(" ", "")
+    own = (short.get("platform_hashtags") or {}).get(platform or "") or short.get("hashtags", [])
+    extra = rules.get("extra", cfg["channel"].get("always_hashtags", []) if not platform else [])
+    tags = [t for t in dict.fromkeys(clean(t) for t in list(own) if clean(t))]
+    tags = [t for t in tags if t.lower() not in {e.lower() for e in extra}]
+    if platform and platform != "youtube":
+        tags = [t for t in tags if t.lower() != "shorts"]     # a YouTube-only tag
+    cap = int(rules.get("max", 5))
+    tags = tags[:max(cap - len(extra), 0)] + [clean(e) for e in extra][:cap]
     parts = [short.get("caption", "").strip()]
     if short.get("credit"):
         parts.append(short["credit"])
-    parts.append(" ".join(f"#{t}" for t in tags[:10]))
+    parts.append(" ".join(f"#{t}" for t in tags[:cap]))
     return "\n\n".join(p for p in parts if p)
 
 
@@ -161,6 +170,7 @@ def main() -> int:
         shutil.copy2(s["path"], dst)
         s["path"] = dst
         s["text"] = post_text(s, cfg)
+        s["texts"] = {p: post_text(s, cfg, p) for p in cfg["platforms"]}
     state.save()
 
     report = [f"Shorts Autopilot run {dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC"]

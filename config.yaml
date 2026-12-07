@@ -112,3 +112,11 @@ story:
   voice:
     name: "en-US-AvaNeural"      # Maya narrates her own mission log
     rate: "+4%"
+
+# Hashtags follow each platform's own rules. The script writer makes a separate tag set per
+# platform; "extra" tags are always added; "max" is the total allowed in the post.
+hashtags:
+  tiktok:    {max: 5, extra: []}            # 3-5 search-style tags incl. a community tag (e.g. #sciencetok)
+  youtube:   {max: 3, extra: ["shorts"]}    # only the first 3 show above the title
+  instagram: {max: 5, extra: []}            # Instagram hard limit: 5 per post (Dec 2025)
+  facebook:  {max: 3, extra: ["reels"]}
