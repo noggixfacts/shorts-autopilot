@@ -5,19 +5,25 @@
 
 channel:
   name: "Noggix Facts"        # handle @noggixfacts on every platform
-  # What your channel is about. Be specific: a narrow niche grows faster.
-  niche: "mind-blowing science and psychology facts"
-  audience: "curious adults 18-35 worldwide"
+  # What your channel is about. Broad mix: the AI rotates through all the pillars below.
+  niche: "viral short videos of every kind: surprising facts, science, psychology, history, technology, money, health, motivation, life hacks, animals, space and fun stories"
+  audience: "curious people 16-40 worldwide"
   language: "English"
-  # Recurring themes the AI rotates through so videos don't repeat.
+  # Recurring themes the AI rotates through so videos don't repeat. Add or remove freely.
   content_pillars:
-    - "how the human brain tricks us"
-    - "strange facts about space"
-    - "everyday things explained by science"
-    - "animal superpowers"
-    - "psychology tricks people use daily"
+    - "mind-blowing facts most people don't know"
+    - "how the human brain and psychology trick us"
+    - "strange facts about space and the universe"
+    - "weird moments from history"
+    - "technology and AI explained simply"
+    - "money, business and success lessons"
+    - "health and body facts (well established only)"
+    - "life hacks and useful everyday tips"
+    - "animal superpowers and nature"
+    - "motivation and short inspiring stories"
+    - "would-you-rather and fun quiz questions"
   # Hashtags added to every post (without #).
-  always_hashtags: ["shorts", "facts"]
+  always_hashtags: ["shorts", "viral"]
 
 # How many shorts each run makes. The schedule (how often it runs)
 # is in .github/workflows/autopilot.yml.
@@ -44,7 +50,7 @@ platforms:
   facebook: graph
 
 youtube:
-  category_id: "27"   # 27 = Education, 24 = Entertainment, 22 = People & Blogs
+  category_id: "24"   # 27 = Education, 24 = Entertainment, 22 = People & Blogs
 
 llm:
   # Gemini model names change over time; the fallbacks are tried in order.
