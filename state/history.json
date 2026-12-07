@@ -5,7 +5,8 @@
     "History of canned food",
     "Sleep paralysis",
     "Procrastination Psychology",
-    "The placebo effect and fake surgery"
+    "The placebo effect and fake surgery",
+    "Human bone strength"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -74,5 +75,13 @@
         "instagram": "ok:6b165a3f34ef1bbed708f14b"
       }
     }
-  ]
+  ],
+  "story": {
+    "stranded-on-mars": {
+      "episode": 0,
+      "sol": 1,
+      "recaps": []
+    }
+  },
+  "held": []
 }
