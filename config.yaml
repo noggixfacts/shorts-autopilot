@@ -47,7 +47,7 @@ platforms:
   tiktok: buffer
   youtube: buffer
   instagram: buffer
-  facebook: graph
+  facebook: off      # Instagram auto-shares each Reel to the Facebook Page. Set to graph once FB_PAGE_TOKEN is added.
 
 youtube:
   category_id: "24"   # 27 = Education, 24 = Entertainment, 22 = People & Blogs
