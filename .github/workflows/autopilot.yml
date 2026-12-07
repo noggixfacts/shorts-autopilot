@@ -5,8 +5,8 @@ on:
     # Times are UTC. GitHub may start runs a few minutes late.
     # 11:17 UTC = 10:17pm Sydney / 4:17pm Pakistan / 6:17am New York
     # 23:17 UTC = 10:17am Sydney / 4:17am Pakistan / 6:17pm New York
-    - cron: "17 11 * * *"
-    - cron: "17 23 * * *"
+    - cron: "41 16 * * *"   # posts ~5pm London / noon New York
+    - cron: "41 22 * * *"   # posts ~6pm New York / 11pm London
   workflow_dispatch:          # lets you start a run by hand from the Actions tab
     inputs:
       mode:
