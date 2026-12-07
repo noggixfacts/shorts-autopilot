@@ -29,7 +29,7 @@ channel:
 # is in .github/workflows/autopilot.yml.
 per_run:
   scratch: 1          # AI-written videos made from stock footage
-  clips: 1            # clips cut from Creative Commons long videos
+  clips: 0            # clips cut from Creative Commons long videos (off: YouTube blocks downloads from GitHub)
   fallback_to_scratch: true   # if clipping fails, make an extra scratch video instead
 
 # true  = posts are saved as DRAFTS in Buffer (and Facebook) so you approve them.
@@ -91,3 +91,14 @@ facebook:
 
 hosting:
   keep_days: 14              # how long finished videos stay downloadable for Buffer
+
+# Daily story series. The 22:41 UTC run makes the next episode; the 16:41 UTC run makes a
+# standalone video. Pictures come only from AI image services (no real footage); if too few can
+# be drawn, the episode waits until the next day and a standalone video is posted instead.
+story:
+  bible: "series/stranded_on_mars.yaml"
+  cf_models: ["@cf/black-forest-labs/flux-2-klein-4b", "@cf/black-forest-labs/flux-1-schnell"]
+  use_gemini_images: false       # Gemini's free plan has no image quota
+  voice:
+    name: "en-US-AvaNeural"      # Maya narrates her own mission log
+    rate: "+4%"
