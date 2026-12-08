@@ -337,3 +337,31 @@ def animate(img_path: Path, frames: int, out: Path, cfg: dict, index: int, fx: l
     if code != 0:
         raise RuntimeError(f"ffmpeg failed animating {img_path.name}")
     return out
+
+
+def selftest(cfg: dict, work: Path) -> Path:
+    """Practice: animate frames of an already-made episode (no new pictures, no image allowance used)."""
+    import datetime as dt
+
+    import requests
+
+    from .common import run
+    url = os.environ.get("MOTION_TEST_VIDEO") or (
+        "https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261208-0322-stranded-on-mars-ep001.mp4")
+    work.mkdir(parents=True, exist_ok=True)
+    src = work / "motion_src.mp4"
+    src.write_bytes(requests.get(url, timeout=120).content)
+    tests = [(1.0, ["storm"]), (6.0, ["sparks", "flicker"]), (11.0, ["stars"]), (17.0, ["alarm"]),
+             (23.0, ["smoke"]), (30.0, ["dust"])]
+    parts = []
+    for i, (t, fx) in enumerate(tests):
+        pic = work / f"motion_{i}.png"
+        # skip the caption band so the burned-in words don't move with the picture
+        run(["ffmpeg", "-y", "-v", "error", "-ss", str(t), "-i", str(src), "-frames:v", "1",
+             "-vf", "crop=iw:ih*0.56:0:ih*0.10", str(pic)])
+        parts.append(animate(pic, 84, work / f"motion_{i}.mp4", cfg, i, fx, last=(i == len(tests) - 1)))
+    lst = work / "motion.txt"
+    lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts), encoding="utf-8")
+    out = work / f"{dt.datetime.utcnow():%Y%m%d-%H%M}-motiontest.mp4"
+    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)])
+    return out

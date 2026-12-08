@@ -3,9 +3,10 @@ name: Shorts Autopilot
 on:
   schedule:
     # Times are UTC. GitHub may start runs a few minutes late.
-    # 16:41 UTC run = standalone video; 22:41 UTC run = next Stranded on Mars episode
+    # 16:41 UTC run = standalone video; 00:41 UTC run = next Stranded on Mars episode
+    # (right after Cloudflare's free image allowance resets at 00:00 UTC)
     - cron: "41 16 * * *"   # posts ~5pm London / noon New York
-    - cron: "41 22 * * *"   # posts ~6pm New York / 11pm London
+    - cron: "41 0 * * *"    # posts ~7:40pm New York / 11:40am Melbourne
   push:
     branches: [test-run]      # pushing to this branch starts a practice (no-post) story run
   workflow_dispatch:          # lets you start a run by hand from the Actions tab
@@ -14,7 +15,7 @@ on:
         description: "What to make"
         type: choice
         default: auto
-        options: [auto, scratch, clip, story, imagetest]
+        options: [auto, scratch, clip, story, imagetest, motiontest]
       dry_run:
         description: "Make videos only (don't post)"
         type: boolean
@@ -95,8 +96,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           MODE="${{ github.event.inputs.mode || 'auto' }}"
-          if [ "${{ github.event.schedule }}" = "41 22 * * *" ]; then MODE=story; fi
-          if [ "${{ github.ref_name }}" = "test-run" ]; then MODE=story; ARGS_DRY="--dry-run --test"; fi
+          if [ "${{ github.event.schedule }}" = "41 0 * * *" ]; then MODE=story; fi
+          if [ "${{ github.ref_name }}" = "test-run" ]; then MODE=$(cat .test-mode 2>/dev/null || echo story); ARGS_DRY="--dry-run --test"; fi
           ARGS="--mode $MODE"
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
           ARGS="$ARGS ${ARGS_DRY:-}"

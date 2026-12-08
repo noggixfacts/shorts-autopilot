@@ -77,7 +77,7 @@ def quality_pass(s: dict, cfg: dict, work: Path, tries: int) -> tuple[dict, bool
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "imagetest"])
+    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "imagetest", "motiontest"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test", action="store_true",
                     help="practice run: quality-check and host the videos, but never post")
@@ -95,6 +95,22 @@ def main() -> int:
             url = host.publish([pic], cfg)[pic.name]
             log(f"Image test picture: {url}")
         return 0 if pic else 1
+
+    if args.mode == "motiontest":    # animate frames of a made episode to check the moving-picture effects
+        from . import motion
+        from .common import LOG_LINES, STATE_FILE
+        try:
+            vid = motion.selftest(cfg, work)
+            url = host.publish([vid], cfg)[vid.name]
+            report = [f"Motion test video: {url}"]
+        except Exception as e:  # noqa: BLE001
+            report = [f"Motion test failed: {e}"]
+        log(report[0])
+        state.data["last_run"] = {"time": dt.datetime.utcnow().isoformat(timespec="minutes"), "mode": args.mode,
+                                  "dry_run": True, "errors": [], "report": report, "log": LOG_LINES[-150:]}
+        state.save()
+        host.save_file(STATE_FILE, "state/history.json", "Update history [skip ci]")
+        return 0
 
     n_scratch = cfg["per_run"].get("scratch", 1)
     n_clips = cfg["per_run"].get("clips", 1)
@@ -161,6 +177,8 @@ def main() -> int:
         checked = []
         for s in shorts:
             tries = 1 if s.get("held_item") else int(cfg.get("quality", {}).get("max_repairs", 2))
+            if s.get("kind") == "story":      # each redraw costs ~3,000 of the 10,000 free daily image units
+                tries = min(tries, int(cfg.get("story", {}).get("max_repairs", 1)))
             if args.test:
                 tries = 0                     # practice run: report the verdict, don't repair
             s, passed, problems = quality_pass(s, cfg, work, tries)
