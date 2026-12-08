@@ -32,7 +32,17 @@ def ask_json(prompt: str, cfg: dict, temperature: float = 0.9, images: list[byte
              for i in (images or [])] + [{"text": prompt}]
     models = [cfg["llm"]["model"]] + list(cfg["llm"].get("fallback_models", []))
     last_err = ""
-    for model in models:
+    # Two rounds over all models: free-tier Gemini often returns 503 "high demand" for a few
+    # minutes, so after a full round of busy models wait a minute and try them all once more.
+    gone: set[str] = set()       # models that answered 4xx (retired/renamed): not worth a retry
+    for rnd, model in enumerate(models + models):
+        if rnd == len(models):
+            if all(m in gone for m in models):
+                break
+            log("All Gemini models busy; waiting 60s for one more round")
+            time.sleep(60)
+        if model in gone:
+            continue
         for attempt in range(4):
             try:
                 r = requests.post(
@@ -62,6 +72,7 @@ def ask_json(prompt: str, cfg: dict, temperature: float = 0.9, images: list[byte
                 continue
             if r.status_code != 200:
                 last_err = f"{model}: HTTP {r.status_code} {r.text[:300]}"
+                gone.add(model)
                 break  # try the next model name
             try:
                 data = r.json()

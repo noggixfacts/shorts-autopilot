@@ -20,7 +20,7 @@ JUDGE = """You are the strict final editor of the short-video channel "{channel}
 Decide if this vertical short is good enough to post publicly right now.
 Kind: {kind}
 Title: {title}
-Caption: {caption}
+Caption: {caption}{cast}
 The {n} images are frames from the start, 25%, 50%, 75% and the end of the video.
 
 Score each from 1 to 10:
@@ -61,6 +61,23 @@ def _frames(path: Path, total: float) -> list[bytes]:
     return out
 
 
+def _cast(short: dict, cfg: dict) -> str:
+    """For story episodes, tell the reviewer who the recurring characters are, so a different
+    named character (e.g. the commander in a flashback) is not mistaken for the heroine changing,
+    while a real change in one character's look is still caught."""
+    if short.get("kind") != "story":
+        return ""
+    try:
+        from .story import _bible
+        b = _bible(cfg)
+        cast = "\n".join(f"- {k}: {' '.join(str(v).split())}" for k, v in b.get("characters", {}).items())
+        return ("\nThis is an illustrated series episode. Its recurring cast (each may appear; judge "
+                "consistency per character against these descriptions, and treat unknown extra people "
+                "or a character whose look changes as a problem):\n" + cast)
+    except Exception:
+        return ""
+
+
 def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
     q = cfg.get("quality", {})
     path = Path(short["path"])
@@ -88,7 +105,8 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
             if frames:
                 j = llm.ask_json(JUDGE.format(channel=cfg["channel"].get("name", ""), kind=short.get("kind", ""),
                                               title=short.get("title", ""), caption=short.get("caption", ""),
-                                              n=len(frames)), cfg, temperature=0.2, images=frames)
+                                              cast=_cast(short, cfg), n=len(frames)),
+                                 cfg, temperature=0.2, images=frames)
                 scores = {k: int(j.get(k, 0) or 0) for k in ("hook", "visual_match", "polish", "accuracy")}
                 need = int(q.get("min_score", 6))
                 low = [f"{k} {v}/10" for k, v in scores.items() if v < need]

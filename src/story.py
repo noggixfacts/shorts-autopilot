@@ -66,7 +66,15 @@ def _bible(cfg: dict) -> dict:
 
 def _image_prompt(b: dict, scene: str, chars: list[str]) -> str:
     who = " ".join(f"Character: {b['characters'][c].strip()}." for c in chars if c in b["characters"])
-    return (f"{b['style'].strip()}. Setting: {b['setting'].strip()} {who} Scene: {scene} "
+    if who:
+        # the reference picture fixes how the cast looks; without this note FLUX copies its whole
+        # layout (same dome, rover and pose) and shots look repeated, or it adds random extra people
+        cast = (f"{who} Only these characters appear, no other people. Use the reference picture only "
+                "for how the characters look; compose a new shot with the camera angle, pose and "
+                "background described in the scene.")
+    else:   # no reference is sent for these, so the model must not invent people
+        cast = "Nobody is in this shot: no people, astronauts, children, robots or creatures."
+    return (f"{b['style'].strip()}. Setting: {b['setting'].strip()} {cast} Scene: {scene} "
             "Keep each character's design exactly consistent. No text, letters, captions or watermark.")
 
 
