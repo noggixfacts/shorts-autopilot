@@ -92,7 +92,9 @@ def _image_prompt(b: dict, scene: str, chars: list[str], camera: str = "", line:
     said = f'The picture illustrates this moment of the story: "{line}" ' if line else ""
     world = "World: the planet Mars, rust-red rocky desert, thin butterscotch sky. "
     return (f"{b['style'].strip()}. {world}{cam}Scene: {scene} {said}{cast} "
-            "Keep each character's design exactly consistent. No text, letters, captions or watermark.")
+            "Keep each character's design exactly consistent. Absolutely no text, letters, numbers or words "
+            "anywhere, including on screens, displays and signs (screens show only simple symbols, graphs or a "
+            "coloured glow). No captions or watermark.")
 
 
 def _is_image(data: bytes) -> bool:
@@ -330,8 +332,14 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
         for shot, c in zip(shots, counts):
             plan.append(((bnd - a) * c / total_w, shot, str(shot.get("words") or s["text"])))
     images: list[Path | None] = []
+    aliases = {"maya": ("maya", "astronaut", " she ", " her "), "bolt": ("bolt", "robot"),
+               "ellis": ("ellis", "commander")}
     for i, (_, shot, line) in enumerate(plan):
         chars = [c for c in shot.get("characters", []) if c in b["characters"]]
+        text = f" {shot.get('scene', '')} ".lower()
+        for key, names in aliases.items():      # a character named in the scene must be drawn from the reference
+            if key in b["characters"] and key not in chars and any(nm in text for nm in names):
+                chars.append(key)
         use_ref = ref if any(c in ("maya", "bolt") for c in chars) else None   # never for Ellis-only shots
         pic = make_picture(_image_prompt(b, str(shot.get("scene", "")), chars, str(shot.get("camera", "")), line),
                            seed0 + i, cfg, use_ref)

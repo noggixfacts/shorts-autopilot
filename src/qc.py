@@ -21,7 +21,7 @@ Decide if this vertical short is good enough to post publicly right now.
 Kind: {kind}
 Title: {title}
 Caption: {caption}{cast}
-The {n} images are frames from the start, 25%, 50%, 75% and the end of the video.
+The {n} images are frames spread evenly from the start to the end of the video.
 
 Score each from 1 to 10:
 - hook: would the first frame (on-screen hook text and picture) stop someone scrolling?
@@ -52,9 +52,10 @@ def _has_audio(path: Path) -> bool:
     return bool(out.stdout.strip())
 
 
-def _frames(path: Path, total: float) -> list[bytes]:
+def _frames(path: Path, total: float, n: int = 5) -> list[bytes]:
     out = []
-    for t in (0.6, total * 0.25, total * 0.5, total * 0.75, max(total - 1.0, 0.0)):
+    times = [0.6] + [total * k / (n - 1) for k in range(1, n - 1)] + [max(total - 1.0, 0.0)]
+    for t in times:
         r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", str(path), "-frames:v", "1",
                             "-vf", "scale=432:-2", "-q:v", "4", "-f", "image2", "-c:v", "mjpeg", "pipe:1"],
                            capture_output=True)
@@ -103,7 +104,7 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
 
     if q.get("ai_review", True):
         try:
-            frames = _frames(path, total)
+            frames = _frames(path, total, 8 if short.get("kind") == "story" else 5)
             if frames:
                 j = llm.ask_json(JUDGE.format(channel=cfg["channel"].get("name", ""), kind=short.get("kind", ""),
                                               title=short.get("title", ""), caption=short.get("caption", ""),
