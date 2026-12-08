@@ -36,11 +36,12 @@ KEYWORDS = {
 _session = None
 
 
-def pick_fx(shot: dict, line: str = "") -> list[str]:
-    """Effects for a shot: what the script asked for plus what its words suggest (at most 3)."""
+def pick_fx(shot: dict, line: str = "", keywords: bool = True) -> list[str]:
+    """Effects for a shot: what the script asked for plus (for the Mars series) what its words
+    suggest (at most 3)."""
     fx = [f for f in (shot.get("fx") or []) if f in FX]
     text = f" {shot.get('scene', '')} {line} ".lower()
-    for name, words in KEYWORDS.items():
+    for name, words in (KEYWORDS.items() if keywords else ()):
         if name not in fx and any(w in text for w in words):
             fx.append(name)
     if "storm" in fx and "dust" in fx:

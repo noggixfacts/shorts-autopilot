@@ -1,11 +1,15 @@
-"""Makes a short from scratch: AI script -> AI voice -> stock footage -> captions."""
+"""Makes a short from scratch: AI script -> AI voice -> pictures -> captions.
+
+Pictures: AI-drawn shots (Cloudflare's free allowance) animated by motion.py (depth parallax,
+punch-in cuts, small effects), the same technique as the Mars series. If too few pictures can be
+drawn (e.g. the daily allowance is used up), the video uses stock footage instead."""
 from __future__ import annotations
 
 import datetime as dt
 import json
 from pathlib import Path
 
-from . import captions, llm, render, stock, tts
+from . import captions, llm, motion, render, stock, tts
 from .common import State, duration, log, slug
 
 STRUCTURES = [
@@ -40,7 +44,17 @@ Write ONE new, original short. Rules:
 - The last sentence loops back into the first sentence so the video replays seamlessly,
   or ends on a question that invites comments.
 - No emojis, hashtags or stage directions inside the script.
-- For EVERY sentence give "visual": a 1-3 word English stock-footage search query for
+- For EVERY sentence give "shots": the AI-drawn pictures shown while it is spoken. Use 1 shot for
+  a sentence under 6 words, 2 shots for 6 to 12 words, 3 for longer (a new picture about every
+  2 seconds). Each shot shows EXACTLY what the words say at that moment, literally (the object,
+  animal, body part, event or place named), as one striking picture. Give each shot:
+  "words": the exact words it covers (a sentence's shots together cover the whole sentence),
+  "scene": one concrete picture for an illustrator (subject, action, setting, lighting, mood),
+  "camera": one of extreme close-up, close-up, medium, wide, extreme wide, low angle, top-down, macro,
+  "fx": moving effects that fit, from: dust, storm, stars, flicker, alarm, smoke, sparks ([] if none).
+  Vary camera and setting from shot to shot. No text, numbers, logos, brands or real famous people
+  in any picture; family-friendly, no gore.
+- ALSO for every sentence give "visual" (a backup if pictures can't be drawn): a 1-3 word English stock-footage search query for
   something a camera can film (e.g. "brain scan", "night city traffic", "octopus").
   It must show the literal subject of that sentence ("stomach" for digestion, "clock ticking"
   for time). For abstract ideas pick one concrete, filmable object tied to the topic, never a
@@ -50,7 +64,7 @@ Write ONE new, original short. Rules:
 Return JSON only:
 {{"topic": "short label of the topic",
   "hook_text": "on-screen hook, max 6 words, a bold claim or question",
-  "sentences": [{{"text": "...", "visual": "..."}}],
+  "sentences": [{{"text": "...", "shots": [{{"words": "...", "scene": "...", "camera": "close-up", "fx": []}}], "visual": "..."}}],
   "title": "max 60 characters, starts with the main searchable keyword, no hashtags",
   "caption": "1-2 lines phrased like the question people would search, plus a reason to share",
   "hashtags": ["3 to 5 specific topic hashtags without #, never fyp, viral or foryou"],
@@ -67,8 +81,9 @@ Check and fix:
 2. Cut filler and repeated ideas; every sentence must add something new. Keep 70 to 100 words.
 3. Accuracy: remove or soften anything not well established. No invented numbers, studies,
    dates or quotes.
-4. Each "visual" must be a concrete, filmable 1-3 word stock-footage query showing the literal
-   subject of its sentence (never generic scenes like city, people or street).
+4. Each shot "scene" must literally show what its words say (a concrete subject and action, never
+   a generic scene), with varied cameras; shot "words" must cover the sentence in order. Each
+   "visual" must be a concrete, filmable 1-3 word stock-footage query for the same subject.
 5. Keep the shareable line, the loop/question ending and any series wording.
 6. hook_text: max 6 punchy words. title: max 60 characters, main keyword first.
 Return JSON only, with the same keys and format as the draft.
@@ -145,8 +160,10 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
     return short
 
 
-def build(idea: dict, ep: dict | None, cfg: dict, workdir: Path, avoid=(), suffix: str = "") -> dict:
-    """Render a finished video from a script. avoid = stock clip ids not to reuse (for remakes)."""
+def build(idea: dict, ep: dict | None, cfg: dict, workdir: Path, avoid=(), suffix: str = "",
+          seed_shift: int = 0) -> dict:
+    """Render a finished video from a script. avoid = stock clip ids not to reuse (for remakes);
+    seed_shift = draw different pictures (for remakes)."""
     ch = cfg["channel"]
     sentences = [s["text"].strip() for s in idea["sentences"] if s.get("text", "").strip()]
     visuals = [s.get("visual") or idea.get("topic") or ch["niche"]
@@ -164,8 +181,17 @@ def build(idea: dict, ep: dict | None, cfg: dict, workdir: Path, avoid=(), suffi
     spans = _sentence_spans(sentences, words, total)
     used: set = set(avoid)
     picked: list[str] = []
-    parts: list[Path] = []
-    for i, ((a, b), query) in enumerate(zip(spans, visuals)):
+    parts: list[Path] | None = None
+    sc = cfg.get("scratch", {})
+    if sc.get("ai_pictures", True):
+        try:
+            parts = _ai_parts(idea, spans, cfg, job, seed_shift)
+        except Exception as e:  # noqa: BLE001
+            log(f"AI pictures failed ({e}); using stock footage")
+            parts = None
+    ai = parts is not None
+    parts = parts or []
+    for i, ((a, b), query) in enumerate(zip(spans, visuals) if not ai else ()):
         seg_len = b - a
         pieces = 2 if seg_len > 3.0 else 1          # new shot every 2-3 seconds
         hits = (stock.search(query, used, n=pieces)
@@ -201,8 +227,80 @@ def build(idea: dict, ep: dict | None, cfg: dict, workdir: Path, avoid=(), suffi
         "platform_hashtags": idea.get("platform_hashtags") or {},
         "credit": "",
         "topic": idea["topic"],
-        "recipe": {"kind": "scratch", "idea": idea, "ep": ep, "used": sorted(set(picked) | set(avoid))},
+        "ai_images": ai,
+        "recipe": {"kind": "scratch", "idea": idea, "ep": ep, "used": sorted(set(picked) | set(avoid)),
+                   "seed_shift": seed_shift},
     }
+
+
+def _picture_prompt(cfg: dict, shot: dict, line: str) -> str:
+    style = cfg.get("scratch", {}).get("art_style") or (
+        "Cinematic 3D animated film still, dramatic lighting, vivid colour, high detail, shallow depth of field")
+    cam = f"Camera: {shot['camera']} shot. " if shot.get("camera") else ""
+    return (f"{style.strip()}. {cam}Scene: {shot.get('scene', '')} The picture illustrates this moment: \"{line}\" "
+            "A clear main subject in the foreground with a separate background. Family-friendly, no gore. "
+            "Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens "
+            "and signs. No real famous people or brands.")
+
+
+def _ai_parts(idea: dict, spans: list[tuple[float, float]], cfg: dict, job: Path, seed_shift: int) -> list[Path] | None:
+    """Draw 1-3 pictures per sentence and animate them. None = not enough pictures (use stock)."""
+    from . import story
+    sents = [s for s in idea["sentences"] if str(s.get("text", "")).strip()]
+    plan: list[tuple[float, dict, str]] = []
+    for (a, b), s in zip(spans, sents):
+        shots = [x for x in (s.get("shots") or []) if isinstance(x, dict) and x.get("scene")][:3]
+        if not shots:            # older scripts: one picture from the stock query and the sentence
+            shots = [{"scene": f"{s.get('visual', '')}: {s['text']}", "words": s["text"]}]
+        counts = [len(str(x.get("words", "")).split()) for x in shots]
+        if len(shots) == 1 or 0 in counts:
+            counts = [1] * len(shots)
+        for shot, c in zip(shots, counts):
+            plan.append(((b - a) * c / sum(counts), shot, str(shot.get("words") or s["text"])))
+    limit = int(cfg.get("scratch", {}).get("max_pictures", 16))
+    if len(plan) > limit:                     # keeps the daily free picture allowance in budget
+        plan = _merge(plan, limit)
+    seed0 = (sum(map(ord, idea.get("topic", ""))) % 5000) * 7 + seed_shift
+    images: list[Path | None] = []
+    for i, (_, shot, line) in enumerate(plan):
+        if i >= 3 and not any(images):        # nothing drawn so far: don't waste time
+            return None
+        pic = story.make_picture(_picture_prompt(cfg, shot, line), seed0 + i, cfg, None)
+        img = None
+        if pic:
+            img = job / f"scene_{i:02d}.png"
+            img.write_bytes(pic)
+        images.append(img)
+    drawn = [p for p in images if p]
+    if len(drawn) < max(3, (len(plan) * 2) // 3):
+        log(f"Only {len(drawn)} of {len(plan)} pictures drawn; using stock footage")
+        return None
+    fps = cfg["video"]["fps"]
+    parts, t0 = [], 0.0
+    for i, ((seconds, shot, line), img) in enumerate(zip(plan, images)):
+        if img is None:
+            img = min(drawn, key=lambda p: abs(int(p.stem[-2:]) - i))
+        frames = max(round((t0 + seconds) * fps) - round(t0 * fps), 2)
+        t0 += seconds
+        seg = job / f"seg_{i:02d}.mp4"
+        try:
+            parts.append(motion.animate(img, frames, seg, cfg, i, motion.pick_fx(shot, line, keywords=False),
+                                        last=(i == len(plan) - 1)))
+        except Exception as e:  # noqa: BLE001
+            log(f"Moving shot {i} failed ({e}); using a simple zoom")
+            parts.append(story.image_segment(img, frames / fps, seg, cfg, i))
+    log(f"Standalone pictures: {len(drawn)} drawn for {len(plan)} shots, animated")
+    return parts
+
+
+def _merge(plan: list, limit: int) -> list:
+    """Too many shots: join neighbouring shots (keeping the first picture) until under the limit."""
+    plan = list(plan)
+    while len(plan) > limit:
+        i = min(range(len(plan) - 1), key=lambda k: plan[k][0] + plan[k + 1][0])
+        (s1, shot, line1), (s2, _, line2) = plan[i], plan[i + 1]
+        plan[i:i + 2] = [(s1 + s2, shot, f"{line1} {line2}")]
+    return plan
 
 
 FIX = """A short video made from the script below FAILED the final quality check for these reasons:
@@ -249,4 +347,5 @@ def remake(short: dict, problems: list[str], cfg: dict, workdir: Path, attempt: 
     idea = r["idea"]
     if script_problem(problems):
         idea = fix_script(idea, problems, cfg)
-    return build(idea, r.get("ep"), cfg, workdir, avoid=r.get("used", []), suffix=f"-r{attempt}")
+    return build(idea, r.get("ep"), cfg, workdir, avoid=r.get("used", []), suffix=f"-r{attempt}",
+                 seed_shift=int(r.get("seed_shift", 0)) + 1000 * attempt)

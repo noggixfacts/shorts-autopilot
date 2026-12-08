@@ -162,12 +162,16 @@ def _cf_decode(r: requests.Response) -> bytes | None:
     return None
 
 
+CF_OUT = False
+
+
 def _cloudflare(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes | None:
     """Cloudflare Workers AI (free daily allowance). FLUX.2 klein takes a reference picture,
     which keeps the characters looking the same; FLUX.1 schnell is the backup."""
+    global CF_OUT
     acct = os.environ.get("CF_ACCOUNT_ID", "").strip()
     token = os.environ.get("CF_API_TOKEN", "").strip()
-    if not (acct and token):
+    if not (acct and token) or CF_OUT:
         return None
     head = {"Authorization": f"Bearer {token}"}
     v = cfg["video"]
@@ -198,6 +202,10 @@ def _cloudflare(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes |
                 log(f"Cloudflare {model}: no picture in reply")
                 break
             log(f"Cloudflare {model}: HTTP {r.status_code} {r.text[:160]}")
+            if r.status_code == 429 and "daily free allocation" in r.text:
+                CF_OUT = True            # today's free allowance is used up: stop asking until tomorrow
+                log("Cloudflare free daily allowance used up (resets 00:00 UTC)")
+                return None
             if not (r.status_code == 400 and "flagged" in r.text):
                 break
     return None

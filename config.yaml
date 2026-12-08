@@ -102,6 +102,14 @@ facebook:
 hosting:
   keep_days: 14              # how long finished videos stay downloadable for Buffer
 
+# Standalone videos: AI-drawn pictures animated like the series (depth parallax, punch-in cuts,
+# small effects). Each picture uses ~160 of Cloudflare's 10,000 free daily units; if pictures
+# can't be drawn the video falls back to stock footage automatically.
+scratch:
+  ai_pictures: true
+  max_pictures: 16
+  art_style: "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field"
+
 # Daily story series. The 00:41 UTC run makes the next episode; the 16:41 UTC run makes a
 # standalone video. Pictures come only from AI image services (no real footage); if too few can
 # be drawn, the episode waits until the next day and a standalone video is posted instead.
