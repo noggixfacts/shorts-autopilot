@@ -45,6 +45,8 @@ Rules:
   Each shot must show EXACTLY what is being said at that moment, literally: the event, object or
   action in the words (a rocket lifting off, a wall of dust hitting the hab, a dead radio screen,
   frost on a window), not a generic pose. Give each shot:
+  "words": the exact words of the sentence this shot covers (the shots of a sentence together
+           cover the whole sentence, in order),
   "scene": one concrete picture for an illustrator (where, what happens, mood, lighting),
   "camera": one of extreme close-up, close-up, medium, wide, extreme wide, over-the-shoulder,
             low angle, top-down, insert (an object or screen, no people),
@@ -52,13 +54,15 @@ Rules:
   Vary the camera and location from shot to shot; never repeat a composition. At least a third of
   all shots must have no characters (objects, landscape, events, close-ups of equipment). Only show
   the habitat, rover or solar panels when the words are about them. A flashback of Ellis shows only
-  Ellis. No text or writing in any picture.
+  Ellis. Characters are always DOING the action in the words (running, kneeling, fixing, shielding
+  their face), never just standing and posing. Outdoors, Maya always wears her clear bubble helmet.
+  No text or writing in any picture.
 
 Return JSON only:
 {{"episode_title": "3 to 6 words",
   "sol": 0,
   "hook_text": "on-screen hook, max 6 words",
-  "sentences": [{{"text": "...", "shots": [{{"scene": "...", "camera": "close-up", "characters": ["maya"]}}]}}],
+  "sentences": [{{"text": "...", "shots": [{{"words": "...", "scene": "...", "camera": "close-up", "characters": ["maya"]}}]}}],
   "fact": "the real fact used, one sentence",
   "recap": "2 sentences: what happened in this episode, for continuity",
   "title": "max 60 characters, curiosity-driven, no hashtags",
@@ -79,7 +83,7 @@ def _image_prompt(b: dict, scene: str, chars: list[str], camera: str = "", line:
     because that made every picture look the same; the scene says where the shot is."""
     who = " ".join(f"Character: {b['characters'][c].strip()}." for c in chars if c in b["characters"])
     if who:
-        cast = (f"{who} Only these characters appear, no other people. Use the reference picture only "
+        cast = (f"{who} Only these characters appear, each exactly once; no other people. Use the reference picture only "
                 "for how Maya and Bolt look; compose a completely new shot with the camera angle, pose, "
                 "place and background described in the scene.")
     else:   # no reference is sent for these, so the model must not invent people
@@ -255,8 +259,9 @@ def character_reference(b: dict, cfg: dict) -> bytes | None:
     p = ROOT / REF_PATH
     if p.exists() and _is_image(p.read_bytes()):
         return p.read_bytes()
-    prompt = _image_prompt(b, "Character line-up: the main characters stand side by side facing the camera, "
-                              "full body, clear view of faces and outfits, plain Mars plain behind them",
+    prompt = _image_prompt(b, "Character line-up outdoors: the main characters stand side by side facing the camera, "
+                              "full body, clear view of faces and outfits; Maya wears her clear round bubble helmet "
+                              "with her face clearly visible; plain Mars plain behind them",
                            list(b["characters"])[:2])
     pic = make_picture(prompt, 4242, cfg, None)
     if pic:
@@ -316,8 +321,14 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
         if not shots:            # older script format: one scene per sentence
             shots = [{"scene": s.get("scene", s["text"]), "characters": s.get("characters", [])}]
         shots = shots[:3]
-        for shot in shots:
-            plan.append(((bnd - a) / len(shots), shot, str(s["text"])))
+        # time each shot by how many of the sentence's words it covers, so a picture appears
+        # while its words are spoken (falls back to equal parts)
+        counts = [max(len(str(x.get("words", "")).split()), 0) for x in shots]
+        total_w = sum(counts)
+        if len(shots) == 1 or total_w == 0 or 0 in counts:
+            counts, total_w = [1] * len(shots), len(shots)
+        for shot, c in zip(shots, counts):
+            plan.append(((bnd - a) * c / total_w, shot, str(shot.get("words") or s["text"])))
     images: list[Path | None] = []
     for i, (_, shot, line) in enumerate(plan):
         chars = [c for c in shot.get("characters", []) if c in b["characters"]]
