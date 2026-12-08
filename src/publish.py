@@ -50,7 +50,10 @@ def post_buffer(service: str, short: dict, url: str, cfg: dict) -> str:
     channel_id = buffer_channels().get(service)
     if not channel_id:
         raise RuntimeError(f"No {service} channel connected in Buffer")
-    ai = (bool(cfg.get("label_ai_generated", True)) and short["kind"] == "scratch") or bool(short.get("ai_images"))
+    # AI pictures are always drawn in a clearly animated cartoon style, which YouTube and TikTok
+    # don't require to be labelled (their rules cover realistic-looking AI content)
+    ai = ((bool(cfg.get("label_ai_generated", True)) and short["kind"] == "scratch")
+          or (bool(short.get("ai_images")) and bool(cfg.get("label_cartoon_ai", True))))
     meta: dict = {}
     if service == "youtube":
         meta = {"youtube": {"title": short["title"][:100], "categoryId": str(cfg["youtube"]["category_id"]),

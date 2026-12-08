@@ -238,7 +238,8 @@ def _picture_prompt(cfg: dict, shot: dict, line: str) -> str:
         "Cinematic 3D animated film still, dramatic lighting, vivid colour, high detail, shallow depth of field")
     cam = f"Camera: {shot['camera']} shot. " if shot.get("camera") else ""
     return (f"{style.strip()}. {cam}Scene: {shot.get('scene', '')} The picture illustrates this moment: \"{line}\" "
-            "A clear main subject in the foreground with a separate background. Family-friendly, no gore. "
+            "A clear main subject in the foreground with a separate background. Clearly stylised 3D animation, "
+            "never photorealistic, never a photograph. Family-friendly, no gore. "
             "Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens "
             "and signs. No real famous people or brands.")
 

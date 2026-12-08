@@ -48,6 +48,8 @@ quality:
 
 # Mark posts as AI-generated where the platform supports the label.
 label_ai_generated: false   # stock footage + generic voice needs no AI label; never use realistic AI footage while this is off
+label_cartoon_ai: false     # cartoon-style AI pictures (series + standalone) posted without the "made with AI" box;
+                            # pictures are always forced to an animated look; turn on if anything ever looks realistic
 
 # Where each platform is posted from:
 #   buffer = through your free Buffer account (TikTok, YouTube, Instagram)

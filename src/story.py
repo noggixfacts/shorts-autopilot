@@ -96,7 +96,8 @@ def _image_prompt(b: dict, scene: str, chars: list[str], camera: str = "", line:
     said = f'The picture illustrates this moment of the story: "{line}" ' if line else ""
     world = "World: the planet Mars, rust-red rocky desert, thin butterscotch sky. "
     return (f"{b['style'].strip()}. {world}{cam}Scene: {scene} {said}{cast} "
-            "Keep each character's design exactly consistent. Absolutely no text, letters, numbers or words "
+            "Keep each character's design exactly consistent. Clearly stylised 3D animation, never photorealistic. "
+            "Absolutely no text, letters, numbers or words "
             "anywhere, including on screens, displays and signs (screens show only simple symbols, graphs or a "
             "coloured glow). No captions or watermark.")
 
