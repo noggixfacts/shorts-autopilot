@@ -264,6 +264,7 @@ def _ai_parts(idea: dict, spans: list[tuple[float, float]], cfg: dict, job: Path
     images: list[Path | None] = []
     for i, (_, shot, line) in enumerate(plan):
         if i >= 3 and not any(images):        # nothing drawn so far: don't waste time
+            log("No pictures could be drawn (allowance used up or service down); using stock footage")
             return None
         pic = story.make_picture(_picture_prompt(cfg, shot, line), seed0 + i, cfg, None)
         img = None
