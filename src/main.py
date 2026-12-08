@@ -101,7 +101,7 @@ def main() -> int:
         from .common import LOG_LINES, STATE_FILE
         report = []
         for label, fn in (("EPISODE", lambda: story.make(cfg, state, None)),
-                          ("TWO-PARTER", lambda: scratch.two_part_script(cfg, state))):
+                          ("TWO-PARTER", lambda: scratch._checked_two_part(cfg, state))):
             try:
                 report.append(f"{label}: " + _json.dumps(fn(), ensure_ascii=False)[:9000])
             except Exception as e:  # noqa: BLE001

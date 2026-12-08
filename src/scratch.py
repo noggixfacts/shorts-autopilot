@@ -85,10 +85,12 @@ Topics ALREADY covered (do NOT repeat or closely rephrase any of them):
 
 Pick ONE real story or question with a genuinely surprising, satisfying answer that people will want
 to come back for: a real mystery that was solved, an incredible true survival or rescue story, a
-strange historical event, a science puzzle, a "how is this possible" fact. Only true, well-established
-facts; never invent names, numbers, dates or quotes.
+strange historical event, a science puzzle, a "how is this possible" fact. Choose something widely
+documented that you know in detail (encyclopedia level). Every detail must be true for THIS story:
+never mix in details from a different story, never invent names, numbers, dates, places or quotes,
+and if you are not sure of a detail, leave it out.
 Split it into two videos posted a day apart.
-PART 1 (70 to 95 words): sentence 1 is a scroll-stopping hook under 10 words (no "Did you know").
+PART 1 (75 to 95 words, 7 to 10 sentences): sentence 1 is a scroll-stopping hook under 10 words (no "Did you know").
   Build the tension fast, add one twist halfway, and stop ONE beat before the answer on a short,
   punchy cliffhanger sentence. The last sentence is exactly "Part two tomorrow." Do NOT reveal the answer.
 PART 2 (70 to 100 words): sentence 1 grabs new viewers and answers returning ones, under 12 words;
@@ -205,11 +207,11 @@ def _two_part(cfg: dict, state: State, workdir: Path) -> dict | None:
         return build(pend["idea"], pend["ep"], cfg, workdir)
     if not cycle or int(state.data.get("standalone_count", 0)) % cycle != 0:
         return None
-    raw = two_part_script(cfg, state)
-    p1, p2 = raw.get("part1") or {}, raw.get("part2") or {}
-    if not (p1.get("sentences") and p2.get("sentences") and raw.get("topic")):
-        log("Two-part script unusable; making a single video")
+    raw = _checked_two_part(cfg, state)
+    if not raw:
+        log("No accurate two-part script today; making a single video")
         return None
+    p1, p2 = raw["part1"], raw["part2"]
     name = str(raw.get("series_name") or raw["topic"])[:40]
     for p in (p1, p2):
         p["topic"] = raw["topic"]
@@ -220,12 +222,58 @@ def _two_part(cfg: dict, state: State, workdir: Path) -> dict | None:
     return build(p1, {"name": name, "part": 1, "of": 2}, cfg, workdir)
 
 
-def two_part_script(cfg: dict, state: State) -> dict:
+FACTCHECK = """You are a meticulous fact-checker for a facts channel. Check this two-part video script.
+List every factual claim (names, dates, places, numbers, events, cause and effect) and check each
+against well-established knowledge. Errors include: details from a different story mixed in, wrong
+dates or numbers, invented events or quotes, and exaggerations presented as fact.
+- If everything is accurate: verdict "ok".
+- If there are a few fixable errors: verdict "fix", and return both parts corrected (same JSON format
+  and keys, Part 1 still ending on its cliffhanger and "Part two tomorrow.", 75 to 100 words each).
+- If the core story is wrong or you cannot confirm it: verdict "reject".
+Return JSON only: {{"verdict": "ok" | "fix" | "reject", "errors": ["..."], "part1": null or SCRIPT, "part2": null or SCRIPT}}
+Script:
+{script}"""
+
+
+def _words(p: dict) -> int:
+    return sum(len(str(x.get("text", "")).split()) for x in p.get("sentences", []))
+
+
+def _checked_two_part(cfg: dict, state: State) -> dict | None:
+    """Write a two-parter and have it fact-checked; one retry with a different story."""
+    avoid_extra: list[str] = []
+    for attempt in range(2):
+        raw = two_part_script(cfg, state, avoid_extra)
+        p1, p2 = raw.get("part1") or {}, raw.get("part2") or {}
+        if not (p1.get("sentences") and p2.get("sentences") and raw.get("topic")):
+            continue
+        try:
+            fc = llm.ask_json(FACTCHECK.format(script=json.dumps({"part1": p1, "part2": p2}, ensure_ascii=False)),
+                              cfg, temperature=0.1)
+        except Exception as e:  # noqa: BLE001
+            log(f"Fact-check unavailable ({e}); not making a two-parter today")
+            return None
+        verdict = str(fc.get("verdict", "")).lower()
+        log(f"Fact-check of '{raw['topic']}': {verdict} {fc.get('errors') or ''}")
+        if verdict == "fix" and (fc.get("part1") or {}).get("sentences") and (fc.get("part2") or {}).get("sentences"):
+            for k, v in p1.items():
+                fc["part1"].setdefault(k, v)
+            for k, v in p2.items():
+                fc["part2"].setdefault(k, v)
+            raw["part1"], raw["part2"] = fc["part1"], fc["part2"]
+            verdict = "ok"
+        if verdict == "ok" and _words(raw["part1"]) >= 55 and _words(raw["part2"]) >= 55:
+            return raw
+        avoid_extra.append(str(raw.get("topic")))
+    return None
+
+
+def two_part_script(cfg: dict, state: State, avoid_extra: list[str] | None = None) -> dict:
     ch = cfg["channel"]
     return llm.ask_json(TWO_PART.format(
         channel=ch.get("name", "our channel"), niche=ch["niche"], audience=ch["audience"],
         language=ch["language"], pillars="; ".join(ch.get("content_pillars", [])),
-        avoid="\n".join(f"- {t}" for t in state.recent_topics()) or "- (none yet)"), cfg)
+        avoid="\n".join(f"- {t}" for t in list(state.recent_topics()) + list(avoid_extra or [])) or "- (none yet)"), cfg)
 
 
 def make(cfg: dict, state: State, workdir: Path) -> dict:

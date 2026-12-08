@@ -38,7 +38,8 @@ Last sol mentioned: {sol}
 
 Rules (these follow how the most-followed short-form series are written):
 - Follow the narration style, mysteries and rules in the bible exactly. Replace {{next}} with {next}.
-- 80 to 110 words in total, 7 to 11 short spoken sentences.
+- 85 to 110 words in total, 8 to 11 short spoken sentences. Stick to this episode's planned beat;
+  never use events, characters or answers planned for later episodes.
 - COLD OPEN, sentence 1 (first 2 seconds): starts with the sol number and drops the viewer straight
   into the action or a shock line, under 12 words. {open_rule}
 - {recap_rule}
@@ -47,8 +48,9 @@ Rules (these follow how the most-followed short-form series are written):
 - Exactly one real, well-established science fact, explained simply inside the story, never as a lecture.
 - Make viewers care: one honest feeling from Maya and one small warm or funny Bolt moment.
 - CLIFFHANGER: the second-to-last sentence is the cliffhanger from the planned beat (reveal, threat,
-  revelation or decision), cut ONE beat before the answer, short and punchy (under 10 words). The
-  last sentence is exactly "Part {next} tomorrow."
+  revelation or decision), cut ONE beat before the answer, short and punchy (under 10 words), and it
+  must spell out what makes it shocking (e.g. "Fresh footprints outside. Not mine." rather than just
+  "Footprints outside."). The last sentence is exactly "Part {next} tomorrow."
 - Never answer the cliffhanger or a main mystery early; open a bigger question than you close.
 - For EVERY sentence give "shots": the pictures shown while that sentence is spoken. Use 1 shot
   for a sentence under 6 words, 2 shots for 6 to 12 words and 3 shots for longer ones (a new
