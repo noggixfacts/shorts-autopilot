@@ -63,6 +63,20 @@ jobs:
           path: ~/.cache/huggingface
           key: whisper-models-v1
 
+      - name: Cache depth model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/noggix-models
+          key: depth-anything-v2-small-v1
+
+      - name: Get depth model for moving pictures (Depth Anything V2 Small, Apache-2.0)
+        run: |
+          mkdir -p ~/.cache/noggix-models
+          f=~/.cache/noggix-models/depth_anything_v2_small.onnx
+          [ -s "$f" ] || curl -fsSL --retry 3 -o "$f" \
+            https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/main/onnx/model.onnx \
+            || { rm -f "$f"; echo "Depth model download failed; a simple depth guess will be used"; }
+
       - name: Make and post shorts
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

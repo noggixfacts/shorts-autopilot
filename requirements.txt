@@ -3,3 +3,6 @@ PyYAML>=6.0
 edge-tts>=6.1
 faster-whisper>=1.0
 yt-dlp
+numpy>=1.26
+opencv-python-headless>=4.9
+onnxruntime>=1.17

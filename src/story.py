@@ -4,7 +4,8 @@ Script: Gemini writes the next episode from the story bible plus recaps of earli
 Pictures: Cloudflare Workers AI (free daily allowance, CF_ACCOUNT_ID + CF_API_TOKEN), then
 Pollinations (POLLINATIONS_TOKEN), then Gemini images. No real footage: if too few pictures can be
 drawn, the episode is postponed and the run makes a standalone video instead.
-Each picture gets a slow zoom/pan so it moves like a film.
+Each picture is animated by motion.py (depth parallax camera, punch-in cuts, dust/stars/flicker
+effects) so it moves like video; a plain slow zoom is the fallback.
 """
 from __future__ import annotations
 
@@ -19,7 +20,7 @@ from pathlib import Path
 import requests
 import yaml
 
-from . import captions, llm, render, tts
+from . import captions, llm, motion, render, tts
 from .common import ROOT, State, duration, log, run, slug
 
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -41,7 +42,8 @@ Rules:
 - Sentence 1 is a gripping hook under 12 words, starting with the sol number.
 - Exactly one real, well-established science fact, explained simply inside the story.
 - For EVERY sentence give "shots": the pictures shown while that sentence is spoken. Use 1 shot
-  for a sentence under 9 words and 2 shots for longer ones (about one picture every 2.5 seconds).
+  for a sentence under 6 words, 2 shots for 6 to 12 words and 3 shots for longer ones (a new
+  picture about every 2 seconds, so the video never sits still).
   Each shot must show EXACTLY what is being said at that moment, literally: the event, object or
   action in the words (a rocket lifting off, a wall of dust hitting the hab, a dead radio screen,
   frost on a window), not a generic pose. Give each shot:
@@ -50,7 +52,9 @@ Rules:
   "scene": one concrete picture for an illustrator (where, what happens, mood, lighting),
   "camera": one of extreme close-up, close-up, medium, wide, extreme wide, over-the-shoulder,
             low angle, top-down, insert (an object or screen, no people),
-  "characters": the character keys visible (from: {keys}); [] for shots with no character.
+  "characters": the character keys visible (from: {keys}); [] for shots with no character,
+  "fx": moving effects that fit the shot, from: dust, storm, stars, flicker, alarm, smoke, sparks
+        ([] if none fit; e.g. a dust storm = storm, a night sky = stars, failing power = flicker).
   Vary the camera and location from shot to shot; never repeat a composition. At least a third of
   all shots must have no characters (objects, landscape, events, close-ups of equipment). Only show
   the habitat, rover or solar panels when the words are about them. A flashback of Ellis shows only
@@ -62,7 +66,7 @@ Return JSON only:
 {{"episode_title": "3 to 6 words",
   "sol": 0,
   "hook_text": "on-screen hook, max 6 words",
-  "sentences": [{{"text": "...", "shots": [{{"words": "...", "scene": "...", "camera": "close-up", "characters": ["maya"]}}]}}],
+  "sentences": [{{"text": "...", "shots": [{{"words": "...", "scene": "...", "camera": "close-up", "characters": ["maya"], "fx": ["dust"]}}]}}],
   "fact": "the real fact used, one sentence",
   "recap": "2 sentences: what happened in this episode, for continuity",
   "title": "max 60 characters, curiosity-driven, no hashtags",
@@ -222,7 +226,7 @@ def image_segment(img: Path, seconds: float, out: Path, cfg: dict, index: int) -
     """Turn a still picture into a moving shot (slow zoom in, zoom out or pan)."""
     v = cfg["video"]
     W, H, fps = v["width"], v["height"], v["fps"]
-    frames = max(int(seconds * fps), 2)
+    frames = max(round(seconds * fps), 2)
     step = 0.12 / frames
     moves = [
         (f"min(1+{step:.6f}*on,1.12)", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),           # push in
@@ -355,10 +359,24 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
         # never fill a story with mismatched real footage: postpone the episode instead
         raise RuntimeError(f"Only {len(drawn)} of {len(plan)} story pictures could be drawn today")
     parts: list[Path] = []
-    for i, ((seconds, _, _), img) in enumerate(zip(plan, images)):
+    fps = cfg["video"]["fps"]
+    t0 = 0.0
+    moving = 0
+    for i, ((seconds, shot, line), img) in enumerate(zip(plan, images)):
         if img is None:          # reuse the nearest drawn picture with a different camera move
             img = min(drawn, key=lambda p: abs(int(p.stem[-2:]) - i))
-        parts.append(image_segment(img, seconds, job / f"seg_{i:02d}.mp4", cfg, i))
+        # whole frames that add up exactly, so pictures never drift away from the voice
+        frames = max(round((t0 + seconds) * fps) - round(t0 * fps), 2)
+        t0 += seconds
+        seg = job / f"seg_{i:02d}.mp4"
+        try:     # depth parallax camera, punch-in cut and small effects (dust, stars, flicker...)
+            fx = motion.pick_fx(shot, line)
+            parts.append(motion.animate(img, frames, seg, cfg, i, fx, last=(i == len(plan) - 1)))
+            moving += 1
+        except Exception as e:  # noqa: BLE001
+            log(f"Moving shot {i} failed ({e}); using a simple zoom")
+            parts.append(image_segment(img, frames / fps, seg, cfg, i))
+    log(f"Story motion: {moving} of {len(plan)} shots with parallax and effects")
     log(f"Story pictures: {len(drawn)} drawn for {len(plan)} shots ({len(sents)} sentences)")
 
     silent = render.concat(parts, job / "visuals.mp4")
