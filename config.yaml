@@ -102,7 +102,7 @@ facebook:
 hosting:
   keep_days: 14              # how long finished videos stay downloadable for Buffer
 
-# Daily story series. The 22:41 UTC run makes the next episode; the 16:41 UTC run makes a
+# Daily story series. The 00:41 UTC run makes the next episode; the 16:41 UTC run makes a
 # standalone video. Pictures come only from AI image services (no real footage); if too few can
 # be drawn, the episode waits until the next day and a standalone video is posted instead.
 story:

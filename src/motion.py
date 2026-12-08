@@ -126,7 +126,7 @@ def _noise(W, H, rng, scale):
 
 
 class Effects:
-    def __init__(self, fx, src, W, H, fps, frames, rng):
+    def __init__(self, fx, src, W, H, fps, frames, rng, depth=None):
         self.fx, self.W, self.H, self.fps, self.rng = set(fx), W, H, fps, rng
         self.parts: list[Particles] = []
         dust_col = np.array([120, 165, 220], np.float32) / 255      # Mars dust, BGR
@@ -143,6 +143,8 @@ class Effects:
             self.smoke = _noise(W, H, rng, int(120 * r))
         if "sparks" in self.fx:
             g = cv2.GaussianBlur(cv2.cvtColor(src, cv2.COLOR_BGR2GRAY), (0, 0), 25)
+            if depth is not None:                                     # sparks come from something near, not the sky
+                g = g * (depth > 0.55)
             _, _, _, (mx, my) = cv2.minMaxLoc(g[H // 6:, :])
             self.emit = (mx, my + H // 6)
             self.sparks: list[list[float]] = []
@@ -173,20 +175,31 @@ class Effects:
         m = tint @ sat * 1.06                                         # contrast 1.06 around mid-grey
         self.look = np.hstack([m, (tint @ np.full((3, 1), -0.03, np.float32))]).astype(np.float32)
 
-    def stars(self, src):
-        """A twinkle mask for small bright points in dark areas of the source picture (or None)."""
+    def stars(self, src, depth=None):
+        """A twinkle mask for real stars: tiny bright points on a dark, smooth sky (or None).
+        Highlights on faces, teeth or metal must never twinkle."""
         if "stars" not in self.fx:
             return None
         g = cv2.cvtColor(src, cv2.COLOR_BGR2GRAY)
+        bg = cv2.medianBlur(g, 9).astype(np.float32)               # the sky with the stars removed
+        mean = cv2.blur(bg, (31, 31))
+        var = cv2.blur(bg * bg, (31, 31)) - mean * mean
+        sky = (mean < 80) & (var < 70)                              # dark and featureless
+        if depth is not None:
+            sky &= depth < 0.35                                     # far away
         top = cv2.morphologyEx(g, cv2.MORPH_TOPHAT, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9)))
-        dark = cv2.blur(g, (41, 41)) < 95
-        m = ((top > 35) & (g > 120) & dark).astype(np.uint8)
-        if cv2.connectedComponents(m)[0] < 12:
+        cand = ((top > 40) & (g > 120) & sky).astype(np.uint8)
+        n, lab, stats, _ = cv2.connectedComponentsWithStats(cand)
+        small = np.zeros(n, bool)
+        small[1:] = stats[1:, cv2.CC_STAT_AREA] <= 30
+        m = small[lab].astype(np.float32)
+        if int(small.sum()) < 15:
             return None
-        m = cv2.dilate(m, np.ones((3, 3), np.uint8)).astype(np.float32)
-        phase = cv2.GaussianBlur(self.rng.random(g.shape).astype(np.float32), (0, 0), 3)
-        phase = (phase - phase.min()) / max(phase.max() - phase.min(), 1e-6) * 2 * math.pi * 3
-        return m[:, :, None], phase[:, :, None]
+        m = cv2.GaussianBlur(cv2.dilate(m, np.ones((3, 3), np.uint8)), (0, 0), 1.0)
+        phase = np.zeros(n, np.float32)
+        phase[1:] = self.rng.uniform(0, 2 * math.pi, n - 1)
+        ph = cv2.dilate(phase[lab], np.ones((5, 5), np.uint8))      # one phase per star
+        return m[:, :, None], ph[:, :, None]
 
     def apply(self, frame, i):
         t, dt = i / self.fps, 1 / self.fps
@@ -281,8 +294,8 @@ def animate(img_path: Path, frames: int, out: Path, cfg: dict, index: int, fx: l
             top, bot = np.percentile(ys, 5), np.percentile(ys, 95)
             subject = (float(np.median(xs)), float(top + 0.35 * (bot - top)))
 
-    fxo = Effects(fx, src, W, H, fps, frames, rng)
-    star = fxo.stars(src)
+    fxo = Effects(fx, src, W, H, fps, frames, rng, d if real else None)
+    star = fxo.stars(src, d if real else None)
     gx, gy = np.meshgrid(np.arange(W, dtype=np.float32) - W / 2, np.arange(H, dtype=np.float32) - H / 2)
     sway = rng.uniform(0, 100, 4)
     strength = 1.0 if real else 0.6                               # a guessed depth gets gentler parallax
@@ -327,7 +340,7 @@ def animate(img_path: Path, frames: int, out: Path, cfg: dict, index: int, fx: l
                 frame_src = src
                 if star is not None:
                     m, ph = star
-                    tw = 1 + 0.8 * m * np.sin(ph + 2 * math.pi * 1.6 * j / fps)
+                    tw = 1 + m * (0.35 + 0.45 * np.sin(ph + 2 * math.pi * 1.6 * j / fps))   # 0.9x-1.8x
                     frame_src = np.clip(src.astype(np.float32) * tw, 0, 255).astype(np.uint8)
                 frame = cv2.remap(frame_src, sx, sy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
                 proc.stdin.write(fxo.apply(frame, j).tobytes())
