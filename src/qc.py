@@ -25,7 +25,9 @@ The {n} images are frames from the start, 25%, 50%, 75% and the end of the video
 
 Score each from 1 to 10:
 - hook: would the first frame (on-screen hook text and picture) stop someone scrolling?
-- visual_match: do the pictures fit what the captions on screen are saying?
+- visual_match: does EACH picture show what the caption words on screen are describing at that moment
+  (the event, object or action, not a generic pose)? Several frames with the same composition or
+  background, or pictures that ignore what is being said, score 5 or lower.
 - polish: readable captions, nothing broken, looks professional.
 - accuracy: are the claims you can see sound and not misleading (health claims especially)?
 Return JSON only:

@@ -40,15 +40,25 @@ Rules:
 - 80 to 110 words in total, 7 to 11 short spoken sentences.
 - Sentence 1 is a gripping hook under 12 words, starting with the sol number.
 - Exactly one real, well-established science fact, explained simply inside the story.
-- For EVERY sentence give "scene": one clear shot for an illustrator (setting, action, camera
-  angle, mood) and "characters": the list of character keys visible in that shot
-  (from: {keys}); use [] for shots with no character. No text or writing in the picture.
+- For EVERY sentence give "shots": the pictures shown while that sentence is spoken. Use 1 shot
+  for a sentence under 9 words and 2 shots for longer ones (about one picture every 2.5 seconds).
+  Each shot must show EXACTLY what is being said at that moment, literally: the event, object or
+  action in the words (a rocket lifting off, a wall of dust hitting the hab, a dead radio screen,
+  frost on a window), not a generic pose. Give each shot:
+  "scene": one concrete picture for an illustrator (where, what happens, mood, lighting),
+  "camera": one of extreme close-up, close-up, medium, wide, extreme wide, over-the-shoulder,
+            low angle, top-down, insert (an object or screen, no people),
+  "characters": the character keys visible (from: {keys}); [] for shots with no character.
+  Vary the camera and location from shot to shot; never repeat a composition. At least a third of
+  all shots must have no characters (objects, landscape, events, close-ups of equipment). Only show
+  the habitat, rover or solar panels when the words are about them. A flashback of Ellis shows only
+  Ellis. No text or writing in any picture.
 
 Return JSON only:
 {{"episode_title": "3 to 6 words",
   "sol": 0,
   "hook_text": "on-screen hook, max 6 words",
-  "sentences": [{{"text": "...", "scene": "...", "characters": ["maya"]}}],
+  "sentences": [{{"text": "...", "shots": [{{"scene": "...", "camera": "close-up", "characters": ["maya"]}}]}}],
   "fact": "the real fact used, one sentence",
   "recap": "2 sentences: what happened in this episode, for continuity",
   "title": "max 60 characters, curiosity-driven, no hashtags",
@@ -64,17 +74,20 @@ def _bible(cfg: dict) -> dict:
     return yaml.safe_load(path.read_text(encoding="utf-8"))
 
 
-def _image_prompt(b: dict, scene: str, chars: list[str]) -> str:
+def _image_prompt(b: dict, scene: str, chars: list[str], camera: str = "", line: str = "") -> str:
+    """One picture prompt. The base (dome, rover, panels) is NOT added to every shot any more,
+    because that made every picture look the same; the scene says where the shot is."""
     who = " ".join(f"Character: {b['characters'][c].strip()}." for c in chars if c in b["characters"])
     if who:
-        # the reference picture fixes how the cast looks; without this note FLUX copies its whole
-        # layout (same dome, rover and pose) and shots look repeated, or it adds random extra people
         cast = (f"{who} Only these characters appear, no other people. Use the reference picture only "
-                "for how the characters look; compose a new shot with the camera angle, pose and "
-                "background described in the scene.")
+                "for how Maya and Bolt look; compose a completely new shot with the camera angle, pose, "
+                "place and background described in the scene.")
     else:   # no reference is sent for these, so the model must not invent people
         cast = "Nobody is in this shot: no people, astronauts, children, robots or creatures."
-    return (f"{b['style'].strip()}. Setting: {b['setting'].strip()} {cast} Scene: {scene} "
+    cam = f"Camera: {camera} shot. " if camera else ""
+    said = f'The picture illustrates this moment of the story: "{line}" ' if line else ""
+    world = "World: the planet Mars, rust-red rocky desert, thin butterscotch sky. "
+    return (f"{b['style'].strip()}. {world}{cam}Scene: {scene} {said}{cast} "
             "Keep each character's design exactly consistent. No text, letters, captions or watermark.")
 
 
@@ -296,11 +309,21 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
     spans = _sentence_spans([str(s["text"]) for s in sents], words, total)
     seed0 = 7000 + n * 50 + seed_shift
     ref = character_reference(b, cfg)
+    # every sentence gets 1-2 shots, each lasting an equal part of the time the sentence is spoken
+    plan: list[tuple[float, dict, str]] = []
+    for (a, bnd), s in zip(spans, sents):
+        shots = [x for x in (s.get("shots") or []) if isinstance(x, dict) and x.get("scene")]
+        if not shots:            # older script format: one scene per sentence
+            shots = [{"scene": s.get("scene", s["text"]), "characters": s.get("characters", [])}]
+        shots = shots[:3]
+        for shot in shots:
+            plan.append(((bnd - a) / len(shots), shot, str(s["text"])))
     images: list[Path | None] = []
-    for i, s in enumerate(sents):
-        chars = [c for c in s.get("characters", []) if c in b["characters"]]
-        pic = make_picture(_image_prompt(b, str(s.get("scene", "")), chars), seed0 + i, cfg,
-                           ref if chars else None)
+    for i, (_, shot, line) in enumerate(plan):
+        chars = [c for c in shot.get("characters", []) if c in b["characters"]]
+        use_ref = ref if any(c in ("maya", "bolt") for c in chars) else None   # never for Ellis-only shots
+        pic = make_picture(_image_prompt(b, str(shot.get("scene", "")), chars, str(shot.get("camera", "")), line),
+                           seed0 + i, cfg, use_ref)
         if pic:
             img = job / f"scene_{i:02d}.png"
             img.write_bytes(pic)
@@ -308,15 +331,15 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
         else:
             images.append(None)
     drawn = [p for p in images if p]
-    if len(drawn) < max(3, len(sents) // 2):
+    if len(drawn) < max(3, (len(plan) * 2) // 3):
         # never fill a story with mismatched real footage: postpone the episode instead
-        raise RuntimeError(f"Only {len(drawn)} of {len(sents)} story pictures could be drawn today")
+        raise RuntimeError(f"Only {len(drawn)} of {len(plan)} story pictures could be drawn today")
     parts: list[Path] = []
-    for i, ((a, bnd), img) in enumerate(zip(spans, images)):
+    for i, ((seconds, _, _), img) in enumerate(zip(plan, images)):
         if img is None:          # reuse the nearest drawn picture with a different camera move
             img = min(drawn, key=lambda p: abs(int(p.stem[-2:]) - i))
-        parts.append(image_segment(img, bnd - a, job / f"seg_{i:02d}.mp4", cfg, i))
-    log(f"Story pictures: {len(drawn)} drawn for {len(sents)} shots")
+        parts.append(image_segment(img, seconds, job / f"seg_{i:02d}.mp4", cfg, i))
+    log(f"Story pictures: {len(drawn)} drawn for {len(plan)} shots ({len(sents)} sentences)")
 
     silent = render.concat(parts, job / "visuals.mp4")
     tag = f"{b.get('short_name', b['title'])} · EP {n}"
