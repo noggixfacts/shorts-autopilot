@@ -79,6 +79,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "imagetest"])
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--test", action="store_true",
+                    help="practice run: quality-check and host the videos, but never post")
     args = ap.parse_args()
 
     cfg = load_config()
@@ -155,10 +157,12 @@ def main() -> int:
 
     # Quality check every video; refurbish the ones that fail before deciding draft or live.
     verdicts = {}
-    if not args.dry_run:
+    if not args.dry_run or args.test:
         checked = []
         for s in shorts:
             tries = 1 if s.get("held_item") else int(cfg.get("quality", {}).get("max_repairs", 2))
+            if args.test:
+                tries = 0                     # practice run: report the verdict, don't repair
             s, passed, problems = quality_pass(s, cfg, work, tries)
             checked.append(s)
             verdicts[id(s)] = (passed, problems)
@@ -210,7 +214,14 @@ def main() -> int:
             report.append(f"{line}\n  {url}")
         state.save()
     elif shorts:
-        report += [f"• (dry run) {s['title']} -> out/{s['path'].name}" for s in shorts]
+        urls = host.publish([s["path"] for s in shorts], cfg) if args.test else {}
+        for s in shorts:
+            v = verdicts.get(id(s))
+            line = f"• (dry run) {s['title']} -> out/{s['path'].name}"
+            if args.test:
+                line += f"\n  quality: {'passed' if v and v[0] else v[1] if v else 'not checked'}"
+                line += f"\n  video: {urls.get(s['path'].name, '')}"
+            report.append(line)
     if errors:
         report.append("Problems: " + " | ".join(errors)[:1200])
     log("\n".join(report))
