@@ -236,8 +236,9 @@ def image_segment(img: Path, seconds: float, out: Path, cfg: dict, index: int) -
     fade = min(0.25, seconds / 4)
     vf = (f"scale={W * 2}:{H * 2}:force_original_aspect_ratio=increase,crop={W * 2}:{H * 2},"
           f"zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={W}x{H}:fps={fps},setsar=1,"
-          f"{LOOK},fade=t=in:st=0:d={fade:.2f}:color=0x1a0d08,"
-          f"fade=t=out:st={max(seconds - fade, 0):.2f}:d={fade:.2f}:color=0x1a0d08")
+          f"{LOOK},"
+          + (f"fade=t=in:st=0:d={fade:.2f}:color=0x1a0d08," if index > 0 else "")   # frame one must hook at once
+          + f"fade=t=out:st={max(seconds - fade, 0):.2f}:d={fade:.2f}:color=0x1a0d08")
     run(["ffmpeg", "-y", "-v", "error", "-i", str(img), "-vf", vf, "-frames:v", str(frames),
          "-an", *render.X264, str(out)])
     return out
