@@ -38,6 +38,8 @@ Write ONE new, original short. Rules:
 - 70 to 100 words in total (25 to 40 seconds), 6 to 10 short punchy sentences, spoken style,
   talking to the viewer as "you".
 - Keep a curiosity gap open until near the end, then deliver a surprising, concrete payoff.
+  Open a second, smaller loop about a third of the way in ("but that's not the strangest part")
+  so viewers stay past the middle; close every loop you open.
 - Only well-established, verifiable facts. Never invent statistics, studies, dates or quotes;
   if unsure of a number, leave it out.
 - Include one natural shareable moment ("send this to someone who..." or a relatable line).
@@ -73,6 +75,50 @@ Return JSON only:
                          "instagram": ["4 specific niche tags used on Instagram Reels for this topic"]}}}}"""
 
 
+TWO_PART = """You write viral two-part short-form video scripts for a faceless channel called {channel}.
+Niche: {niche}
+Audience: {audience}
+Language of the script: {language}
+Content pillars to rotate through: {pillars}
+Topics ALREADY covered (do NOT repeat or closely rephrase any of them):
+{avoid}
+
+Pick ONE real story or question with a genuinely surprising, satisfying answer that people will want
+to come back for: a real mystery that was solved, an incredible true survival or rescue story, a
+strange historical event, a science puzzle, a "how is this possible" fact. Only true, well-established
+facts; never invent names, numbers, dates or quotes.
+Split it into two videos posted a day apart.
+PART 1 (70 to 95 words): sentence 1 is a scroll-stopping hook under 10 words (no "Did you know").
+  Build the tension fast, add one twist halfway, and stop ONE beat before the answer on a short,
+  punchy cliffhanger sentence. The last sentence is exactly "Part two tomorrow." Do NOT reveal the answer.
+PART 2 (70 to 100 words): sentence 1 grabs new viewers and answers returning ones, under 12 words;
+  sentence 2 is a one-line recap of Part 1 for new viewers. Then the reveal, explained clearly, with
+  one more surprising detail, ending on a line that makes people comment or share.
+Both parts: talk to the viewer as "you", spoken style, short sentences, no emojis or stage directions.
+For EVERY sentence give "shots": the AI-drawn pictures shown while it is spoken (1 shot for under 6
+words, 2 for 6 to 12, 3 for longer). Each shot shows exactly what the words say, literally, as one
+striking picture: "words" (the exact words it covers, in order), "scene" (subject, action, setting,
+lighting, mood), "camera" (extreme close-up, close-up, medium, wide, extreme wide, low angle,
+top-down, macro), "fx" (from: dust, storm, stars, flicker, alarm, smoke, sparks; [] if none).
+Vary cameras and settings. No text, numbers, logos, brands or real famous people's faces in any
+picture; family-friendly, no gore. Also give every sentence "visual": a 1-3 word stock-footage
+search query for the same literal subject (a backup).
+
+Return JSON only:
+{{"topic": "short label of the story",
+  "series_name": "2 to 4 word name for this two-parter",
+  "part1": SCRIPT, "part2": SCRIPT}}
+where each SCRIPT is:
+{{"hook_text": "on-screen hook, max 6 words",
+  "sentences": [{{"text": "...", "shots": [{{"words": "...", "scene": "...", "camera": "close-up", "fx": []}}], "visual": "..."}}],
+  "title": "max 50 characters, the most intriguing question or claim, no hashtags",
+  "caption": "1 line teasing the story, then a question viewers will want to answer in the comments",
+  "hashtags": ["3 to 5 specific topic hashtags without #, never fyp, viral or foryou"],
+  "platform_hashtags": {{"tiktok": ["4 tags people search on TikTok for this topic incl. one community tag like storytime, sciencetok or historytok"],
+                         "youtube": ["2 specific topic tags people search on YouTube"],
+                         "instagram": ["4 specific niche tags used on Instagram Reels"]}}}}"""
+
+
 REVIEW = """You are a strict editor for a viral facts channel. Improve this draft short so it
 performs better, then return it.
 Check and fix:
@@ -84,7 +130,9 @@ Check and fix:
 4. Each shot "scene" must literally show what its words say (a concrete subject and action, never
    a generic scene), with varied cameras; shot "words" must cover the sentence in order. Each
    "visual" must be a concrete, filmable 1-3 word stock-footage query for the same subject.
-5. Keep the shareable line, the loop/question ending and any series wording.
+5. Keep the shareable line, the loop/question ending and any series wording. If the draft ends with
+   "Part two tomorrow." it is Part 1 of a two-parter: keep its cliffhanger and that line, and never
+   reveal the answer.
 6. hook_text: max 6 punchy words. title: max 60 characters, main keyword first.
 Return JSON only, with the same keys and format as the draft.
 Draft:
@@ -139,7 +187,52 @@ def _sentence_spans(sentences: list[str], words: list[dict], total: float) -> li
     return spans
 
 
+def _two_part(cfg: dict, state: State, workdir: Path) -> dict | None:
+    """Part 2 of yesterday's two-parter, or the Part 1 of a new one (2 of every 3 standalone days by
+    default: Part 1, Part 2, then a single video). A cliffhanger with the answer the next day is the
+    strongest reason to follow."""
+    sc = cfg.get("scratch", {})
+    cycle = int(sc.get("two_part_cycle", 3))
+    pend = state.data.get("part2_pending")
+    if pend:
+        held = any(((h.get("recipe") or {}).get("ep") or {}).get("name") == pend["ep"]["name"]
+                   for h in state.data.get("held", []))
+        if held:            # Part 1 is still waiting to pass the quality check: keep Part 2 back
+            log("Part 2 waits: its Part 1 is still held for rework")
+            return None
+        state.data.pop("part2_pending", None)
+        log(f"Two-parter: making Part 2 of {pend['ep']['name']}")
+        return build(pend["idea"], pend["ep"], cfg, workdir)
+    if not cycle or int(state.data.get("standalone_count", 0)) % cycle != 0:
+        return None
+    raw = two_part_script(cfg, state)
+    p1, p2 = raw.get("part1") or {}, raw.get("part2") or {}
+    if not (p1.get("sentences") and p2.get("sentences") and raw.get("topic")):
+        log("Two-part script unusable; making a single video")
+        return None
+    name = str(raw.get("series_name") or raw["topic"])[:40]
+    for p in (p1, p2):
+        p["topic"] = raw["topic"]
+    p1, p2 = _review(p1, cfg), _review(p2, cfg)
+    log(f"Two-parter: {name} (Part 1 today, Part 2 next standalone run)")
+    state.data["part2_pending"] = {"idea": p2, "ep": {"name": name, "part": 2, "of": 2}}
+    state.add_topic(raw["topic"])
+    return build(p1, {"name": name, "part": 1, "of": 2}, cfg, workdir)
+
+
+def two_part_script(cfg: dict, state: State) -> dict:
+    ch = cfg["channel"]
+    return llm.ask_json(TWO_PART.format(
+        channel=ch.get("name", "our channel"), niche=ch["niche"], audience=ch["audience"],
+        language=ch["language"], pillars="; ".join(ch.get("content_pillars", [])),
+        avoid="\n".join(f"- {t}" for t in state.recent_topics()) or "- (none yet)"), cfg)
+
+
 def make(cfg: dict, state: State, workdir: Path) -> dict:
+    two = _two_part(cfg, state, workdir)
+    state.data["standalone_count"] = int(state.data.get("standalone_count", 0)) + 1
+    if two:
+        return two
     ch = cfg["channel"]
     structure = STRUCTURES[len(state.data["topics"]) % len(STRUCTURES)]
     series_line, ep = _pick_series(cfg, state)
@@ -210,12 +303,22 @@ def build(idea: dict, ep: dict | None, cfg: dict, workdir: Path, avoid=(), suffi
             parts.append(render.stock_segment(src, seg_len / pieces, job / f"seg_{i:02d}_{k}.mp4", cfg))
 
     silent = render.concat(parts, job / "visuals.mp4")
+    two = bool(ep and ep.get("of"))
+    if two:
+        tag = f'{ep["name"]} · PART {ep["part"]}/{ep["of"]}'
+        outro = "FOLLOW FOR PART 2" if ep["part"] == 1 else ""
+    else:
+        tag, outro = (f'{ep["name"]} #{ep["part"]}' if ep else ""), ""
     ass = captions.build_ass(words, job / "captions.ass", cfg, hook=idea.get("hook_text", ""),
-                             tag=f'{ep["name"]} #{ep["part"]}' if ep else "")
+                             tag=tag, total=total, outro=outro)
     final = render.finish_scratch(silent, voice, ass, job / f"{name}.mp4", cfg)
 
     title, caption = idea["title"], idea.get("caption", "")
-    if ep:
+    if two:
+        title = f'{title} (Part {ep["part"]})'
+        caption = (f'{caption}\n' + ("Part 2 with the answer drops tomorrow, follow so you don't miss it."
+                                      if ep["part"] == 1 else "Missed Part 1? It's on our profile.")).strip()
+    elif ep:
         title = f'{title} | {ep["name"]} #{ep["part"]}'
         caption = f'{caption}\n{ep["name"]}, part {ep["part"]}. Follow for part {ep["part"] + 1}.'.strip()
     return {

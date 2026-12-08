@@ -33,7 +33,7 @@ def _groups(words: list[dict], per_line: int) -> list[list[dict]]:
 
 def build_ass(words: list[dict], out_path: str | Path, cfg: dict, *,
               hook: str = "", hook_seconds: float = 3.0, credit: str = "",
-              total: float | None = None, tag: str = "") -> Path:
+              total: float | None = None, tag: str = "", outro: str = "", outro_seconds: float = 2.4) -> Path:
     """words: [{"word","start","end"}] with times in seconds from the video start."""
     v = cfg["video"]
     W, H = v["width"], v["height"]
@@ -53,6 +53,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Cap,{font},96,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,0,0,0,0,100,100,1,0,1,7,3,2,70,70,{int(H*0.27)},1
 Style: Hook,{font},84,&H00FFFFFF,&H000000FF,&H00101010,&H00101010,0,0,0,0,100,100,1,0,3,18,0,8,90,90,{int(H*0.12)},1
 Style: Tag,{font},50,&H0000E5FF,&H000000FF,&H00101010,&H00101010,0,0,0,0,100,100,2,0,3,12,0,8,90,90,{int(H*0.05)},1
+Style: Outro,{font},78,&H00101010,&H000000FF,&H0000E5FF,&H0000E5FF,0,0,0,0,100,100,1,0,3,22,0,5,90,90,0,1
 Style: Credit,DejaVu Sans,30,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,2,1,2,60,60,70,1
 
 [Events]
@@ -85,6 +86,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     if tag:   # series badge, top centre, whole video
         tag_end = total if total else 3600
         lines.append(f"Dialogue: 3,{_t(0)},{_t(tag_end)},Tag,,0,0,0,,{_esc(tag).upper()}")
+    if outro and total:   # end card ("FOLLOW FOR PART 2"), centre screen, last seconds
+        a = max(total - outro_seconds, 0)
+        lines.append(f"Dialogue: 4,{_t(a)},{_t(total + 1)},Outro,,0,0,0,,{{\\fad(200,0)\\t(0,250,\\fscx108\\fscy108)\\t(250,450,\\fscx100\\fscy100)}}"
+                     f"{_esc(outro).upper()}")
     if credit:
         end = total if total else 3600
         lines.append(f"Dialogue: 0,{_t(0)},{_t(end)},Credit,,0,0,0,,{_esc(credit)}")

@@ -15,7 +15,7 @@ on:
         description: "What to make"
         type: choice
         default: auto
-        options: [auto, scratch, clip, story, imagetest, motiontest]
+        options: [auto, scratch, clip, story, imagetest, motiontest, scripttest]
       dry_run:
         description: "Make videos only (don't post)"
         type: boolean

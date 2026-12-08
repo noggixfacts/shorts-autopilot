@@ -36,11 +36,20 @@ Story so far (most recent last):
 {recaps}
 Last sol mentioned: {sol}
 
-Rules:
-- Follow the narration style and rules in the bible exactly. Replace {{next}} with {next}.
+Rules (these follow how the most-followed short-form series are written):
+- Follow the narration style, mysteries and rules in the bible exactly. Replace {{next}} with {next}.
 - 80 to 110 words in total, 7 to 11 short spoken sentences.
-- Sentence 1 is a gripping hook under 12 words, starting with the sol number.
-- Exactly one real, well-established science fact, explained simply inside the story.
+- COLD OPEN, sentence 1 (first 2 seconds): starts with the sol number and drops the viewer straight
+  into the action or a shock line, under 12 words. {open_rule}
+- {recap_rule}
+- Escalate fast: every sentence raises the stakes or the mystery. Put ONE clear reversal (good news
+  turns bad, or a discovery changes the picture) around the middle. No filler, no scenery chatter.
+- Exactly one real, well-established science fact, explained simply inside the story, never as a lecture.
+- Make viewers care: one honest feeling from Maya and one small warm or funny Bolt moment.
+- CLIFFHANGER: the second-to-last sentence is the cliffhanger from the planned beat (reveal, threat,
+  revelation or decision), cut ONE beat before the answer, short and punchy (under 10 words). The
+  last sentence is exactly "Part {next} tomorrow."
+- Never answer the cliffhanger or a main mystery early; open a bigger question than you close.
 - For EVERY sentence give "shots": the pictures shown while that sentence is spoken. Use 1 shot
   for a sentence under 6 words, 2 shots for 6 to 12 words and 3 shots for longer ones (a new
   picture about every 2 seconds, so the video never sits still).
@@ -69,8 +78,8 @@ Return JSON only:
   "sentences": [{{"text": "...", "shots": [{{"words": "...", "scene": "...", "camera": "close-up", "characters": ["maya"], "fx": ["dust"]}}]}}],
   "fact": "the real fact used, one sentence",
   "recap": "2 sentences: what happened in this episode, for continuity",
-  "title": "max 60 characters, curiosity-driven, no hashtags",
-  "caption": "1-2 lines that tease the cliffhanger and invite people to follow the series",
+  "title": "max 50 characters: the episode's most intriguing question or shock line, no hashtags",
+  "caption": "1 line teasing the cliffhanger, then a short question viewers will want to answer in the comments (a guess or a choice, e.g. 'Would you trust Bolt?')",
   "hashtags": ["3 to 5 specific hashtags without #"],
   "platform_hashtags": {{"tiktok": ["4 tags people search on TikTok, e.g. a story or space community tag like storytime, spacetok, sciencetok"],
                          "youtube": ["2 specific tags people search on YouTube"],
@@ -301,13 +310,25 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
     beats = b.get("episodes", [])
     beat = beats[n - 1] if n <= len(beats) else ("Continue the story naturally into a new season: a new real "
                                                  "Mars danger, a new real science fact, same characters.")
-    bible_txt = yaml.safe_dump({k: b[k] for k in ("title", "logline", "narration", "characters", "setting",
-                                                  "rules") if k in b}, allow_unicode=True, sort_keys=False)
+    bible_txt = yaml.safe_dump({k: b[k] for k in ("title", "logline", "mysteries", "narration", "characters",
+                                                  "setting", "rules") if k in b}, allow_unicode=True, sort_keys=False)
+    if n == 1:
+        open_rule = "This is the pilot: the premise must be clear and gripping in that first line."
+        recap_rule = ("By sentence 3 a new viewer must know the stakes: who she is, that she is alone on Mars, "
+                      "and the clock (her air).")
+    else:
+        open_rule = ("It picks up the INSTANT after the last cliffhanger: show what she saw or what happened "
+                     "next, so returning viewers get their answer right away.")
+        recap_rule = ("Sentence 2 or 3 is a one-line recap woven into the story for new viewers (e.g. 'Left "
+                      "behind on Mars, I have nine sols of air.'), never 'previously on'.")
     prompt = PROMPT.format(channel=cfg["channel"].get("name", "our channel"), bible=bible_txt, n=n,
+                           open_rule=open_rule, recap_rule=recap_rule,
                            next=n + 1, beat=beat, sol=prog.get("sol", 1), keys=", ".join(b["characters"]),
                            recaps="\n".join(f"- Ep {i}: {r}" for i, r in prog["recaps"][-5:]) or "- (first episode)")
     ep = llm.ask_json(prompt, cfg)
     log(f"Story: {b['title']} episode {n}: {ep.get('episode_title', '')}")
+    if workdir is None:          # script only (practice "scripttest" mode)
+        return {"n": n, "ep": ep}
     return build(b, n, ep, cfg, workdir)
 
 
@@ -346,8 +367,8 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
         for shot, c in zip(shots, counts):
             plan.append(((bnd - a) * c / total_w, shot, str(shot.get("words") or s["text"])))
     images: list[Path | None] = []
-    aliases = {"maya": ("maya", "astronaut", " she ", " her "), "bolt": ("bolt", "robot"),
-               "ellis": ("ellis", "commander")}
+    aliases = b.get("aliases") or {"maya": ("maya", "astronaut", " she ", " her "), "bolt": ("bolt", "robot"),
+                                   "ellis": ("ellis", "commander")}
     for i, (_, shot, line) in enumerate(plan):
         chars = [c for c in shot.get("characters", []) if c in b["characters"]]
         text = f" {shot.get('scene', '')} ".lower()
@@ -389,12 +410,14 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
     log(f"Story pictures: {len(drawn)} drawn for {len(plan)} shots ({len(sents)} sentences)")
 
     silent = render.concat(parts, job / "visuals.mp4")
-    tag = f"{b.get('short_name', b['title'])} · EP {n}"
-    ass = captions.build_ass(words, job / "captions.ass", cfg, hook=ep.get("hook_text", ""), tag=tag)
+    tag = f"{b.get('short_name', b['title'])} · PART {n}"
+    ass = captions.build_ass(words, job / "captions.ass", cfg, hook=ep.get("hook_text", ""), tag=tag,
+                             total=total, outro=f"FOLLOW FOR PART {n + 1}")
     final = render.finish_scratch(silent, voice, ass, job / f"{name}.mp4", cfg)
 
-    title = f"{ep.get('title', ep.get('episode_title', ''))} | {b['title']} Ep {n}"
-    caption = f"{ep.get('caption', '')}\n{b['title']}, episode {n}. Follow so you don't miss part {n + 1}.".strip()
+    title = f"{b['title']} Part {n}: {ep.get('title', ep.get('episode_title', ''))}"
+    caption = (f"{ep.get('caption', '')}\n{b['title']}, part {n}. Part {n + 1} drops tomorrow, follow so you "
+               f"don't miss it." + ("" if n == 1 else " Start from Part 1 on our profile.")).strip()
     return {"kind": "story", "path": final, "title": title[:95], "caption": caption,
             "hashtags": ep.get("hashtags", []) + ["series", "storytime"], "credit": "",
             "platform_hashtags": ep.get("platform_hashtags") or {},

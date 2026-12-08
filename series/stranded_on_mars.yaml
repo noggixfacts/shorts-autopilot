@@ -1,15 +1,28 @@
 # Story bible for the daily series. The script writer reads this every episode.
+# Built on what makes short-form series grow followers: an instant, simple premise, a ticking clock,
+# a betrayal, a mystery box that deepens every episode, a lovable companion, a cold open in the first
+# 2 seconds, one reversal mid-episode, and a cliffhanger cut one beat before the answer.
 title: "Stranded on Mars"
 short_name: "STRANDED ON MARS"
 logline: >
-  A dust storm forces the crew of Hab-1 to abandon Mars in a hurry. Botanist-engineer Maya Okafor,
-  out repairing solar panels, is left behind, presumed dead. Her only company is Bolt, a stubborn
-  little repair robot. Rescue is about two years away. Every episode she survives one real Mars
-  danger using real science.
+  Astronaut Maya Okafor wakes up alone on Mars. Her crew has launched for home without her, and the
+  launch log says Commander Ellis left her behind ON PURPOSE. She has a few weeks of air, a stubborn
+  little repair robot called Bolt who seems to be hiding something, and fresh footprints in the dust
+  outside her window that are not hers. Every episode she survives one real Mars danger with real
+  science, answers one small question, and finds a bigger one.
+mysteries: >
+  Run these across the season and never solve them early. (1) Why did Ellis leave her? Truth (episode
+  12): Mission Control ordered the launch; Ellis secretly left Bolt, supplies and a hidden video
+  promising to come back. (2) Whose footprints? Truth (episodes 23-24): Dr. Ines Vale, sole survivor of
+  a secret earlier mission whose outpost is hidden in a lava tube. (3) What is Bolt hiding? Truth
+  (episodes 7, 11, 12): a second memory chip with Ellis's message. (4) Final twist (episode 26): Ellis
+  never flew home; he has been waiting in Mars orbit. Season-2 hook (episode 30): one set of footprints
+  near the hab belonged to neither Maya nor Vale.
 narration: >
   First person, present tense, as Maya's spoken mission log. Each episode starts with the sol
   (Mars day) number, e.g. "Sol 14." Dry humour, honest fear, never gives up. Bolt only beeps,
-  blinks and acts; Maya translates his beeps. Mission Control speaks only through delayed text messages.
+  blinks and acts; Maya translates his beeps. Mission Control speaks only through delayed text
+  messages that Maya reads aloud. Vale's words are reported by Maya.
 characters:
   maya: >
     Maya Okafor, a 34-year-old Nigerian-British woman astronaut, warm brown skin, short black curly
@@ -21,7 +34,15 @@ characters:
     camera eye, two small tank treads and two thin claw arms, scuffed with red dust
   ellis: >
     Commander Ellis, a tall grey-haired man astronaut in a blue-and-white spacesuit with a clear bubble
-    helmet outdoors (appears only in flashbacks and on video calls)
+    helmet outdoors (appears only in flashbacks and on video screens)
+  vale: >
+    Dr. Ines Vale, a thin 60-year-old woman engineer with cropped silver hair and a weathered kind face,
+    a patched faded grey spacesuit with a purple triangle mission patch (appears from episode 23)
+aliases:
+  maya: ["maya", "astronaut", " she ", " her "]
+  bolt: ["bolt", "robot"]
+  ellis: ["ellis", "commander"]
+  vale: ["vale", "ines", "old woman", "sleeper"]
 setting: >
   Hab-1, a small white dome habitat with a greenhouse tunnel, a pressurised rover and a field of
   solar panels on a rust-red plain in Jezero Crater, Mars.
@@ -31,37 +52,38 @@ style: >
 rules:
   - Every episode is 80 to 110 words and uses exactly ONE real, well-established science fact, woven into the story.
   - Never invent numbers or claim fake science. If unsure, keep the fact general.
-  - End every episode on a cliffhanger, then the line "Part {next} tomorrow."
-  - Keep it family-friendly. No gore.
+  - Answer at most one small question per episode and open a bigger one. Never solve a main mystery before its planned episode.
+  - End every episode on a cliffhanger, cut one beat before the answer, then the line "Part {next} tomorrow."
+  - Keep it family-friendly. No gore. Nobody dies on screen.
   - It is an original story; never reference existing films, books or characters.
 episodes:
-  - "The storm hits. The crew must launch before it gets worse. Maya is outside fixing panels when her radio dies. She wakes up alone, the ascent vehicle gone. Fact: Martian dust storms can grow to cover the whole planet."
-  - "Bolt finds her. She checks her suit: a tiny leak. Fact: Mars air is about 1% as thick as Earth's, so an unprotected human would lose consciousness in seconds."
-  - "Inventory. She counts food, water and oxygen and works out how long she can last. Fact: a Mars day, a sol, is about 24 hours and 39 minutes long."
-  - "Power is failing: the panels are coated in dust. Fact: dust storms blocked sunlight and ended NASA's Opportunity rover in 2018."
-  - "Water. She heads out to dig for ice with Bolt. Fact: Mars has large amounts of water ice at its poles and under the ground."
-  - "The greenhouse. She tries to grow food in Martian soil and something is wrong. Fact: Martian soil contains perchlorates, salts that are toxic to humans and must be washed out."
-  - "A solar flare warning on her screen. She hides in the hab's water-shielded corner. Fact: Mars lost its global magnetic field, so its surface gets far more radiation than Earth's."
-  - "The first night with the heaters on low. Fact: the average temperature on Mars is around minus 60 degrees Celsius."
-  - "She rigs a radio from old parts to reach Earth. Fact: a signal between Earth and Mars takes between about 4 and 24 minutes each way."
-  - "A reply from Earth! But the news is hard: rescue can only launch at the next planetary window. Fact: Earth and Mars line up for the shortest trip about every 26 months."
-  - "Bolt freezes mid-task: dust in his joints. Maya has to repair her only friend. Fact: Mars dust is extremely fine and clings to everything with static electricity."
-  - "A dust devil races toward the solar field. Disaster, or luck? Fact: dust devils have cleaned the solar panels of Mars rovers before."
-  - "Night sky. She sees Earth as a tiny blue dot and the two moons. Fact: Mars's moon Phobos is slowly spiralling inward and will eventually break apart."
-  - "She watches her first Martian sunset alone. Fact: sunsets on Mars glow blue, because of how fine dust scatters light."
-  - "Her muscles ache and her bones feel weak. Bolt becomes her gym coach. Fact: gravity on Mars is about 38% of Earth's."
-  - "A crop disease hits the greenhouse. Half the food could die. Fact: plants need carbon dioxide, and Mars's thin air is about 95% carbon dioxide."
-  - "The ground shakes under the hab. Fact: NASA's InSight lander detected over a thousand marsquakes."
-  - "To get spare parts she must drive to an old supply cache far away. Fact: Olympus Mons on Mars is the tallest volcano in the solar system, about two and a half times as tall as Everest."
-  - "The rover breaks down in the middle of nowhere. Fact: Mars has a canyon, Valles Marineris, long enough to stretch across the United States."
-  - "Loneliness hits hard. She talks to Bolt for hours. Fact: in the Mars-500 experiment, six people lived sealed in isolation for 520 days to simulate a Mars mission."
-  - "Earth sends an emergency supply drop. She watches it come in. Fact: landing on Mars is called 'seven minutes of terror' because the descent happens faster than a radio signal can reach Earth."
-  - "The drop misses and lands in a dangerous area. Fact: Mars has lava tubes, huge underground tunnels that could one day shelter humans."
-  - "Inside the lava tube she finds something unexpected. Fact: Mars once had rivers and lakes; Jezero Crater was an ancient lake."
-  - "A giant dust storm returns. Fact: global dust storms on Mars can last for weeks or months."
-  - "Bolt's battery is dying and there is only enough power for one of them. Fact: NASA's Curiosity rover runs on a nuclear battery, not solar panels."
-  - "The rescue ship launches from Earth. Fact: a trip from Earth to Mars takes roughly seven months."
-  - "A crack in the hab wall. Air hisses out. Fact: at Mars's low pressure, water boils at a much lower temperature than on Earth."
-  - "The rescue plan: she must launch herself into orbit in a stripped-down vehicle. Fact: escaping Mars needs about half the speed needed to escape Earth."
-  - "Launch day. She has to choose whether Bolt can come. Fact: every kilogram matters at launch; spacecraft are weighed down to the gram."
-  - "Season finale: the rendezvous in orbit, and a final surprise. Fact: from orbit, Mars's red colour comes from iron oxide, essentially rust."
+  - "COLD OPEN: 'Sol 1. My crew left Mars without me. On purpose.' STORY: a dust storm hits while Maya fixes solar panels outside; her radio dies; she wakes up alone and the ascent vehicle is gone; the launch log says Commander Ellis ordered it. FACT: Martian dust storms can grow to cover the whole planet. CLIFFHANGER (reveal): fresh footprints in the dust outside her window. Not hers."
+  - "COLD OPEN: she steps out into the storm to follow the footprints. STORY: the prints lead toward the cliffs; her suit alarm screams, a tiny leak; Bolt, a little repair robot, rolls out of the dust and patches it. FACT: Mars air is about 1% as thick as Earth's, so an unprotected human would pass out in seconds. CLIFFHANGER (revelation): Bolt's memory shows the footprints were made AFTER the crew launched."
+  - "COLD OPEN: 'Someone else is on Mars. And I'm counting how long I can stay alive.' STORY: inventory of food, water and air; the air runs out in a few weeks. FACT: a Mars day, a sol, is about 24 hours and 39 minutes long. CLIFFHANGER (threat): at night the hab's outer airlock cycles open by itself."
+  - "COLD OPEN: the airlock stands open, red dust blowing in, nobody there. STORY: power is failing because the solar panels are coated in dust; she cleans them with Bolt. FACT: dust storms blocked sunlight and ended NASA's Opportunity rover in 2018. CLIFFHANGER (revelation): one panel cable was cut cleanly. Sabotage."
+  - "COLD OPEN: 'Somebody cut my power on purpose.' STORY: to make more air she needs water; she digs for buried ice with Bolt. FACT: Mars has large amounts of water ice at its poles and under the ground. CLIFFHANGER (reveal): in the ice pit, a frozen glove with a purple triangle patch from no mission she knows."
+  - "COLD OPEN: she turns the strange glove over in her hands. STORY: her greenhouse sprouts are dying in Martian soil. FACT: Martian soil contains perchlorates, salts that are toxic and must be washed out. CLIFFHANGER (decision): Bolt beeps that he knows whose glove it is, but he will only show her if she unlocks the hab's restricted computer for him."
+  - "COLD OPEN: she unlocks the computer for Bolt and every screen goes dark. STORY: a solar flare warning; she hides in the hab's water-shielded corner with Bolt. FACT: Mars lost its global magnetic field, so its surface gets far more radiation than Earth's. CLIFFHANGER (reveal): in the dark, Bolt projects a hidden video called 'For Maya'. Commander Ellis's face appears."
+  - "COLD OPEN: Ellis on the video: 'If you're seeing this, I had no choice.' Then it glitches out. STORY: her first freezing night with the heaters on low while she tries to repair the file. FACT: the average temperature on Mars is around minus 60 degrees Celsius. CLIFFHANGER (threat): something taps on the hab wall from outside. Three times."
+  - "COLD OPEN: three taps; she opens the window shutter: only dust. STORY: she builds a radio from spare parts to reach Earth. FACT: a signal between Earth and Mars takes between about 4 and 24 minutes each way. CLIFFHANGER (reveal): the radio catches a weak repeating signal, not from Earth, from somewhere ON Mars."
+  - "COLD OPEN: a signal from Mars itself, repeating. STORY: Earth replies at last: rescue can only launch at the next planetary window, and 'there is nobody else on Mars'. FACT: Earth and Mars line up for the shortest trip about every 26 months. CLIFFHANGER (revelation): Mission Control's message ends: 'Do not trust the robot.'"
+  - "COLD OPEN: 'Do not trust the robot.' Bolt sits beside her, eye glowing. STORY: Bolt freezes mid-task with dust in his joints; she chooses to repair him anyway. FACT: Mars dust is extremely fine and clings to everything with static electricity. CLIFFHANGER (reveal): inside Bolt's casing, a second memory chip marked with the purple triangle."
+  - "COLD OPEN: the chip plays the rest of Ellis's video. STORY: the truth: Mission Control ordered the launch; Ellis left Bolt and supplies on purpose and promised to come back. A dust devil sweeps the solar field and cleans the panels. FACT: dust devils have cleaned the solar panels of Mars rovers before. CLIFFHANGER (threat): as the dust clears, a figure stands on the ridge, watching."
+  - "COLD OPEN: she races up the ridge; the figure is gone. STORY: night falls; she sees Earth as a tiny blue dot and finds a blinking beacon wedged in the rock. FACT: Mars's moon Phobos is slowly spiralling inward and will eventually break apart. CLIFFHANGER (reveal): the beacon has the purple triangle, and it is counting down."
+  - "COLD OPEN: the beacon's countdown keeps ticking in her hand. STORY: she watches her first Martian sunset alone while working out what it counts to. FACT: sunsets on Mars glow blue, because of how fine dust scatters light. CLIFFHANGER (revelation): it runs out on the very day her air runs out."
+  - "COLD OPEN: 'Same day. Same hour. That's not a coincidence.' STORY: her muscles are weak; Bolt becomes her gym coach to get her ready for a long trek to the signal. FACT: gravity on Mars is about 38% of Earth's. CLIFFHANGER (threat): the greenhouse alarm: half her food plants wilt overnight."
+  - "COLD OPEN: rows of drooping plants, her food dying. STORY: she fights the crop disease and boosts growth with Mars's own air. FACT: plants need carbon dioxide, and Mars's thin air is about 95% carbon dioxide. CLIFFHANGER (reveal): fresh footprints inside the greenhouse tunnel."
+  - "COLD OPEN: someone was inside her greenhouse. STORY: the ground shakes; shelves fall and pin her; Bolt drags her free. FACT: NASA's InSight lander detected over a thousand marsquakes. CLIFFHANGER (revelation): the quake opened a crack, and the signal is coming from underground."
+  - "COLD OPEN: she loads the rover and drives toward the signal. STORY: studying the map for the safest route past giant landmarks. FACT: Olympus Mons on Mars is the tallest volcano in the solar system, about two and a half times as tall as Everest. CLIFFHANGER (threat): the rover battery drains impossibly fast, as if something is pulling power."
+  - "COLD OPEN: the rover dies in the middle of nowhere. STORY: she and Bolt push on, crossing a canyon edge. FACT: Mars has a canyon, Valles Marineris, long enough to stretch across the United States. CLIFFHANGER (reveal): a second set of rover tracks, newer than any human mission."
+  - "COLD OPEN: two sets of tracks side by side. STORY: loneliness hits as she walks for hours, talking to Bolt. FACT: in the Mars-500 experiment, six people lived sealed in isolation for 520 days to simulate a Mars mission. CLIFFHANGER (reveal): the tracks end at a half-buried hatch with the purple triangle."
+  - "COLD OPEN: the hatch will not open. STORY: Earth sends an emergency supply drop and she watches it fall. FACT: landing on Mars is called 'seven minutes of terror' because it happens faster than a radio signal can reach Earth. CLIFFHANGER (threat): the drop's parachute fails, and it is falling straight at her."
+  - "COLD OPEN: impact! She dives as the capsule slams down. STORY: the crash cracks the hatch open, revealing a huge dark tunnel. FACT: Mars has lava tubes, huge underground tunnels that could one day shelter humans. CLIFFHANGER (decision): go into the dark with only days of air left, or carry the supplies home?"
+  - "COLD OPEN: she switches on her helmet light and steps into the dark. STORY: the tunnel walls show layers of an ancient lake bed; deeper in she finds a hidden outpost. FACT: Mars once had rivers and lakes; Jezero Crater was an ancient lake. CLIFFHANGER (reveal): someone is lying in a bunk inside, breathing."
+  - "COLD OPEN: the sleeper's eyes open: Dr. Ines Vale. STORY: Vale is the lone survivor of a secret earlier mission; a giant dust storm closes in above them. FACT: global dust storms on Mars can last for weeks or months. CLIFFHANGER (revelation): Vale says, 'Your commander knew I was here.'"
+  - "COLD OPEN: 'Ellis knew.' STORY: the storm cuts the power; there is only enough for Vale's oxygen machine or Bolt's battery. FACT: NASA's Curiosity rover runs on a nuclear battery, not solar panels. CLIFFHANGER (decision): Bolt starts powering himself down to save them. Does Maya stop him?"
+  - "COLD OPEN: Bolt's eye fades to black. STORY: a message from Earth changes everything: Ellis never flew home; he has been waiting in Mars orbit. FACT: a trip from Earth to Mars takes roughly seven months. CLIFFHANGER (threat): a crack splits the outpost wall."
+  - "COLD OPEN: air hissing through the crack. STORY: she and Vale fight to seal it. FACT: at Mars's low pressure, water boils at a much lower temperature than on Earth. CLIFFHANGER (reveal): Vale pulls a cover off an old ascent vehicle hidden in the tunnel. Never tested."
+  - "COLD OPEN: the old rocket looms in the dark. STORY: the plan: launch into orbit to meet Ellis's ship. FACT: escaping Mars needs about half the speed needed to escape Earth. CLIFFHANGER (decision): it can only lift two of the three: Maya, Vale or Bolt."
+  - "COLD OPEN: launch day; Bolt's eye flickers back on. STORY: the choice is made and the countdown begins. FACT: every kilogram matters at launch; spacecraft are weighed down to the gram. CLIFFHANGER (threat): ten seconds after liftoff, an engine cuts out."
+  - "COLD OPEN: the rocket shudders, one engine dead. STORY: the rescue rendezvous in orbit; Ellis reaches for her hand. FACT: Mars looks red because its dust is full of iron oxide, essentially rust. CLIFFHANGER (season 2 hook): Bolt's last recording shows one set of footprints near the hab that belonged to neither Maya nor Vale."

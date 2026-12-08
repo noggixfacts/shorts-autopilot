@@ -22,6 +22,8 @@ Kind: {kind}
 Title: {title}
 Caption: {caption}{cast}
 The {n} images are frames spread evenly from the start to the end of the video.
+Series episodes and "Part 1" videos deliberately end on an unresolved cliffhanger with a "FOLLOW FOR
+PART ..." end card: that is the intended format, not a problem.
 
 Score each from 1 to 10:
 - hook: would the first frame (on-screen hook text and picture) stop someone scrolling?

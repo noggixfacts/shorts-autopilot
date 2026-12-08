@@ -110,6 +110,7 @@ hosting:
 scratch:
   ai_pictures: true
   max_pictures: 16
+  two_part_cycle: 3      # standalone days run Part 1, Part 2 (the answer), then a single video; 0 = off
   art_style: "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field"
 
 # Daily story series. The 00:41 UTC run makes the next episode; the 16:41 UTC run makes a

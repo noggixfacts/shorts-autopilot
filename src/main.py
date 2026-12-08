@@ -77,7 +77,7 @@ def quality_pass(s: dict, cfg: dict, work: Path, tries: int) -> tuple[dict, bool
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "imagetest", "motiontest"])
+    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "imagetest", "motiontest", "scripttest"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test", action="store_true",
                     help="practice run: quality-check and host the videos, but never post")
@@ -95,6 +95,22 @@ def main() -> int:
             url = host.publish([pic], cfg)[pic.name]
             log(f"Image test picture: {url}")
         return 0 if pic else 1
+
+    if args.mode == "scripttest":    # write (not film) the next episode and a two-parter, to check the writing
+        import json as _json
+        from .common import LOG_LINES, STATE_FILE
+        report = []
+        for label, fn in (("EPISODE", lambda: story.make(cfg, state, None)),
+                          ("TWO-PARTER", lambda: scratch.two_part_script(cfg, state))):
+            try:
+                report.append(f"{label}: " + _json.dumps(fn(), ensure_ascii=False)[:9000])
+            except Exception as e:  # noqa: BLE001
+                report.append(f"{label} failed: {e}")
+        state.data["last_run"] = {"time": dt.datetime.utcnow().isoformat(timespec="minutes"), "mode": args.mode,
+                                  "dry_run": True, "errors": [], "report": report, "log": LOG_LINES[-150:]}
+        state.save()
+        host.save_file(STATE_FILE, "state/history.json", "Update history [skip ci]")
+        return 0
 
     if args.mode == "motiontest":    # animate frames of a made episode to check the moving-picture effects
         from . import motion
@@ -227,6 +243,8 @@ def main() -> int:
                     if item["tries"] < 3:
                         state.data["held"] = (state.data.get("held", []) + [item])[-10:]
                         line += "\n  kept: it will be refurbished and retried next run"
+                    elif (s["recipe"].get("ep") or {}).get("part") == 1 and (s["recipe"].get("ep") or {}).get("of"):
+                        state.data.pop("part2_pending", None)    # never post a Part 2 without its Part 1
                 else:
                     line += "\n  this episode will be remade next run"
             report.append(f"{line}\n  {url}")
