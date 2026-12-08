@@ -6,7 +6,8 @@
     "Sleep paralysis",
     "Procrastination Psychology",
     "The placebo effect and fake surgery",
-    "Human bone strength"
+    "Human bone strength",
+    "The Dancing Plague of 1518"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -88,6 +89,18 @@
       "quality": [
         "AI review: visual_match 5/10 (Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again; Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits)"
       ]
+    },
+    {
+      "date": "2026-12-08T18:08",
+      "kind": "scratch",
+      "title": "The terrifying mystery of the 1518 dancing plague (Part 1)",
+      "file": "20261208-1806-the-dancing-plague-of-1518-r1.mp4",
+      "results": {
+        "tiktok": "ok:6b1847a3d5d2bab5ac5bf338",
+        "youtube": "ok:6b1847ae1304fea60ba31d35",
+        "instagram": "ok:6b1847b0d5d2bab5ac5bf9ef"
+      },
+      "quality": "passed"
     }
   ],
   "story": {
@@ -99,34 +112,218 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-07T23:48",
-    "mode": "story",
+    "time": "2026-12-08T18:08",
+    "mode": "auto",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-07 23:48 UTC",
-      "• Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1 (story)\n  drafted: tiktok, youtube, instagram\n  held as draft: AI review: visual_match 5/10 (Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again; Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits)\n  this episode will be remade next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261207-2345-stranded-on-mars-ep001-r2.mp4"
+      "Shorts Autopilot run 2026-12-08 18:08 UTC",
+      "• The terrifying mystery of the 1518 dancing plague (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261208-1806-the-dancing-plague-of-1518-r1.mp4"
     ],
     "log": [
-      "[23:37:49] Story: Stranded on Mars episode 1: Left Behind on Mars",
-      "[23:40:03] Story pictures: 10 drawn for 10 shots",
-      "[23:40:28] Gemini busy/rate-limited, retrying in 15s",
-      "[23:41:38] AI review: {'hook': 6, 'visual_match': 4, 'polish': 4, 'accuracy': 6} verdict=hold problems=['Severe character inconsistency: Frame 2 completely changes the main character into a different person in a blue suit.', 'Companion asset inconsistency: Frame 4 replaces the established robot companion with a miniature rover.', 'Astronaut is shown standing outside on the surface of Mars without a helmet or visor in frames 4 and 5.']",
-      "[23:41:38] Quality check FAILED: Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1 -> ['AI review: visual_match 4/10, polish 4/10 (Severe character inconsistency: Frame 2 completely changes the main character into a different person in a blue suit.; Companion asset inconsistency: Frame 4 replaces the established robot companion with a miniature rover.; Astronaut is shown standing outside on the surface of Mars without a helmet or visor in frames 4 and 5.)']",
-      "[23:41:38] Repairing 'Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1' (attempt 1): ['AI review: visual_match 4/10, polish 4/10 (Severe character inconsistency: Frame 2 completely changes the main character into a different person in a blue suit.; Companion asset inconsistency: Frame 4 replaces the established robot companion with a miniature rover.; Astronaut is shown standing outside on the surface of Mars without a helmet or visor in frames 4 and 5.)']",
-      "[23:43:28] Story pictures: 10 drawn for 10 shots",
-      "[23:45:31] AI review: {'hook': 7, 'visual_match': 5, 'polish': 5, 'accuracy': 8} verdict=hold problems=['Severe character inconsistency: frame 2 replaces the female protagonist in the orange suit with an entirely different male astronaut in a white suit', 'Repeated static framing between frames 4 and 5 with virtually identical compositions']",
-      "[23:45:31] Quality check FAILED: Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1 -> ['AI review: visual_match 5/10, polish 5/10 (Severe character inconsistency: frame 2 replaces the female protagonist in the orange suit with an entirely different male astronaut in a white suit; Repeated static framing between frames 4 and 5 with virtually identical compositions)']",
-      "[23:45:31] Repairing 'Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1' (attempt 2): ['AI review: visual_match 5/10, polish 5/10 (Severe character inconsistency: frame 2 replaces the female protagonist in the orange suit with an entirely different male astronaut in a white suit; Repeated static framing between frames 4 and 5 with virtually identical compositions)']",
-      "[23:47:24] Story pictures: 10 drawn for 10 shots",
-      "[23:48:33] AI review: {'hook': 7, 'visual_match': 5, 'polish': 6, 'accuracy': 8} verdict=hold problems=['Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again', 'Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits']",
-      "[23:48:33] Quality check FAILED: Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1 -> ['AI review: visual_match 5/10 (Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again; Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits)']",
-      "[23:48:37] Posting: Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1",
-      "[23:48:37] Buffer channels found: tiktok, instagram, youtube",
-      "[23:48:38]   tiktok: drafted (6b1745d5e332f2763fb5f95e)",
-      "[23:48:38]   youtube: drafted (6b1745d6445a8fbaced91d1d)",
-      "[23:48:38]   instagram: drafted (6b1745d6c0d13148f7e8607e)",
-      "[23:48:38] Shorts Autopilot run 2026-12-07 23:48 UTC\n• Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1 (story)\n  drafted: tiktok, youtube, instagram\n  held as draft: AI review: visual_match 5/10 (Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again; Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits)\n  this episode will be remade next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261207-2345-stranded-on-mars-ep001-r2.mp4"
+      "[17:37:33] Gemini busy/rate-limited, retrying in 15s",
+      "[17:44:13] Model gemini-flash-latest unavailable, trying next. Last error: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[17:44:25] Gemini busy/rate-limited, retrying in 15s",
+      "[17:44:58] Model gemini-flash-lite-latest unavailable, trying next. Last error: gemini-flash-lite-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[17:45:07] Gemini busy/rate-limited, retrying in 15s",
+      "[17:45:26] Model gemini-3.5-flash-lite unavailable, trying next. Last error: gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[17:45:26] Model gemini-2.5-flash-lite unavailable, trying next. Last error: gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com",
+      "[17:45:26] All Gemini models busy; waiting 60s for one more round",
+      "[17:49:37] Model gemini-flash-latest unavailable, trying next. Last error: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[17:49:46] Gemini busy/rate-limited, retrying in 15s",
+      "[17:50:08] Model gemini-flash-latest unavailable, trying next. Last error: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[17:50:19] Fact-check of 'The Voynich Manuscript': reject ['Part 2 claims linguists recently discovered the text is written in an extinct shorthand language and that AI proved the plant drawings are native to South America, which rewrites history before Columbus. While there have been occasional unverified claims of translation or origin by individual researchers, the Voynich manuscript remains fundamentally undecoded, and no consensus or definitive proof exists regarding its language, shorthand system, or that its plants conclusively prove pre-Columbian contact.']",
+      "[17:50:22] Gemini busy/rate-limited, retrying in 15s",
+      "[18:00:08] Model gemini-flash-latest unavailable, trying next. Last error: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)",
+      "[18:00:21] Gemini busy/rate-limited, retrying in 15s",
+      "[18:00:43] Model gemini-flash-lite-latest unavailable, trying next. Last error: gemini-flash-lite-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[18:00:44] Gemini busy/rate-limited, retrying in 15s",
+      "[18:01:02] Model gemini-3.5-flash-lite unavailable, trying next. Last error: gemini-3.5-flash-lite: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[18:01:02] Model gemini-2.5-flash-lite unavailable, trying next. Last error: gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com",
+      "[18:01:02] All Gemini models busy; waiting 60s for one more round",
+      "[18:02:07] Gemini busy/rate-limited, retrying in 15s",
+      "[18:02:34] Model gemini-flash-latest unavailable, trying next. Last error: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[18:02:35] Gemini busy/rate-limited, retrying in 15s",
+      "[18:03:06] Gemini busy/rate-limited, retrying in 15s",
+      "[18:04:16] Model gemini-flash-latest unavailable, trying next. Last error: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[18:04:24] Fact-check of 'The Dancing Plague of 1518': ok ",
+      "[18:04:25] Gemini busy/rate-limited, retrying in 15s",
+      "[18:04:43] Model gemini-flash-latest unavailable, trying next. Last error: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[18:04:45] Gemini busy/rate-limited, retrying in 15s",
+      "[18:05:11] Editor pass result rejected; keeping first draft",
+      "[18:05:14] Gemini busy/rate-limited, retrying in 15s",
+      "[18:05:29] Model gemini-flash-latest unavailable, trying next. Last error: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[18:05:40] Editor pass applied (63 words). Hook: The deadly dancing plague of 1518 remains a bizarre historical mystery.",
+      "[18:05:40] Two-parter: History Mystery Series (Part 1 today, Part 2 next standalone run)",
+      "[18:05:44] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you ",
+      "[18:05:44] Cloudflare free daily allowance used up (resets 00:00 UTC)",
+      "[18:05:44] No pictures could be drawn (allowance used up or service down); using stock footage",
+      "[18:06:20] Gemini busy/rate-limited, retrying in 15s",
+      "[18:06:36] Model gemini-flash-latest unavailable, trying next. Last error: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[18:06:38] Gemini busy/rate-limited, retrying in 15s",
+      "[18:06:56] AI review: {'hook': 8, 'visual_match': 4, 'polish': 9, 'accuracy': 8} verdict=hold problems=['Visual match is weak: the video discusses the 1518 dancing plague, but the visuals show generic cinematic horse legs, someone playing guitar under a bridge, random people outdoors, and a doctor looking at an x-ray, completely failing to depict the historical event or matching the narration accurately.']",
+      "[18:06:56] Quality check FAILED: The terrifying mystery of the 1518 dancing plague (Part 1) -> ['black screen for over a second', 'AI review: visual_match 4/10 (Visual match is weak: the video discusses the 1518 dancing plague, but the visuals show generic cinematic horse legs, someone playing guitar under a bridge, random people outdoors, and a doctor looking at an x-ray, completely failing to depict the historical event or matching the narration accurately.)']",
+      "[18:06:56] Repairing 'The terrifying mystery of the 1518 dancing plague (Part 1)' (attempt 1): ['black screen for over a second', 'AI review: visual_match 4/10 (Visual match is weak: the video discusses the 1518 dancing plague, but the visuals show generic cinematic horse legs, someone playing guitar under a bridge, random people outdoors, and a doctor looking at an x-ray, completely failing to depict the historical event or matching the narration accurately.)']",
+      "[18:06:58] No pictures could be drawn (allowance used up or service down); using stock footage",
+      "[18:07:31] Gemini busy/rate-limited, retrying in 15s",
+      "[18:07:46] Gemini busy/rate-limited, retrying in 30s",
+      "[18:08:20] Model gemini-flash-latest unavailable, trying next. Last error: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+      "[18:08:26] AI review: {'hook': 8, 'visual_match': 8, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
+      "[18:08:26] Quality check passed: The terrifying mystery of the 1518 dancing plague (Part 1)",
+      "[18:08:34] Posting: The terrifying mystery of the 1518 dancing plague (Part 1)",
+      "[18:08:34] Buffer channels found: tiktok, instagram, youtube",
+      "[18:08:45]   tiktok: posted (6b1847a3d5d2bab5ac5bf338)",
+      "[18:08:48]   youtube: posted (6b1847ae1304fea60ba31d35)",
+      "[18:08:58]   instagram: posted (6b1847b0d5d2bab5ac5bf9ef)",
+      "[18:08:58] Shorts Autopilot run 2026-12-08 18:08 UTC\n• The terrifying mystery of the 1518 dancing plague (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261208-1806-the-dancing-plague-of-1518-r1.mp4"
     ]
-  }
+  },
+  "part2_pending": {
+    "idea": {
+      "hook_text": "Why did people dance to death?",
+      "sentences": [
+        {
+          "text": "The deadly dancing plague of 1518 remains a bizarre historical mystery.",
+          "shots": [
+            {
+              "words": "The deadly dancing plague of 1518",
+              "scene": "A medieval town illustration sketched on yellowed parchment",
+              "camera": "medium",
+              "fx": []
+            },
+            {
+              "words": "remains a bizarre historical mystery.",
+              "scene": "An old dusty medical book opening up on a wooden table",
+              "camera": "close-up",
+              "fx": []
+            }
+          ],
+          "visual": "old medical book"
+        },
+        {
+          "text": "Hundreds danced uncontrollably in Strasbourg for weeks.",
+          "shots": [
+            {
+              "words": "Hundreds danced uncontrollably",
+              "scene": "A dense crowd of medieval townsfolk moving frantically in a square",
+              "camera": "wide",
+              "fx": []
+            },
+            {
+              "words": "in Strasbourg for weeks.",
+              "scene": "Exhausted dancers stumbling through dusty streets under the sun",
+              "camera": "medium",
+              "fx": []
+            }
+          ],
+          "visual": "dancers in street"
+        },
+        {
+          "text": "Town leaders actually built a stage and hired musicians to keep them moving.",
+          "shots": [
+            {
+              "words": "Town leaders actually built a stage",
+              "scene": "Workers building a wooden stage in the middle of a public square",
+              "camera": "wide",
+              "fx": []
+            },
+            {
+              "words": "and hired musicians to keep them moving.",
+              "scene": "Musicians playing medieval flutes and drums on an elevated platform",
+              "camera": "medium",
+              "fx": []
+            }
+          ],
+          "visual": "building stage"
+        },
+        {
+          "text": "They believed dancing day and night was the only cure for the sickness.",
+          "shots": [
+            {
+              "words": "They believed dancing day and night",
+              "scene": "Sweaty exhausted faces of people moving under torches at night",
+              "camera": "close-up",
+              "fx": []
+            },
+            {
+              "words": "was the only cure for the sickness.",
+              "scene": "A worried crowd watching exhausted dancers on a platform",
+              "camera": "medium",
+              "fx": []
+            }
+          ],
+          "visual": "sweaty dancers"
+        },
+        {
+          "text": "Historians suggest it was caused by extreme mass psychogenic illness.",
+          "shots": [
+            {
+              "words": "Historians suggest it was caused",
+              "scene": "A modern desk with a magnifying glass over old historical papers",
+              "camera": "top-down",
+              "fx": []
+            },
+            {
+              "words": "by extreme mass psychogenic illness.",
+              "scene": "A close-up of a person holding their head in extreme psychological distress",
+              "camera": "close-up",
+              "fx": []
+            }
+          ],
+          "visual": "historian documents"
+        },
+        {
+          "text": "Could stress ever make you lose control like this?",
+          "shots": [
+            {
+              "words": "Could stress ever make you",
+              "scene": "A person staring thoughtfully out a window into bright daylight",
+              "camera": "close-up",
+              "fx": []
+            },
+            {
+              "words": "lose control like this?",
+              "scene": "A blurry rushing background with a sharp focused silhouette in the foreground",
+              "camera": "medium",
+              "fx": []
+            }
+          ],
+          "visual": "person looking window"
+        }
+      ],
+      "title": "Dancing plague: The shocking 1518 mystery",
+      "caption": "Town leaders actually hired musicians to make the sick dancers move more. Would you survive this?",
+      "hashtags": [
+        "masshysteria",
+        "psychologyfacts",
+        "historyunlocked",
+        "mindblown"
+      ],
+      "platform_hashtags": {
+        "tiktok": [
+          "historytok",
+          "psychology",
+          "bizarrehistory",
+          "storytime"
+        ],
+        "youtube": [
+          "mass hysteria",
+          "psychology mysteries"
+        ],
+        "instagram": [
+          "historyfacts",
+          "psychologytricks",
+          "weirdhistory",
+          "mindblown"
+        ]
+      },
+      "topic": "The Dancing Plague of 1518"
+    },
+    "ep": {
+      "name": "History Mystery Series",
+      "part": 2,
+      "of": 2
+    }
+  },
+  "standalone_count": 1
 }
