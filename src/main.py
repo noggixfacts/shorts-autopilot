@@ -167,6 +167,8 @@ def main() -> int:
     for _ in range(n_scratch):
         try:
             shorts.append(scratch.make(cfg, state, work))
+        except scratch.SkipToday as e:
+            log(f"No new standalone: {e}")
         except scratch.PicturesUnavailable as e:
             log(f"Standalone postponed: {e}")
             postponed.append({"title": e.title, "recipe": e.recipe, "problems": ["pictures unavailable"],

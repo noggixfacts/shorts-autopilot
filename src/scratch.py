@@ -201,7 +201,7 @@ def _two_part(cfg: dict, state: State, workdir: Path) -> dict | None:
                    for h in state.data.get("held", []))
         if held:            # Part 1 is still waiting to pass the quality check: keep Part 2 back
             log("Part 2 waits: its Part 1 is still held for rework")
-            return None
+            raise SkipToday("Part 1 is being remade this run instead of a new video")
         state.data.pop("part2_pending", None)
         log(f"Two-parter: making Part 2 of {pend['ep']['name']}")
         return build(pend["idea"], pend["ep"], cfg, workdir)
@@ -277,7 +277,7 @@ def two_part_script(cfg: dict, state: State, avoid_extra: list[str] | None = Non
 
 
 def make(cfg: dict, state: State, workdir: Path) -> dict:
-    two = _two_part(cfg, state, workdir)
+    two = _two_part(cfg, state, workdir)          # may raise SkipToday before counting
     state.data["standalone_count"] = int(state.data.get("standalone_count", 0)) + 1
     if two:
         return two
@@ -299,6 +299,10 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
         state.data.setdefault("series", {})[ep["name"]] = ep["part"]
     state.add_topic(idea["topic"])
     return short
+
+
+class SkipToday(Exception):
+    """No new standalone this run (a held video is being remade in its place)."""
 
 
 class PicturesUnavailable(Exception):

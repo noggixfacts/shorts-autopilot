@@ -124,7 +124,230 @@
       "recaps": []
     }
   },
-  "held": [],
+  "held": [
+    {
+      "title": "The city that couldn't stop dancing",
+      "recipe": {
+        "kind": "scratch",
+        "idea": {
+          "topic": "The Dancing Plague of 1518",
+          "hook_text": "A city that couldn't stop dancing",
+          "title": "The city that couldn't stop dancing",
+          "caption": "In 1518 a whole city started dancing and couldn't stop. What do you think caused it?",
+          "hashtags": [
+            "dancingplague",
+            "history",
+            "strasbourg",
+            "weirdhistory"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "historytok",
+              "dancingplague",
+              "weirdhistory",
+              "storytime"
+            ],
+            "youtube": [
+              "dancing plague 1518",
+              "history mysteries"
+            ],
+            "instagram": [
+              "historyfacts",
+              "weirdhistory",
+              "medievalhistory",
+              "historymystery"
+            ]
+          },
+          "sentences": [
+            {
+              "text": "In 1518, a whole city couldn't stop dancing.",
+              "shots": [
+                {
+                  "words": "In 1518, a whole city",
+                  "scene": "A crowded medieval town square in Strasbourg with timber-framed houses and a tall Gothic cathedral spire, townspeople in 16th-century clothes",
+                  "camera": "extreme wide",
+                  "fx": []
+                },
+                {
+                  "words": "couldn't stop dancing.",
+                  "scene": "Dozens of medieval townspeople dancing wildly in a cobbled street, exhausted faces, arms flailing, dust in the air",
+                  "camera": "medium",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "medieval town dancing"
+            },
+            {
+              "text": "One July morning in Strasbourg, a woman named Frau Troffea stepped into the street and began to dance.",
+              "shots": [
+                {
+                  "words": "One July morning in Strasbourg,",
+                  "scene": "Sunrise over the rooftops of a medieval walled city, warm summer light",
+                  "camera": "wide",
+                  "fx": []
+                },
+                {
+                  "words": "a woman named Frau Troffea stepped into the street",
+                  "scene": "A medieval woman in a plain linen dress and white headscarf stepping out of a wooden doorway onto a cobbled street",
+                  "camera": "medium",
+                  "fx": []
+                },
+                {
+                  "words": "and began to dance.",
+                  "scene": "The same medieval woman spinning alone in the empty street, eyes closed, skirt swirling, neighbours peeking from windows",
+                  "camera": "low angle",
+                  "fx": []
+                }
+              ],
+              "visual": "woman dancing street"
+            },
+            {
+              "text": "There was no music, and she didn't stop.",
+              "shots": [
+                {
+                  "words": "There was no music,",
+                  "scene": "A silent empty medieval street with a dropped lute lying on the cobbles",
+                  "camera": "close-up",
+                  "fx": []
+                },
+                {
+                  "words": "and she didn't stop.",
+                  "scene": "The medieval woman still dancing as the sun sets behind her, long shadows, tired face",
+                  "camera": "wide",
+                  "fx": []
+                }
+              ],
+              "visual": "silent street"
+            },
+            {
+              "text": "She kept going for days.",
+              "shots": [
+                {
+                  "words": "She kept going for days.",
+                  "scene": "The medieval woman dancing under a starry night sky in the town square, a single lantern glowing",
+                  "camera": "wide",
+                  "fx": [
+                    "stars"
+                  ]
+                }
+              ],
+              "visual": "night dancing"
+            },
+            {
+              "text": "Within a week, dozens of strangers had joined her.",
+              "shots": [
+                {
+                  "words": "Within a week,",
+                  "scene": "A wall calendar of carved wooden tally marks being scratched by a hand",
+                  "camera": "extreme close-up",
+                  "fx": []
+                },
+                {
+                  "words": "dozens of strangers had joined her.",
+                  "scene": "Dozens of medieval men and women dancing together in the street, some barefoot, frightened expressions",
+                  "camera": "wide",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "crowd dancing"
+            },
+            {
+              "text": "By August, some accounts say hundreds were dancing in the streets, exhausted and terrified, unable to stop.",
+              "shots": [
+                {
+                  "words": "By August, some accounts say hundreds",
+                  "scene": "A huge crowd of medieval people dancing across a whole town square seen from above",
+                  "camera": "top-down",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "were dancing in the streets, exhausted and terrified,",
+                  "scene": "Close-up of a sweating, terrified medieval man dancing, eyes wide with fear",
+                  "camera": "close-up",
+                  "fx": []
+                },
+                {
+                  "words": "unable to stop.",
+                  "scene": "Worn-out leather shoes with torn soles still moving on the cobblestones",
+                  "camera": "extreme close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "exhausted crowd"
+            },
+            {
+              "text": "Some reportedly collapsed and never got up.",
+              "shots": [
+                {
+                  "words": "Some reportedly collapsed and never got up.",
+                  "scene": "A medieval dancer collapsing onto the cobbles while others keep dancing around him, dramatic shadows",
+                  "camera": "low angle",
+                  "fx": []
+                }
+              ],
+              "visual": "collapse"
+            },
+            {
+              "text": "Then the city's doctors announced their cure.",
+              "shots": [
+                {
+                  "words": "Then the city's doctors announced their cure.",
+                  "scene": "Stern medieval physicians in dark robes and caps standing on the town hall steps, one raising a scroll before a worried crowd",
+                  "camera": "medium",
+                  "fx": []
+                }
+              ],
+              "visual": "medieval doctors"
+            },
+            {
+              "text": "It made everything worse.",
+              "shots": [
+                {
+                  "words": "It made everything worse.",
+                  "scene": "An even larger crowd dancing frantically in the square at dusk, torches burning, chaos",
+                  "camera": "wide",
+                  "fx": [
+                    "smoke"
+                  ]
+                }
+              ],
+              "visual": "chaos crowd"
+            },
+            {
+              "text": "Part two tomorrow.",
+              "shots": [
+                {
+                  "words": "Part two tomorrow.",
+                  "scene": "A single worn red shoe lying on the cobblestones in a beam of light",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "red shoe"
+            }
+          ]
+        },
+        "ep": {
+          "name": "The Dancing Plague",
+          "part": 1,
+          "of": 2
+        },
+        "used": [],
+        "seed_shift": 0
+      },
+      "problems": [
+        "pictures unavailable"
+      ],
+      "tries": 0,
+      "date": "2026-12-09T03:26"
+    }
+  ],
   "last_run": {
     "time": "2026-12-09T02:12",
     "mode": "story",
@@ -160,147 +383,209 @@
   },
   "part2_pending": {
     "idea": {
-      "hook_text": "Why did people dance to death?",
-      "sentences": [
-        {
-          "text": "The deadly dancing plague of 1518 remains a bizarre historical mystery.",
-          "shots": [
-            {
-              "words": "The deadly dancing plague of 1518",
-              "scene": "A medieval town illustration sketched on yellowed parchment",
-              "camera": "medium",
-              "fx": []
-            },
-            {
-              "words": "remains a bizarre historical mystery.",
-              "scene": "An old dusty medical book opening up on a wooden table",
-              "camera": "close-up",
-              "fx": []
-            }
-          ],
-          "visual": "old medical book"
-        },
-        {
-          "text": "Hundreds danced uncontrollably in Strasbourg for weeks.",
-          "shots": [
-            {
-              "words": "Hundreds danced uncontrollably",
-              "scene": "A dense crowd of medieval townsfolk moving frantically in a square",
-              "camera": "wide",
-              "fx": []
-            },
-            {
-              "words": "in Strasbourg for weeks.",
-              "scene": "Exhausted dancers stumbling through dusty streets under the sun",
-              "camera": "medium",
-              "fx": []
-            }
-          ],
-          "visual": "dancers in street"
-        },
-        {
-          "text": "Town leaders actually built a stage and hired musicians to keep them moving.",
-          "shots": [
-            {
-              "words": "Town leaders actually built a stage",
-              "scene": "Workers building a wooden stage in the middle of a public square",
-              "camera": "wide",
-              "fx": []
-            },
-            {
-              "words": "and hired musicians to keep them moving.",
-              "scene": "Musicians playing medieval flutes and drums on an elevated platform",
-              "camera": "medium",
-              "fx": []
-            }
-          ],
-          "visual": "building stage"
-        },
-        {
-          "text": "They believed dancing day and night was the only cure for the sickness.",
-          "shots": [
-            {
-              "words": "They believed dancing day and night",
-              "scene": "Sweaty exhausted faces of people moving under torches at night",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "was the only cure for the sickness.",
-              "scene": "A worried crowd watching exhausted dancers on a platform",
-              "camera": "medium",
-              "fx": []
-            }
-          ],
-          "visual": "sweaty dancers"
-        },
-        {
-          "text": "Historians suggest it was caused by extreme mass psychogenic illness.",
-          "shots": [
-            {
-              "words": "Historians suggest it was caused",
-              "scene": "A modern desk with a magnifying glass over old historical papers",
-              "camera": "top-down",
-              "fx": []
-            },
-            {
-              "words": "by extreme mass psychogenic illness.",
-              "scene": "A close-up of a person holding their head in extreme psychological distress",
-              "camera": "close-up",
-              "fx": []
-            }
-          ],
-          "visual": "historian documents"
-        },
-        {
-          "text": "Could stress ever make you lose control like this?",
-          "shots": [
-            {
-              "words": "Could stress ever make you",
-              "scene": "A person staring thoughtfully out a window into bright daylight",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "lose control like this?",
-              "scene": "A blurry rushing background with a sharp focused silhouette in the foreground",
-              "camera": "medium",
-              "fx": []
-            }
-          ],
-          "visual": "person looking window"
-        }
-      ],
-      "title": "Dancing plague: The shocking 1518 mystery",
-      "caption": "Town leaders actually hired musicians to make the sick dancers move more. Would you survive this?",
+      "topic": "The Dancing Plague of 1518",
+      "hook_text": "The cure? More dancing",
+      "title": "The cure for the dancing plague was more dancing",
+      "caption": "Strasbourg's 1518 'cure' was to let them dance even more. Could stress really do this to a body?",
       "hashtags": [
+        "dancingplague",
+        "history",
         "masshysteria",
-        "psychologyfacts",
-        "historyunlocked",
-        "mindblown"
+        "weirdhistory"
       ],
       "platform_hashtags": {
         "tiktok": [
           "historytok",
-          "psychology",
-          "bizarrehistory",
+          "dancingplague",
+          "weirdhistory",
           "storytime"
         ],
         "youtube": [
-          "mass hysteria",
-          "psychology mysteries"
+          "dancing plague 1518",
+          "history mysteries"
         ],
         "instagram": [
           "historyfacts",
-          "psychologytricks",
           "weirdhistory",
-          "mindblown"
+          "medievalhistory",
+          "historymystery"
         ]
       },
-      "topic": "The Dancing Plague of 1518"
+      "sentences": [
+        {
+          "text": "The doctors' cure for the dancing plague? More dancing.",
+          "shots": [
+            {
+              "words": "The doctors' cure for the dancing plague?",
+              "scene": "Medieval physicians in dark robes leaning over an old book by candlelight",
+              "camera": "close-up",
+              "fx": [
+                "flicker"
+              ]
+            },
+            {
+              "words": "More dancing.",
+              "scene": "Medieval musicians with drums and fiddles playing while townspeople dance",
+              "camera": "medium",
+              "fx": []
+            }
+          ],
+          "visual": "medieval musicians"
+        },
+        {
+          "text": "Yesterday: in 1518, hundreds in Strasbourg couldn't stop dancing.",
+          "shots": [
+            {
+              "words": "Yesterday: in 1518, hundreds in Strasbourg",
+              "scene": "Wide view of the medieval Strasbourg town square with the Gothic cathedral spire",
+              "camera": "extreme wide",
+              "fx": []
+            },
+            {
+              "words": "couldn't stop dancing.",
+              "scene": "Exhausted medieval townspeople dancing in the cobbled street",
+              "camera": "medium",
+              "fx": [
+                "dust"
+              ]
+            }
+          ],
+          "visual": "medieval crowd"
+        },
+        {
+          "text": "Doctors blamed overheated blood and said the only cure was to dance it out.",
+          "shots": [
+            {
+              "words": "Doctors blamed overheated blood",
+              "scene": "A medieval physician pointing at a parchment chart of the human body with glowing red veins",
+              "camera": "close-up",
+              "fx": []
+            },
+            {
+              "words": "and said the only cure was to dance it out.",
+              "scene": "A medieval physician gesturing toward a dancing crowd, telling them to keep going",
+              "camera": "medium",
+              "fx": []
+            }
+          ],
+          "visual": "medieval medicine"
+        },
+        {
+          "text": "So the city cleared guild halls, built a wooden stage and even hired musicians.",
+          "shots": [
+            {
+              "words": "So the city cleared guild halls,",
+              "scene": "Workers carrying benches out of a large medieval guild hall with wooden beams",
+              "camera": "wide",
+              "fx": []
+            },
+            {
+              "words": "built a wooden stage",
+              "scene": "Carpenters hammering together a wooden stage in the town square",
+              "camera": "medium",
+              "fx": []
+            },
+            {
+              "words": "and even hired musicians.",
+              "scene": "A band of medieval musicians with pipes, drums and fiddles climbing onto the stage",
+              "camera": "low angle",
+              "fx": []
+            }
+          ],
+          "visual": "wooden stage"
+        },
+        {
+          "text": "More people joined.",
+          "shots": [
+            {
+              "words": "More people joined.",
+              "scene": "An even bigger crowd pouring into the square to dance, seen from above",
+              "camera": "top-down",
+              "fx": [
+                "dust"
+              ]
+            }
+          ],
+          "visual": "crowd"
+        },
+        {
+          "text": "Finally, the dancers were taken to a mountain shrine of Saint Vitus, given red shoes and prayed over.",
+          "shots": [
+            {
+              "words": "Finally, the dancers were taken to a mountain shrine of Saint Vitus,",
+              "scene": "A line of weary medieval people walking up a forest mountain path toward a small stone chapel",
+              "camera": "wide",
+              "fx": []
+            },
+            {
+              "words": "given red shoes",
+              "scene": "Hands holding out a pair of simple red leather shoes",
+              "camera": "close-up",
+              "fx": []
+            },
+            {
+              "words": "and prayed over.",
+              "scene": "Kneeling medieval dancers inside a candlelit stone chapel, heads bowed",
+              "camera": "medium",
+              "fx": [
+                "flicker"
+              ]
+            }
+          ],
+          "visual": "mountain chapel"
+        },
+        {
+          "text": "Slowly, the plague faded.",
+          "shots": [
+            {
+              "words": "Slowly, the plague faded.",
+              "scene": "A quiet empty town square at dawn, a few people resting on the steps",
+              "camera": "wide",
+              "fx": []
+            }
+          ],
+          "visual": "empty square"
+        },
+        {
+          "text": "Today, many historians think it was mass psychogenic illness: extreme stress from famine and disease, spreading from person to person.",
+          "shots": [
+            {
+              "words": "Today, many historians think it was mass psychogenic illness:",
+              "scene": "A glowing human brain with waves of light spreading outward",
+              "camera": "close-up",
+              "fx": []
+            },
+            {
+              "words": "extreme stress from famine and disease,",
+              "scene": "Empty market stalls and thin, worried medieval villagers in a hungry town",
+              "camera": "medium",
+              "fx": []
+            },
+            {
+              "words": "spreading from person to person.",
+              "scene": "A chain of medieval people, each catching the dance from the next, glowing lines between them",
+              "camera": "wide",
+              "fx": []
+            }
+          ],
+          "visual": "stress"
+        },
+        {
+          "text": "Could panic really move your body like that?",
+          "shots": [
+            {
+              "words": "Could panic really move your body like that?",
+              "scene": "A lone medieval dancer frozen mid-spin in a beam of light, looking straight at the viewer",
+              "camera": "low angle",
+              "fx": []
+            }
+          ],
+          "visual": "dancer"
+        }
+      ]
     },
     "ep": {
-      "name": "History Mystery Series",
+      "name": "The Dancing Plague",
       "part": 2,
       "of": 2
     }
