@@ -83,6 +83,7 @@ llm:
       url: "https://api.groq.com/openai/v1/chat/completions"
       key_env: GROQ_API_KEY       # free, no card: 1,000 requests/day per model (console.groq.com)
       json_mode: false            # Groq's strict JSON mode rejects long scripts; the answer is parsed instead
+      max_tokens: 8192            # long scripts were cut off mid-answer
       models: ["openai/gpt-oss-120b", "qwen/qwen3.8-27b"]
       vision_models: ["meta-llama/llama-4-scout-17b-16e-instruct"]
     - name: openrouter             # optional: add an OPENROUTER_API_KEY secret to use it

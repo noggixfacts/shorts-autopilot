@@ -165,7 +165,6 @@ health/money/legal advice). Return the same JSON as below.
 def _platform(cfg: dict, platform: str, signals: dict, yt: list[dict]) -> dict:
     prompt = PLATFORM.format(platform=platform, date=dt.date.today().isoformat(), niche=cfg["channel"]["niche"])
     for how, fn in (("Google Search (Gemini)", lambda: llm.ask_json(prompt, cfg, temperature=0.4, search=True)),
-                    ("web search (Groq)", lambda: _groq_search(prompt)),
                     ("today's real trend data", lambda: llm.ask_json(OFFLINE.format(
                         platform=platform, niche=cfg["channel"]["niche"],
                         signals=json.dumps(signals, ensure_ascii=False)[:6000],

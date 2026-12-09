@@ -265,11 +265,17 @@ def _cloudflare(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes |
     return None
 
 
+_POLL_OUT = False
+
+
 def _pollinations(prompt: str, seed: int, cfg: dict) -> bytes | None:
     token = os.environ.get("POLLINATIONS_TOKEN", "").strip()
     if not token:          # the anonymous tier is slow, off-prompt and watermarked: not good enough
         return None
     v = cfg["video"]
+    global _POLL_OUT
+    if _POLL_OUT:                       # free balance used up this run: go straight to the other source
+        return None
     for model in cfg.get("pollinations", {}).get("models", ["zimage", "flux"]):
         url = ("https://gen.pollinations.ai/image/" + urllib.parse.quote(prompt[:1800])
                + f"?width=768&height=1344&seed={seed}&model={model}&nologo=true&private=true&enhance=false")
@@ -279,6 +285,11 @@ def _pollinations(prompt: str, seed: int, cfg: dict) -> bytes | None:
                 if r.status_code == 200 and _is_image(r.content):
                     return r.content
                 log(f"Pollinations {model} HTTP {r.status_code} {r.text[:120] if r.status_code != 200 else ''}")
+                if r.status_code == 402 and "balance" in r.text.lower():   # today's free balance is spent
+                    if model == cfg.get("pollinations", {}).get("models", ["zimage", "flux"])[-1]:
+                        _POLL_OUT = True
+                        log("Pollinations free balance used up for today; using Cloudflare")
+                    break
                 if r.status_code in (400, 401, 402, 403):     # not allowed / out of free balance: next model
                     break
             except requests.RequestException as e:
