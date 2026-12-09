@@ -141,13 +141,14 @@ def _groq_search(prompt: str) -> dict:
     key = os.environ.get("GROQ_API_KEY", "").strip()
     if not key:
         raise RuntimeError("no Groq key")
-    for model in ("groq/compound", "groq/compound-mini"):
+    r = None
+    for model in ("groq/compound", "groq/compound-mini", "compound-beta", "compound-beta-mini"):
         r = requests.post("https://api.groq.com/openai/v1/chat/completions", timeout=180,
                           headers={"Authorization": f"Bearer {key}"},
                           json={"model": model, "messages": [{"role": "user", "content": prompt + "\nReply with JSON only."}]})
         if r.status_code == 200:
             return llm._parse(r.json()["choices"][0]["message"].get("content") or "")
-    raise RuntimeError(f"Groq search HTTP {r.status_code}")
+    raise RuntimeError(f"Groq search HTTP {r.status_code if r is not None else '?'} {r.text[:120] if r is not None else ''}")
 
 
 OFFLINE = """Live web search is unavailable today, so research {platform} from this REAL data instead (gathered
