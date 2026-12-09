@@ -1,0 +1,176 @@
+{
+ "updated": "2026-12-09T18:11Z",
+ "posts": [
+  {
+   "id": "6b1999d87abee60ab78437c3",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-09T18:11",
+   "title": "In 1518 a whole city started dancing and couldn't stop. What do you think caused it?",
+   "link": "https://www.youtube.com/watch?v=8m35kapz_W4",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-09T18:11"
+  },
+  {
+   "id": "6b1847b0d5d2bab5ac5bf9ef",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-08T18:14",
+   "title": "Hundreds of people danced non-stop for weeks until they collapsed. Why did this happen?",
+   "link": "https://www.instagram.com/reel/DgsnmzoNscc/",
+   "metrics": {
+    "reactions": 4,
+    "comments": 0,
+    "engagementRate": 175,
+    "views": 6,
+    "shares": 0,
+    "saves": 3,
+    "totalTimeWatched": 2.4,
+    "averageTimeWatched": 28.82,
+    "reach": 4
+   },
+   "updated": "2026-12-09T04:59"
+  },
+  {
+   "id": "6b1847a3d5d2bab5ac5bf338",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-08T18:10",
+   "title": "Hundreds of people danced non-stop for weeks until they collapsed. Why did this happen?",
+   "link": "https://tiktok.com/@noggix.facts/video/7716996947671928085",
+   "metrics": {
+    "reactions": 5,
+    "comments": 0,
+    "engagementRate": 5.95,
+    "views": 84,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 5.23,
+    "averageTimeWatched": 4.99
+   },
+   "updated": "2026-12-09T04:13"
+  },
+  {
+   "id": "6b1847ae1304fea60ba31d35",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-08T18:08",
+   "title": "Hundreds of people danced non-stop for weeks until they collapsed. Why did this happen?",
+   "link": "https://www.youtube.com/shorts/kNI60pbCC54",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-08T18:10"
+  },
+  {
+   "id": "6b165a3d66486dea50ad5596",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-07T13:17",
+   "title": "Why do we procrastinate on things we want to do? Send this to a friend who always waits un",
+   "link": "https://tiktok.com/@noggix.facts/video/7716550207391010054",
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 100,
+    "views": 2,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 1.65,
+    "averageTimeWatched": 24.79
+   },
+   "updated": "2026-12-09T04:13"
+  },
+  {
+   "id": "6b165a3ed51de05ba65fc544",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-07T13:15",
+   "title": "Why do we procrastinate on things we want to do? Send this to a friend who always waits un",
+   "link": "https://www.instagram.com/reel/DgpgySuJAaj/",
+   "metrics": {
+    "reactions": 5,
+    "comments": 0,
+    "engagementRate": 50,
+    "views": 28,
+    "shares": 1,
+    "saves": 4,
+    "totalTimeWatched": 5.36,
+    "averageTimeWatched": 13.4,
+    "reach": 20
+   },
+   "updated": "2026-12-09T04:59"
+  },
+  {
+   "id": "6b165a3d85735df213a1b1eb",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-07T13:15",
+   "title": "Why do we procrastinate on things we want to do? Send this to a friend who always waits un",
+   "link": "https://www.youtube.com/shorts/SJ0oZ8Nl0xQ",
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 5.26,
+    "views": 38
+   },
+   "updated": "2026-12-09T08:35"
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-09",
+   "totals": {
+    "youtube": {
+     "posts": 3,
+     "reactions": 2.0,
+     "comments": 0.0,
+     "engagementRate": 5.26,
+     "views": 38.0
+    },
+    "instagram": {
+     "posts": 2,
+     "reactions": 9.0,
+     "comments": 0.0,
+     "engagementRate": 225.0,
+     "views": 34.0,
+     "shares": 1.0,
+     "saves": 7.0,
+     "totalTimeWatched": 7.76,
+     "averageTimeWatched": 42.22,
+     "reach": 24.0
+    },
+    "tiktok": {
+     "posts": 2,
+     "reactions": 7.0,
+     "comments": 0.0,
+     "engagementRate": 105.95,
+     "views": 86.0,
+     "shares": 0.0,
+     "reach": 0.0,
+     "totalTimeWatched": 6.88,
+     "averageTimeWatched": 29.78
+    }
+   },
+   "youtube_channel": {
+    "subscribers": 4,
+    "views": 232,
+    "videos": 1
+   }
+  }
+ ],
+ "youtube_channel": {
+  "subscribers": 4,
+  "views": 232,
+  "videos": 1
+ },
+ "notes": []
+}
