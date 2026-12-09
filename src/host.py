@@ -26,6 +26,26 @@ def _gh(method: str, path: str, **kw) -> requests.Response:
     return requests.request(method, f"{API}{path}", headers=headers, timeout=300, **kw)
 
 
+
+MAX_MB = 45   # GitHub's blob upload refuses big files; platforms re-compress anyway
+
+
+def _fit(p, max_mb: int = MAX_MB) -> None:
+    """Shrink a video that is too big to host, keeping as much quality as the size allows."""
+    import subprocess
+    if p.suffix.lower() != ".mp4" or p.stat().st_size <= max_mb * 1024 * 1024:
+        return
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)],
+                               capture_output=True, text=True).stdout.strip() or 60)
+    kbps = int(max_mb * 8 * 1024 * 0.93 / dur) - 160
+    tmp = p.with_suffix(".fit.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(p), "-c:v", "libx264", "-preset", "slow", "-b:v", f"{kbps}k",
+                    "-maxrate", f"{kbps}k", "-bufsize", f"{2 * kbps}k", "-tune", "animation", "-pix_fmt", "yuv420p",
+                    "-c:a", "copy", "-movflags", "+faststart", str(tmp)], check=True)
+    log(f"{p.name}: {p.stat().st_size / 1e6:.0f} MB is too big to host; re-encoded at {kbps} kbps")
+    tmp.replace(p)
+
+
 def publish(paths: list[Path], cfg: dict) -> dict[str, str]:
     repo = env("GITHUB_REPOSITORY")
     keep = int(cfg.get("hosting", {}).get("keep_days", 14))
@@ -44,8 +64,16 @@ def publish(paths: list[Path], cfg: dict) -> dict[str, str]:
     names = {p.name for p in paths}
     tree = [t for t in tree if t["path"] not in names]
     for p in paths:
-        blob = _gh("POST", f"/repos/{repo}/git/blobs",
-                   json={"content": base64.b64encode(p.read_bytes()).decode(), "encoding": "base64"})
+        _fit(p)
+        for attempt in range(3):
+            blob = _gh("POST", f"/repos/{repo}/git/blobs",
+                       json={"content": base64.b64encode(p.read_bytes()).decode(), "encoding": "base64"})
+            if blob.status_code != 422:
+                break
+            # "validation failed" = too big, or too many uploads in a short time: wait, then go smaller
+            log(f"Hosting {p.name} ({p.stat().st_size / 1e6:.0f} MB) refused: {blob.text[:200]}")
+            time.sleep(60)
+            _fit(p, 30 if attempt == 0 else 20)
         blob.raise_for_status()
         tree.append({"path": p.name, "mode": "100644", "type": "blob", "sha": blob.json()["sha"]})
 

@@ -11,7 +11,7 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from . import llm, scratch
+from . import hooks, llm, scratch
 from .common import State, log
 
 TRENDS = """Use Google Search to find what is trending on TikTok right now (the week of {date}) that
@@ -37,10 +37,11 @@ Topics ALREADY covered (do NOT repeat or closely rephrase any of them):
 
 Pick the trending topic or format that best fits the channel and give it the channel's angle: a true,
 surprising story or explanation. If none fits, pick an evergreen topic people search on TikTok.
-Length: 170 to 210 spoken words in 14 to 20 short sentences (65 to 80 seconds; it MUST run over one
+Length: 185 to 220 spoken words in 15 to 21 short sentences (68 to 85 seconds; it MUST run over one
 minute). Structure that holds viewers for a full minute:
 - Sentence 1: the hook, under 10 words, in the first 2 seconds (a bold claim, "you", or a question;
   never "Did you know", "Here's", "Today").
+{hooks}
 - Sentence 2: a promise of what they'll know by the end.
 - Three escalating beats; each ends by opening a small loop ("but that's not the weird part").
 - One reversal around the middle that changes how the story looks.
@@ -73,7 +74,7 @@ CHECK = """You are a meticulous fact-checker and editor for a TikTok facts chann
    events, motives or quotes are errors. Any claim you cannot confirm must be removed. A famous story
    that is a legend or disputed must be framed that way ("the story goes...").
 2. No health, financial, legal or political advice; no gore or shock content.
-3. It must be 165 to 215 spoken words (over one minute), keep its hook, loops, reversal and payoff.
+3. It must be 180 to 225 spoken words (over one minute), keep its hook, loops, reversal and payoff.
 If all is fine: verdict "ok". If it has fixable problems: verdict "fix" and return the corrected script
 (same JSON keys and format). If the core story is wrong: verdict "reject".
 Return JSON only: {{"verdict": "ok" | "fix" | "reject", "errors": ["..."], "script": null or SCRIPT}}
@@ -87,7 +88,11 @@ def _words(idea: dict) -> int:
 
 def _cfg(cfg: dict) -> dict:
     t = cfg.get("tiktok", {})
-    return dict(cfg, scratch=dict(cfg.get("scratch", {}), max_pictures=int(t.get("max_pictures", 22))))
+    voice = dict(cfg["voice"])
+    if voice.get("gemini"):        # one-minute videos: natural speed, so they don't come out under a minute
+        voice["gemini"] = dict(voice["gemini"], speed=float(t.get("voice_speed", 1.0)))
+    return dict(cfg, voice=voice,
+                scratch=dict(cfg.get("scratch", {}), max_pictures=int(t.get("max_pictures", 22))))
 
 
 def _finish(short: dict) -> dict:
@@ -117,8 +122,8 @@ def write(cfg: dict, state: State) -> dict:
         idea = llm.ask_json(SCRIPT.format(
             channel=ch.get("name", "our channel"), niche=ch["niche"], audience=ch["audience"],
             language=ch["language"], trends=json.dumps(tr, ensure_ascii=False)[:4000] or "(no trend data)",
-            avoid=avoid), cfg)
-        if _words(idea) >= 160 and idea.get("sentences"):
+            avoid=avoid, hooks=hooks.prompt_list()), cfg)
+        if _words(idea) >= 175 and idea.get("sentences"):
             break
         log(f"TikTok script too short ({_words(idea)} words); writing again")
     try:
@@ -126,7 +131,7 @@ def write(cfg: dict, state: State) -> dict:
                           task="check")
         verdict = str(fc.get("verdict", "")).lower()
         log(f"TikTok fact-check: {verdict} {fc.get('errors') or ''}")
-        if verdict == "fix" and (fc.get("script") or {}).get("sentences") and _words(fc["script"]) >= 160:
+        if verdict == "fix" and (fc.get("script") or {}).get("sentences") and _words(fc["script"]) >= 175:
             for k, v in idea.items():
                 fc["script"].setdefault(k, v)
             idea = fc["script"]
@@ -136,7 +141,7 @@ def write(cfg: dict, state: State) -> dict:
         raise
     except Exception as e:  # noqa: BLE001
         log(f"TikTok fact-check unavailable ({e})")
-    if _words(idea) < 160:
+    if _words(idea) < 170:
         raise RuntimeError(f"TikTok script too short ({_words(idea)} words)")
     return idea
 
@@ -157,7 +162,7 @@ def remake(short: dict, problems: list[str], cfg: dict, workdir: Path, attempt: 
     r = short["recipe"]
     idea = r["idea"]
     if scratch.script_problem(problems):
-        idea = scratch.fix_script(idea, problems, cfg, keep=", over one minute long", length="170-210")
+        idea = scratch.fix_script(idea, problems, cfg, keep=", over one minute long", length="185-220")
     new = scratch.build(idea, None, _cfg(cfg), workdir, suffix=f"-tiktok-r{attempt}",
                         seed_shift=int(r.get("seed_shift", 0)) + 1000 * attempt)
     return _finish(new)

@@ -9,7 +9,7 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from . import captions, llm, motion, render, stock, tts
+from . import hooks, captions, llm, motion, render, stock, tts
 from .common import State, duration, log, slug
 
 STRUCTURES = [
@@ -35,6 +35,7 @@ Write ONE new, original short. Rules:
 - Sentence 1 is the hook, spoken in the first 2 seconds: under 10 words, no greeting or filler.
   Start with the payoff, a bold claim, "you", or a question. Never start with "Did you know",
   "Here's", "In this video", "Today" or "Have you ever".
+{hooks}
 - 70 to 100 words in total (25 to 40 seconds), 6 to 10 short punchy sentences, spoken style,
   talking to the viewer as "you".
 - Keep a curiosity gap open until near the end, then deliver a surprising, concrete payoff.
@@ -169,7 +170,7 @@ def _pick_series(cfg: dict, state: State) -> tuple[str, dict | None]:
     return line, {"name": s["name"], "part": part, "structure": s.get("structure")}
 
 
-def _review(idea: dict, cfg: dict) -> dict:
+def _review(idea: dict, cfg: dict, length: str = "70-100") -> dict:
     """Second pass: an editor prompt tightens the hook, wording, accuracy and visuals."""
     try:
         better = llm.ask_json(REVIEW.format(draft=json.dumps(idea, ensure_ascii=False)), cfg)
@@ -303,7 +304,8 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
         channel=ch.get("name", "our channel"), structure=structure, series=series_line,
         niche=ch["niche"], audience=ch["audience"], language=ch["language"],
         pillars="; ".join(ch.get("content_pillars", [])),
-        avoid="\n".join(f"- {t}" for t in state.recent_topics()) or "- (none yet)")
+        avoid="\n".join(f"- {t}" for t in state.recent_topics()) or "- (none yet)",
+        hooks=hooks.prompt_list())
     idea = llm.ask_json(prompt, cfg)
     idea = _review(idea, cfg)
     log(f"Scratch topic: {idea['topic']}")

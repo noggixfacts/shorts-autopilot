@@ -125,6 +125,9 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
                                               title=short.get("title", ""), caption=short.get("caption", ""),
                                               cast=_cast(short, cfg), n=len(frames)),
                                  cfg, temperature=0.2, images=frames)
+                if isinstance(j, list):    # some models wrap the answer in a list
+                    j = next((x for x in j if isinstance(x, dict) and "hook" in x),
+                             j[0] if j and isinstance(j[0], dict) else {})
                 scores = {k: int(j.get(k, 0) or 0) for k in ("hook", "visual_match", "polish", "accuracy")}
                 fr = [f for f in (j.get("frames") or []) if isinstance(f, dict) and "match" in f]
                 if len(fr) >= max(3, len(frames) - 2):

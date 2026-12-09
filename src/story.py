@@ -241,17 +241,20 @@ def _pollinations(prompt: str, seed: int, cfg: dict) -> bytes | None:
     if not token:          # the anonymous tier is slow, off-prompt and watermarked: not good enough
         return None
     v = cfg["video"]
-    url = ("https://gen.pollinations.ai/image/" + urllib.parse.quote(prompt[:1800])
-           + f"?width=768&height=1344&seed={seed}&model=flux&nologo=true&private=true")
-    for attempt in range(3):
-        try:
-            r = requests.get(url, headers={"Authorization": f"Bearer {token}"}, timeout=180)
-            if r.status_code == 200 and _is_image(r.content):
-                return r.content
-            log(f"Pollinations HTTP {r.status_code}")
-        except requests.RequestException as e:
-            log(f"Pollinations error: {e}")
-        time.sleep(15 * (attempt + 1))
+    for model in cfg.get("pollinations", {}).get("models", ["zimage", "flux"]):
+        url = ("https://gen.pollinations.ai/image/" + urllib.parse.quote(prompt[:1800])
+               + f"?width=768&height=1344&seed={seed}&model={model}&nologo=true&private=true&enhance=false")
+        for attempt in range(2):
+            try:
+                r = requests.get(url, headers={"Authorization": f"Bearer {token}"}, timeout=180)
+                if r.status_code == 200 and _is_image(r.content):
+                    return r.content
+                log(f"Pollinations {model} HTTP {r.status_code} {r.text[:120] if r.status_code != 200 else ''}")
+                if r.status_code in (400, 401, 402, 403):     # not allowed / out of free balance: next model
+                    break
+            except requests.RequestException as e:
+                log(f"Pollinations error: {e}")
+            time.sleep(6 * (attempt + 1))
     return None
 
 
@@ -284,7 +287,10 @@ def image_segment(img: Path, seconds: float, out: Path, cfg: dict, index: int) -
 def make_picture(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes | None:
     sc = cfg.get("story", {})
     models = sc.get("image_models", ["gemini-2.5-flash-image"])
-    pic = _cloudflare(prompt, seed, cfg, ref) or _pollinations(prompt, seed, cfg)
+    if ref is None:        # no character to keep consistent: Pollinations' Z-Image first (sharpest free model)
+        pic = _pollinations(prompt, seed, cfg) or _cloudflare(prompt, seed, cfg, ref)
+    else:                  # series shots use the character reference, which only Cloudflare's model takes
+        pic = _cloudflare(prompt, seed, cfg, ref) or _pollinations(prompt, seed, cfg)
     if not pic and sc.get("use_gemini_images", False):   # Gemini's free plan has no image quota
         pic = _gemini_image(prompt, models, ref)
     return pic

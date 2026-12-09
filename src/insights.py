@@ -1,0 +1,138 @@
+"""Collects how every posted video is doing, on every platform, into state/insights.json.
+
+Sources (all free):
+- Buffer's API: per-post metrics for YouTube, TikTok and Instagram (views, likes, comments, shares,
+  watch time...). Buffer refreshes them daily for 30 days after posting (YouTube 90).
+- YouTube Data API: channel subscribers / total views / video count, and per-video public counts.
+
+The file keeps the latest numbers for each post plus one daily snapshot of the totals, so growth can
+be read over time by the daily review and shown on the dashboard.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+from pathlib import Path
+
+import requests
+
+from .common import ROOT, env, log
+
+FILE = ROOT / "state" / "insights.json"
+
+POSTS = """query {
+  posts(first: 50%(after)s, input: {organizationId: %(org)s, filter: {status: [sent], channelIds: %(ch)s}}) {
+    edges { node { id text sentAt dueAt channelId channelService externalLink
+                   metrics { type name value unit } metricsUpdatedAt } }
+    pageInfo { endCursor hasNextPage }
+  }
+}"""
+
+
+def _buffer_posts(days: int) -> tuple[list[dict], list[str]]:
+    from .publish import _gql
+    notes, out = [], []
+    cutoff = (dt.datetime.utcnow() - dt.timedelta(days=days)).isoformat()
+    for org in _gql("query { account { organizations { id name } } }")["account"]["organizations"]:
+        chans = _gql('query { channels(input: {organizationId: "%s"}) { id name service } }' % org["id"])["channels"]
+        names = {c["id"]: (c["service"].lower(), c["name"]) for c in chans}
+        after = None
+        for _ in range(10):
+            try:
+                d = _gql(POSTS % {"org": json.dumps(org["id"]), "ch": json.dumps(list(names)),
+                                  "after": f", after: {json.dumps(after)}" if after else ""})["posts"]
+            except RuntimeError as e:      # schema differences: keep going with what we have
+                notes.append(str(e)[:300])
+                break
+            for e in d["edges"]:
+                n = e["node"]
+                when = n.get("sentAt") or n.get("dueAt") or ""
+                if when and when < cutoff:
+                    continue
+                svc, cname = names.get(n["channelId"], (str(n.get("channelService", "")).lower(), ""))
+                out.append({
+                    "id": n["id"], "platform": svc, "channel": cname, "sent": when[:16],
+                    "title": (n.get("text") or "").split("\n")[0][:90], "link": n.get("externalLink") or "",
+                    "metrics": {m["type"]: m["value"] for m in (n.get("metrics") or []) if m.get("value") is not None},
+                    "updated": (n.get("metricsUpdatedAt") or "")[:16]})
+            if not d["pageInfo"]["hasNextPage"]:
+                break
+            after = d["pageInfo"]["endCursor"]
+    return out, notes
+
+
+def _youtube_channel(cfg: dict) -> dict:
+    key = env("YOUTUBE_API_KEY", required=False)
+    if not key:
+        return {}
+    handle = (cfg.get("insights") or {}).get("youtube_handle", "noggixfacts")
+    r = requests.get("https://www.googleapis.com/youtube/v3/channels", timeout=30,
+                     params={"part": "statistics,snippet", "forHandle": handle, "key": key})
+    items = r.json().get("items") or []
+    if not items:
+        return {}
+    s = items[0]["statistics"]
+    return {"subscribers": int(s.get("subscriberCount", 0)), "views": int(s.get("viewCount", 0)),
+            "videos": int(s.get("videoCount", 0))}
+
+
+def _num(v) -> float:
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def collect(cfg: dict) -> dict:
+    """Refresh state/insights.json. Never raises: insights must not stop a video from being made."""
+    data: dict = {}
+    if FILE.exists():
+        try:
+            data = json.loads(FILE.read_text(encoding="utf-8"))
+        except ValueError:
+            data = {}
+    now = dt.datetime.utcnow()
+    today = now.strftime("%Y-%m-%d")
+    days = int((cfg.get("insights") or {}).get("days", 60))
+    try:
+        posts, notes = _buffer_posts(days)
+    except Exception as e:  # noqa: BLE001
+        posts, notes = [], [f"Buffer: {e}"[:300]]
+    try:
+        yt = _youtube_channel(cfg)
+    except Exception as e:  # noqa: BLE001
+        yt, notes = {}, notes + [f"YouTube: {e}"[:200]]
+
+    known = {p["id"]: p for p in data.get("posts", [])}
+    for p in posts:                         # Buffer stops refreshing old posts: keep their last numbers
+        if p["metrics"] or p["id"] not in known:
+            known[p["id"]] = p
+    allp = sorted(known.values(), key=lambda p: p.get("sent", ""), reverse=True)[:300]
+
+    totals: dict = {}
+    for p in allp:
+        t = totals.setdefault(p["platform"] or "other", {"posts": 0})
+        t["posts"] += 1
+        for k, v in p["metrics"].items():
+            t[k] = round(t.get(k, 0) + _num(v), 2)
+    snap = {"date": today, "totals": totals, "youtube_channel": yt}
+    history = [h for h in data.get("history", []) if h.get("date") != today] + [snap]
+    data = {"updated": now.isoformat(timespec="minutes") + "Z", "posts": allp, "history": history[-400:],
+            "youtube_channel": yt, "notes": notes}
+    FILE.parent.mkdir(parents=True, exist_ok=True)
+    FILE.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    views = {k: v.get("views", 0) for k, v in totals.items()}
+    log(f"Insights: {len(allp)} posts tracked; views by platform {views}; YouTube {yt}" +
+        (f"; notes: {notes}" if notes else ""))
+    return data
+
+
+def summary(data: dict, top: int = 5) -> str:
+    """Short text for the run report / daily review."""
+    lines = []
+    for plat, t in sorted((data.get("history") or [{}])[-1].get("totals", {}).items()):
+        lines.append(f"{plat}: {t.get('posts', 0)} posts, " +
+                     ", ".join(f"{k} {int(v) if float(v).is_integer() else v}" for k, v in t.items() if k != "posts"))
+    best = sorted(data.get("posts", []), key=lambda p: _num(p["metrics"].get("views")), reverse=True)[:top]
+    lines += [f"top: {p['platform']} {int(_num(p['metrics'].get('views')))} views - {p['title'][:60]}" for p in best]
+    return "\n".join(lines)

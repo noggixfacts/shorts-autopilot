@@ -121,9 +121,14 @@ voice:
   gemini:
     enabled: true
     models: ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
-    voice: "Charon"
-    speed: 1.08
-    style: "You are the narrator of a gripping short video. Speak the user's text exactly as written, never add or read out anything else. Delivery: energetic, quick pace, clear, natural emphasis, no long pauses."
+    voice: "Fenrir"            # Google's "excitable" voice
+    speed: 1.06
+    max_pause: 0.55            # keep acted pauses (dead air beyond this is still cut)
+    emotion_tags: true         # an AI pass adds delivery cues ([curiosity], [tension], [awe]...) per line
+    mood: "Hook hard with curiosity, rise in tension through the facts, awe at the payoff, urgency at the end."
+    profile: "Jules, a magnetic documentary storyteller who makes every strange fact feel like a secret."
+    scene: "Late at night in a small dark studio, leaning into the microphone, telling a friend something unbelievable they have never heard."
+    performance: "Style: vivid, emotional and conversational, real wonder and suspense in the voice, smiling on the fun parts. Pace: brisk and punchy, slowing down only for the big reveal. Accent: neutral American."
 
 video:
   width: 1080
@@ -202,8 +207,13 @@ story:
       enabled: true
       models: ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
       voice: "Kore"
-      speed: 1.05
-      style: "You are Maya, an astronaut recording her mission log alone on Mars. Speak the user's text exactly as written, never add or read out anything else. Delivery: tense, intimate, determined, quick pace, no long pauses."
+      speed: 1.04
+      max_pause: 0.6
+      emotion_tags: true
+      mood: "She is alone, scared and fighting to stay brave: tension and fear at the threats, hope at small wins, a breathless urgency on the cliffhanger."
+      profile: "Commander Okafor, a young astronaut stranded alone on Mars, recording a private log."
+      scene: "Inside a cramped habitat at night, red dust hissing against the walls, speaking close to her helmet microphone, heart racing."
+      performance: "Style: raw, intimate and emotional, a real person under pressure, voice tightening with fear and lifting with hope. Pace: quick and urgent, breaking into short pauses at the scary moments. Accent: neutral American."
 
 # Hashtags follow each platform's own rules. The script writer makes a separate tag set per
 # platform; "extra" tags are always added; "max" is the total allowed in the post.
@@ -212,3 +222,8 @@ hashtags:
   youtube:   {max: 3, extra: ["shorts"]}    # only the first 3 show above the title
   instagram: {max: 5, extra: []}            # Instagram hard limit: 5 per post (Dec 2025)
   facebook:  {max: 3, extra: ["reels"]}
+
+# Extra free picture source (free account key in the POLLINATIONS_TOKEN secret). Z-Image Turbo is the
+# sharpest free model there; Flux is the backup. Paid-only models (gptimage, seedream, nanobanana) are skipped.
+pollinations:
+  models: ["zimage", "flux"]

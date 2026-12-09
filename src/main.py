@@ -79,7 +79,7 @@ def quality_pass(s: dict, cfg: dict, work: Path, tries: int) -> tuple[dict, bool
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest"])
+    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest", "insights"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test", action="store_true",
                     help="practice run: quality-check and host the videos, but never post")
@@ -97,6 +97,13 @@ def main() -> int:
             url = host.publish([pic], cfg)[pic.name]
             log(f"Image test picture: {url}")
         return 0 if pic else 1
+
+    if args.mode == "insights":       # only refresh the cross-platform numbers (no video, no AI calls)
+        from . import insights
+        data = insights.collect(cfg)
+        host.save_file(insights.FILE, "state/insights.json", "Update insights [skip ci]")
+        log(insights.summary(data))
+        return 0
 
     if args.mode == "llmtest":       # ask every AI provider one tiny question, to see which ones work
         from . import llm
@@ -333,10 +340,18 @@ def main() -> int:
         report.append("Problems: " + " | ".join(errors)[:1200])
     log("\n".join(report))
     notify(report)
+    insight_lines: list[str] = []
+    try:                               # how every posted video is doing, on every platform
+        from . import insights
+        idata = insights.collect(cfg)
+        insight_lines = insights.summary(idata).splitlines()
+        host.save_file(insights.FILE, "state/insights.json", "Update insights [skip ci]")
+    except Exception as e:  # noqa: BLE001
+        log(f"Insights not updated: {e}")
     from .common import LOG_LINES
     state.data["last_run"] = {"time": dt.datetime.utcnow().isoformat(timespec="minutes"), "mode": args.mode,
                               "dry_run": bool(args.dry_run), "errors": errors, "report": report,
-                              "log": LOG_LINES[-150:]}
+                              "insights": insight_lines, "log": LOG_LINES[-150:]}
     state.save()
     try:
         from .common import STATE_FILE

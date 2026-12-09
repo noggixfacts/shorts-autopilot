@@ -8,7 +8,8 @@ from pathlib import Path
 from .common import FONTS_DIR, MUSIC_DIR, duration, run
 
 # Final encode: best quality for the platforms to re-compress from (slower preset, lower CRF)
-X264 = ["-c:v", "libx264", "-preset", "slow", "-crf", "18", "-tune", "animation", "-profile:v", "high", "-pix_fmt", "yuv420p"]
+X264 = ["-c:v", "libx264", "-preset", "slow", "-crf", "18", "-maxrate", "6M", "-bufsize", "12M", "-tune", "animation",
+        "-profile:v", "high", "-pix_fmt", "yuv420p"]
 
 
 def _fill(cfg: dict) -> str:

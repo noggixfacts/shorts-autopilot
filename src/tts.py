@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import asyncio
+import time
 from pathlib import Path
 
 from .common import duration, log
@@ -97,6 +98,73 @@ GEMINI_TTS = "https://generativelanguage.googleapis.com/v1beta/models/{model}:ge
 TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 
 
+# Delivery cues the Gemini voices understand (Google's published audio tags); anything else is dropped.
+AUDIO_TAGS = {"happy", "determination", "enthusiasm", "awe", "interest", "admiration", "nervousness", "frustration",
+              "excitement", "curiosity", "hope", "amusement", "tension", "agitation", "confusion", "anger",
+              "cautious", "anxiety", "relief", "alarm", "panic", "seriousness", "slow", "fast", "short pause",
+              "long pause", "whispers", "laughs", "gasp", "sighs", "warmly", "thoughtfully", "gently"}
+
+PERFORM = """You are the voice director for a short vertical video. Mark up this narration with inline
+audio tags so the narrator sounds alive and emotional: building curiosity at the start, rising tension
+at twists, awe at the big reveal, urgency on the cliffhanger.
+
+Rules:
+- Copy the narration EXACTLY, every word in the same order. Only insert tags. Never add, drop or change words.
+- Tags are lowercase words in square brackets, placed right before the clause they colour, e.g.
+  "[curiosity] Nobody knew why, [short pause] [tension] until the lights went out."
+- Use only these tags: {tags}
+- About one tag per sentence; never two tags side by side; at most two pause tags in total.
+- {mood}
+
+Narration:
+{text}
+
+Return JSON: {{"tagged": "<the narration with tags>"}}"""
+
+
+def _words(s: str) -> list[str]:
+    import re
+    return [w for w in (re.sub(r"[^a-z0-9]", "", t.lower()) for t in s.split()) if w]
+
+
+def perform(text: str, g: dict, cfg: dict) -> str:
+    """Add emotional delivery cues to the script (one quick AI call). Returns the plain text if anything is off."""
+    import re
+    if not g.get("emotion_tags", True):
+        return text
+    try:
+        from . import llm
+        res = llm.ask_json(PERFORM.format(tags=", ".join(sorted(AUDIO_TAGS)), text=text,
+                                          mood=g.get("mood", "Match the emotion of each line.")), cfg,
+                           temperature=0.6, task="voice")
+        tagged = str(res.get("tagged", "")).strip()
+    except Exception as e:  # noqa: BLE001
+        log(f"Voice cues skipped ({e})")
+        return text
+    # keep only known tags, never two in a row
+    tagged = re.sub(r"\[([^\]]*)\]", lambda m: f"[{m.group(1).strip().lower()}]"
+                    if m.group(1).strip().lower() in AUDIO_TAGS else " ", tagged)
+    tagged = re.sub(r"(\[[^\]]+\])(\s*\[[^\]]+\])+", r"\1", tagged)
+    tagged = re.sub(r"\s+", " ", tagged).strip()
+    if _words(re.sub(r"\[[^\]]+\]", " ", tagged)) != _words(text):
+        log("Voice cues skipped (the marked-up script changed the words)")
+        return text
+    n = len(re.findall(r"\[[^\]]+\]", tagged))
+    log(f"Voice cues: {n} emotion tags added")
+    return tagged
+
+
+def _director_prompt(text: str, g: dict) -> str:
+    """Google's recommended structure for Gemini voices: direction first, then the words to speak."""
+    return ("Synthesize speech for the transcript below. The AUDIO PROFILE, SCENE and PERFORMANCE sections are "
+            "direction only. Do NOT speak them. Speak ONLY the lines under #### TRANSCRIPT. Words in square "
+            "brackets are delivery cues: perform them, never say them.\n\n"
+            f"# AUDIO PROFILE\n{g.get('profile', 'A gripping short-video storyteller.')}\n\n"
+            f"## SCENE\n{g.get('scene', 'A close microphone in a quiet studio.')}\n\n"
+            f"### PERFORMANCE\n{g.get('performance', 'Style: vivid and expressive. Pace: quick.')}\n\n"
+            f"#### TRANSCRIPT\n{text}")
+
+
 def _gemini_tts(text: str, out: Path, g: dict) -> bool:
     """Google's expressive Gemini voices (free tier). Writes an mp3 to `out`; False if unavailable."""
     import base64
@@ -109,21 +177,23 @@ def _gemini_tts(text: str, out: Path, g: dict) -> bool:
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         return False
-    style = g.get("style", "").strip()
+    prompt = _director_prompt(text, g)
     for model in g.get("models") or TTS_MODELS:
-        body = {"contents": [{"parts": [{"text": text}]}],
+        body = {"contents": [{"parts": [{"text": prompt}]}],
                 "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
                     "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": g.get("voice", "Charon")}}}}}
-        if style:                                  # delivery note as a system instruction, so it isn't read out
-            body["systemInstruction"] = {"parts": [{"text": style}]}
-        try:
-            r = requests.post(GEMINI_TTS.format(model=model), headers={"x-goog-api-key": key}, timeout=240, json=body)
-            if r.status_code == 400 and style:     # model doesn't take one: speak the script plainly
-                body.pop("systemInstruction")
-                r = requests.post(GEMINI_TTS.format(model=model), headers={"x-goog-api-key": key}, timeout=240,
-                                  json=body)
-        except requests.RequestException as e:
-            log(f"Gemini voice {model}: {e}")
+        r = None
+        for attempt in range(3):               # preview models sometimes return empty audio or 500s
+            try:
+                r = requests.post(GEMINI_TTS.format(model=model), headers={"x-goog-api-key": key},
+                                  timeout=240, json=body)
+            except requests.RequestException as e:
+                log(f"Gemini voice {model}: {e}")
+                r = None
+            if r is not None and (r.status_code == 200 and '"inlineData"' in r.text or r.status_code in (400, 404, 429)):
+                break
+            time.sleep(4 * (attempt + 1))
+        if r is None:
             continue
         if r.status_code != 200:
             log(f"Gemini voice {model}: HTTP {r.status_code} {r.text[:120]}")
@@ -196,7 +266,7 @@ def _gemini_voice(text: str, out: Path, cfg: dict) -> list[dict] | None:
     import shutil
     import subprocess
     g = dict(cfg["voice"].get("gemini") or {})
-    if not g.get("enabled", False) or not _gemini_tts(text, out, g):
+    if not g.get("enabled", False) or not _gemini_tts(perform(text, g, cfg), out, g):
         return None
     try:
         from . import clip
@@ -230,7 +300,10 @@ def _gemini_voice(text: str, out: Path, cfg: dict) -> list[dict] | None:
 
 def speak(text: str, out: Path, cfg: dict) -> list[dict]:
     words = _gemini_voice(text, out, cfg)      # most natural voice when available
-    if words is None:
+    max_pause = float(cfg["voice"].get("max_pause", 0.28))
+    if words is not None:                      # acted pauses carry the emotion: keep them, just not dead air
+        max_pause = float((cfg["voice"].get("gemini") or {}).get("max_pause", 0.55))
+    else:
         voice = cfg["voice"]["name"]
         rate = cfg["voice"].get("rate", "+0%")
         words = asyncio.run(_synth(text, voice, rate, out))
@@ -238,7 +311,7 @@ def speak(text: str, out: Path, cfg: dict) -> list[dict]:
             log("No word timings from TTS; spacing captions evenly")
             words = _even_timings(text, duration(out))
     try:
-        words = tighten(out, words, float(cfg["voice"].get("max_pause", 0.28)))
+        words = tighten(out, words, max_pause)
     except Exception as e:  # noqa: BLE001
         log(f"Pause tightening skipped: {e}")
     return words

@@ -81,13 +81,23 @@ def weekly(cfg: dict, state, workdir: Path) -> dict | None:
                   "NEW PART EVERY DAY", files[-1][1], job, "outro", cfg, vcfg)
     parts = [intro] + [f for _, f in files] + [outro]
 
-    # chapters for YouTube (first at 0:00, each at least 10 s)
-    chapters, t = ["0:00 Intro"], duration(intro)
+    # chapters for YouTube: must start at 0:00, have 3+ entries and each last 10 s or more, or YouTube
+    # silently ignores ALL of them (rules as checked by youtube-agent-skill's chapters.py, MIT)
+    marks, t = [(0.0, "Intro")], duration(intro)
     for (p, f), n in zip(files, range(first, last + 1)):
         name = p.get("title", "").split(":", 1)[-1].strip() or f"Part {n}"
-        chapters.append(f"{_ts(t)} Part {n}: {name}")
+        marks.append((t, f"Part {n}: {name}"))
         t += duration(f)
-    chapters.append(f"{_ts(t)} What's next")
+    marks.append((t, "What's next"))
+    ends = [m[0] for m in marks[1:]] + [t + duration(outro)]
+    keep = []
+    for (start, label), end in zip(marks, ends):
+        if keep and end - start < 10:           # too short: fold into the chapter before
+            continue
+        keep.append((start, label))
+    if len(keep) > 1 and keep[1][0] < 10:       # a short intro joins Part 1 at 0:00
+        keep = [(0.0, keep[1][1])] + keep[2:]
+    chapters = [f"{_ts(s)} {lbl}" for s, lbl in keep] if len(keep) >= 3 else []
 
     out = job / f"{now:%Y%m%d-%H%M}-{slug(b['title'])}-parts-{first}-{last}.mp4"
     ins = sum((["-i", str(x)] for x in parts), [])
