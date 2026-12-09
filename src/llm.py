@@ -1,21 +1,33 @@
-"""Gemini (free tier) wrapper that always returns parsed JSON."""
+"""AI text helper that always returns parsed JSON, spread across several free providers.
+
+Order: Google Gemini first (best writing, and the only one with Google Search for trends), then
+the OpenAI-compatible providers in config.yaml llm.providers:
+- GitHub Models (free with the workflow's own GITHUB_TOKEN; needs `models: read` permission),
+- Cloudflare Workers AI text models (same account as the pictures),
+- Groq / OpenRouter if their key is added as a GitHub secret (optional).
+When Gemini's daily quota is used up the run stops asking it and moves straight on.
+"""
 from __future__ import annotations
 
 import base64
 import json
+import os
 import re
 import time
 
 import requests
 
-from .common import env, log
+from .common import log
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+_GEMINI_OUT = False          # daily quota used up: skip Gemini for the rest of this run
+_DEAD: set[str] = set()      # provider/model pairs that refused (retired, no access) this run
 
 
 def _parse(text: str):
     text = text.strip()
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
+    text = re.sub(r"<think>.*?</think>", "", text, flags=re.S).strip()   # reasoning models
     try:
         return json.loads(text)
     except json.JSONDecodeError:
@@ -25,67 +37,128 @@ def _parse(text: str):
         raise
 
 
-def ask_json(prompt: str, cfg: dict, temperature: float = 0.9, images: list[bytes] | None = None,
-             search: bool = False):
-    """images: optional JPEG frames sent with the prompt (for the quality check).
-    search: let Gemini use Google Search (grounding) for current information, e.g. trends."""
-    key = env("GEMINI_API_KEY")
+def _gemini(prompt: str, cfg: dict, temperature: float, images, search: bool):
+    """One pass over the Gemini models. Returns parsed JSON or raises."""
+    global _GEMINI_OUT
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key or _GEMINI_OUT:
+        raise RuntimeError("Gemini unavailable")
     parts = [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(i).decode()}}
              for i in (images or [])] + [{"text": prompt}]
     models = [cfg["llm"]["model"]] + list(cfg["llm"].get("fallback_models", []))
-    last_err = ""
-    # Two rounds over all models: free-tier Gemini often returns 503 "high demand" for a few
-    # minutes, so after a full round of busy models wait a minute and try them all once more.
-    gone: set[str] = set()       # models that answered 4xx (retired/renamed): not worth a retry
-    for rnd, model in enumerate(models + models):
-        if rnd == len(models):
-            if all(m in gone for m in models):
-                break
-            log("All Gemini models busy; waiting 60s for one more round")
-            time.sleep(60)
-        if model in gone:
+    last = ""
+    daily = 0
+    for model in models:
+        if f"gemini/{model}" in _DEAD:
             continue
-        for attempt in range(4):
+        for attempt in range(2):
+            body = ({"contents": [{"role": "user", "parts": parts}], "tools": [{"google_search": {}}],
+                     "generationConfig": {"temperature": temperature}} if search else
+                    {"contents": [{"role": "user", "parts": parts}],
+                     "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"}})
             try:
-                r = requests.post(
-                    API.format(model=model),
-                    headers={"x-goog-api-key": key},
-                    json=({
-                        "contents": [{"role": "user", "parts": parts}],
-                        "tools": [{"google_search": {}}],           # JSON mode can't be combined with tools
-                        "generationConfig": {"temperature": temperature},
-                    } if search else {
-                        "contents": [{"role": "user", "parts": parts}],
-                        "generationConfig": {
-                            "temperature": temperature,
-                            "responseMimeType": "application/json",
-                        },
-                    }),
-                    timeout=180,
-                )
+                r = requests.post(API.format(model=model), headers={"x-goog-api-key": key}, json=body, timeout=180)
             except requests.RequestException as e:
-                last_err = str(e)
-                time.sleep(10)
+                last = str(e)
+                time.sleep(5)
                 continue
-            if r.status_code >= 500 and attempt >= 1:
-                last_err = f"{model}: HTTP {r.status_code} {r.text[:300]}"
-                break  # model overloaded: move on to the next model quickly
-            if r.status_code == 429 or r.status_code >= 500:
-                last_err = f"{model}: HTTP {r.status_code} {r.text[:300]}"
-                wait = 15 * (attempt + 1)
-                log(f"Gemini busy/rate-limited, retrying in {wait}s")
-                time.sleep(wait)
+            if r.status_code == 200:
+                try:
+                    data = r.json()
+                    return _parse("".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"]))
+                except Exception as e:  # noqa: BLE001
+                    last = f"{model}: bad response {e}"
+                    continue
+            last = f"{model}: HTTP {r.status_code} {r.text[:200]}"
+            if r.status_code == 429:
+                if "PerDay" in r.text or "per day" in r.text.lower() or "daily" in r.text.lower():
+                    daily += 1
+                    break                       # this model's daily quota is gone: next model
+                time.sleep(8 * (attempt + 1))   # short burst limit: brief wait, one retry
                 continue
-            if r.status_code != 200:
-                last_err = f"{model}: HTTP {r.status_code} {r.text[:300]}"
-                gone.add(model)
-                break  # try the next model name
+            if r.status_code >= 500:
+                time.sleep(5)
+                continue
+            _DEAD.add(f"gemini/{model}")        # 4xx: retired or not allowed
+            break
+    if daily and daily >= len([m for m in models if f"gemini/{m}" not in _DEAD]):
+        _GEMINI_OUT = True
+        log("Gemini daily quota used up; using the other AI providers for the rest of this run")
+    raise RuntimeError(f"Gemini: {last}")
+
+
+def _openai_compatible(p: dict, prompt: str, temperature: float, images):
+    """One provider from config llm.providers (OpenAI chat-completions format)."""
+    key = os.environ.get(p.get("key_env", ""), "").strip()
+    if not key:
+        raise RuntimeError(f"{p['name']}: no key")
+    url = p["url"].format(**{k: os.environ.get(k, "") for k in ("CF_ACCOUNT_ID",)})
+    models = p.get("vision_models", []) if images else p.get("models", [])
+    if not models:
+        raise RuntimeError(f"{p['name']}: no model for this request")
+    content: object = prompt
+    if images:
+        content = [{"type": "text", "text": prompt}] + [
+            {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(i).decode(),
+                                                "detail": "low"}} for i in images]
+    last = ""
+    for model in models:
+        tag = f"{p['name']}/{model}"
+        if tag in _DEAD:
+            continue
+        body = {"model": model, "temperature": temperature,
+                "messages": [{"role": "system", "content": "Reply with valid JSON only."},
+                             {"role": "user", "content": content}]}
+        if p.get("json_mode", True):
+            body["response_format"] = {"type": "json_object"}
+        for attempt in range(2):
             try:
-                data = r.json()
-                text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
-                return _parse(text)
-            except Exception as e:  # malformed answer: retry
-                last_err = f"{model}: bad response {e}"
-                time.sleep(3)
-        log(f"Model {model} unavailable, trying next. Last error: {last_err}")
-    raise RuntimeError(f"Gemini failed on all models. Last error: {last_err}")
+                r = requests.post(url, headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+                                  json=body, timeout=180)
+            except requests.RequestException as e:
+                last = f"{tag}: {e}"
+                time.sleep(5)
+                continue
+            if r.status_code == 200:
+                try:
+                    msg = r.json()["choices"][0]["message"]
+                    return _parse(msg.get("content") or "")
+                except Exception as e:  # noqa: BLE001
+                    last = f"{tag}: bad response {e}"
+                    break
+            last = f"{tag}: HTTP {r.status_code} {r.text[:200]}"
+            if r.status_code == 429 or r.status_code >= 500:
+                time.sleep(10 * (attempt + 1))
+                continue
+            _DEAD.add(tag)
+            break
+    raise RuntimeError(last or f"{p['name']}: failed")
+
+
+def ask_json(prompt: str, cfg: dict, temperature: float = 0.9, images: list[bytes] | None = None,
+             search: bool = False):
+    """images: optional JPEG frames sent with the prompt (for the quality check).
+    search: needs Google Search (current trends): only Gemini can do it, so no other provider is used."""
+    errors = []
+    if search and _GEMINI_OUT:
+        raise RuntimeError("Google Search needs Gemini, whose daily quota is used up")
+    for rnd in range(2):
+        if rnd:
+            log("All AI providers busy; waiting 60s for one more round")
+            time.sleep(60)
+        try:
+            return _gemini(prompt, cfg, temperature, images, search)
+        except Exception as e:  # noqa: BLE001
+            errors.append(str(e)[:200])
+        if search:
+            continue
+        for p in cfg["llm"].get("providers", []):
+            try:
+                out = _openai_compatible(p, prompt, temperature, images)
+                log(f"AI answer from {p['name']}")
+                return out
+            except Exception as e:  # noqa: BLE001
+                if "no key" not in str(e) and "no model" not in str(e):
+                    errors.append(str(e)[:200])
+    raise RuntimeError("All AI providers failed. " + " | ".join(errors[-4:]))
+

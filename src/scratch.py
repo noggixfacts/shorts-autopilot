@@ -236,8 +236,9 @@ def _two_part(cfg: dict, state: State, workdir: Path) -> dict | None:
 
 FACTCHECK = """You are a meticulous fact-checker for a facts channel. Check this two-part video script.
 List every factual claim (names, dates, places, numbers, events, cause and effect) and check each
-against well-established knowledge. Errors include: details from a different story mixed in, wrong
-dates or numbers, invented events or quotes, and exaggerations presented as fact.
+against well-established knowledge. Be skeptical. Errors include: details from a different story mixed
+in, wrong dates or numbers, invented events, motives or quotes, legends told as certain fact, and
+exaggerations presented as fact. Any claim you cannot confirm must be removed or framed as uncertain.
 - If everything is accurate: verdict "ok".
 - If there are a few fixable errors: verdict "fix", and return both parts corrected (same JSON format
   and keys, Part 1 still ending on its cliffhanger and "Part two tomorrow.", 75 to 100 words each).

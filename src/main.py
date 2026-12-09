@@ -79,7 +79,7 @@ def quality_pass(s: dict, cfg: dict, work: Path, tries: int) -> tuple[dict, bool
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest"])
+    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test", action="store_true",
                     help="practice run: quality-check and host the videos, but never post")
@@ -97,6 +97,31 @@ def main() -> int:
             url = host.publish([pic], cfg)[pic.name]
             log(f"Image test picture: {url}")
         return 0 if pic else 1
+
+    if args.mode == "llmtest":       # ask every AI provider one tiny question, to see which ones work
+        from . import llm
+        from .common import LOG_LINES, STATE_FILE
+        report = []
+        for p in [{"name": "gemini"}] + list(cfg["llm"].get("providers", [])):
+            for vision in (False, True):
+                imgs = None
+                if vision:
+                    import subprocess
+                    imgs = [subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "color=c=red:s=64x64",
+                                            "-frames:v", "1", "-f", "mjpeg", "-"], capture_output=True).stdout]
+                q = 'What colour is this picture? Reply JSON {"colour": "..."}' if vision else 'Reply JSON {"ok": true}'
+                try:
+                    out = (llm._gemini(q, cfg, 0.1, imgs, False) if p["name"] == "gemini"
+                           else llm._openai_compatible(p, q, 0.1, imgs))
+                    report.append(f"{p['name']} {'vision' if vision else 'text'}: OK {out}")
+                except Exception as e:  # noqa: BLE001
+                    report.append(f"{p['name']} {'vision' if vision else 'text'}: {str(e)[:160]}")
+        log("\n".join(report))
+        state.data["last_run"] = {"time": dt.datetime.utcnow().isoformat(timespec="minutes"), "mode": args.mode,
+                                  "dry_run": True, "errors": [], "report": report, "log": LOG_LINES[-150:]}
+        state.save()
+        host.save_file(STATE_FILE, "state/history.json", "Update history [skip ci]")
+        return 0
 
     if args.mode == "scripttest":    # write (not film) the next episode and a two-parter, to check the writing
         import json as _json

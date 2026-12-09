@@ -46,7 +46,8 @@ minute). Structure that holds viewers for a full minute:
 - One reversal around the middle that changes how the story looks.
 - The payoff in the last 15 seconds, then a final question that invites comments.
 - One original insight in your own words (a connection, or why it matters today).
-- Only well-established facts; never invent numbers, studies, dates, names or quotes.
+- Only well-established facts; never invent numbers, studies, dates, names, motives or quotes. If a
+  famous story is a legend or disputed, say so ("the story goes...").
 - No health, medical, financial, legal or political advice; no gore or shock for its own sake.
 - Spoken style, talking to the viewer as "you". No emojis, hashtags or stage directions.
 For EVERY sentence give "shots" (the AI-drawn pictures shown while it is spoken): 1 shot for under 8
@@ -67,8 +68,10 @@ Return JSON only:
   "platform_hashtags": {{"tiktok": ["4 or 5 tags people search on TikTok for this, including the trending one and a community tag like learnontiktok, sciencetok or historytok"]}}}}"""
 
 CHECK = """You are a meticulous fact-checker and editor for a TikTok facts channel. Check this script.
-1. Every factual claim must be accurate and well established; details from a different story, wrong
-   numbers or dates, invented events or quotes are errors.
+1. Be skeptical. Check every factual claim (names, dates, numbers, places, who did what, why). It must
+   be accurate and well established; details from a different story, wrong numbers or dates, invented
+   events, motives or quotes are errors. Any claim you cannot confirm must be removed. A famous story
+   that is a legend or disputed must be framed that way ("the story goes...").
 2. No health, financial, legal or political advice; no gore or shock content.
 3. It must be 165 to 215 spoken words (over one minute), keep its hook, loops, reversal and payoff.
 If all is fine: verdict "ok". If it has fixable problems: verdict "fix" and return the corrected script
