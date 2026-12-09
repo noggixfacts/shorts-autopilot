@@ -93,13 +93,150 @@ def tighten(out: Path, words: list[dict], max_gap: float = 0.28, edge: float = 0
     return [dict(w, start=shift(w["start"]), end=max(shift(w["end"]), shift(w["start"]) + 0.05)) for w in words]
 
 
+GEMINI_TTS = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
+
+
+def _gemini_tts(text: str, out: Path, g: dict) -> bool:
+    """Google's expressive Gemini voices (free tier). Writes an mp3 to `out`; False if unavailable."""
+    import base64
+    import os
+    import re
+    import subprocess
+    import wave
+
+    import requests
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        return False
+    style = g.get("style", "").strip()
+    for model in g.get("models") or TTS_MODELS:
+        body = {"contents": [{"parts": [{"text": text}]}],
+                "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
+                    "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": g.get("voice", "Charon")}}}}}
+        if style:                                  # delivery note as a system instruction, so it isn't read out
+            body["systemInstruction"] = {"parts": [{"text": style}]}
+        try:
+            r = requests.post(GEMINI_TTS.format(model=model), headers={"x-goog-api-key": key}, timeout=240, json=body)
+            if r.status_code == 400 and style:     # model doesn't take one: speak the script plainly
+                body.pop("systemInstruction")
+                r = requests.post(GEMINI_TTS.format(model=model), headers={"x-goog-api-key": key}, timeout=240,
+                                  json=body)
+        except requests.RequestException as e:
+            log(f"Gemini voice {model}: {e}")
+            continue
+        if r.status_code != 200:
+            log(f"Gemini voice {model}: HTTP {r.status_code} {r.text[:120]}")
+            continue
+        try:
+            part = next(p["inlineData"] for p in r.json()["candidates"][0]["content"]["parts"] if "inlineData" in p)
+        except Exception:  # noqa: BLE001
+            continue
+        data = base64.b64decode(part["data"])
+        wav = out.with_suffix(".gemini.wav")
+        if data[:4] == b"RIFF":
+            wav.write_bytes(data)
+        else:                                      # raw 16-bit PCM
+            m = re.search(r"rate=(\d+)", part.get("mimeType", ""))
+            with wave.open(str(wav), "wb") as w:
+                w.setnchannels(1)
+                w.setsampwidth(2)
+                w.setframerate(int(m.group(1)) if m else 24000)
+                w.writeframes(data)
+        speed = float(g.get("speed", 1.0))
+        af = ["-af", f"atempo={speed:.3f}"] if abs(speed - 1) > 0.01 else []
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), *af, "-ar", "24000", "-ac", "1",
+                        "-c:a", "libmp3lame", "-b:a", "160k", str(out)], check=True)
+        log(f"Voice: Gemini {model} ({g.get('voice', 'Charon')})")
+        return True
+    return False
+
+
+def _align(text: str, heard: list[dict]) -> tuple[list[dict], float, int, int]:
+    """Give every script word a time from what speech recognition heard (captions keep the script's
+    spelling). Returns the words, the share of script words matched, and the first and last heard
+    word that belongs to the script (anything outside that span is extra speech to cut)."""
+    import difflib
+    import re
+    toks = text.split()
+    norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())  # noqa: E731
+    a, b = [norm(t) for t in toks], [norm(w["word"]) for w in heard]
+    times: list[tuple[float, float] | None] = [None] * len(toks)
+    blocks = [m for m in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks() if m.size]
+    for blk in blocks:
+        for k in range(blk.size):
+            w = heard[blk.b + k]
+            times[blk.a + k] = (float(w["start"]), float(w["end"]))
+    matched = sum(1 for t in times if t)
+    solid = [m for m in blocks if m.size >= 2] or blocks
+    # script words before/after the first/last solid match were still spoken, so step back over them
+    first_b = max(solid[0].b - solid[0].a, 0) if solid else 0
+    last_b = min(solid[-1].b + solid[-1].size - 1 + (len(toks) - solid[-1].a - solid[-1].size),
+                 len(heard) - 1) if solid else len(heard) - 1
+    end_all = float(heard[last_b]["end"]) if heard else 0.0
+    i = 0
+    while i < len(toks):                       # spread unheard words between their neighbours
+        if times[i] is None:
+            j = i
+            while j < len(toks) and times[j] is None:
+                j += 1
+            t0 = times[i - 1][1] if i > 0 else (float(heard[first_b]["start"]) if heard else 0.0)
+            t1 = times[j][0] if j < len(toks) else end_all + 0.3 * (j - i)
+            step = max(t1 - t0, 0.05 * (j - i)) / (j - i)
+            for k in range(i, j):
+                times[k] = (t0 + step * (k - i), t0 + step * (k - i + 1) - 0.02)
+            i = j
+        else:
+            i += 1
+    words = [{"word": t, "start": s, "end": e} for t, (s, e) in zip(toks, times)]
+    return words, matched / max(len(toks), 1), first_b, last_b
+
+
+def _gemini_voice(text: str, out: Path, cfg: dict) -> list[dict] | None:
+    import shutil
+    import subprocess
+    g = dict(cfg["voice"].get("gemini") or {})
+    if not g.get("enabled", False) or not _gemini_tts(text, out, g):
+        return None
+    try:
+        from . import clip
+        _, heard = clip.transcribe(out, dict(cfg, clips=dict(cfg.get("clips", {}),
+                                                              whisper_model=g.get("whisper_model", "base"))))
+    except Exception as e:  # noqa: BLE001
+        log(f"Gemini voice: no word timings ({e}); using the standard voice")
+        return None
+    if not heard:
+        return None
+    words, share, fb, lb = _align(text, heard)
+    if share < 0.8:
+        log(f"Gemini voice rejected (matched only {share:.0%} of the script); using the standard voice")
+        return None
+    # cut anything spoken that isn't the script (e.g. the model reading its style note aloud)
+    t0 = max(float(heard[fb]["start"]) - 0.06, 0.0) if fb > 0 else 0.0
+    t1 = float(heard[lb]["end"]) + 0.25 if lb < len(heard) - 1 else None
+    if fb > 0 or t1 is not None:
+        extra = " ".join(w["word"] for w in heard[:fb])
+        log(f"Gemini voice: trimmed extra speech ({extra[:60]!r} at the start, {len(heard) - 1 - lb} words at the end)")
+        tmp = out.with_suffix(".trim.mp3")
+        cmd = ["ffmpeg", "-v", "error", "-y", "-ss", f"{t0:.3f}", "-i", str(out)]
+        if t1 is not None:
+            cmd += ["-t", f"{t1 - t0:.3f}"]
+        subprocess.run(cmd + ["-c:a", "libmp3lame", "-b:a", "160k", str(tmp)], check=True)
+        shutil.move(tmp, out)
+        words = [{"word": w["word"], "start": max(w["start"] - t0, 0.0), "end": max(w["end"] - t0, 0.02)} for w in words]
+    log(f"Gemini voice: word timings matched {share:.0%} of the script")
+    return words
+
+
 def speak(text: str, out: Path, cfg: dict) -> list[dict]:
-    voice = cfg["voice"]["name"]
-    rate = cfg["voice"].get("rate", "+0%")
-    words = asyncio.run(_synth(text, voice, rate, out))
-    if not words:
-        log("No word timings from TTS; spacing captions evenly")
-        words = _even_timings(text, duration(out))
+    words = _gemini_voice(text, out, cfg)      # most natural voice when available
+    if words is None:
+        voice = cfg["voice"]["name"]
+        rate = cfg["voice"].get("rate", "+0%")
+        words = asyncio.run(_synth(text, voice, rate, out))
+        if not words:
+            log("No word timings from TTS; spacing captions evenly")
+            words = _even_timings(text, duration(out))
     try:
         words = tighten(out, words, float(cfg["voice"].get("max_pause", 0.28)))
     except Exception as e:  # noqa: BLE001

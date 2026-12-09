@@ -316,7 +316,7 @@ def animate(img_path: Path, frames: int, out: Path, cfg: dict, index: int, fx: l
     proc = subprocess.Popen(
         ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(fps),
          "-i", "-", "-vf", vf, "-frames:v", str(frames), "-an",
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(out)],
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", str(out)],
         stdin=subprocess.PIPE)
     try:
         for a, b, mv, centre, extra in segments:

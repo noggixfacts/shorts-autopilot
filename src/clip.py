@@ -44,7 +44,14 @@ def _model(cfg: dict):
 
 
 def transcribe(audio: Path, cfg: dict) -> tuple[list[dict], list[dict]]:
-    segments, _ = _model(cfg).transcribe(str(audio), word_timestamps=True, vad_filter=True)
+    # decode with ffmpeg ourselves: newer PyAV releases break faster-whisper's own file reader
+    import subprocess
+
+    import numpy as np
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(audio), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+                         check=True, capture_output=True).stdout
+    segments, _ = _model(cfg).transcribe(np.frombuffer(pcm, dtype=np.float32), word_timestamps=True,
+                                         vad_filter=True)
     segs, words = [], []
     for s in segments:
         segs.append({"start": s.start, "end": s.end, "text": s.text.strip()})
