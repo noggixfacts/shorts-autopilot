@@ -71,16 +71,16 @@ llm:
   # Other AI providers, tried in order when Gemini is busy or its daily quota is used up
   # (OpenAI chat-completions format). A provider whose key secret isn't set is skipped.
   providers:
-    - name: github                 # GitHub Models: free, uses the workflow's own token (permission models: read)
-      url: "https://models.github.ai/inference/chat/completions"
-      key_env: GITHUB_TOKEN
-      models: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
-      vision_models: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
     - name: cloudflare             # Workers AI text models (same account and allowance as the pictures)
       url: "https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT_ID}/ai/v1/chat/completions"
       key_env: CF_API_TOKEN
       models: ["@cf/openai/gpt-oss-120b"]
       vision_models: ["@cf/meta/llama-4-scout-17b-16e-instruct"]
+    - name: github                 # GitHub Models (free with the workflow token); answered only "OK" in Dec 2026 tests, so it may need enabling in GitHub settings
+      url: "https://models.github.ai/inference/chat/completions"
+      key_env: GITHUB_TOKEN
+      models: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
+      vision_models: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
     - name: groq                   # optional: add a GROQ_API_KEY secret to use it
       url: "https://api.groq.com/openai/v1/chat/completions"
       key_env: GROQ_API_KEY
