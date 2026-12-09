@@ -125,13 +125,13 @@ voice:
     enabled: true
     models: ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
     voice: "Fenrir"            # Google's "excitable" voice
-    speed: 1.06
-    max_pause: 0.55            # keep acted pauses (dead air beyond this is still cut)
-    emotion_tags: true         # an AI pass adds delivery cues ([curiosity], [tension], [awe]...) per line
+    speed: 1.0                 # natural speed (1.06 sounded rushed)
+    max_pause: 0.6             # keep acted pauses (dead air beyond this is still cut)
+    emotion_tags: false        # this voice read the [cues] aloud; emotion comes from the director notes below
     mood: "Hook hard with curiosity, rise in tension through the facts, awe at the payoff, urgency at the end."
     profile: "Jules, a magnetic documentary storyteller who makes every strange fact feel like a secret."
     scene: "Late at night in a small dark studio, leaning into the microphone, telling a friend something unbelievable they have never heard."
-    performance: "Style: vivid, emotional and conversational, real wonder and suspense in the voice, smiling on the fun parts. Pace: brisk and punchy, slowing down only for the big reveal. Accent: neutral American."
+    performance: "Style: vivid, emotional and conversational, real wonder and suspense in the voice, smiling on the fun parts. Pace: a relaxed, natural storytelling pace, never rushed, the SAME steady pace from the first line to the last; slow down a little for the big reveal and the final line. Accent: neutral American."
 
 video:
   width: 1080
@@ -210,13 +210,13 @@ story:
       enabled: true
       models: ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
       voice: "Kore"
-      speed: 1.04
-      max_pause: 0.6
-      emotion_tags: true
+      speed: 1.0
+      max_pause: 0.65
+      emotion_tags: false
       mood: "She is alone, scared and fighting to stay brave: tension and fear at the threats, hope at small wins, a breathless urgency on the cliffhanger."
       profile: "Commander Okafor, a young astronaut stranded alone on Mars, recording a private log."
       scene: "Inside a cramped habitat at night, red dust hissing against the walls, speaking close to her helmet microphone, heart racing."
-      performance: "Style: raw, intimate and emotional, a real person under pressure, voice tightening with fear and lifting with hope. Pace: quick and urgent, breaking into short pauses at the scary moments. Accent: neutral American."
+      performance: "Style: raw, intimate and emotional, a real person under pressure, voice tightening with fear and lifting with hope. Pace: natural and steady, never rushed, the same pace to the very end, with short breaths at the scary moments; slow down a little on the cliffhanger line. Accent: neutral American."
 
 # Hashtags follow each platform's own rules. The script writer makes a separate tag set per
 # platform; "extra" tags are always added; "max" is the total allowed in the post.

@@ -265,16 +265,33 @@ def _align(text: str, heard: list[dict]) -> tuple[list[dict], float, int, int]:
 def _gemini_voice(text: str, out: Path, cfg: dict) -> list[dict] | None:
     import shutil
     import subprocess
+    import re
     g = dict(cfg["voice"].get("gemini") or {})
-    if not g.get("enabled", False) or not _gemini_tts(perform(text, g, cfg), out, g):
+    if not g.get("enabled", False):
         return None
-    try:
-        from . import clip
-        _, heard = clip.transcribe(out, dict(cfg, clips=dict(cfg.get("clips", {}),
-                                                              whisper_model=g.get("whisper_model", "base"))))
-    except Exception as e:  # noqa: BLE001
-        log(f"Gemini voice: no word timings ({e}); using the standard voice")
-        return None
+    script_words = set(_words(text))
+    tag_words = {w for t in AUDIO_TAGS for w in _words(t)} - script_words
+    tagged = perform(text, g, cfg)
+    heard: list = []
+    for attempt, spoken in enumerate([tagged, text] if tagged != text else [text]):
+        if not _gemini_tts(spoken, out, g):
+            return None
+        try:
+            from . import clip
+            _, heard = clip.transcribe(out, dict(cfg, clips=dict(cfg.get("clips", {}),
+                                                                  whisper_model=g.get("whisper_model", "base"))))
+        except Exception as e:  # noqa: BLE001
+            log(f"Gemini voice: no word timings ({e}); using the standard voice")
+            return None
+        # a delivery cue read out loud ("short pause", "awe"...) ruins the take: redo it without cues
+        said = [re.sub(r"[^a-z0-9]", "", w["word"].lower()) for w in heard]
+        leaked = [w for w in said if w in tag_words]
+        if not leaked:
+            break
+        log(f"Gemini voice read its cues aloud ({', '.join(leaked[:6])}); "
+            + ("redoing without cues" if spoken != text else "using the standard voice"))
+        if spoken == text:
+            return None
     if not heard:
         return None
     words, share, fb, lb = _align(text, heard)
