@@ -31,9 +31,9 @@ def _parse(text: str):
     try:
         return json.loads(text)
     except json.JSONDecodeError:
-        m = re.search(r"\{.*\}", text, re.S)
-        if m:
-            return json.loads(m.group(0))
+        i = text.find("{")
+        if i >= 0:                       # first complete JSON object, ignoring any text after it
+            return json.JSONDecoder().raw_decode(text[i:])[0]
         raise
 
 
