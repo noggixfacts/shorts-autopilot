@@ -163,9 +163,14 @@ def main() -> int:
             if cfg["per_run"].get("fallback_to_scratch", True):
                 n_scratch += 1
 
+    postponed = []
     for _ in range(n_scratch):
         try:
             shorts.append(scratch.make(cfg, state, work))
+        except scratch.PicturesUnavailable as e:
+            log(f"Standalone postponed: {e}")
+            postponed.append({"title": e.title, "recipe": e.recipe, "problems": ["pictures unavailable"],
+                              "tries": 0, "date": dt.datetime.utcnow().isoformat(timespec="minutes")})
         except Exception as e:
             errors.append(f"scratch: {e}")
             log(f"Scratch video failed: {e}")
@@ -181,11 +186,17 @@ def main() -> int:
             s = scratch.remake(old, item.get("problems", []), cfg, work, int(item.get("tries", 0)) + 3)
             s["held_item"] = item
             shorts.append(s)
+        except scratch.PicturesUnavailable:
+            log("Held video waits: no pictures available yet")
+            held.append(item)                 # not its fault: no try used
         except Exception as e:
             log(f"Held video could not be rebuilt: {e}")
             item["tries"] = int(item.get("tries", 0)) + 1
             if item["tries"] < 3:
                 held.append(item)
+
+    if postponed and not args.dry_run:      # made next run, when pictures can be drawn again
+        state.data["held"] = (postponed + held)[:10]
 
     # Quality check every video; refurbish the ones that fail before deciding draft or live.
     verdicts = {}

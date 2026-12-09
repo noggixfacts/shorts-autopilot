@@ -10,6 +10,7 @@ going live. If the AI reviewer is unavailable, only the technical checks decide.
 """
 from __future__ import annotations
 
+import re
 import subprocess
 from pathlib import Path
 
@@ -25,6 +26,11 @@ The {n} images are frames spread evenly from the start to the end of the video.
 Series episodes and "Part 1" videos deliberately end on an unresolved cliffhanger with a "FOLLOW FOR
 PART ..." end card: that is the intended format, not a problem.
 
+First, for EVERY frame in order, write down the caption words visible on it, what the picture
+actually shows, and whether the picture clearly shows what those words (or the video's topic at
+that moment) describe. Be strict: a generic or unrelated scene (random people, traffic, a phone, a
+sunset, a cartoon that doesn't fit, stray text or logos) is NOT a match, even if it looks nice.
+
 Score each from 1 to 10:
 - hook: would the first frame (on-screen hook text and picture) stop someone scrolling?
 - visual_match: does EACH picture show what the caption words on screen are describing at that moment
@@ -33,7 +39,8 @@ Score each from 1 to 10:
 - polish: readable captions, nothing broken, looks professional.
 - accuracy: are the claims you can see sound and not misleading (health claims especially)?
 Return JSON only:
-{{"hook": 0, "visual_match": 0, "polish": 0, "accuracy": 0,
+{{"frames": [{{"caption": "...", "shows": "...", "match": true}}],
+  "hook": 0, "visual_match": 0, "polish": 0, "accuracy": 0,
   "verdict": "post" or "hold",
   "problems": ["short reason", "..."]}}"""
 
@@ -95,9 +102,12 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
     if not _has_audio(path):
         problems.append("no audio")
     else:
-        sil = _ffmpeg_log(path, af="silencedetect=n=-45dB:d=2.5")
-        if "silence_start" in sil:
-            problems.append("long silence in the voice-over")
+        sil = _ffmpeg_log(path, af="silencedetect=n=-40dB:d=0.7")
+        gaps = [float(x) for x in re.findall(r"silence_duration: ([0-9.]+)", sil)]
+        starts = [float(x) for x in re.findall(r"silence_start: ([0-9.]+)", sil)]
+        mid = [g for g, st in zip(gaps, starts) if 0.5 < st < total - 1.5]
+        if mid:
+            problems.append(f"voice drops out ({len(mid)} pause(s) up to {max(mid):.1f}s)")
     vis = _ffmpeg_log(path, vf="blackdetect=d=1.2:pix_th=0.10,freezedetect=n=0.001:d=4")
     if "black_start" in vis:
         problems.append("black screen for over a second")
@@ -106,13 +116,22 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
 
     if q.get("ai_review", True):
         try:
-            frames = _frames(path, total, 8 if short.get("kind") == "story" else 5)
+            frames = _frames(path, total, 8)
             if frames:
                 j = llm.ask_json(JUDGE.format(channel=cfg["channel"].get("name", ""), kind=short.get("kind", ""),
                                               title=short.get("title", ""), caption=short.get("caption", ""),
                                               cast=_cast(short, cfg), n=len(frames)),
                                  cfg, temperature=0.2, images=frames)
                 scores = {k: int(j.get(k, 0) or 0) for k in ("hook", "visual_match", "polish", "accuracy")}
+                fr = [f for f in (j.get("frames") or []) if isinstance(f, dict) and "match" in f]
+                if len(fr) >= max(3, len(frames) - 2):
+                    # the frame-by-frame check decides: a nice-looking video with unrelated pictures fails
+                    share = sum(1 for f in fr if f.get("match") in (True, "true", "yes")) / len(fr)
+                    scores["visual_match"] = min(scores["visual_match"], round(share * 10))
+                    bad = [f"'{f.get('caption', '')}' shows {f.get('shows', '')}" for f in fr
+                           if f.get("match") not in (True, "true", "yes")][:2]
+                    if bad and share < 0.75:
+                        j.setdefault("problems", []).insert(0, "pictures don't match: " + "; ".join(bad))
                 need = int(q.get("min_score", 6))
                 low = [f"{k} {v}/10" for k, v in scores.items() if v < need]
                 log(f"AI review: {scores} verdict={j.get('verdict')} problems={j.get('problems')}")

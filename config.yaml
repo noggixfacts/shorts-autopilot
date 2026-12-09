@@ -110,6 +110,7 @@ hosting:
 scratch:
   ai_pictures: true
   max_pictures: 16
+  stock_fallback: false  # never post stock footage: without pictures the video waits for the next run
   two_part_cycle: 3      # standalone days run Part 1, Part 2 (the answer), then a single video; 0 = off
   art_style: "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field"
 

@@ -301,6 +301,15 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
     return short
 
 
+class PicturesUnavailable(Exception):
+    """No AI pictures could be drawn (daily allowance used up or service down)."""
+
+    def __init__(self, idea: dict, ep: dict | None, seed_shift: int = 0):
+        super().__init__("no AI pictures available; video postponed to the next run")
+        self.title = str(idea.get("title", idea.get("topic", "")))
+        self.recipe = {"kind": "scratch", "idea": idea, "ep": ep, "used": [], "seed_shift": seed_shift}
+
+
 def build(idea: dict, ep: dict | None, cfg: dict, workdir: Path, avoid=(), suffix: str = "",
           seed_shift: int = 0) -> dict:
     """Render a finished video from a script. avoid = stock clip ids not to reuse (for remakes);
@@ -331,6 +340,9 @@ def build(idea: dict, ep: dict | None, cfg: dict, workdir: Path, avoid=(), suffi
             log(f"AI pictures failed ({e}); using stock footage")
             parts = None
     ai = parts is not None
+    if not ai and not sc.get("stock_fallback", False):
+        # stock clips rarely match the words: postpone (the script is kept and redrawn next run)
+        raise PicturesUnavailable(idea, ep, seed_shift)
     parts = parts or []
     for i, ((a, b), query) in enumerate(zip(spans, visuals) if not ai else ()):
         seg_len = b - a
