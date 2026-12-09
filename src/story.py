@@ -13,6 +13,7 @@ import base64
 import datetime as dt
 import json
 import os
+import re
 import time
 import urllib.parse
 from pathlib import Path
@@ -93,9 +94,21 @@ def _bible(cfg: dict) -> dict:
     return yaml.safe_load(path.read_text(encoding="utf-8"))
 
 
+def _cast(b: dict, n: int) -> dict:
+    """Characters allowed in episode n: one marked "appears from episode N" stays out of the
+    script and the pictures until episode N, so a later twist is never drawn early."""
+    out = {}
+    for k, v in b["characters"].items():
+        m = re.search(r"appears from episode (\d+)", str(v))
+        if not m or n >= int(m.group(1)):
+            out[k] = v
+    return out
+
+
 def _image_prompt(b: dict, scene: str, chars: list[str], camera: str = "", line: str = "") -> str:
     """One picture prompt. The base (dome, rover, panels) is NOT added to every shot any more,
-    because that made every picture look the same; the scene says where the shot is."""
+    because that made every picture look the same; the scene says where the shot is.
+    The spoken line is deliberately NOT put in the prompt: quoted words get drawn as garbled text."""
     who = " ".join(f"Character: {b['characters'][c].strip()}." for c in chars if c in b["characters"])
     if who:
         cast = (f"{who} Only these characters appear, each exactly once; no other people. Use the reference picture only "
@@ -104,7 +117,7 @@ def _image_prompt(b: dict, scene: str, chars: list[str], camera: str = "", line:
     else:   # no reference is sent for these, so the model must not invent people
         cast = "Nobody is in this shot: no people, astronauts, children, robots or creatures."
     cam = f"Camera: {camera} shot. " if camera else ""
-    said = f'The picture illustrates this moment of the story: "{line}" ' if line else ""
+    said = ""
     world = "World: the planet Mars, rust-red rocky desert, thin butterscotch sky. "
     return (f"{b['style'].strip()}. {world}{cam}Scene: {scene} {said}{cast} "
             "Keep each character's design exactly consistent. Clearly stylised 3D animation, never photorealistic. "
@@ -312,7 +325,8 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
     beats = b.get("episodes", [])
     beat = beats[n - 1] if n <= len(beats) else ("Continue the story naturally into a new season: a new real "
                                                  "Mars danger, a new real science fact, same characters.")
-    bible_txt = yaml.safe_dump({k: b[k] for k in ("title", "logline", "mysteries", "narration", "characters",
+    cast = _cast(b, n)
+    bible_txt = yaml.safe_dump({k: (cast if k == "characters" else b[k]) for k in ("title", "logline", "mysteries", "narration", "characters",
                                                   "setting", "rules") if k in b}, allow_unicode=True, sort_keys=False)
     if n == 1:
         open_rule = "This is the pilot: the premise must be clear and gripping in that first line."
@@ -325,7 +339,7 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
                       "behind on Mars, I have nine sols of air.'), never 'previously on'.")
     prompt = PROMPT.format(channel=cfg["channel"].get("name", "our channel"), bible=bible_txt, n=n,
                            open_rule=open_rule, recap_rule=recap_rule,
-                           next=n + 1, beat=beat, sol=prog.get("sol", 1), keys=", ".join(b["characters"]),
+                           next=n + 1, beat=beat, sol=prog.get("sol", 1), keys=", ".join(cast),
                            recaps="\n".join(f"- Ep {i}: {r}" for i, r in prog["recaps"][-5:]) or "- (first episode)")
     ep = llm.ask_json(prompt, cfg)
     log(f"Story: {b['title']} episode {n}: {ep.get('episode_title', '')}")
@@ -371,11 +385,12 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
     images: list[Path | None] = []
     aliases = b.get("aliases") or {"maya": ("maya", "astronaut", " she ", " her "), "bolt": ("bolt", "robot"),
                                    "ellis": ("ellis", "commander")}
+    cast = _cast(b, n)
     for i, (_, shot, line) in enumerate(plan):
-        chars = [c for c in shot.get("characters", []) if c in b["characters"]]
+        chars = [c for c in shot.get("characters", []) if c in cast]
         text = f" {shot.get('scene', '')} ".lower()
         for key, names in aliases.items():      # a character named in the scene must be drawn from the reference
-            if key in b["characters"] and key not in chars and any(nm in text for nm in names):
+            if key in cast and key not in chars and any(nm in text for nm in names):
                 chars.append(key)
         use_ref = ref if any(c in ("maya", "bolt") for c in chars) else None   # never for Ellis-only shots
         pic = make_picture(_image_prompt(b, str(shot.get("scene", "")), chars, str(shot.get("camera", "")), line),
