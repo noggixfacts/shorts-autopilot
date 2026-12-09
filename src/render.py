@@ -65,10 +65,12 @@ def finish_scratch(video: Path, voice: Path, ass: Path, out: Path, cfg: dict, mu
     if music and composed:
         m = cfg.get("music") or {}
         cmd += ["-i", str(music.resolve())]
-        af = (f"[1:a]aformat=channel_layouts=stereo,asplit=2[v1][v2];[2:a]volume={m.get('volume', 1.0)}[m];"
+        # the voice is levelled on its own first, so the loudness step never pumps the music up in pauses
+        af = (f"[1:a]aformat=channel_layouts=stereo,loudnorm=I=-14:TP=-2,asplit=2[v1][v2];"
+              f"[2:a]aformat=channel_layouts=stereo,volume={m.get('volume', 1.0)}[m];"
               f"[m][v2]sidechaincompress=threshold={m.get('duck_threshold', 0.02)}:ratio={m.get('duck_ratio', 6)}:"
               f"attack=20:release=400[md];"
-              f"[v1][md]amix=inputs=2:duration=first:normalize=0:dropout_transition=0,loudnorm=I=-14:TP=-1.5[a]")
+              f"[v1][md]amix=inputs=2:duration=first:normalize=0:dropout_transition=0,alimiter=limit=0.89[a]")
     elif music:
         cmd += ["-stream_loop", "-1", "-i", str(music.resolve())]
         af = (f"[2:a]volume={cfg['video'].get('music_volume', 0.08)}[m];"
