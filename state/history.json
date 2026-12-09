@@ -115,6 +115,18 @@
       "quality": [
         "AI review: visual_match 5/10, polish 4/10, accuracy 4/10 (First frame shows an astronaut on Mars surface without a helmet and with garbled text; Character from episode 23 appears in episode 1 instead of the protagonist)"
       ]
+    },
+    {
+      "date": "2026-12-09T18:11",
+      "kind": "scratch",
+      "title": "The city that couldn't stop dancing (Part 1)",
+      "file": "20261209-1803-the-dancing-plague-of-1518-r3.mp4",
+      "results": {
+        "tiktok": "ok:6b1999cdc66f35512b163036",
+        "youtube": "ok:6b1999d87abee60ab78437c3",
+        "instagram": "ok:6b1999dd5232f4ddc2aeddd7"
+      },
+      "quality": "passed"
     }
   ],
   "story": {
@@ -124,261 +136,45 @@
       "recaps": []
     }
   },
-  "held": [
-    {
-      "title": "The city that couldn't stop dancing",
-      "recipe": {
-        "kind": "scratch",
-        "idea": {
-          "topic": "The Dancing Plague of 1518",
-          "hook_text": "A city that couldn't stop dancing",
-          "title": "The city that couldn't stop dancing",
-          "caption": "In 1518 a whole city started dancing and couldn't stop. What do you think caused it?",
-          "hashtags": [
-            "dancingplague",
-            "history",
-            "strasbourg",
-            "weirdhistory"
-          ],
-          "platform_hashtags": {
-            "tiktok": [
-              "historytok",
-              "dancingplague",
-              "weirdhistory",
-              "storytime"
-            ],
-            "youtube": [
-              "dancing plague 1518",
-              "history mysteries"
-            ],
-            "instagram": [
-              "historyfacts",
-              "weirdhistory",
-              "medievalhistory",
-              "historymystery"
-            ]
-          },
-          "sentences": [
-            {
-              "text": "In 1518, a whole city couldn't stop dancing.",
-              "shots": [
-                {
-                  "words": "In 1518, a whole city",
-                  "scene": "A crowded medieval town square in Strasbourg with timber-framed houses and a tall Gothic cathedral spire, townspeople in 16th-century clothes",
-                  "camera": "extreme wide",
-                  "fx": []
-                },
-                {
-                  "words": "couldn't stop dancing.",
-                  "scene": "Dozens of medieval townspeople dancing wildly in a cobbled street, exhausted faces, arms flailing, dust in the air",
-                  "camera": "medium",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "medieval town dancing"
-            },
-            {
-              "text": "One July morning in Strasbourg, a woman named Frau Troffea stepped into the street and began to dance.",
-              "shots": [
-                {
-                  "words": "One July morning in Strasbourg,",
-                  "scene": "Sunrise over the rooftops of a medieval walled city, warm summer light",
-                  "camera": "wide",
-                  "fx": []
-                },
-                {
-                  "words": "a woman named Frau Troffea stepped into the street",
-                  "scene": "A medieval woman in a plain linen dress and white headscarf stepping out of a wooden doorway onto a cobbled street",
-                  "camera": "medium",
-                  "fx": []
-                },
-                {
-                  "words": "and began to dance.",
-                  "scene": "The same medieval woman spinning alone in the empty street, eyes closed, skirt swirling, neighbours peeking from windows",
-                  "camera": "low angle",
-                  "fx": []
-                }
-              ],
-              "visual": "woman dancing street"
-            },
-            {
-              "text": "There was no music, and she didn't stop.",
-              "shots": [
-                {
-                  "words": "There was no music,",
-                  "scene": "A silent empty medieval street with a dropped lute lying on the cobbles",
-                  "camera": "close-up",
-                  "fx": []
-                },
-                {
-                  "words": "and she didn't stop.",
-                  "scene": "The medieval woman still dancing as the sun sets behind her, long shadows, tired face",
-                  "camera": "wide",
-                  "fx": []
-                }
-              ],
-              "visual": "silent street"
-            },
-            {
-              "text": "She kept going for days.",
-              "shots": [
-                {
-                  "words": "She kept going for days.",
-                  "scene": "The medieval woman dancing under a starry night sky in the town square, a single lantern glowing",
-                  "camera": "wide",
-                  "fx": [
-                    "stars"
-                  ]
-                }
-              ],
-              "visual": "night dancing"
-            },
-            {
-              "text": "Within a week, dozens of strangers had joined her.",
-              "shots": [
-                {
-                  "words": "Within a week,",
-                  "scene": "A wall calendar of carved wooden tally marks being scratched by a hand",
-                  "camera": "extreme close-up",
-                  "fx": []
-                },
-                {
-                  "words": "dozens of strangers had joined her.",
-                  "scene": "Dozens of medieval men and women dancing together in the street, some barefoot, frightened expressions",
-                  "camera": "wide",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "crowd dancing"
-            },
-            {
-              "text": "By August, some accounts say hundreds were dancing in the streets, exhausted and terrified, unable to stop.",
-              "shots": [
-                {
-                  "words": "By August, some accounts say hundreds",
-                  "scene": "A huge crowd of medieval people dancing across a whole town square seen from above",
-                  "camera": "top-down",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "were dancing in the streets, exhausted and terrified,",
-                  "scene": "Close-up of a sweating, terrified medieval man dancing, eyes wide with fear",
-                  "camera": "close-up",
-                  "fx": []
-                },
-                {
-                  "words": "unable to stop.",
-                  "scene": "Worn-out leather shoes with torn soles still moving on the cobblestones",
-                  "camera": "extreme close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "exhausted crowd"
-            },
-            {
-              "text": "Some reportedly collapsed and never got up.",
-              "shots": [
-                {
-                  "words": "Some reportedly collapsed and never got up.",
-                  "scene": "A medieval dancer collapsing onto the cobbles while others keep dancing around him, dramatic shadows",
-                  "camera": "low angle",
-                  "fx": []
-                }
-              ],
-              "visual": "collapse"
-            },
-            {
-              "text": "Then the city's doctors announced their cure.",
-              "shots": [
-                {
-                  "words": "Then the city's doctors announced their cure.",
-                  "scene": "Stern medieval physicians in dark robes and caps standing on the town hall steps, one raising a scroll before a worried crowd",
-                  "camera": "medium",
-                  "fx": []
-                }
-              ],
-              "visual": "medieval doctors"
-            },
-            {
-              "text": "It made everything worse.",
-              "shots": [
-                {
-                  "words": "It made everything worse.",
-                  "scene": "An even larger crowd dancing frantically in the square at dusk, torches burning, chaos",
-                  "camera": "wide",
-                  "fx": [
-                    "smoke"
-                  ]
-                }
-              ],
-              "visual": "chaos crowd"
-            },
-            {
-              "text": "Part two tomorrow.",
-              "shots": [
-                {
-                  "words": "Part two tomorrow.",
-                  "scene": "A single worn red shoe lying on the cobblestones in a beam of light",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "red shoe"
-            }
-          ]
-        },
-        "ep": {
-          "name": "The Dancing Plague",
-          "part": 1,
-          "of": 2
-        },
-        "used": [],
-        "seed_shift": 0
-      },
-      "problems": [
-        "pictures unavailable"
-      ],
-      "tries": 0,
-      "date": "2026-12-09T03:26"
-    }
-  ],
+  "held": [],
   "last_run": {
-    "time": "2026-12-09T02:12",
-    "mode": "story",
+    "time": "2026-12-09T18:11",
+    "mode": "auto",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-09 02:12 UTC",
-      "• Stranded on Mars Part 1: My crew left Mars without me. On purpose. (story)\n  drafted: tiktok, youtube, instagram\n  held as draft: AI review: visual_match 5/10, polish 4/10, accuracy 4/10 (First frame shows an astronaut on Mars surface without a helmet and with garbled text; Character from episode 23 appears in episode 1 instead of the protagonist)\n  this episode will be remade next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-0206-stranded-on-mars-ep001-r1.mp4"
+      "Shorts Autopilot run 2026-12-09 18:11 UTC",
+      "• The city that couldn't stop dancing (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-1803-the-dancing-plague-of-1518-r3.mp4"
+    ],
+    "insights": [
+      "instagram: 2 posts, reactions 9, comments 0, engagementRate 225, views 34, shares 1, saves 7, totalTimeWatched 7.76, averageTimeWatched 42.22, reach 24",
+      "tiktok: 2 posts, reactions 7, comments 0, engagementRate 105.95, views 86, shares 0, reach 0, totalTimeWatched 6.88, averageTimeWatched 29.78",
+      "youtube: 3 posts, reactions 2, comments 0, engagementRate 5.26, views 38",
+      "top: tiktok 84 views - Hundreds of people danced non-stop for weeks until they coll",
+      "top: youtube 38 views - Why do we procrastinate on things we want to do? Send this t",
+      "top: instagram 28 views - Why do we procrastinate on things we want to do? Send this t",
+      "top: instagram 6 views - Hundreds of people danced non-stop for weeks until they coll",
+      "top: tiktok 2 views - Why do we procrastinate on things we want to do? Send this t"
     ],
     "log": [
-      "[02:01:04] Story: Stranded on Mars episode 1: Left Behind on Mars",
-      "[02:02:54] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: HTTP 400 {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (85e64d6f-be99-465d-8159-4492a9276",
-      "[02:03:41] Depth model loaded",
-      "[02:04:56] Story motion: 17 of 17 shots with parallax and effects",
-      "[02:04:56] Story pictures: 17 drawn for 17 shots (9 sentences)",
-      "[02:06:21] AI review: {'hook': 7, 'visual_match': 6, 'polish': 5, 'accuracy': 9} verdict=hold problems=[\"Frame 1 has a typo ('levt' instead of 'left') in the bottom caption\", 'Character inconsistency: Frame 1 features an entirely different cast of characters watching the launch instead of Maya', 'Robot design is inconsistent between frame 2 and frame 6 (an extra periscope head abruptly appears in frame 6)']",
-      "[02:06:21] Quality check FAILED: Stranded on Mars Part 1: My crew left Mars without me. On purpose. -> [\"AI review: polish 5/10 (Frame 1 has a typo ('levt' instead of 'left') in the bottom caption; Character inconsistency: Frame 1 features an entirely different cast of characters watching the launch instead of Maya; Robot design is inconsistent between frame 2 and frame 6 (an extra periscope head abruptly appears in frame 6))\"]",
-      "[02:06:21] Repairing 'Stranded on Mars Part 1: My crew left Mars without me. On purpose.' (attempt 1): [\"AI review: polish 5/10 (Frame 1 has a typo ('levt' instead of 'left') in the bottom caption; Character inconsistency: Frame 1 features an entirely different cast of characters watching the launch instead of Maya; Robot design is inconsistent between frame 2 and frame 6 (an extra periscope head abruptly appears in frame 6))\"]",
-      "[02:09:52] Story motion: 17 of 17 shots with parallax and effects",
-      "[02:09:52] Story pictures: 17 drawn for 17 shots (9 sentences)",
-      "[02:10:22] Gemini busy/rate-limited, retrying in 15s",
-      "[02:10:37] Gemini busy/rate-limited, retrying in 30s",
-      "[02:11:07] Gemini busy/rate-limited, retrying in 45s",
-      "[02:12:28] AI review: {'hook': 6, 'visual_match': 5, 'polish': 4, 'accuracy': 4} verdict=hold problems=['First frame shows an astronaut on Mars surface without a helmet and with garbled text', 'Character from episode 23 appears in episode 1 instead of the protagonist']",
-      "[02:12:28] Quality check FAILED: Stranded on Mars Part 1: My crew left Mars without me. On purpose. -> ['AI review: visual_match 5/10, polish 4/10, accuracy 4/10 (First frame shows an astronaut on Mars surface without a helmet and with garbled text; Character from episode 23 appears in episode 1 instead of the protagonist)']",
-      "[02:12:39] Posting: Stranded on Mars Part 1: My crew left Mars without me. On purpose.",
-      "[02:12:39] Buffer channels found: tiktok, instagram, youtube",
-      "[02:12:40]   tiktok: drafted (6b18b918ee4647a4ea49da36)",
-      "[02:12:41]   youtube: drafted (6b18b919ee4647a4ea49da7a)",
-      "[02:12:41]   instagram: drafted (6b18b91903621d507159cd24)",
-      "[02:12:41] Shorts Autopilot run 2026-12-09 02:12 UTC\n• Stranded on Mars Part 1: My crew left Mars without me. On purpose. (story)\n  drafted: tiktok, youtube, instagram\n  held as draft: AI review: visual_match 5/10, polish 4/10, accuracy 4/10 (First frame shows an astronaut on Mars surface without a helmet and with garbled text; Character from episode 23 appears in episode 1 instead of the protagonist)\n  this episode will be remade next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-0206-stranded-on-mars-ep001-r1.mp4"
+      "[18:03:09] Part 2 waits: its Part 1 is still held for rework",
+      "[18:03:09] No new standalone: Part 1 is being remade this run instead of a new video",
+      "[18:03:09] Retrying a held video: The city that couldn't stop dancing",
+      "[18:04:13] Voice cues: 10 emotion tags added",
+      "[18:04:23] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[18:04:30] Gemini voice: word timings matched 98% of the script",
+      "[18:04:30] Voice pauses tightened: 11 cut, 2.1s shorter",
+      "[18:06:09] Depth model loaded",
+      "[18:07:42] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[18:11:13] AI review: {'hook': 9, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
+      "[18:11:13] Quality check passed: The city that couldn't stop dancing (Part 1)",
+      "[18:11:24] Posting: The city that couldn't stop dancing (Part 1)",
+      "[18:11:24] Buffer channels found: tiktok, instagram, youtube",
+      "[18:11:35]   tiktok: posted (6b1999cdc66f35512b163036)",
+      "[18:11:41]   youtube: posted (6b1999d87abee60ab78437c3)",
+      "[18:11:52]   instagram: posted (6b1999dd5232f4ddc2aeddd7)",
+      "[18:11:52] Shorts Autopilot run 2026-12-09 18:11 UTC\n• The city that couldn't stop dancing (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-1803-the-dancing-plague-of-1518-r3.mp4",
+      "[18:11:52] Insights: 7 posts tracked; views by platform {'youtube': 38.0, 'instagram': 34.0, 'tiktok': 86.0}; YouTube {'subscribers': 4, 'views': 232, 'videos': 1}"
     ]
   },
   "part2_pending": {
