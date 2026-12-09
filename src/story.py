@@ -21,7 +21,7 @@ from pathlib import Path
 import requests
 import yaml
 
-from . import captions, llm, motion, render, tts
+from . import captions, hooks, llm, motion, render, tts, writers
 from .common import ROOT, State, duration, log, run, slug
 
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -36,6 +36,10 @@ This episode's planned beat: {beat}
 Story so far (most recent last):
 {recaps}
 Last sol mentioned: {sol}
+
+{viral}
+(For a series episode the "payoff" is a small reveal mid-episode and the ending is a cliffhanger that
+makes the viewer follow for the next part.)
 
 Rules (these follow how the most-followed short-form series are written):
 - Follow the narration style, mysteries and rules in the bible exactly. Replace {{next}} with {next}.
@@ -346,8 +350,10 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
     prompt = PROMPT.format(channel=cfg["channel"].get("name", "our channel"), bible=bible_txt, n=n,
                            open_rule=open_rule, recap_rule=recap_rule,
                            next=n + 1, beat=beat, sol=prog.get("sol", 1), keys=", ".join(cast),
-                           recaps="\n".join(f"- Ep {i}: {r}" for i, r in prog["recaps"][-5:]) or "- (first episode)")
-    ep = llm.ask_json(prompt, cfg)
+                           recaps="\n".join(f"- Ep {i}: {r}" for i, r in prog["recaps"][-5:]) or "- (first episode)",
+                           viral=hooks.VIRAL_RULES)
+    ep = writers.best_of(prompt, cfg, lambda d: len(d.get("sentences") or []) >= 6, label="episode")
+    ep.pop("_improve", None)
     log(f"Story: {b['title']} episode {n}: {ep.get('episode_title', '')}")
     if workdir is None:          # script only (practice "scripttest" mode)
         return {"n": n, "ep": ep}

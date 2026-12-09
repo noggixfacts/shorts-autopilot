@@ -11,7 +11,7 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from . import hooks, llm, scratch
+from . import hooks, llm, scratch, writers
 from .common import State, log
 
 TRENDS = """Use Google Search to find what is trending on TikTok right now (the week of {date}) that
@@ -30,8 +30,11 @@ SCRIPT = """You write ONE TikTok-only video for a faceless channel called {chann
 Niche: {niche}
 Audience: {audience}
 Language: {language}
-What is trending on TikTok this week (from a search):
+What is trending this week (TikTok searched on its own, plus the cross-platform research):
 {trends}
+
+{viral}
+{lessons}
 Topics ALREADY covered (do NOT repeat or closely rephrase any of them):
 {avoid}
 
@@ -115,17 +118,23 @@ def trends(cfg: dict) -> dict:
 
 def write(cfg: dict, state: State) -> dict:
     ch = cfg["channel"]
-    tr = trends(cfg)
+    from . import trends as cross
+    research = cross.daily(cfg, state)                # shared research (cached for the day)
+    tr = research.get("tiktok") or trends(cfg)         # TikTok's own findings; search again if missing
+    trend_text = ("TikTok on its own: " + json.dumps(tr, ensure_ascii=False)[:3500] + "\n\n" +
+                  cross.brief(research, state.recent_topics()))
     avoid = "\n".join(f"- {t}" for t in state.recent_topics()) or "- (none yet)"
+    prompt = SCRIPT.format(
+        channel=ch.get("name", "our channel"), niche=ch["niche"], audience=ch["audience"],
+        language=ch["language"], trends=trend_text, avoid=avoid, hooks=hooks.prompt_list(),
+        viral=hooks.VIRAL_RULES, lessons=writers.lessons(cfg))
     idea: dict = {}
     for attempt in range(2):
-        idea = llm.ask_json(SCRIPT.format(
-            channel=ch.get("name", "our channel"), niche=ch["niche"], audience=ch["audience"],
-            language=ch["language"], trends=json.dumps(tr, ensure_ascii=False)[:4000] or "(no trend data)",
-            avoid=avoid, hooks=hooks.prompt_list()), cfg)
+        idea = writers.best_of(prompt, cfg, lambda d: _words(d) >= 175 and bool(d.get("sentences")), label="TikTok")
         if _words(idea) >= 175 and idea.get("sentences"):
             break
         log(f"TikTok script too short ({_words(idea)} words); writing again")
+    idea.pop("_improve", None)
     try:
         fc = llm.ask_json(CHECK.format(script=json.dumps(idea, ensure_ascii=False)), cfg, temperature=0.1,
                           task="check")

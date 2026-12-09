@@ -74,14 +74,19 @@ def _gemini(prompt: str, cfg: dict, temperature: float, images, search: bool):
                 if "PerDay" in r.text or "per day" in r.text.lower() or "daily" in r.text.lower():
                     daily += 1
                     break                       # this model's daily quota is gone: next model
-                time.sleep(8 * (attempt + 1))   # short burst limit: brief wait, one retry
+                if attempt:                     # refused twice: treat this model as used up for this run
+                    _DEAD.add(f"gemini/{model}")
+                    daily += 1
+                    break
+                time.sleep(8)                   # short burst limit: brief wait, one retry
                 continue
             if r.status_code >= 500:
                 time.sleep(5)
                 continue
             _DEAD.add(f"gemini/{model}")        # 4xx: retired or not allowed
             break
-    if daily and daily >= len([m for m in models if f"gemini/{m}" not in _DEAD]):
+    if daily and daily >= len([m for m in models if f"gemini/{m}" not in _DEAD]) or \
+            all(f"gemini/{m}" in _DEAD for m in models):
         _GEMINI_OUT = True
         log("Gemini daily quota used up; using the other AI providers for the rest of this run")
     raise RuntimeError(f"Gemini: {last}")
@@ -236,7 +241,7 @@ def ask_json(prompt: str, cfg: dict, temperature: float = 0.9, images: list[byte
                         errors.append(str(e)[:200])
     if search and _GEMINI_OUT:
         raise RuntimeError("Google Search needs Gemini, whose daily quota is used up")
-    for rnd in range(2):
+    for rnd in range(1 if search else 2):          # Google Search only exists on Gemini: no point waiting
         if rnd:
             log("All AI providers busy; waiting 60s for one more round")
             time.sleep(60)
@@ -256,3 +261,31 @@ def ask_json(prompt: str, cfg: dict, temperature: float = 0.9, images: list[byte
                     errors.append(str(e)[:200])
     raise RuntimeError("All AI providers failed. " + " | ".join(errors[-4:]))
 
+
+
+def available(cfg: dict, names: list[str]) -> list[str]:
+    """Which of these writers can answer now (key present, quota not used up)."""
+    out = []
+    for n in names:
+        if n == "gemini":
+            if os.environ.get("GEMINI_API_KEY") and not _GEMINI_OUT:
+                out.append(n)
+            continue
+        p = next((x for x in cfg["llm"].get("providers", []) if x["name"] == n), None)
+        if not p:
+            continue
+        if p.get("type") == "google":
+            ok = bool(os.environ.get("GEMINI_API_KEY"))
+        else:
+            ok = bool(os.environ.get(p.get("key_env", ""), ""))
+        if ok:
+            out.append(n)
+    return out
+
+
+def ask_json_from(name: str, prompt: str, cfg: dict, temperature: float = 0.9):
+    """Ask one named writer only (no fallback), so the writers' room gets drafts from different models."""
+    if name == "gemini":
+        return _gemini(prompt, cfg, temperature, None, False)
+    p = next(x for x in cfg["llm"].get("providers", []) if x["name"] == name)
+    return _provider(p, prompt, temperature, None)

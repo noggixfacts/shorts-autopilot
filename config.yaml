@@ -85,13 +85,14 @@ llm:
       url: "https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT_ID}/ai/v1/chat/completions"
       key_env: CF_API_TOKEN
       models: ["@cf/openai/gpt-oss-120b"]
+      max_tokens: 16000            # it thinks before answering: long scripts need room or the answer comes back empty
       vision_models: ["@cf/meta/llama-4-scout-17b-16e-instruct"]
     - name: github                 # GitHub Models (free with the workflow token); answered only "OK" in Dec 2026 tests, so it may need enabling in GitHub settings
       url: "https://models.github.ai/inference/chat/completions"
       key_env: GITHUB_TOKEN
       models: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
       vision_models: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
-    - name: cerebras               # optional, free (no card): add a CEREBRAS_API_KEY secret to use it
+    - name: cerebras               # optional (no longer a permanent free tier since Jul 2026): CEREBRAS_API_KEY
       url: "https://api.cerebras.ai/v1/chat/completions"
       key_env: CEREBRAS_API_KEY
       models: ["gpt-oss-120b", "llama-3.3-70b"]
@@ -102,14 +103,14 @@ llm:
       vision_models: ["mistral-small-latest"]
     - name: groq                   # optional: add a GROQ_API_KEY secret to use it
       url: "https://api.groq.com/openai/v1/chat/completions"
-      key_env: GROQ_API_KEY
-      models: ["llama-3.3-70b-versatile"]
+      key_env: GROQ_API_KEY       # free, no card: 1,000 requests/day per model (console.groq.com)
+      models: ["openai/gpt-oss-120b", "qwen/qwen3.8-27b"]
       vision_models: ["meta-llama/llama-4-scout-17b-16e-instruct"]
     - name: openrouter             # optional: add an OPENROUTER_API_KEY secret to use it
       url: "https://openrouter.ai/api/v1/chat/completions"
       key_env: OPENROUTER_API_KEY
       json_mode: false
-      models: ["meta-llama/llama-3.3-70b-instruct:free"]
+      models: ["nvidia/nemotron-3-ultra-550b-a55b:free", "google/gemma-4-31b-it:free"]   # free, no card: 50 requests/day
 
 voice:
   # Free Microsoft Edge voices. Others: en-US-AndrewNeural, en-GB-RyanNeural,
@@ -227,3 +228,21 @@ hashtags:
 # sharpest free model there; Flux is the backup. Paid-only models (gptimage, seedream, nanobanana) are skipped.
 pollinations:
   models: ["zimage", "flux"]
+
+# Writers' room: up to `drafts` different free AI models each write the script from a different angle;
+# a judge scores them on stop power, curiosity, emotion, escalation, payoff, shareability, loop and
+# accuracy, and the winner goes on to the editor pass. Writers without a key are skipped.
+writers_room:
+  enabled: true
+  drafts: 3
+  writers: ["gemini", "groq", "openrouter", "gemma", "cloudflare"]
+  min_posts_for_lessons: 6     # the channel's own best/worst results are shown to writers once there are this many posts
+
+# Daily cross-platform trend research (src/trends.py): YouTube Shorts (real numbers from the YouTube
+# Data API + a search pass), TikTok and Instagram Reels (search passes), merged into topics with the
+# best chances on all three. Done once a day and shared by every video that day.
+trends:
+  enabled: true
+  youtube_queries: ["facts you didn't know", "history mystery", "science facts", "space facts", "psychology facts", "nature facts"]
+  youtube_max_queries: 4
+  youtube_days: 7

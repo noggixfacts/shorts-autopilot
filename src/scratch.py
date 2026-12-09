@@ -9,7 +9,7 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from . import hooks, captions, llm, motion, render, stock, tts
+from . import hooks, trends, writers, captions, llm, motion, render, stock, tts
 from .common import State, duration, log, slug
 
 STRUCTURES = [
@@ -30,6 +30,11 @@ Use this structure for this video: {structure}
 {series}
 Topics ALREADY covered (do NOT repeat or closely rephrase any of them):
 {avoid}
+
+{trends}
+
+{viral}
+{lessons}
 
 Write ONE new, original short. Rules:
 - Sentence 1 is the hook, spoken in the first 2 seconds: under 10 words, no greeting or filler.
@@ -90,7 +95,12 @@ Content pillars to rotate through: {pillars}
 Topics ALREADY covered (do NOT repeat or closely rephrase any of them):
 {avoid}
 
-Pick ONE real story or question with a genuinely surprising, satisfying answer that people will want
+{trends}
+
+{viral}
+{lessons}
+
+Pick ONE real story or question (if one of today's cross-platform trend topics is a real story that fits, prefer it) with a genuinely surprising, satisfying answer that people will want
 to come back for: a real mystery that was solved, an incredible true survival or rescue story, a
 strange historical event, a science puzzle, a "how is this possible" fact. Choose something widely
 documented that you know in detail (encyclopedia level). Every detail must be true for THIS story:
@@ -148,6 +158,8 @@ Check and fix:
    "Part two tomorrow." it is Part 1 of a two-parter: keep its cliffhanger and that line, and never
    reveal the answer.
 7. hook_text: max 6 punchy words. title: max 60 characters, main keyword first.
+8. If the draft has "_improve" notes from the writers' room judge, apply them (without breaking 1-7),
+   and leave the "_improve" key out of your answer.
 Return JSON only, with the same keys and format as the draft.
 Draft:
 {draft}"""
@@ -174,6 +186,7 @@ def _review(idea: dict, cfg: dict, length: str = "70-100") -> dict:
     """Second pass: an editor prompt tightens the hook, wording, accuracy and visuals."""
     try:
         better = llm.ask_json(REVIEW.format(draft=json.dumps(idea, ensure_ascii=False)), cfg)
+        better.pop("_improve", None)
         sents = [s for s in better.get("sentences", []) if str(s.get("text", "")).strip()]
         words = sum(len(str(s["text"]).split()) for s in sents)
         lo, hi = (int(x) for x in length.split("-"))
@@ -182,8 +195,10 @@ def _review(idea: dict, cfg: dict, length: str = "70-100") -> dict:
             log(f"Editor pass applied ({words} words). Hook: {sents[0]['text']}")
             return better
         log("Editor pass result rejected; keeping first draft")
+        idea.pop("_improve", None)
     except Exception as e:  # never lose a video because the editor pass failed
         log(f"Editor pass skipped: {e}")
+        idea.pop("_improve", None)
     return idea
 
 
@@ -284,10 +299,14 @@ def _checked_two_part(cfg: dict, state: State) -> dict | None:
 
 def two_part_script(cfg: dict, state: State, avoid_extra: list[str] | None = None) -> dict:
     ch = cfg["channel"]
-    return llm.ask_json(TWO_PART.format(
+    avoid = list(state.recent_topics()) + list(avoid_extra or [])
+    prompt = TWO_PART.format(
         channel=ch.get("name", "our channel"), niche=ch["niche"], audience=ch["audience"],
         language=ch["language"], pillars="; ".join(ch.get("content_pillars", [])),
-        avoid="\n".join(f"- {t}" for t in list(state.recent_topics()) + list(avoid_extra or [])) or "- (none yet)"), cfg)
+        avoid="\n".join(f"- {t}" for t in avoid) or "- (none yet)",
+        trends=trends.brief(trends.daily(cfg, state), avoid), viral=hooks.VIRAL_RULES, lessons=writers.lessons(cfg))
+    return writers.best_of(prompt, cfg, lambda d: bool((d.get("part1") or {}).get("sentences"))
+                           and bool((d.get("part2") or {}).get("sentences")) and bool(d.get("topic")), label="two-part")
 
 
 def make(cfg: dict, state: State, workdir: Path) -> dict:
@@ -305,8 +324,10 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
         niche=ch["niche"], audience=ch["audience"], language=ch["language"],
         pillars="; ".join(ch.get("content_pillars", [])),
         avoid="\n".join(f"- {t}" for t in state.recent_topics()) or "- (none yet)",
-        hooks=hooks.prompt_list())
-    idea = llm.ask_json(prompt, cfg)
+        hooks=hooks.prompt_list(), trends=trends.brief(trends.daily(cfg, state), state.recent_topics()),
+        viral=hooks.VIRAL_RULES, lessons=writers.lessons(cfg))
+    idea = writers.best_of(prompt, cfg, lambda d: len(d.get("sentences") or []) >= 4 and bool(d.get("topic")),
+                           label="standalone")
     idea = _review(idea, cfg)
     log(f"Scratch topic: {idea['topic']}")
     short = build(idea, ep, cfg, workdir)

@@ -38,3 +38,45 @@ def prompt_list() -> str:
     lines = [f'  - {n}: {s}. e.g. "{e}"' for n, s, e in FORMULAS]
     return "Build sentence 1 on ONE of these proven hook formulas (vary them between videos):\n" + \
         "\n".join(lines) + "\n  " + FAILS
+
+
+# What decides reach on Shorts / TikTok / Reels, distilled from research (Berger & Milkman 2012 on
+# high-arousal emotion and sharing; Loewenstein's information-gap theory of curiosity) and the
+# platforms' ranking signals (viewed-vs-swiped-away, watch time / completion, rewatches, shares, saves).
+VIRAL_RULES = """WHAT MAKES THIS GO VIRAL (follow all of it):
+- The first 2 seconds decide whether people swipe away: open on the most surprising concrete detail,
+  never on context or set-up. The on-screen hook_text and sentence 1 must make a promise the video keeps.
+- Open a curiosity gap in sentence 1 and keep it open until near the end, then close it with a real,
+  specific, satisfying payoff (never bait: the answer must be worth the wait).
+- Make the viewer FEEL a high-arousal emotion: awe and wonder first, then surprise, tension or mild
+  unease. Avoid flat, sad or lecture-like tones: low-arousal emotion is rarely shared.
+- Escalate: every sentence must raise the stakes or add a new twist; cut anything the viewer could predict.
+- Concrete beats vague: numbers, names, places, dates and vivid images instead of adjectives.
+- Give one line people want to SEND to a friend (social currency: "you won't believe this..." worthy)
+  and one detail worth SAVING or re-watching.
+- End so the last line loops back into the first or leaves one question that begs a comment, so viewers
+  rewatch or reply; never end on a summary.
+- Talk to one person ("you"), short spoken sentences, no filler, no greeting, no "like and subscribe"."""
+
+JUDGE = """You are the head of a viral short-video writers' room. Several writers drafted the same video.
+Score each draft from 1 to 10 on: stop_power (would the first 2 seconds stop a scroll?), curiosity
+(an open question that holds until a real payoff), emotion (awe / surprise / tension felt, not told),
+escalation (each line adds something), payoff (surprising, concrete, satisfying), shareability (a line
+people would send to a friend), loop (ending that invites a rewatch or a comment) and accuracy
+(no doubtful or made-up claims; anything doubtful scores 1-3 here).
+{lessons}
+Pick the draft most likely to be watched to the end and shared. Accuracy below 6 disqualifies a draft.
+
+Drafts:
+{drafts}
+
+Return JSON: {{"scores": [{{"draft": 1, "stop_power": 0, "curiosity": 0, "emotion": 0, "escalation": 0,
+"payoff": 0, "shareability": 0, "loop": 0, "accuracy": 0}}], "winner": <draft number>,
+"why": "<one sentence>", "improve": ["<up to 3 specific fixes for the winner>"]}}"""
+
+ANGLES = [
+    "Angle: a wonder-and-awe reveal that builds to one jaw-dropping payoff.",
+    "Angle: a mystery told like a thriller, with a twist halfway through.",
+    "Angle: a myth-buster that flips what the viewer believes in the first line.",
+    "Angle: a ticking-clock story with real stakes and a surprising outcome.",
+]
