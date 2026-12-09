@@ -1,613 +1,1232 @@
 {
- "topics": [
-  "Space Time Dilation",
-  "Octopus arms",
-  "History of canned food",
-  "Sleep paralysis",
-  "Procrastination Psychology",
-  "The placebo effect and fake surgery",
-  "Human bone strength",
-  "The Dancing Plague of 1518"
- ],
- "sources_used": [
-  "yt:6zuREbM6YTQ",
-  "yt:GektptZH7ro",
-  "yt:L8iZTIC8gXE",
-  "yt:yHmlWMdWAfA",
-  "yt:xmpjlY3SNp0",
-  "yt:1VRWiZ989XA",
-  "yt:11fEfYfcuME",
-  "yt:dPgxElvC9C4",
-  "yt:eZ9lHG50gRg",
-  "yt:77KXshzbdow",
-  "yt:U7M6i6xtIng",
-  "yt:QN1EeqdvIuE",
-  "yt:NQi0wKi0ocs",
-  "yt:rywxlgFq-Ac",
-  "yt:VoRbPxyo2uU",
-  "yt:cQJimAKbnqA",
-  "yt:7AvuMokBeDo",
-  "yt:VuOecChbwfg"
- ],
- "posts": [
-  {
-   "date": "2026-12-07T06:41",
-   "kind": "scratch",
-   "title": "Canned Food Existed Before Can Openers",
-   "file": "20261207-0638-history-of-canned-food.mp4",
-   "results": {
-    "tiktok": "ok:6b165536a5bed0ae3e4542a3",
-    "youtube": "ok:6b165536a5bed0ae3e4542e0",
-    "instagram": "ok:6b165537d51de05ba65d1d5b",
-    "facebook": "error:Unknown route 'False' for facebook"
-   }
-  },
-  {
-   "date": "2026-12-07T06:42",
-   "kind": "scratch",
-   "title": "Why Your Brain Paralyzes You Every Night",
-   "file": "20261207-0641-sleep-paralysis.mp4",
-   "results": {
-    "tiktok": "ok:6b165537a5bed0ae3e45434d",
-    "youtube": "ok:6b16553885735df2139ee5d9",
-    "instagram": "ok:6b165538a5bed0ae3e4543a9",
-    "facebook": "error:Unknown route 'False' for facebook"
-   }
-  },
-  {
-   "date": "2026-12-07T07:03",
-   "kind": "scratch",
-   "title": "Why procrastination is actually a brain glitch",
-   "file": "20261207-0659-procrastination-psychology.mp4",
-   "results": {
-    "tiktok": "ok:6b165a3d66486dea50ad5596",
-    "youtube": "ok:6b165a3d85735df213a1b1eb",
-    "instagram": "ok:6b165a3ed51de05ba65fc544"
-   }
-  },
-  {
-   "date": "2026-12-07T07:03",
-   "kind": "scratch",
-   "title": "Placebo Effect: Why Fake Surgery Heals Real Pain",
-   "file": "20261207-0702-the-placebo-effect-and-fake-surgery.mp4",
-   "results": {
-    "tiktok": "ok:6b165a3e171fd13e2f746d2d",
-    "youtube": "ok:6b165a3e171fd13e2f746d59",
-    "instagram": "ok:6b165a3f34ef1bbed708f14b"
-   }
-  },
-  {
-   "date": "2026-12-07T23:48",
-   "kind": "story",
-   "title": "Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1",
-   "file": "20261207-2345-stranded-on-mars-ep001-r2.mp4",
-   "results": {
-    "tiktok": "ok:6b1745d5e332f2763fb5f95e",
-    "youtube": "ok:6b1745d6445a8fbaced91d1d",
-    "instagram": "ok:6b1745d6c0d13148f7e8607e"
-   },
-   "quality": [
-    "AI review: visual_match 5/10 (Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again; Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits)"
-   ]
-  },
-  {
-   "date": "2026-12-08T18:08",
-   "kind": "scratch",
-   "title": "The terrifying mystery of the 1518 dancing plague (Part 1)",
-   "file": "20261208-1806-the-dancing-plague-of-1518-r1.mp4",
-   "results": {
-    "tiktok": "ok:6b1847a3d5d2bab5ac5bf338",
-    "youtube": "ok:6b1847ae1304fea60ba31d35",
-    "instagram": "ok:6b1847b0d5d2bab5ac5bf9ef"
-   },
-   "quality": "passed"
-  },
-  {
-   "date": "2026-12-09T02:12",
-   "kind": "story",
-   "title": "Stranded on Mars Part 1: My crew left Mars without me. On purpose.",
-   "file": "20261209-0206-stranded-on-mars-ep001-r1.mp4",
-   "results": {
-    "tiktok": "ok:6b18b918ee4647a4ea49da36",
-    "youtube": "ok:6b18b919ee4647a4ea49da7a",
-    "instagram": "ok:6b18b91903621d507159cd24"
-   },
-   "quality": [
-    "AI review: visual_match 5/10, polish 4/10, accuracy 4/10 (First frame shows an astronaut on Mars surface without a helmet and with garbled text; Character from episode 23 appears in episode 1 instead of the protagonist)"
-   ]
-  },
-  {
-   "date": "2026-12-09T18:11",
-   "kind": "scratch",
-   "title": "The city that couldn't stop dancing (Part 1)",
-   "file": "20261209-1803-the-dancing-plague-of-1518-r3.mp4",
-   "results": {
-    "tiktok": "ok:6b1999cdc66f35512b163036",
-    "youtube": "ok:6b1999d87abee60ab78437c3",
-    "instagram": "ok:6b1999dd5232f4ddc2aeddd7"
-   },
-   "quality": "passed"
-  }
- ],
- "story": {
-  "stranded-on-mars": {
-   "episode": 0,
-   "sol": 1,
-   "recaps": []
-  }
- },
- "held": [
-  {
-   "title": "The city that couldn't stop dancing",
-   "recipe": {
-    "kind": "scratch",
-    "idea": {
-     "topic": "The Dancing Plague of 1518",
-     "hook_text": "A city that couldn't stop dancing",
-     "title": "The city that couldn't stop dancing",
-     "caption": "In 1518 a whole city started dancing and couldn't stop. What do you think caused it?",
-     "hashtags": [
-      "dancingplague",
-      "history",
-      "strasbourg",
-      "weirdhistory"
-     ],
-     "platform_hashtags": {
-      "tiktok": [
-       "historytok",
-       "dancingplague",
-       "weirdhistory",
-       "storytime"
-      ],
-      "youtube": [
-       "dancing plague 1518",
-       "history mysteries"
-      ],
-      "instagram": [
-       "historyfacts",
-       "weirdhistory",
-       "medievalhistory",
-       "historymystery"
-      ]
-     },
-     "sentences": [
-      {
-       "text": "In 1518, a whole city couldn't stop dancing.",
-       "shots": [
-        {
-         "words": "In 1518, a whole city",
-         "scene": "A crowded medieval town square in Strasbourg with timber-framed houses and a tall Gothic cathedral spire, townspeople in 16th-century clothes",
-         "camera": "extreme wide",
-         "fx": []
-        },
-        {
-         "words": "couldn't stop dancing.",
-         "scene": "Dozens of medieval townspeople dancing wildly in a cobbled street, exhausted faces, arms flailing, dust in the air",
-         "camera": "medium",
-         "fx": [
-          "dust"
-         ]
-        }
-       ],
-       "visual": "medieval town dancing"
-      },
-      {
-       "text": "One July morning in Strasbourg, a woman named Frau Troffea stepped into the street and began to dance.",
-       "shots": [
-        {
-         "words": "One July morning in Strasbourg,",
-         "scene": "Sunrise over the rooftops of a medieval walled city, warm summer light",
-         "camera": "wide",
-         "fx": []
-        },
-        {
-         "words": "a woman named Frau Troffea stepped into the street",
-         "scene": "A medieval woman in a plain linen dress and white headscarf stepping out of a wooden doorway onto a cobbled street",
-         "camera": "medium",
-         "fx": []
-        },
-        {
-         "words": "and began to dance.",
-         "scene": "The same medieval woman spinning alone in the empty street, eyes closed, skirt swirling, neighbours peeking from windows",
-         "camera": "low angle",
-         "fx": []
-        }
-       ],
-       "visual": "woman dancing street"
-      },
-      {
-       "text": "There was no music, and she didn't stop.",
-       "shots": [
-        {
-         "words": "There was no music,",
-         "scene": "A silent empty medieval street with a dropped lute lying on the cobbles",
-         "camera": "close-up",
-         "fx": []
-        },
-        {
-         "words": "and she didn't stop.",
-         "scene": "The medieval woman still dancing as the sun sets behind her, long shadows, tired face",
-         "camera": "wide",
-         "fx": []
-        }
-       ],
-       "visual": "silent street"
-      },
-      {
-       "text": "She kept going for days.",
-       "shots": [
-        {
-         "words": "She kept going for days.",
-         "scene": "The medieval woman dancing under a starry night sky in the town square, a single lantern glowing",
-         "camera": "wide",
-         "fx": [
-          "stars"
-         ]
-        }
-       ],
-       "visual": "night dancing"
-      },
-      {
-       "text": "Within a week, dozens of strangers had joined her.",
-       "shots": [
-        {
-         "words": "Within a week,",
-         "scene": "A wall calendar of carved wooden tally marks being scratched by a hand",
-         "camera": "extreme close-up",
-         "fx": []
-        },
-        {
-         "words": "dozens of strangers had joined her.",
-         "scene": "Dozens of medieval men and women dancing together in the street, some barefoot, frightened expressions",
-         "camera": "wide",
-         "fx": [
-          "dust"
-         ]
-        }
-       ],
-       "visual": "crowd dancing"
-      },
-      {
-       "text": "By August, some accounts say hundreds were dancing in the streets, exhausted and terrified, unable to stop.",
-       "shots": [
-        {
-         "words": "By August, some accounts say hundreds",
-         "scene": "A huge crowd of medieval people dancing across a whole town square seen from above",
-         "camera": "top-down",
-         "fx": [
-          "dust"
-         ]
-        },
-        {
-         "words": "were dancing in the streets, exhausted and terrified,",
-         "scene": "Close-up of a sweating, terrified medieval man dancing, eyes wide with fear",
-         "camera": "close-up",
-         "fx": []
-        },
-        {
-         "words": "unable to stop.",
-         "scene": "Worn-out leather shoes with torn soles still moving on the cobblestones",
-         "camera": "extreme close-up",
-         "fx": []
-        }
-       ],
-       "visual": "exhausted crowd"
-      },
-      {
-       "text": "Some reportedly collapsed and never got up.",
-       "shots": [
-        {
-         "words": "Some reportedly collapsed and never got up.",
-         "scene": "A medieval dancer collapsing onto the cobbles while others keep dancing around him, dramatic shadows",
-         "camera": "low angle",
-         "fx": []
-        }
-       ],
-       "visual": "collapse"
-      },
-      {
-       "text": "Then the city's doctors announced their cure.",
-       "shots": [
-        {
-         "words": "Then the city's doctors announced their cure.",
-         "scene": "Stern medieval physicians in dark robes and caps standing on the town hall steps, one raising a scroll before a worried crowd",
-         "camera": "medium",
-         "fx": []
-        }
-       ],
-       "visual": "medieval doctors"
-      },
-      {
-       "text": "It made everything worse.",
-       "shots": [
-        {
-         "words": "It made everything worse.",
-         "scene": "An even larger crowd dancing frantically in the square at dusk, torches burning, chaos",
-         "camera": "wide",
-         "fx": [
-          "smoke"
-         ]
-        }
-       ],
-       "visual": "chaos crowd"
-      },
-      {
-       "text": "Follow for part two.",
-       "shots": [
-        {
-         "words": "Follow for part two.",
-         "scene": "A single worn red shoe lying on the cobblestones in a beam of light",
-         "camera": "close-up",
-         "fx": []
-        }
-       ],
-       "visual": "red shoe"
+  "topics": [
+    "Space Time Dilation",
+    "Octopus arms",
+    "History of canned food",
+    "Sleep paralysis",
+    "Procrastination Psychology",
+    "The placebo effect and fake surgery",
+    "Human bone strength",
+    "The Dancing Plague of 1518",
+    "Nancy Grace Roman Space Telescope"
+  ],
+  "sources_used": [
+    "yt:6zuREbM6YTQ",
+    "yt:GektptZH7ro",
+    "yt:L8iZTIC8gXE",
+    "yt:yHmlWMdWAfA",
+    "yt:xmpjlY3SNp0",
+    "yt:1VRWiZ989XA",
+    "yt:11fEfYfcuME",
+    "yt:dPgxElvC9C4",
+    "yt:eZ9lHG50gRg",
+    "yt:77KXshzbdow",
+    "yt:U7M6i6xtIng",
+    "yt:QN1EeqdvIuE",
+    "yt:NQi0wKi0ocs",
+    "yt:rywxlgFq-Ac",
+    "yt:VoRbPxyo2uU",
+    "yt:cQJimAKbnqA",
+    "yt:7AvuMokBeDo",
+    "yt:VuOecChbwfg"
+  ],
+  "posts": [
+    {
+      "date": "2026-12-07T06:41",
+      "kind": "scratch",
+      "title": "Canned Food Existed Before Can Openers",
+      "file": "20261207-0638-history-of-canned-food.mp4",
+      "results": {
+        "tiktok": "ok:6b165536a5bed0ae3e4542a3",
+        "youtube": "ok:6b165536a5bed0ae3e4542e0",
+        "instagram": "ok:6b165537d51de05ba65d1d5b",
+        "facebook": "error:Unknown route 'False' for facebook"
       }
-     ]
+    },
+    {
+      "date": "2026-12-07T06:42",
+      "kind": "scratch",
+      "title": "Why Your Brain Paralyzes You Every Night",
+      "file": "20261207-0641-sleep-paralysis.mp4",
+      "results": {
+        "tiktok": "ok:6b165537a5bed0ae3e45434d",
+        "youtube": "ok:6b16553885735df2139ee5d9",
+        "instagram": "ok:6b165538a5bed0ae3e4543a9",
+        "facebook": "error:Unknown route 'False' for facebook"
+      }
+    },
+    {
+      "date": "2026-12-07T07:03",
+      "kind": "scratch",
+      "title": "Why procrastination is actually a brain glitch",
+      "file": "20261207-0659-procrastination-psychology.mp4",
+      "results": {
+        "tiktok": "ok:6b165a3d66486dea50ad5596",
+        "youtube": "ok:6b165a3d85735df213a1b1eb",
+        "instagram": "ok:6b165a3ed51de05ba65fc544"
+      }
+    },
+    {
+      "date": "2026-12-07T07:03",
+      "kind": "scratch",
+      "title": "Placebo Effect: Why Fake Surgery Heals Real Pain",
+      "file": "20261207-0702-the-placebo-effect-and-fake-surgery.mp4",
+      "results": {
+        "tiktok": "ok:6b165a3e171fd13e2f746d2d",
+        "youtube": "ok:6b165a3e171fd13e2f746d59",
+        "instagram": "ok:6b165a3f34ef1bbed708f14b"
+      }
+    },
+    {
+      "date": "2026-12-07T23:48",
+      "kind": "story",
+      "title": "Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1",
+      "file": "20261207-2345-stranded-on-mars-ep001-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b1745d5e332f2763fb5f95e",
+        "youtube": "ok:6b1745d6445a8fbaced91d1d",
+        "instagram": "ok:6b1745d6c0d13148f7e8607e"
+      },
+      "quality": [
+        "AI review: visual_match 5/10 (Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again; Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits)"
+      ]
+    },
+    {
+      "date": "2026-12-08T18:08",
+      "kind": "scratch",
+      "title": "The terrifying mystery of the 1518 dancing plague (Part 1)",
+      "file": "20261208-1806-the-dancing-plague-of-1518-r1.mp4",
+      "results": {
+        "tiktok": "ok:6b1847a3d5d2bab5ac5bf338",
+        "youtube": "ok:6b1847ae1304fea60ba31d35",
+        "instagram": "ok:6b1847b0d5d2bab5ac5bf9ef"
+      },
+      "quality": "passed"
+    },
+    {
+      "date": "2026-12-09T02:12",
+      "kind": "story",
+      "title": "Stranded on Mars Part 1: My crew left Mars without me. On purpose.",
+      "file": "20261209-0206-stranded-on-mars-ep001-r1.mp4",
+      "results": {
+        "tiktok": "ok:6b18b918ee4647a4ea49da36",
+        "youtube": "ok:6b18b919ee4647a4ea49da7a",
+        "instagram": "ok:6b18b91903621d507159cd24"
+      },
+      "quality": [
+        "AI review: visual_match 5/10, polish 4/10, accuracy 4/10 (First frame shows an astronaut on Mars surface without a helmet and with garbled text; Character from episode 23 appears in episode 1 instead of the protagonist)"
+      ]
+    },
+    {
+      "date": "2026-12-09T18:11",
+      "kind": "scratch",
+      "title": "The city that couldn't stop dancing (Part 1)",
+      "file": "20261209-1803-the-dancing-plague-of-1518-r3.mp4",
+      "results": {
+        "tiktok": "ok:6b1999cdc66f35512b163036",
+        "youtube": "ok:6b1999d87abee60ab78437c3",
+        "instagram": "ok:6b1999dd5232f4ddc2aeddd7"
+      },
+      "quality": "passed"
+    },
+    {
+      "date": "2026-12-09T22:18",
+      "kind": "tiktok",
+      "title": "Roman Space Telescope Dark Energy Mystery",
+      "file": "20261209-2201-nancy-grace-roman-space-telescope-tiktok-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b19d3a809eb5b8168a1f403"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "AI review: visual_match 2/10, polish 4/10 (pictures don't match: 'CAPTURING THE ENTIRE' shows A cute white cartoon character standing on a beach under a starry sky.; 'REVOLUTION WAITING IN' shows A metallic sci-fi cylinder with a glowing red lens.; Severe visual mismatch: Frame 3 features a random cartoon character on a beach which is completely unrelated to the topic.; Generic AI filler: Frames 4, 6, and 8 use unrelated sci-fi/abstract imagery that does not illustrate the specific scientific concepts mentioned.)"
+      ]
+    },
+    {
+      "date": "2026-12-09T22:18",
+      "kind": "scratch",
+      "title": "The city that couldn't stop dancing (Part 1)",
+      "file": "20261209-2146-the-dancing-plague-of-1518-r3.mp4",
+      "results": {
+        "tiktok": "ok:6b19d3a903c5bc798ebd84b7",
+        "youtube": "ok:6b19d3b4658bb36a5f6a52a0",
+        "instagram": "ok:6b19d3b661ea0ae765d0aee1"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
+    }
+  ],
+  "story": {
+    "stranded-on-mars": {
+      "episode": 0,
+      "sol": 1,
+      "recaps": []
+    }
+  },
+  "held": [
+    {
+      "title": "Roman Space Telescope Dark Energy Mystery",
+      "tries": 0,
+      "recipe": {
+        "kind": "tiktok",
+        "idea": {
+          "topic": "Nancy Grace Roman Space Telescope",
+          "trend": "Hidden World Comparison (Wide vs Deep Field)",
+          "hook_text": "Webb zooms. Roman sees all.",
+          "sentences": [
+            {
+              "text": "Webb zooms deep. Roman sees the whole sky.",
+              "shots": [
+                {
+                  "words": "Webb zooms deep",
+                  "scene": "A sleek gold hexagonal mirror floating in black space, narrow beam of light shooting deep into a colorful nebula.",
+                  "camera": "close-up",
+                  "fx": [
+                    "stars"
+                  ]
+                },
+                {
+                  "words": "Roman sees the whole sky",
+                  "scene": "A silver barrel-shaped telescope unfolding massive solar arrays, projecting a giant transparent grid covering half the starfield.",
+                  "camera": "wide",
+                  "fx": [
+                    "stars"
+                  ]
+                }
+              ],
+              "visual": "space telescope comparison"
+            },
+            {
+              "text": "By the end you will understand why this telescope might rewrite the history of the universe.",
+              "shots": [
+                {
+                  "words": "By the end you will understand",
+                  "scene": "A human silhouette standing on a dark hilltop, head tilted up, starlight reflecting in eyes.",
+                  "camera": "medium",
+                  "fx": [
+                    "stars"
+                  ]
+                },
+                {
+                  "words": "why this telescope might rewrite the history of the universe",
+                  "scene": "A cosmic timeline fracturing and reassembling into a new branching structure of light.",
+                  "camera": "wide",
+                  "fx": [
+                    "sparks"
+                  ]
+                }
+              ],
+              "visual": "cosmic history rewrite"
+            },
+            {
+              "text": "Think of James Webb as a microscope pointed at the cosmos.",
+              "shots": [
+                {
+                  "words": "Think of James Webb as a microscope",
+                  "scene": "A classic brass microscope morphing into a golden honeycomb mirror in zero gravity.",
+                  "camera": "macro",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "pointed at the cosmos",
+                  "scene": "The mirror aims at a single glittering jewel-like galaxy cluster in infinite dark.",
+                  "camera": "close-up",
+                  "fx": [
+                    "stars"
+                  ]
+                }
+              ],
+              "visual": "microscope to telescope"
+            },
+            {
+              "text": "It stares at a grain of sand held at arm's length.",
+              "shots": [
+                {
+                  "words": "It stares at a grain of sand",
+                  "scene": "A human hand against starry background holding a single glowing grain of sand between fingers.",
+                  "camera": "extreme close-up",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "held at arm's length",
+                  "scene": "Wide shot of the tiny grain against the vast Milky Way arching overhead.",
+                  "camera": "wide",
+                  "fx": [
+                    "stars"
+                  ]
+                }
+              ],
+              "visual": "grain of sand sky"
+            },
+            {
+              "text": "Roman acts like a wide-angle lens capturing the entire beach in a single snapshot.",
+              "shots": [
+                {
+                  "words": "Roman acts like a wide-angle lens",
+                  "scene": "The silver telescope barrel rotates, a massive circular lens cap irising open like a giant eye.",
+                  "camera": "low angle",
+                  "fx": []
+                },
+                {
+                  "words": "capturing the entire beach in a single snapshot",
+                  "scene": "A vast starry beach stretches to horizon, all instantly lit by a single camera flash pulse.",
+                  "camera": "extreme wide",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "wide angle lens space"
+            },
+            {
+              "text": "Its field of view is 100 times larger than Webb's infrared eye.",
+              "shots": [
+                {
+                  "words": "Its field of view is 100 times larger",
+                  "scene": "Two overlapping circles in the void, one tiny gold, one massive silver, expanding to show scale difference.",
+                  "camera": "top-down",
+                  "fx": [
+                    "stars"
+                  ]
+                },
+                {
+                  "words": "than Webb's infrared eye",
+                  "scene": "The gold circle pulses red infrared light, the silver circle bathes in broad white starlight.",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "field of view comparison"
+            },
+            {
+              "text": "But size alone is not the revolution waiting in orbit.",
+              "shots": [
+                {
+                  "words": "But size alone is not the revolution",
+                  "scene": "The massive silver telescope floating silent, a single red warning light blinking on its side.",
+                  "camera": "medium",
+                  "fx": [
+                    "alarm"
+                  ]
+                },
+                {
+                  "words": "waiting in orbit",
+                  "scene": "Earth curve below, the satellite drifting into shadow of the terminator line.",
+                  "camera": "wide",
+                  "fx": []
+                }
+              ],
+              "visual": "satellite in orbit"
+            },
+            {
+              "text": "That massive view lets it track the precise positions of millions of galaxies simultaneously.",
+              "shots": [
+                {
+                  "words": "That massive view lets it track the precise positions",
+                  "scene": "Thousands of glowing galaxy spirals lock into place on a 3D grid, coordinates snapping on.",
+                  "camera": "extreme wide",
+                  "fx": [
+                    "sparks"
+                  ]
+                },
+                {
+                  "words": "of millions of galaxies simultaneously",
+                  "scene": "The grid pulses, connecting distant clusters into a glowing web structure.",
+                  "camera": "wide",
+                  "fx": [
+                    "stars"
+                  ]
+                }
+              ],
+              "visual": "galaxy mapping grid"
+            },
+            {
+              "text": "It builds a 3D movie of the cosmic web growing across time.",
+              "shots": [
+                {
+                  "words": "It builds a 3D movie of the cosmic web",
+                  "scene": "Filaments of light bridge clusters, forming a neural network across the dark, thickening.",
+                  "camera": "wide",
+                  "fx": [
+                    "sparks"
+                  ]
+                },
+                {
+                  "words": "growing across time",
+                  "scene": "The web evolves rapidly, nodes merging, voids expanding, a timelapse of structure formation.",
+                  "camera": "extreme wide",
+                  "fx": [
+                    "storm"
+                  ]
+                }
+              ],
+              "visual": "cosmic web evolution"
+            },
+            {
+              "text": "Here is the twist: this map tests if dark energy is actually constant.",
+              "shots": [
+                {
+                  "words": "Here is the twist this map tests",
+                  "scene": "A glowing geometric map folds into a question mark shape made of dark matter filaments.",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "if dark energy is actually constant",
+                  "scene": "A mysterious dark pressure pushing the web apart, flickering between steady and surging rhythm.",
+                  "camera": "medium",
+                  "fx": [
+                    "storm"
+                  ]
+                }
+              ],
+              "visual": "dark energy mystery"
+            },
+            {
+              "text": "Every current model assumes it never changes, a fixed push forever.",
+              "shots": [
+                {
+                  "words": "Every current model assumes it never changes",
+                  "scene": "Rows of identical equations carved in stone tablets floating in space, unchanging.",
+                  "camera": "wide",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "a fixed push forever",
+                  "scene": "A single arrow vector pushing the cosmic web outward at a steady, metronome pace.",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "physics equations space"
+            },
+            {
+              "text": "If Roman detects a shift, the standard model of cosmology cracks.",
+              "shots": [
+                {
+                  "words": "If Roman detects a shift",
+                  "scene": "The silver telescope sensor flares bright, detecting a ripple in the dark energy field.",
+                  "camera": "extreme close-up",
+                  "fx": [
+                    "sparks"
+                  ]
+                },
+                {
+                  "words": "the standard model of cosmology cracks",
+                  "scene": "The stone tablets from previous shot fracture and float apart like broken ice.",
+                  "camera": "wide",
+                  "fx": [
+                    "smoke"
+                  ]
+                }
+              ],
+              "visual": "cosmology model breaking"
+            },
+            {
+              "text": "We are not simply upgrading a camera; we are stress-testing the fundamental fabric of reality.",
+              "shots": [
+                {
+                  "words": "We are not simply upgrading a camera",
+                  "scene": "A technician's gloved hand wiping a lens, but the reflection shows the entire universe bending.",
+                  "camera": "macro",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "we are stress-testing the fundamental fabric of reality",
+                  "scene": "The fabric of space-time visualized as a rubber sheet stretching, weights placed, measuring the tear point.",
+                  "camera": "top-down",
+                  "fx": [
+                    "storm"
+                  ]
+                }
+              ],
+              "visual": "fabric of reality test"
+            },
+            {
+              "text": "Launching in 2027, it turns the universe into a laboratory.",
+              "shots": [
+                {
+                  "words": "Launching in 2027",
+                  "scene": "A heavy rocket roaring upward through clouds, fairing separating to reveal the silver telescope.",
+                  "camera": "low angle",
+                  "fx": [
+                    "smoke"
+                  ]
+                },
+                {
+                  "words": "it turns the universe into a laboratory",
+                  "scene": "The deployed telescope orbits Earth, beaming data down to a glowing global network of screens.",
+                  "camera": "extreme wide",
+                  "fx": [
+                    "stars"
+                  ]
+                }
+              ],
+              "visual": "rocket launch telescope"
+            },
+            {
+              "text": "What happens to the fate of everything if dark energy grows stronger with time?",
+              "shots": [
+                {
+                  "words": "What happens to the fate of everything",
+                  "scene": "The cosmic web accelerating expansion, galaxies ripping apart, stars fading into isolation.",
+                  "camera": "extreme wide",
+                  "fx": [
+                    "storm"
+                  ]
+                },
+                {
+                  "words": "if dark energy grows stronger with time",
+                  "scene": "A final lone photon stretching into red nothingness across a tearing void.",
+                  "camera": "macro",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "big rip universe end"
+            }
+          ],
+          "title": "Roman Space Telescope Dark Energy Mystery",
+          "caption": "Why the new NASA telescope changes everything we know about the universe. What if dark energy isn't constant?",
+          "hashtags": [
+            "#spacefacts",
+            "#nasa",
+            "#darkenergy",
+            "#telescope"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "#learnontiktok",
+              "#space",
+              "#nasa",
+              "#darkenergy",
+              "#sciencetok"
+            ]
+          }
+        },
+        "ep": null,
+        "used": [],
+        "seed_shift": 3000
+      },
+      "problems": [
+        "AI review: visual_match 2/10, polish 4/10 (pictures don't match: 'CAPTURING THE ENTIRE' shows A cute white cartoon character standing on a beach under a starry sky.; 'REVOLUTION WAITING IN' shows A metallic sci-fi cylinder with a glowing red lens.; Severe visual mismatch: Frame 3 features a random cartoon character on a beach which is completely unrelated to the topic.; Generic AI filler: Frames 4, 6, and 8 use unrelated sci-fi/abstract imagery that does not illustrate the specific scientific concepts mentioned.)"
+      ],
+      "date": "2026-12-09T22:18"
+    }
+  ],
+  "last_run": {
+    "time": "2026-12-09T22:18",
+    "mode": "tiktok",
+    "dry_run": false,
+    "errors": [],
+    "report": [
+      "Shorts Autopilot run 2026-12-09 22:13 UTC",
+      "• Roman Space Telescope Dark Energy Mystery (tiktok)\n  drafted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 2/10, polish 4/10 (pictures don't match: 'CAPTURING THE ENTIRE' shows A cute white cartoon character standing on a beach under a starry sky.; 'REVOLUTION WAITING IN' shows A metallic sci-fi cylinder with a glowing red lens.; Severe visual mismatch: Frame 3 features a random cartoon character on a beach which is completely unrelated to the topic.; Generic AI filler: Frames 4, 6, and 8 use unrelated sci-fi/abstract imagery that does not illustrate the specific scientific concepts mentioned.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-2201-nancy-grace-roman-space-telescope-tiktok-r2.mp4",
+      "• The city that couldn't stop dancing (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-2146-the-dancing-plague-of-1518-r3.mp4"
+    ],
+    "insights": [
+      "instagram: 2 posts, reactions 5, comments 0, engagementRate 50, views 28, shares 1, saves 4, totalTimeWatched 5.36, averageTimeWatched 13.4, reach 20",
+      "tiktok: 2 posts, reactions 2, comments 0, engagementRate 100, views 2, shares 0, reach 0, totalTimeWatched 1.65, averageTimeWatched 24.79",
+      "youtube: 3 posts, reactions 2, comments 0, engagementRate 5.26, views 38",
+      "top: youtube 38 views - Why do we procrastinate on things we want to do? Send this t",
+      "top: instagram 28 views - Why do we procrastinate on things we want to do? Send this t",
+      "top: tiktok 2 views - Why do we procrastinate on things we want to do? Send this t",
+      "top: youtube 0 views - In 1518 a whole city started dancing and couldn't stop. What",
+      "top: instagram 0 views - In 1518 a whole city started dancing and couldn't stop. What"
+    ],
+    "log": [
+      "[21:14:38] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[21:14:38] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30",
+      "[21:15:53] Gemini daily quota used up; using the other AI providers for the rest of this run",
+      "[21:15:53] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
+      "[21:15:53] Trend research for YouTube Shorts with web search (Groq) unavailable (Groq search HTTP 404 {\"error\":{\"message\":\"The model `groq/compound-mini` does not exist or you do no)",
+      "[21:17:24] AI answer from gemma",
+      "[21:17:24] Trends on YouTube Shorts (today's real trend data): ['The Physics of Ship Anchors', 'The Evolution of the Bicycle', 'The Invention of the Matchstick', 'Stealth Technology in Submarines', 'The Nancy Grace Roman Space Telescope', 'The History of Photography and Ansel Adams', 'The Evolution of Cinematic Special Effects', 'The Microscopic World of Food']",
+      "[21:17:24] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[21:17:24] Trend research for TikTok with web search (Groq) unavailable (Groq search HTTP 404 {\"error\":{\"message\":\"The model `groq/compound-mini` does not exist or you do no)",
+      "[21:18:48] AI answer from gemma",
+      "[21:18:48] Trends on TikTok (today's real trend data): ['The Nancy Grace Roman Space Telescope', 'The Concept of Primitive Accumulation', 'The Evolution of Internet Domain Names (.xyz, .xxx)', 'Ansel Adams and the Science of Light', 'The Tech Behind Remote Play (PlayStation Portal)', \"The Psychology of Visual Perception ('You Can See Everything')\"]",
+      "[21:18:48] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[21:18:48] Trend research for Instagram Reels with web search (Groq) unavailable (Groq search HTTP 404 {\"error\":{\"message\":\"The model `groq/compound-mini` does not exist or you do no)",
+      "[21:20:35] AI answer from gemma",
+      "[21:20:35] Trends on Instagram Reels (today's real trend data): ['The Nancy Grace Roman Space Telescope', 'The Concept of Primitive Accumulation', 'The Evolution of Internet Domain Extensions (.xyz, .xxx)', \"The Science of Ansel Adams' Photography\", 'How the S&P 500 Actually Works', 'The Tech Behind Remote Play (PlayStation Portal)', \"The 'Everything Store' Philosophy\", 'The Scale of the Ramayana Epic']",
+      "[21:22:06] AI answer from gemma",
+      "[21:22:06] Cross-platform picks: The Nancy Grace Roman Space Telescope (YT 9/TT 8/IG 9); The Physics of Ship Anchors (YT 10/TT 7/IG 8); The History of Primitive Accumulation (YT 7/TT 9/IG 9); The Evolution of Internet Domain Names (YT 8/TT 8/IG 8); Ansel Adams and the Science of Light (YT 7/TT 8/IG 10); The Invention of the S&P 500 Index (YT 8/TT 7/IG 9)",
+      "[21:22:27] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 212 column 7 (char 7883))",
+      "[21:31:45] AI answer from gemma",
+      "[21:31:45] Writers' room: 2 TikTok drafts (openrouter, gemma); judge picked openrouter (scores {1: 62.0, 2: 48.0}): Draft 1 uses higher-stakes language ('stress-testing the fundamental fabric of reality') and a tighter narrative arc that moves from a simple analogy to an existential crisis.",
+      "[21:39:28] AI answer from openrouter",
+      "[21:39:28] TikTok fact-check: ok ",
+      "[21:39:28] TikTok video: Roman Space Telescope Dark Energy Mystery (trend: Hidden World Comparison (Wide vs Deep Field), 182 words)",
+      "[21:39:47] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[21:39:50] Gemini voice: word timings matched 97% of the script",
+      "[21:39:51] Voice pauses tightened: 14 cut, 3.2s shorter",
+      "[21:41:27] Depth model loaded",
+      "[21:43:03] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[21:44:29] AI answer from gemma",
+      "[21:44:29] Music: wonder (The video focuses on the awe of space exploration and scientific discovery, matching the narrator's sense of wonder and the vivid, cinematic visuals.)",
+      "[21:46:40] Retrying a held video: The city that couldn't stop dancing",
+      "[21:46:51] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[21:46:53] Gemini voice: word timings matched 97% of the script",
+      "[21:46:53] Voice pauses tightened: 10 cut, 5.4s shorter",
+      "[21:48:19] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[21:48:55] AI answer from gemma",
+      "[21:48:55] Music: eerie (The subject matter involves a disturbing, unexplained phenomenon where people dance until they collapse or die.)",
+      "[21:50:13] Speech check: 2.6 words/s (end 2.6), 3 missing, 2 extra words",
+      "[21:51:19] AI answer from gemma",
+      "[21:51:19] AI review: {'hook': 6, 'visual_match': 3, 'polish': 5, 'accuracy': 7} verdict=hold problems=[\"pictures don't match: 'THINK OF JAMES' shows A golden laboratory microscope.; 'CAPTURING THE ENTIRE' shows A cartoon boy standing on a beach with a glowing lightbulb on his head.\", 'Severe visual mismatches: a microscope is used to represent the James Webb Space Telescope, and a cartoon boy is used in a scientific explanation.', 'Inconsistent visual style, jumping from realistic space renders to cartoons and abstract AI art.']",
+      "[21:51:19] Quality check FAILED: Roman Space Telescope Dark Energy Mystery -> [\"AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THINK OF JAMES' shows A golden laboratory microscope.; 'CAPTURING THE ENTIRE' shows A cartoon boy standing on a beach with a glowing lightbulb on his head.; Severe visual mismatches: a microscope is used to represent the James Webb Space Telescope, and a cartoon boy is used in a scientific explanation.; Inconsistent visual style, jumping from realistic space renders to cartoons and abstract AI art.)\"]",
+      "[21:51:19] Repairing 'Roman Space Telescope Dark Energy Mystery' (attempt 1): [\"AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THINK OF JAMES' shows A golden laboratory microscope.; 'CAPTURING THE ENTIRE' shows A cartoon boy standing on a beach with a glowing lightbulb on his head.; Severe visual mismatches: a microscope is used to represent the James Webb Space Telescope, and a cartoon boy is used in a scientific explanation.; Inconsistent visual style, jumping from realistic space renders to cartoons and abstract AI art.)\"]",
+      "[21:51:35] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[21:51:38] Gemini voice: word timings matched 98% of the script",
+      "[21:51:39] Voice pauses tightened: 7 cut, 2.0s shorter",
+      "[21:52:42] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. Your other requests in progress are using the",
+      "[21:52:43] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[21:52:54] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[21:52:55] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[21:53:06] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: HTTP 400 {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (c00ecdf1-2717-4fba-85ae-f88835093",
+      "[21:53:14] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[21:53:14] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[21:53:24] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[21:53:25] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[21:53:36] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[21:53:36] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[21:53:45] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[21:53:46] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[21:53:58] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[21:53:58] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[21:54:09] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[21:54:09] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[21:54:24] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[21:54:24] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[21:54:36] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[21:54:37] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[21:56:17] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[21:57:16] AI answer from gemma",
+      "[21:57:16] Music: mystery (The script centers on a cosmic puzzle and the suspense of potentially overturning the fundamental laws of the universe.)",
+      "[21:59:22] Speech check: 2.8 words/s (end 2.7), 3 missing, 2 extra words",
+      "[22:01:13] AI answer from gemma",
+      "[22:01:13] AI review: {'hook': 7, 'visual_match': 3, 'polish': 6, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'WEBB ZOOMS DEEP.' shows A golden microscope; 'THINK OF JAMES' shows A 3D animated man standing on a beach at night\", 'Severe visual mismatches: Frame 2 shows a microscope instead of a space telescope.', 'Frames 3 and 4 show a random cartoon man instead of imagery related to the James Webb Space Telescope or data capture.', 'Visual style is inconsistent, jumping between realistic renders and cartoon characters.']",
+      "[22:01:13] Quality check FAILED: Roman Space Telescope Dark Energy Mystery -> [\"AI review: visual_match 3/10 (pictures don't match: 'WEBB ZOOMS DEEP.' shows A golden microscope; 'THINK OF JAMES' shows A 3D animated man standing on a beach at night; Severe visual mismatches: Frame 2 shows a microscope instead of a space telescope.; Frames 3 and 4 show a random cartoon man instead of imagery related to the James Webb Space Telescope or data capture.)\"]",
+      "[22:01:13] Repairing 'Roman Space Telescope Dark Energy Mystery' (attempt 2): [\"AI review: visual_match 3/10 (pictures don't match: 'WEBB ZOOMS DEEP.' shows A golden microscope; 'THINK OF JAMES' shows A 3D animated man standing on a beach at night; Severe visual mismatches: Frame 2 shows a microscope instead of a space telescope.; Frames 3 and 4 show a random cartoon man instead of imagery related to the James Webb Space Telescope or data capture.)\"]",
+      "[22:01:30] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[22:01:33] Gemini voice: word timings matched 98% of the script",
+      "[22:01:33] Voice pauses tightened: 10 cut, 2.1s shorter",
+      "[22:01:34] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:01:34] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:01:45] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:01:46] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:01:56] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:01:56] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:02:07] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:02:08] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:02:19] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:02:19] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:02:32] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:02:33] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:02:44] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:02:45] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:02:52] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: HTTP 400 {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (b54df2b8-6ca7-4b7a-ac5f-e305fbdf3",
+      "[22:03:04] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:03:04] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:03:15] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:03:15] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:03:25] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:03:29] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:03:42] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:03:42] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:03:54] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:03:54] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:04:04] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:04:04] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:04:15] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:04:16] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:04:28] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:04:28] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:04:38] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:04:38] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:04:49] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:04:50] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:05:00] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:05:01] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:05:12] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:05:12] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:05:24] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:05:25] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:05:36] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:05:36] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:05:49] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[22:05:49] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[22:07:38] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[22:08:46] AI answer from gemma",
+      "[22:08:46] Music: wonder (It perfectly matches the narrator's expression of awe, the scientific subject of space, and the vivid, cinematic visual style.)",
+      "[22:11:06] Speech check: 2.6 words/s (end 2.6), 5 missing, 2 extra words",
+      "[22:12:05] AI answer from gemma",
+      "[22:12:05] AI review: {'hook': 6, 'visual_match': 2, 'polish': 4, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'CAPTURING THE ENTIRE' shows A cute white cartoon character standing on a beach under a starry sky.; 'REVOLUTION WAITING IN' shows A metallic sci-fi cylinder with a glowing red lens.\", 'Severe visual mismatch: Frame 3 features a random cartoon character on a beach which is completely unrelated to the topic.', 'Generic AI filler: Frames 4, 6, and 8 use unrelated sci-fi/abstract imagery that does not illustrate the specific scientific concepts mentioned.', 'Inconsistent ",
+      "[22:12:05] Quality check FAILED: Roman Space Telescope Dark Energy Mystery -> [\"AI review: visual_match 2/10, polish 4/10 (pictures don't match: 'CAPTURING THE ENTIRE' shows A cute white cartoon character standing on a beach under a starry sky.; 'REVOLUTION WAITING IN' shows A metallic sci-fi cylinder with a glowing red lens.; Severe visual mismatch: Frame 3 features a random cartoon character on a beach which is completely unrelated to the topic.; Generic AI filler: Frames 4, 6, and 8 use unrelated sci-fi/abstract imagery that does not illustrate the specific scientific concepts mentioned.)\"]",
+      "[22:12:09] Speech check: 2.3 words/s (end 2.4), 3 missing, 0 extra words",
+      "[22:13:40] AI answer from gemma",
+      "[22:13:40] AI review: {'hook': 9, 'visual_match': 10, 'polish': 10, 'accuracy': 10} verdict=post problems=[]",
+      "[22:13:40] Quality check passed: The city that couldn't stop dancing (Part 1)",
+      "[22:15:23] 20261209-2201-nancy-grace-roman-space-telescope-tiktok-r2.mp4: 56 MB is too big to host; re-encoded at 4594 kbps",
+      "[22:15:30] Hosting 20261209-2201-nancy-grace-roman-space-telescope-tiktok-r2.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
+      "[22:17:55] 20261209-2201-nancy-grace-roman-space-telescope-tiktok-r2.mp4: 42 MB is too big to host; re-encoded at 3009 kbps",
+      "[22:18:15] Posting: Roman Space Telescope Dark Energy Mystery",
+      "[22:18:15] Buffer channels found: tiktok, instagram, youtube",
+      "[22:18:16]   tiktok: drafted (6b19d3a809eb5b8168a1f403)",
+      "[22:18:16] Posting: The city that couldn't stop dancing (Part 1)",
+      "[22:18:27]   tiktok: posted (6b19d3a903c5bc798ebd84b7)",
+      "[22:18:30]   youtube: posted (6b19d3b4658bb36a5f6a52a0)",
+      "[22:18:41]   instagram: posted (6b19d3b661ea0ae765d0aee1)",
+      "[22:18:41] Shorts Autopilot run 2026-12-09 22:13 UTC\n• Roman Space Telescope Dark Energy Mystery (tiktok)\n  drafted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 2/10, polish 4/10 (pictures don't match: 'CAPTURING THE ENTIRE' shows A cute white cartoon character standing on a beach under a starry sky.; 'REVOLUTION WAITING IN' shows A metallic sci-fi cylinder with a glowing red lens.; Severe visual mismatch: Frame 3 features a random cartoon character on a beach which is completely unrelated to the topic.; Generic AI filler: Frames 4, 6, and 8 us",
+      "[22:18:41] Insights: 7 posts tracked; views by platform {'youtube': 38.0, 'instagram': 28.0, 'tiktok': 2.0}; YouTube {'subscribers': 4, 'views': 232, 'videos': 1}"
+    ]
+  },
+  "part2_pending": {
+    "idea": {
+      "topic": "The Dancing Plague of 1518",
+      "hook_text": "The cure? More dancing",
+      "title": "The cure for the dancing plague was more dancing",
+      "caption": "Strasbourg's 1518 'cure' was to let them dance even more. Could stress really do this to a body?",
+      "hashtags": [
+        "dancingplague",
+        "history",
+        "masshysteria",
+        "weirdhistory"
+      ],
+      "platform_hashtags": {
+        "tiktok": [
+          "historytok",
+          "dancingplague",
+          "weirdhistory",
+          "storytime"
+        ],
+        "youtube": [
+          "dancing plague 1518",
+          "history mysteries"
+        ],
+        "instagram": [
+          "historyfacts",
+          "weirdhistory",
+          "medievalhistory",
+          "historymystery"
+        ]
+      },
+      "sentences": [
+        {
+          "text": "The doctors' cure for the dancing plague? More dancing.",
+          "shots": [
+            {
+              "words": "The doctors' cure for the dancing plague?",
+              "scene": "Medieval physicians in dark robes leaning over an old book by candlelight",
+              "camera": "close-up",
+              "fx": [
+                "flicker"
+              ]
+            },
+            {
+              "words": "More dancing.",
+              "scene": "Medieval musicians with drums and fiddles playing while townspeople dance",
+              "camera": "medium",
+              "fx": []
+            }
+          ],
+          "visual": "medieval musicians"
+        },
+        {
+          "text": "Yesterday: in 1518, hundreds in Strasbourg couldn't stop dancing.",
+          "shots": [
+            {
+              "words": "Yesterday: in 1518, hundreds in Strasbourg",
+              "scene": "Wide view of the medieval Strasbourg town square with the Gothic cathedral spire",
+              "camera": "extreme wide",
+              "fx": []
+            },
+            {
+              "words": "couldn't stop dancing.",
+              "scene": "Exhausted medieval townspeople dancing in the cobbled street",
+              "camera": "medium",
+              "fx": [
+                "dust"
+              ]
+            }
+          ],
+          "visual": "medieval crowd"
+        },
+        {
+          "text": "Doctors blamed overheated blood and said the only cure was to dance it out.",
+          "shots": [
+            {
+              "words": "Doctors blamed overheated blood",
+              "scene": "A medieval physician pointing at a parchment chart of the human body with glowing red veins",
+              "camera": "close-up",
+              "fx": []
+            },
+            {
+              "words": "and said the only cure was to dance it out.",
+              "scene": "A medieval physician gesturing toward a dancing crowd, telling them to keep going",
+              "camera": "medium",
+              "fx": []
+            }
+          ],
+          "visual": "medieval medicine"
+        },
+        {
+          "text": "So the city cleared guild halls, built a wooden stage and even hired musicians.",
+          "shots": [
+            {
+              "words": "So the city cleared guild halls,",
+              "scene": "Workers carrying benches out of a large medieval guild hall with wooden beams",
+              "camera": "wide",
+              "fx": []
+            },
+            {
+              "words": "built a wooden stage",
+              "scene": "Carpenters hammering together a wooden stage in the town square",
+              "camera": "medium",
+              "fx": []
+            },
+            {
+              "words": "and even hired musicians.",
+              "scene": "A band of medieval musicians with pipes, drums and fiddles climbing onto the stage",
+              "camera": "low angle",
+              "fx": []
+            }
+          ],
+          "visual": "wooden stage"
+        },
+        {
+          "text": "More people joined.",
+          "shots": [
+            {
+              "words": "More people joined.",
+              "scene": "An even bigger crowd pouring into the square to dance, seen from above",
+              "camera": "top-down",
+              "fx": [
+                "dust"
+              ]
+            }
+          ],
+          "visual": "crowd"
+        },
+        {
+          "text": "Finally, the dancers were taken to a mountain shrine of Saint Vitus, given red shoes and prayed over.",
+          "shots": [
+            {
+              "words": "Finally, the dancers were taken to a mountain shrine of Saint Vitus,",
+              "scene": "A line of weary medieval people walking up a forest mountain path toward a small stone chapel",
+              "camera": "wide",
+              "fx": []
+            },
+            {
+              "words": "given red shoes",
+              "scene": "Hands holding out a pair of simple red leather shoes",
+              "camera": "close-up",
+              "fx": []
+            },
+            {
+              "words": "and prayed over.",
+              "scene": "Kneeling medieval dancers inside a candlelit stone chapel, heads bowed",
+              "camera": "medium",
+              "fx": [
+                "flicker"
+              ]
+            }
+          ],
+          "visual": "mountain chapel"
+        },
+        {
+          "text": "Slowly, the plague faded.",
+          "shots": [
+            {
+              "words": "Slowly, the plague faded.",
+              "scene": "A quiet empty town square at dawn, a few people resting on the steps",
+              "camera": "wide",
+              "fx": []
+            }
+          ],
+          "visual": "empty square"
+        },
+        {
+          "text": "Today, many historians think it was mass psychogenic illness: extreme stress from famine and disease, spreading from person to person.",
+          "shots": [
+            {
+              "words": "Today, many historians think it was mass psychogenic illness:",
+              "scene": "A glowing human brain with waves of light spreading outward",
+              "camera": "close-up",
+              "fx": []
+            },
+            {
+              "words": "extreme stress from famine and disease,",
+              "scene": "Empty market stalls and thin, worried medieval villagers in a hungry town",
+              "camera": "medium",
+              "fx": []
+            },
+            {
+              "words": "spreading from person to person.",
+              "scene": "A chain of medieval people, each catching the dance from the next, glowing lines between them",
+              "camera": "wide",
+              "fx": []
+            }
+          ],
+          "visual": "stress"
+        },
+        {
+          "text": "Could panic really move your body like that?",
+          "shots": [
+            {
+              "words": "Could panic really move your body like that?",
+              "scene": "A lone medieval dancer frozen mid-spin in a beam of light, looking straight at the viewer",
+              "camera": "low angle",
+              "fx": []
+            }
+          ],
+          "visual": "dancer"
+        }
+      ]
     },
     "ep": {
-     "name": "The Dancing Plague",
-     "part": 1,
-     "of": 2
-    },
-    "used": [],
-    "seed_shift": 0
-   },
-   "problems": [
-    "rebuilt with the fixed voice: the first posted version read its delivery cues aloud and was too fast; deleted from TikTok, YouTube and Instagram on 9 Dec 2026"
-   ],
-   "tries": 0,
-   "date": "2026-12-09T19:20"
-  }
- ],
- "last_run": {
-  "time": "2026-12-09T18:11",
-  "mode": "auto",
-  "dry_run": false,
-  "errors": [],
-  "report": [
-   "Shorts Autopilot run 2026-12-09 18:11 UTC",
-   "• The city that couldn't stop dancing (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-1803-the-dancing-plague-of-1518-r3.mp4"
-  ],
-  "insights": [
-   "instagram: 2 posts, reactions 9, comments 0, engagementRate 225, views 34, shares 1, saves 7, totalTimeWatched 7.76, averageTimeWatched 42.22, reach 24",
-   "tiktok: 2 posts, reactions 7, comments 0, engagementRate 105.95, views 86, shares 0, reach 0, totalTimeWatched 6.88, averageTimeWatched 29.78",
-   "youtube: 3 posts, reactions 2, comments 0, engagementRate 5.26, views 38",
-   "top: tiktok 84 views - Hundreds of people danced non-stop for weeks until they coll",
-   "top: youtube 38 views - Why do we procrastinate on things we want to do? Send this t",
-   "top: instagram 28 views - Why do we procrastinate on things we want to do? Send this t",
-   "top: instagram 6 views - Hundreds of people danced non-stop for weeks until they coll",
-   "top: tiktok 2 views - Why do we procrastinate on things we want to do? Send this t"
-  ],
-  "log": [
-   "[18:03:09] Part 2 waits: its Part 1 is still held for rework",
-   "[18:03:09] No new standalone: Part 1 is being remade this run instead of a new video",
-   "[18:03:09] Retrying a held video: The city that couldn't stop dancing",
-   "[18:04:13] Voice cues: 10 emotion tags added",
-   "[18:04:23] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-   "[18:04:30] Gemini voice: word timings matched 98% of the script",
-   "[18:04:30] Voice pauses tightened: 11 cut, 2.1s shorter",
-   "[18:06:09] Depth model loaded",
-   "[18:07:42] Standalone pictures: 16 drawn for 16 shots, animated",
-   "[18:11:13] AI review: {'hook': 9, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
-   "[18:11:13] Quality check passed: The city that couldn't stop dancing (Part 1)",
-   "[18:11:24] Posting: The city that couldn't stop dancing (Part 1)",
-   "[18:11:24] Buffer channels found: tiktok, instagram, youtube",
-   "[18:11:35]   tiktok: posted (6b1999cdc66f35512b163036)",
-   "[18:11:41]   youtube: posted (6b1999d87abee60ab78437c3)",
-   "[18:11:52]   instagram: posted (6b1999dd5232f4ddc2aeddd7)",
-   "[18:11:52] Shorts Autopilot run 2026-12-09 18:11 UTC\n• The city that couldn't stop dancing (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-1803-the-dancing-plague-of-1518-r3.mp4",
-   "[18:11:52] Insights: 7 posts tracked; views by platform {'youtube': 38.0, 'instagram': 34.0, 'tiktok': 86.0}; YouTube {'subscribers': 4, 'views': 232, 'videos': 1}"
-  ]
- },
- "part2_pending": {
-  "idea": {
-   "topic": "The Dancing Plague of 1518",
-   "hook_text": "The cure? More dancing",
-   "title": "The cure for the dancing plague was more dancing",
-   "caption": "Strasbourg's 1518 'cure' was to let them dance even more. Could stress really do this to a body?",
-   "hashtags": [
-    "dancingplague",
-    "history",
-    "masshysteria",
-    "weirdhistory"
-   ],
-   "platform_hashtags": {
-    "tiktok": [
-     "historytok",
-     "dancingplague",
-     "weirdhistory",
-     "storytime"
-    ],
-    "youtube": [
-     "dancing plague 1518",
-     "history mysteries"
-    ],
-    "instagram": [
-     "historyfacts",
-     "weirdhistory",
-     "medievalhistory",
-     "historymystery"
-    ]
-   },
-   "sentences": [
-    {
-     "text": "The doctors' cure for the dancing plague? More dancing.",
-     "shots": [
-      {
-       "words": "The doctors' cure for the dancing plague?",
-       "scene": "Medieval physicians in dark robes leaning over an old book by candlelight",
-       "camera": "close-up",
-       "fx": [
-        "flicker"
-       ]
-      },
-      {
-       "words": "More dancing.",
-       "scene": "Medieval musicians with drums and fiddles playing while townspeople dance",
-       "camera": "medium",
-       "fx": []
-      }
-     ],
-     "visual": "medieval musicians"
-    },
-    {
-     "text": "Yesterday: in 1518, hundreds in Strasbourg couldn't stop dancing.",
-     "shots": [
-      {
-       "words": "Yesterday: in 1518, hundreds in Strasbourg",
-       "scene": "Wide view of the medieval Strasbourg town square with the Gothic cathedral spire",
-       "camera": "extreme wide",
-       "fx": []
-      },
-      {
-       "words": "couldn't stop dancing.",
-       "scene": "Exhausted medieval townspeople dancing in the cobbled street",
-       "camera": "medium",
-       "fx": [
-        "dust"
-       ]
-      }
-     ],
-     "visual": "medieval crowd"
-    },
-    {
-     "text": "Doctors blamed overheated blood and said the only cure was to dance it out.",
-     "shots": [
-      {
-       "words": "Doctors blamed overheated blood",
-       "scene": "A medieval physician pointing at a parchment chart of the human body with glowing red veins",
-       "camera": "close-up",
-       "fx": []
-      },
-      {
-       "words": "and said the only cure was to dance it out.",
-       "scene": "A medieval physician gesturing toward a dancing crowd, telling them to keep going",
-       "camera": "medium",
-       "fx": []
-      }
-     ],
-     "visual": "medieval medicine"
-    },
-    {
-     "text": "So the city cleared guild halls, built a wooden stage and even hired musicians.",
-     "shots": [
-      {
-       "words": "So the city cleared guild halls,",
-       "scene": "Workers carrying benches out of a large medieval guild hall with wooden beams",
-       "camera": "wide",
-       "fx": []
-      },
-      {
-       "words": "built a wooden stage",
-       "scene": "Carpenters hammering together a wooden stage in the town square",
-       "camera": "medium",
-       "fx": []
-      },
-      {
-       "words": "and even hired musicians.",
-       "scene": "A band of medieval musicians with pipes, drums and fiddles climbing onto the stage",
-       "camera": "low angle",
-       "fx": []
-      }
-     ],
-     "visual": "wooden stage"
-    },
-    {
-     "text": "More people joined.",
-     "shots": [
-      {
-       "words": "More people joined.",
-       "scene": "An even bigger crowd pouring into the square to dance, seen from above",
-       "camera": "top-down",
-       "fx": [
-        "dust"
-       ]
-      }
-     ],
-     "visual": "crowd"
-    },
-    {
-     "text": "Finally, the dancers were taken to a mountain shrine of Saint Vitus, given red shoes and prayed over.",
-     "shots": [
-      {
-       "words": "Finally, the dancers were taken to a mountain shrine of Saint Vitus,",
-       "scene": "A line of weary medieval people walking up a forest mountain path toward a small stone chapel",
-       "camera": "wide",
-       "fx": []
-      },
-      {
-       "words": "given red shoes",
-       "scene": "Hands holding out a pair of simple red leather shoes",
-       "camera": "close-up",
-       "fx": []
-      },
-      {
-       "words": "and prayed over.",
-       "scene": "Kneeling medieval dancers inside a candlelit stone chapel, heads bowed",
-       "camera": "medium",
-       "fx": [
-        "flicker"
-       ]
-      }
-     ],
-     "visual": "mountain chapel"
-    },
-    {
-     "text": "Slowly, the plague faded.",
-     "shots": [
-      {
-       "words": "Slowly, the plague faded.",
-       "scene": "A quiet empty town square at dawn, a few people resting on the steps",
-       "camera": "wide",
-       "fx": []
-      }
-     ],
-     "visual": "empty square"
-    },
-    {
-     "text": "Today, many historians think it was mass psychogenic illness: extreme stress from famine and disease, spreading from person to person.",
-     "shots": [
-      {
-       "words": "Today, many historians think it was mass psychogenic illness:",
-       "scene": "A glowing human brain with waves of light spreading outward",
-       "camera": "close-up",
-       "fx": []
-      },
-      {
-       "words": "extreme stress from famine and disease,",
-       "scene": "Empty market stalls and thin, worried medieval villagers in a hungry town",
-       "camera": "medium",
-       "fx": []
-      },
-      {
-       "words": "spreading from person to person.",
-       "scene": "A chain of medieval people, each catching the dance from the next, glowing lines between them",
-       "camera": "wide",
-       "fx": []
-      }
-     ],
-     "visual": "stress"
-    },
-    {
-     "text": "Could panic really move your body like that?",
-     "shots": [
-      {
-       "words": "Could panic really move your body like that?",
-       "scene": "A lone medieval dancer frozen mid-spin in a beam of light, looking straight at the viewer",
-       "camera": "low angle",
-       "fx": []
-      }
-     ],
-     "visual": "dancer"
+      "name": "The Dancing Plague",
+      "part": 2,
+      "of": 2
     }
-   ]
   },
-  "ep": {
-   "name": "The Dancing Plague",
-   "part": 2,
-   "of": 2
+  "standalone_count": 1,
+  "trends": {
+    "date": "2026-12-09",
+    "common": [
+      {
+        "topic": "The Nancy Grace Roman Space Telescope",
+        "angle": "Contrast its 'wide-angle lens' capability with the James Webb's 'zoom lens' to explain how we will finally map dark energy.",
+        "emotion": "awe",
+        "format": "The 'Hidden World' (comparing cosmic views)",
+        "hook": "The universe is about to look completely different because of this...",
+        "scores": {
+          "youtube": 9,
+          "tiktok": 8,
+          "instagram": 9
+        },
+        "why": "High search volume on Wikipedia and strong visual appeal for space enthusiasts across all platforms.",
+        "hashtags": {
+          "youtube": [
+            "#spacefacts",
+            "#astronomy",
+            "#science"
+          ],
+          "tiktok": [
+            "#learnontiktok",
+            "#space",
+            "#nasa"
+          ],
+          "instagram": [
+            "#cosmos",
+            "#stargazing",
+            "#technology"
+          ]
+        }
+      },
+      {
+        "topic": "The Physics of Ship Anchors",
+        "angle": "The engineering paradox: how a relatively small piece of metal uses friction and weight to stop a massive vessel.",
+        "emotion": "surprise",
+        "format": "The 'Paradox' Explainer (Small thing vs Big thing)",
+        "hook": "How does a tiny 20-ton anchor stop a 200,000-ton ship?",
+        "scores": {
+          "youtube": 10,
+          "tiktok": 7,
+          "instagram": 8
+        },
+        "why": "Massive viral success on YouTube Shorts; the 'how it works' engineering angle is evergreen for curiosity-driven viewers.",
+        "hashtags": {
+          "youtube": [
+            "#engineering",
+            "#physics",
+            "#howitworks"
+          ],
+          "tiktok": [
+            "#techsecrets",
+            "#didyouknow",
+            "#sciencefacts"
+          ],
+          "instagram": [
+            "#maritime",
+            "#engineeringmarvels",
+            "#physicsfacts"
+          ]
+        }
+      },
+      {
+        "topic": "The History of Primitive Accumulation",
+        "angle": "The original insight into how the first concentrations of wealth were created to spark the Industrial Revolution.",
+        "emotion": "surprise",
+        "format": "Fast-paced 'Storytime' with historical overlays",
+        "hook": "Most people think money started this way, but the truth is much stranger...",
+        "scores": {
+          "youtube": 7,
+          "tiktok": 9,
+          "instagram": 9
+        },
+        "why": "Trending on Wikipedia; fits the 'history of money' niche without providing financial advice.",
+        "hashtags": {
+          "youtube": [
+            "#history",
+            "#economics",
+            "#moneyhistory"
+          ],
+          "tiktok": [
+            "#historybuff",
+            "#learnontiktok",
+            "#wealth"
+          ],
+          "instagram": [
+            "#educational",
+            "#worldhistory",
+            "#economics101"
+          ]
+        }
+      },
+      {
+        "topic": "The Evolution of Internet Domain Names",
+        "angle": "The surprising logic and history behind the expansion from .com to .xyz and .xxx.",
+        "emotion": "surprise",
+        "format": "Visual Evolution Timeline",
+        "hook": "You've seen .com and .org, but have you ever wondered why .xyz exists?",
+        "scores": {
+          "youtube": 8,
+          "tiktok": 8,
+          "instagram": 8
+        },
+        "why": "Strong Wikipedia signals; blends technology and psychology of branding, making it highly shareable.",
+        "hashtags": {
+          "youtube": [
+            "#technology",
+            "#internet",
+            "#didyouknow"
+          ],
+          "tiktok": [
+            "#techfacts",
+            "#webdesign",
+            "#internet history"
+          ],
+          "instagram": [
+            "#techtrends",
+            "#digitalworld",
+            "#coding"
+          ]
+        }
+      },
+      {
+        "topic": "Ansel Adams and the Science of Light",
+        "angle": "How Adams invented the 'Zone System' to treat photography as a precise chemical and mathematical science.",
+        "emotion": "awe",
+        "format": "The 'Secret Mechanism' (How a master creates a result)",
+        "hook": "This man didn't just take photos; he invented a way to see light...",
+        "scores": {
+          "youtube": 7,
+          "tiktok": 8,
+          "instagram": 10
+        },
+        "why": "High Wikipedia interest; Instagram's visual nature makes the 'Zone System' explanation highly satisfying.",
+        "hashtags": {
+          "youtube": [
+            "#photography",
+            "#science",
+            "#art"
+          ],
+          "tiktok": [
+            "#creativeprocess",
+            "#learnontiktok",
+            "#visuals"
+          ],
+          "instagram": [
+            "#anseladams",
+            "#photographylovers",
+            "#blackandwhite"
+          ]
+        }
+      },
+      {
+        "topic": "The Invention of the S&P 500 Index",
+        "angle": "The logistical invention of the 'index'—how a simple list of companies became the global heartbeat of economic health.",
+        "emotion": "surprise",
+        "format": "The 'Secret Mechanism' (How a system works)",
+        "hook": "What if I told you a simple list of companies controls the world's economy?",
+        "scores": {
+          "youtube": 8,
+          "tiktok": 7,
+          "instagram": 9
+        },
+        "why": "Google Trends signal; focuses on the invention/system rather than investment tips, keeping it monetization-safe.",
+        "hashtags": {
+          "youtube": [
+            "#financehistory",
+            "#economics",
+            "#invention"
+          ],
+          "tiktok": [
+            "#moneyfacts",
+            "#businesshistory",
+            "#didyouknow"
+          ],
+          "instagram": [
+            "#economicgrowth",
+            "#marketinsights",
+            "#historyofmoney"
+          ]
+        }
+      }
+    ],
+    "formats": [
+      "The 'Paradox' Explainer (Small thing vs Big thing)",
+      "Visual Evolution Timeline (Simple to Complex)",
+      "The 'Secret Mechanism' (Revealing the hidden logic of a system)",
+      "High-Contrast Comparison (Wide vs Zoom / Old vs New)"
+    ],
+    "hook_styles": [
+      "The Engineering Paradox: 'How does [Small X] stop [Massive Y]?'",
+      "The Hidden Logic: 'You use this every day, but you didn't know it started like this...'",
+      "The Cosmic Shift: 'The [World/Universe] is about to look different because of this...'",
+      "The Secret Origin: 'Most people think [X] happened, but the truth is much stranger...'"
+    ],
+    "platform_notes": {
+      "youtube": "Prioritize high-contrast engineering and 'how it works' visuals to capture the current Shorts trend.",
+      "tiktok": "Focus on 'educational storytelling' and curiosity gaps in the first 3 seconds to maintain retention.",
+      "instagram": "Lean into the aesthetic and artistic side of science (like the Ansel Adams and Space topics) for higher shareability."
+    },
+    "youtube_top": [
+      {
+        "title": "सिर्फ़ २० टन का छोटा Anchor २ लाख टन के विशाल Ship को कैसे रोकता है? 😱 #shorts #shortsfeed",
+        "views": 7766918,
+        "views_per_day": 1462192,
+        "likes": 224782,
+        "comments": 240,
+        "channel": "FACT RADAR"
+      },
+      {
+        "title": "विज्ञान के 15 हैरान कर देने वाले प्रयोग 😱 | Science Experiments You Must See! #shorts #sciencefacts",
+        "views": 6046322,
+        "views_per_day": 1243068,
+        "likes": 0,
+        "comments": 151,
+        "channel": "Science Lab Hindi"
+      },
+      {
+        "title": "10 weird things you didn't know about Ariana Grande #shorts",
+        "views": 2115766,
+        "views_per_day": 496682,
+        "likes": 53402,
+        "comments": 128,
+        "channel": "PanelCast"
+      },
+      {
+        "title": "Is Drinking Water After Eating Bad? #shorts  #facts #viral #science #ytshorts #documentary",
+        "views": 1834533,
+        "views_per_day": 391574,
+        "likes": 56826,
+        "comments": 801,
+        "channel": "Meanwhile Mayank"
+      },
+      {
+        "title": "Why Do We Pour Water Into Water Motor#shorts #ytshorts #science #facts #motor #water #pump #borewell",
+        "views": 801661,
+        "views_per_day": 349333,
+        "likes": 3798,
+        "comments": 2,
+        "channel": "IT'S NEXUS"
+      },
+      {
+        "title": "चॉकलेट Under The Microscope 😜🔬 #shorts #chocolate #millionaire #facts",
+        "views": 1661572,
+        "views_per_day": 342437,
+        "likes": 0,
+        "comments": 1021,
+        "channel": "Desi Facts 70"
+      },
+      {
+        "title": "The Evolution of Bicycles 🚲 | From Wooden Bikes to Electric Bikes  #shorts#bicycleevolution",
+        "views": 1997433,
+        "views_per_day": 317450,
+        "likes": 0,
+        "comments": 29,
+        "channel": "3D crime today"
+      },
+      {
+        "title": "Human Anatomy: The Terrifying Truth Behind This Bizarre Medical! #shorts #youtubeshorts #ytshor",
+        "views": 1353075,
+        "views_per_day": 316346,
+        "likes": 23594,
+        "comments": 40,
+        "channel": "Fact Shorts Telugu"
+      }
+    ],
+    "tiktok": {
+      "platform": "TikTok",
+      "topics": [
+        {
+          "topic": "The Nancy Grace Roman Space Telescope",
+          "why": "Fits the space and technology niche perfectly. It allows for a visual explanation of how this telescope differs from James Webb, focusing on its wide field of view to uncover dark energy.",
+          "evidence": "wikipedia_most_read_yesterday"
+        },
+        {
+          "topic": "The Concept of Primitive Accumulation",
+          "why": "Fits the history of money niche. It explains the surprising historical process of how wealth was first concentrated, providing an original insight into modern economics without giving financial advice.",
+          "evidence": "wikipedia_most_read_yesterday"
+        },
+        {
+          "topic": "The Evolution of Internet Domain Names (.xyz, .xxx)",
+          "why": "Fits the technology niche. A surprising look at how the internet's naming system expanded beyond .com and the logic/history behind these specific extensions.",
+          "evidence": "wikipedia_most_read_yesterday"
+        },
+        {
+          "topic": "Ansel Adams and the Science of Light",
+          "why": "Fits the inventions and history niche. Explaining the 'Zone System' Adams invented to control contrast in photography as a blend of art and science.",
+          "evidence": "wikipedia_most_read_yesterday"
+        },
+        {
+          "topic": "The Tech Behind Remote Play (PlayStation Portal)",
+          "why": "Fits the technology niche. A breakdown of how low-latency streaming works to allow a handheld device to mirror a console in real-time.",
+          "evidence": "google_trends_today"
+        },
+        {
+          "topic": "The Psychology of Visual Perception ('You Can See Everything')",
+          "why": "Fits the psychology and human body niche. An exploration of how the brain interprets visual data and the limits of human sight.",
+          "evidence": "wikipedia_most_read_yesterday"
+        }
+      ],
+      "formats": [
+        "Split-screen with satisfying 'oddly satisfying' footage on bottom and AI-generated historical/space visuals on top",
+        "Fast-paced 'Storytime' with a voiceover and rapid-fire image overlays",
+        "The 'Wait for it' loop where the conclusion of the fact leads directly back into the hook"
+      ],
+      "hooks": [
+        "The universe is about to look very different because of this...",
+        "You've seen .com and .org, but have you ever wondered why .xyz exists?",
+        "Most people think money started this way, but the truth is much stranger...",
+        "This man didn't just take photos; he invented a way to see light..."
+      ],
+      "hashtags": [
+        "#learnontiktok",
+        "#spacefacts",
+        "#historybuff",
+        "#techsecrets",
+        "#didyouknow",
+        "#psychologyfacts"
+      ],
+      "notes": "Current TikTok trends favor 'educational storytelling' that feels like a secret being revealed. Avoid overly academic tones; use 'curiosity gaps' in the first 3 seconds to maintain retention.",
+      "researched_with": "today's real trend data"
+    }
   }
- },
- "standalone_count": 1
 }
