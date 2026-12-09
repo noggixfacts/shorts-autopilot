@@ -92,15 +92,93 @@ def youtube_shorts_data(cfg: dict) -> list[dict]:
     return out[:20]
 
 
-def _platform(cfg: dict, platform: str) -> dict:
+UA = {"User-Agent": "Mozilla/5.0 (noggix-shorts-autopilot trend research)"}
+
+
+def free_signals() -> dict:
+    """Real, key-free trend data that doesn't need Gemini: what people search (Google Trends daily RSS),
+    what they read (Wikipedia's most-viewed articles yesterday) and what they upvote as fascinating facts
+    (Reddit r/todayilearned, top of the week)."""
+    import re
+    import xml.etree.ElementTree as ET
+    out: dict = {}
+    gt = []
+    for geo in ("US", "GB", "AU"):
+        try:
+            r = requests.get(f"https://trends.google.com/trending/rss?geo={geo}", headers=UA, timeout=30)
+            root = ET.fromstring(r.content)
+            for it in root.iter("item"):
+                title = (it.findtext("title") or "").strip()
+                traffic = next((c.text for c in it if c.tag.endswith("approx_traffic")), "")
+                if title:
+                    gt.append(f"{title} ({geo}, {traffic})")
+        except Exception as e:  # noqa: BLE001
+            log(f"Google Trends {geo} unavailable: {str(e)[:80]}")
+    out["google_trends_today"] = gt[:45]
     try:
-        r = llm.ask_json(PLATFORM.format(platform=platform, date=dt.date.today().isoformat(),
-                                         niche=cfg["channel"]["niche"]), cfg, temperature=0.4, search=True)
-        log(f"Trends on {platform}: {[x.get('topic') for x in (r.get('topics') or [])][:8]}")
-        return r
+        y = dt.date.today() - dt.timedelta(days=1)
+        r = requests.get(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/"
+                         f"{y:%Y/%m/%d}", headers=UA, timeout=30)
+        arts = r.json()["items"][0]["articles"]
+        skip = re.compile(r"^(Main_Page|Special:|Wikipedia:|Portal:|File:|Help:|Talk:|Category:)|-$|^Deaths_in")
+        out["wikipedia_most_read_yesterday"] = [f"{a['article'].replace('_', ' ')} ({a['views']:,})"
+                                                for a in arts if not skip.search(a["article"])][:30]
     except Exception as e:  # noqa: BLE001
-        log(f"Trend research for {platform} unavailable ({str(e)[:120]})")
-        return {}
+        log(f"Wikipedia top articles unavailable: {str(e)[:80]}")
+    try:
+        r = requests.get("https://www.reddit.com/r/todayilearned/top.json?t=week&limit=30", headers=UA, timeout=30)
+        out["reddit_todayilearned_top_week"] = [f"{c['data']['title'][:140]} ({c['data']['score']:,} upvotes)"
+                                                for c in r.json()["data"]["children"]]
+    except Exception as e:  # noqa: BLE001
+        log(f"Reddit TIL unavailable: {str(e)[:80]}")
+    log("Free trend signals: " + ", ".join(f"{k} {len(v)}" for k, v in out.items()))
+    return out
+
+
+def _groq_search(prompt: str) -> dict:
+    """Groq's compound models search the web themselves (free key, separate from Gemini's quota)."""
+    import os
+    key = os.environ.get("GROQ_API_KEY", "").strip()
+    if not key:
+        raise RuntimeError("no Groq key")
+    for model in ("groq/compound", "groq/compound-mini"):
+        r = requests.post("https://api.groq.com/openai/v1/chat/completions", timeout=180,
+                          headers={"Authorization": f"Bearer {key}"},
+                          json={"model": model, "messages": [{"role": "user", "content": prompt + "\nReply with JSON only."}]})
+        if r.status_code == 200:
+            return llm._parse(r.json()["choices"][0]["message"].get("content") or "")
+    raise RuntimeError(f"Groq search HTTP {r.status_code}")
+
+
+OFFLINE = """Live web search is unavailable today, so research {platform} from this REAL data instead (gathered
+today), plus what you know about which formats work on {platform}:
+{signals}
+{platform_extra}
+Find the topics in this data that fit a faceless channel about {niche} and would work on {platform} as
+true, family-friendly stories or explanations (no tragedies, politics, real private people, gossip, or
+health/money/legal advice). Return the same JSON as below.
+{schema}"""
+
+
+def _platform(cfg: dict, platform: str, signals: dict, yt: list[dict]) -> dict:
+    prompt = PLATFORM.format(platform=platform, date=dt.date.today().isoformat(), niche=cfg["channel"]["niche"])
+    for how, fn in (("Google Search (Gemini)", lambda: llm.ask_json(prompt, cfg, temperature=0.4, search=True)),
+                    ("web search (Groq)", lambda: _groq_search(prompt)),
+                    ("today's real trend data", lambda: llm.ask_json(OFFLINE.format(
+                        platform=platform, niche=cfg["channel"]["niche"],
+                        signals=json.dumps(signals, ensure_ascii=False)[:6000],
+                        platform_extra=("Most-viewed Shorts this week in our niche: " + json.dumps(yt[:12], ensure_ascii=False))
+                        if "YouTube" in platform and yt else "",
+                        schema=prompt[prompt.index("Return JSON only:"):]), cfg, temperature=0.4))):
+        try:
+            r = fn()
+            if isinstance(r, dict) and r.get("topics"):
+                r["researched_with"] = how
+                log(f"Trends on {platform} ({how}): {[x.get('topic') for x in (r.get('topics') or [])][:8]}")
+                return r
+        except Exception as e:  # noqa: BLE001
+            log(f"Trend research for {platform} with {how} unavailable ({str(e)[:100]})")
+    return {}
 
 
 def daily(cfg: dict, state: State) -> dict:
@@ -111,9 +189,11 @@ def daily(cfg: dict, state: State) -> dict:
         return cached
     if not (cfg.get("trends") or {}).get("enabled", True):
         return {}
-    research = {"youtube_shorts_top_this_week (real numbers)": youtube_shorts_data(cfg)}
+    yt = youtube_shorts_data(cfg)
+    signals = free_signals()
+    research = {"youtube_shorts_top_this_week (real numbers)": yt, "real_signals_today": signals}
     for platform in ("YouTube Shorts", "TikTok", "Instagram Reels"):
-        research[platform] = _platform(cfg, platform)
+        research[platform] = _platform(cfg, platform, signals, yt)
     if not any(research.values()):
         return cached or {}
     avoid = "\n".join(f"- {t}" for t in state.recent_topics()) or "- (none yet)"
