@@ -1,390 +1,613 @@
 {
-  "topics": [
-    "Space Time Dilation",
-    "Octopus arms",
-    "History of canned food",
-    "Sleep paralysis",
-    "Procrastination Psychology",
-    "The placebo effect and fake surgery",
-    "Human bone strength",
-    "The Dancing Plague of 1518"
-  ],
-  "sources_used": [
-    "yt:6zuREbM6YTQ",
-    "yt:GektptZH7ro",
-    "yt:L8iZTIC8gXE",
-    "yt:yHmlWMdWAfA",
-    "yt:xmpjlY3SNp0",
-    "yt:1VRWiZ989XA",
-    "yt:11fEfYfcuME",
-    "yt:dPgxElvC9C4",
-    "yt:eZ9lHG50gRg",
-    "yt:77KXshzbdow",
-    "yt:U7M6i6xtIng",
-    "yt:QN1EeqdvIuE",
-    "yt:NQi0wKi0ocs",
-    "yt:rywxlgFq-Ac",
-    "yt:VoRbPxyo2uU",
-    "yt:cQJimAKbnqA",
-    "yt:7AvuMokBeDo",
-    "yt:VuOecChbwfg"
-  ],
-  "posts": [
-    {
-      "date": "2026-12-07T06:41",
-      "kind": "scratch",
-      "title": "Canned Food Existed Before Can Openers",
-      "file": "20261207-0638-history-of-canned-food.mp4",
-      "results": {
-        "tiktok": "ok:6b165536a5bed0ae3e4542a3",
-        "youtube": "ok:6b165536a5bed0ae3e4542e0",
-        "instagram": "ok:6b165537d51de05ba65d1d5b",
-        "facebook": "error:Unknown route 'False' for facebook"
-      }
-    },
-    {
-      "date": "2026-12-07T06:42",
-      "kind": "scratch",
-      "title": "Why Your Brain Paralyzes You Every Night",
-      "file": "20261207-0641-sleep-paralysis.mp4",
-      "results": {
-        "tiktok": "ok:6b165537a5bed0ae3e45434d",
-        "youtube": "ok:6b16553885735df2139ee5d9",
-        "instagram": "ok:6b165538a5bed0ae3e4543a9",
-        "facebook": "error:Unknown route 'False' for facebook"
-      }
-    },
-    {
-      "date": "2026-12-07T07:03",
-      "kind": "scratch",
-      "title": "Why procrastination is actually a brain glitch",
-      "file": "20261207-0659-procrastination-psychology.mp4",
-      "results": {
-        "tiktok": "ok:6b165a3d66486dea50ad5596",
-        "youtube": "ok:6b165a3d85735df213a1b1eb",
-        "instagram": "ok:6b165a3ed51de05ba65fc544"
-      }
-    },
-    {
-      "date": "2026-12-07T07:03",
-      "kind": "scratch",
-      "title": "Placebo Effect: Why Fake Surgery Heals Real Pain",
-      "file": "20261207-0702-the-placebo-effect-and-fake-surgery.mp4",
-      "results": {
-        "tiktok": "ok:6b165a3e171fd13e2f746d2d",
-        "youtube": "ok:6b165a3e171fd13e2f746d59",
-        "instagram": "ok:6b165a3f34ef1bbed708f14b"
-      }
-    },
-    {
-      "date": "2026-12-07T23:48",
-      "kind": "story",
-      "title": "Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1",
-      "file": "20261207-2345-stranded-on-mars-ep001-r2.mp4",
-      "results": {
-        "tiktok": "ok:6b1745d5e332f2763fb5f95e",
-        "youtube": "ok:6b1745d6445a8fbaced91d1d",
-        "instagram": "ok:6b1745d6c0d13148f7e8607e"
-      },
-      "quality": [
-        "AI review: visual_match 5/10 (Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again; Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits)"
-      ]
-    },
-    {
-      "date": "2026-12-08T18:08",
-      "kind": "scratch",
-      "title": "The terrifying mystery of the 1518 dancing plague (Part 1)",
-      "file": "20261208-1806-the-dancing-plague-of-1518-r1.mp4",
-      "results": {
-        "tiktok": "ok:6b1847a3d5d2bab5ac5bf338",
-        "youtube": "ok:6b1847ae1304fea60ba31d35",
-        "instagram": "ok:6b1847b0d5d2bab5ac5bf9ef"
-      },
-      "quality": "passed"
-    },
-    {
-      "date": "2026-12-09T02:12",
-      "kind": "story",
-      "title": "Stranded on Mars Part 1: My crew left Mars without me. On purpose.",
-      "file": "20261209-0206-stranded-on-mars-ep001-r1.mp4",
-      "results": {
-        "tiktok": "ok:6b18b918ee4647a4ea49da36",
-        "youtube": "ok:6b18b919ee4647a4ea49da7a",
-        "instagram": "ok:6b18b91903621d507159cd24"
-      },
-      "quality": [
-        "AI review: visual_match 5/10, polish 4/10, accuracy 4/10 (First frame shows an astronaut on Mars surface without a helmet and with garbled text; Character from episode 23 appears in episode 1 instead of the protagonist)"
-      ]
-    },
-    {
-      "date": "2026-12-09T18:11",
-      "kind": "scratch",
-      "title": "The city that couldn't stop dancing (Part 1)",
-      "file": "20261209-1803-the-dancing-plague-of-1518-r3.mp4",
-      "results": {
-        "tiktok": "ok:6b1999cdc66f35512b163036",
-        "youtube": "ok:6b1999d87abee60ab78437c3",
-        "instagram": "ok:6b1999dd5232f4ddc2aeddd7"
-      },
-      "quality": "passed"
-    }
-  ],
-  "story": {
-    "stranded-on-mars": {
-      "episode": 0,
-      "sol": 1,
-      "recaps": []
-    }
+ "topics": [
+  "Space Time Dilation",
+  "Octopus arms",
+  "History of canned food",
+  "Sleep paralysis",
+  "Procrastination Psychology",
+  "The placebo effect and fake surgery",
+  "Human bone strength",
+  "The Dancing Plague of 1518"
+ ],
+ "sources_used": [
+  "yt:6zuREbM6YTQ",
+  "yt:GektptZH7ro",
+  "yt:L8iZTIC8gXE",
+  "yt:yHmlWMdWAfA",
+  "yt:xmpjlY3SNp0",
+  "yt:1VRWiZ989XA",
+  "yt:11fEfYfcuME",
+  "yt:dPgxElvC9C4",
+  "yt:eZ9lHG50gRg",
+  "yt:77KXshzbdow",
+  "yt:U7M6i6xtIng",
+  "yt:QN1EeqdvIuE",
+  "yt:NQi0wKi0ocs",
+  "yt:rywxlgFq-Ac",
+  "yt:VoRbPxyo2uU",
+  "yt:cQJimAKbnqA",
+  "yt:7AvuMokBeDo",
+  "yt:VuOecChbwfg"
+ ],
+ "posts": [
+  {
+   "date": "2026-12-07T06:41",
+   "kind": "scratch",
+   "title": "Canned Food Existed Before Can Openers",
+   "file": "20261207-0638-history-of-canned-food.mp4",
+   "results": {
+    "tiktok": "ok:6b165536a5bed0ae3e4542a3",
+    "youtube": "ok:6b165536a5bed0ae3e4542e0",
+    "instagram": "ok:6b165537d51de05ba65d1d5b",
+    "facebook": "error:Unknown route 'False' for facebook"
+   }
   },
-  "held": [],
-  "last_run": {
-    "time": "2026-12-09T18:11",
-    "mode": "auto",
-    "dry_run": false,
-    "errors": [],
-    "report": [
-      "Shorts Autopilot run 2026-12-09 18:11 UTC",
-      "• The city that couldn't stop dancing (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-1803-the-dancing-plague-of-1518-r3.mp4"
-    ],
-    "insights": [
-      "instagram: 2 posts, reactions 9, comments 0, engagementRate 225, views 34, shares 1, saves 7, totalTimeWatched 7.76, averageTimeWatched 42.22, reach 24",
-      "tiktok: 2 posts, reactions 7, comments 0, engagementRate 105.95, views 86, shares 0, reach 0, totalTimeWatched 6.88, averageTimeWatched 29.78",
-      "youtube: 3 posts, reactions 2, comments 0, engagementRate 5.26, views 38",
-      "top: tiktok 84 views - Hundreds of people danced non-stop for weeks until they coll",
-      "top: youtube 38 views - Why do we procrastinate on things we want to do? Send this t",
-      "top: instagram 28 views - Why do we procrastinate on things we want to do? Send this t",
-      "top: instagram 6 views - Hundreds of people danced non-stop for weeks until they coll",
-      "top: tiktok 2 views - Why do we procrastinate on things we want to do? Send this t"
-    ],
-    "log": [
-      "[18:03:09] Part 2 waits: its Part 1 is still held for rework",
-      "[18:03:09] No new standalone: Part 1 is being remade this run instead of a new video",
-      "[18:03:09] Retrying a held video: The city that couldn't stop dancing",
-      "[18:04:13] Voice cues: 10 emotion tags added",
-      "[18:04:23] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[18:04:30] Gemini voice: word timings matched 98% of the script",
-      "[18:04:30] Voice pauses tightened: 11 cut, 2.1s shorter",
-      "[18:06:09] Depth model loaded",
-      "[18:07:42] Standalone pictures: 16 drawn for 16 shots, animated",
-      "[18:11:13] AI review: {'hook': 9, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
-      "[18:11:13] Quality check passed: The city that couldn't stop dancing (Part 1)",
-      "[18:11:24] Posting: The city that couldn't stop dancing (Part 1)",
-      "[18:11:24] Buffer channels found: tiktok, instagram, youtube",
-      "[18:11:35]   tiktok: posted (6b1999cdc66f35512b163036)",
-      "[18:11:41]   youtube: posted (6b1999d87abee60ab78437c3)",
-      "[18:11:52]   instagram: posted (6b1999dd5232f4ddc2aeddd7)",
-      "[18:11:52] Shorts Autopilot run 2026-12-09 18:11 UTC\n• The city that couldn't stop dancing (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-1803-the-dancing-plague-of-1518-r3.mp4",
-      "[18:11:52] Insights: 7 posts tracked; views by platform {'youtube': 38.0, 'instagram': 34.0, 'tiktok': 86.0}; YouTube {'subscribers': 4, 'views': 232, 'videos': 1}"
-    ]
+  {
+   "date": "2026-12-07T06:42",
+   "kind": "scratch",
+   "title": "Why Your Brain Paralyzes You Every Night",
+   "file": "20261207-0641-sleep-paralysis.mp4",
+   "results": {
+    "tiktok": "ok:6b165537a5bed0ae3e45434d",
+    "youtube": "ok:6b16553885735df2139ee5d9",
+    "instagram": "ok:6b165538a5bed0ae3e4543a9",
+    "facebook": "error:Unknown route 'False' for facebook"
+   }
   },
-  "part2_pending": {
+  {
+   "date": "2026-12-07T07:03",
+   "kind": "scratch",
+   "title": "Why procrastination is actually a brain glitch",
+   "file": "20261207-0659-procrastination-psychology.mp4",
+   "results": {
+    "tiktok": "ok:6b165a3d66486dea50ad5596",
+    "youtube": "ok:6b165a3d85735df213a1b1eb",
+    "instagram": "ok:6b165a3ed51de05ba65fc544"
+   }
+  },
+  {
+   "date": "2026-12-07T07:03",
+   "kind": "scratch",
+   "title": "Placebo Effect: Why Fake Surgery Heals Real Pain",
+   "file": "20261207-0702-the-placebo-effect-and-fake-surgery.mp4",
+   "results": {
+    "tiktok": "ok:6b165a3e171fd13e2f746d2d",
+    "youtube": "ok:6b165a3e171fd13e2f746d59",
+    "instagram": "ok:6b165a3f34ef1bbed708f14b"
+   }
+  },
+  {
+   "date": "2026-12-07T23:48",
+   "kind": "story",
+   "title": "Left Behind on Mars: Sol 1 | Stranded on Mars Ep 1",
+   "file": "20261207-2345-stranded-on-mars-ep001-r2.mp4",
+   "results": {
+    "tiktok": "ok:6b1745d5e332f2763fb5f95e",
+    "youtube": "ok:6b1745d6445a8fbaced91d1d",
+    "instagram": "ok:6b1745d6c0d13148f7e8607e"
+   },
+   "quality": [
+    "AI review: visual_match 5/10 (Severe character inconsistency: the protagonist switches from a young Black woman in Frame 1 to an older white man in Frame 2, then back again; Frame 3 introduces completely mismatched cartoon kid characters walking on Mars without space suits)"
+   ]
+  },
+  {
+   "date": "2026-12-08T18:08",
+   "kind": "scratch",
+   "title": "The terrifying mystery of the 1518 dancing plague (Part 1)",
+   "file": "20261208-1806-the-dancing-plague-of-1518-r1.mp4",
+   "results": {
+    "tiktok": "ok:6b1847a3d5d2bab5ac5bf338",
+    "youtube": "ok:6b1847ae1304fea60ba31d35",
+    "instagram": "ok:6b1847b0d5d2bab5ac5bf9ef"
+   },
+   "quality": "passed"
+  },
+  {
+   "date": "2026-12-09T02:12",
+   "kind": "story",
+   "title": "Stranded on Mars Part 1: My crew left Mars without me. On purpose.",
+   "file": "20261209-0206-stranded-on-mars-ep001-r1.mp4",
+   "results": {
+    "tiktok": "ok:6b18b918ee4647a4ea49da36",
+    "youtube": "ok:6b18b919ee4647a4ea49da7a",
+    "instagram": "ok:6b18b91903621d507159cd24"
+   },
+   "quality": [
+    "AI review: visual_match 5/10, polish 4/10, accuracy 4/10 (First frame shows an astronaut on Mars surface without a helmet and with garbled text; Character from episode 23 appears in episode 1 instead of the protagonist)"
+   ]
+  },
+  {
+   "date": "2026-12-09T18:11",
+   "kind": "scratch",
+   "title": "The city that couldn't stop dancing (Part 1)",
+   "file": "20261209-1803-the-dancing-plague-of-1518-r3.mp4",
+   "results": {
+    "tiktok": "ok:6b1999cdc66f35512b163036",
+    "youtube": "ok:6b1999d87abee60ab78437c3",
+    "instagram": "ok:6b1999dd5232f4ddc2aeddd7"
+   },
+   "quality": "passed"
+  }
+ ],
+ "story": {
+  "stranded-on-mars": {
+   "episode": 0,
+   "sol": 1,
+   "recaps": []
+  }
+ },
+ "held": [
+  {
+   "title": "The city that couldn't stop dancing",
+   "recipe": {
+    "kind": "scratch",
     "idea": {
-      "topic": "The Dancing Plague of 1518",
-      "hook_text": "The cure? More dancing",
-      "title": "The cure for the dancing plague was more dancing",
-      "caption": "Strasbourg's 1518 'cure' was to let them dance even more. Could stress really do this to a body?",
-      "hashtags": [
-        "dancingplague",
-        "history",
-        "masshysteria",
-        "weirdhistory"
+     "topic": "The Dancing Plague of 1518",
+     "hook_text": "A city that couldn't stop dancing",
+     "title": "The city that couldn't stop dancing",
+     "caption": "In 1518 a whole city started dancing and couldn't stop. What do you think caused it?",
+     "hashtags": [
+      "dancingplague",
+      "history",
+      "strasbourg",
+      "weirdhistory"
+     ],
+     "platform_hashtags": {
+      "tiktok": [
+       "historytok",
+       "dancingplague",
+       "weirdhistory",
+       "storytime"
       ],
-      "platform_hashtags": {
-        "tiktok": [
-          "historytok",
-          "dancingplague",
-          "weirdhistory",
-          "storytime"
-        ],
-        "youtube": [
-          "dancing plague 1518",
-          "history mysteries"
-        ],
-        "instagram": [
-          "historyfacts",
-          "weirdhistory",
-          "medievalhistory",
-          "historymystery"
-        ]
-      },
-      "sentences": [
-        {
-          "text": "The doctors' cure for the dancing plague? More dancing.",
-          "shots": [
-            {
-              "words": "The doctors' cure for the dancing plague?",
-              "scene": "Medieval physicians in dark robes leaning over an old book by candlelight",
-              "camera": "close-up",
-              "fx": [
-                "flicker"
-              ]
-            },
-            {
-              "words": "More dancing.",
-              "scene": "Medieval musicians with drums and fiddles playing while townspeople dance",
-              "camera": "medium",
-              "fx": []
-            }
-          ],
-          "visual": "medieval musicians"
-        },
-        {
-          "text": "Yesterday: in 1518, hundreds in Strasbourg couldn't stop dancing.",
-          "shots": [
-            {
-              "words": "Yesterday: in 1518, hundreds in Strasbourg",
-              "scene": "Wide view of the medieval Strasbourg town square with the Gothic cathedral spire",
-              "camera": "extreme wide",
-              "fx": []
-            },
-            {
-              "words": "couldn't stop dancing.",
-              "scene": "Exhausted medieval townspeople dancing in the cobbled street",
-              "camera": "medium",
-              "fx": [
-                "dust"
-              ]
-            }
-          ],
-          "visual": "medieval crowd"
-        },
-        {
-          "text": "Doctors blamed overheated blood and said the only cure was to dance it out.",
-          "shots": [
-            {
-              "words": "Doctors blamed overheated blood",
-              "scene": "A medieval physician pointing at a parchment chart of the human body with glowing red veins",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "and said the only cure was to dance it out.",
-              "scene": "A medieval physician gesturing toward a dancing crowd, telling them to keep going",
-              "camera": "medium",
-              "fx": []
-            }
-          ],
-          "visual": "medieval medicine"
-        },
-        {
-          "text": "So the city cleared guild halls, built a wooden stage and even hired musicians.",
-          "shots": [
-            {
-              "words": "So the city cleared guild halls,",
-              "scene": "Workers carrying benches out of a large medieval guild hall with wooden beams",
-              "camera": "wide",
-              "fx": []
-            },
-            {
-              "words": "built a wooden stage",
-              "scene": "Carpenters hammering together a wooden stage in the town square",
-              "camera": "medium",
-              "fx": []
-            },
-            {
-              "words": "and even hired musicians.",
-              "scene": "A band of medieval musicians with pipes, drums and fiddles climbing onto the stage",
-              "camera": "low angle",
-              "fx": []
-            }
-          ],
-          "visual": "wooden stage"
-        },
-        {
-          "text": "More people joined.",
-          "shots": [
-            {
-              "words": "More people joined.",
-              "scene": "An even bigger crowd pouring into the square to dance, seen from above",
-              "camera": "top-down",
-              "fx": [
-                "dust"
-              ]
-            }
-          ],
-          "visual": "crowd"
-        },
-        {
-          "text": "Finally, the dancers were taken to a mountain shrine of Saint Vitus, given red shoes and prayed over.",
-          "shots": [
-            {
-              "words": "Finally, the dancers were taken to a mountain shrine of Saint Vitus,",
-              "scene": "A line of weary medieval people walking up a forest mountain path toward a small stone chapel",
-              "camera": "wide",
-              "fx": []
-            },
-            {
-              "words": "given red shoes",
-              "scene": "Hands holding out a pair of simple red leather shoes",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "and prayed over.",
-              "scene": "Kneeling medieval dancers inside a candlelit stone chapel, heads bowed",
-              "camera": "medium",
-              "fx": [
-                "flicker"
-              ]
-            }
-          ],
-          "visual": "mountain chapel"
-        },
-        {
-          "text": "Slowly, the plague faded.",
-          "shots": [
-            {
-              "words": "Slowly, the plague faded.",
-              "scene": "A quiet empty town square at dawn, a few people resting on the steps",
-              "camera": "wide",
-              "fx": []
-            }
-          ],
-          "visual": "empty square"
-        },
-        {
-          "text": "Today, many historians think it was mass psychogenic illness: extreme stress from famine and disease, spreading from person to person.",
-          "shots": [
-            {
-              "words": "Today, many historians think it was mass psychogenic illness:",
-              "scene": "A glowing human brain with waves of light spreading outward",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "extreme stress from famine and disease,",
-              "scene": "Empty market stalls and thin, worried medieval villagers in a hungry town",
-              "camera": "medium",
-              "fx": []
-            },
-            {
-              "words": "spreading from person to person.",
-              "scene": "A chain of medieval people, each catching the dance from the next, glowing lines between them",
-              "camera": "wide",
-              "fx": []
-            }
-          ],
-          "visual": "stress"
-        },
-        {
-          "text": "Could panic really move your body like that?",
-          "shots": [
-            {
-              "words": "Could panic really move your body like that?",
-              "scene": "A lone medieval dancer frozen mid-spin in a beam of light, looking straight at the viewer",
-              "camera": "low angle",
-              "fx": []
-            }
-          ],
-          "visual": "dancer"
-        }
+      "youtube": [
+       "dancing plague 1518",
+       "history mysteries"
+      ],
+      "instagram": [
+       "historyfacts",
+       "weirdhistory",
+       "medievalhistory",
+       "historymystery"
       ]
+     },
+     "sentences": [
+      {
+       "text": "In 1518, a whole city couldn't stop dancing.",
+       "shots": [
+        {
+         "words": "In 1518, a whole city",
+         "scene": "A crowded medieval town square in Strasbourg with timber-framed houses and a tall Gothic cathedral spire, townspeople in 16th-century clothes",
+         "camera": "extreme wide",
+         "fx": []
+        },
+        {
+         "words": "couldn't stop dancing.",
+         "scene": "Dozens of medieval townspeople dancing wildly in a cobbled street, exhausted faces, arms flailing, dust in the air",
+         "camera": "medium",
+         "fx": [
+          "dust"
+         ]
+        }
+       ],
+       "visual": "medieval town dancing"
+      },
+      {
+       "text": "One July morning in Strasbourg, a woman named Frau Troffea stepped into the street and began to dance.",
+       "shots": [
+        {
+         "words": "One July morning in Strasbourg,",
+         "scene": "Sunrise over the rooftops of a medieval walled city, warm summer light",
+         "camera": "wide",
+         "fx": []
+        },
+        {
+         "words": "a woman named Frau Troffea stepped into the street",
+         "scene": "A medieval woman in a plain linen dress and white headscarf stepping out of a wooden doorway onto a cobbled street",
+         "camera": "medium",
+         "fx": []
+        },
+        {
+         "words": "and began to dance.",
+         "scene": "The same medieval woman spinning alone in the empty street, eyes closed, skirt swirling, neighbours peeking from windows",
+         "camera": "low angle",
+         "fx": []
+        }
+       ],
+       "visual": "woman dancing street"
+      },
+      {
+       "text": "There was no music, and she didn't stop.",
+       "shots": [
+        {
+         "words": "There was no music,",
+         "scene": "A silent empty medieval street with a dropped lute lying on the cobbles",
+         "camera": "close-up",
+         "fx": []
+        },
+        {
+         "words": "and she didn't stop.",
+         "scene": "The medieval woman still dancing as the sun sets behind her, long shadows, tired face",
+         "camera": "wide",
+         "fx": []
+        }
+       ],
+       "visual": "silent street"
+      },
+      {
+       "text": "She kept going for days.",
+       "shots": [
+        {
+         "words": "She kept going for days.",
+         "scene": "The medieval woman dancing under a starry night sky in the town square, a single lantern glowing",
+         "camera": "wide",
+         "fx": [
+          "stars"
+         ]
+        }
+       ],
+       "visual": "night dancing"
+      },
+      {
+       "text": "Within a week, dozens of strangers had joined her.",
+       "shots": [
+        {
+         "words": "Within a week,",
+         "scene": "A wall calendar of carved wooden tally marks being scratched by a hand",
+         "camera": "extreme close-up",
+         "fx": []
+        },
+        {
+         "words": "dozens of strangers had joined her.",
+         "scene": "Dozens of medieval men and women dancing together in the street, some barefoot, frightened expressions",
+         "camera": "wide",
+         "fx": [
+          "dust"
+         ]
+        }
+       ],
+       "visual": "crowd dancing"
+      },
+      {
+       "text": "By August, some accounts say hundreds were dancing in the streets, exhausted and terrified, unable to stop.",
+       "shots": [
+        {
+         "words": "By August, some accounts say hundreds",
+         "scene": "A huge crowd of medieval people dancing across a whole town square seen from above",
+         "camera": "top-down",
+         "fx": [
+          "dust"
+         ]
+        },
+        {
+         "words": "were dancing in the streets, exhausted and terrified,",
+         "scene": "Close-up of a sweating, terrified medieval man dancing, eyes wide with fear",
+         "camera": "close-up",
+         "fx": []
+        },
+        {
+         "words": "unable to stop.",
+         "scene": "Worn-out leather shoes with torn soles still moving on the cobblestones",
+         "camera": "extreme close-up",
+         "fx": []
+        }
+       ],
+       "visual": "exhausted crowd"
+      },
+      {
+       "text": "Some reportedly collapsed and never got up.",
+       "shots": [
+        {
+         "words": "Some reportedly collapsed and never got up.",
+         "scene": "A medieval dancer collapsing onto the cobbles while others keep dancing around him, dramatic shadows",
+         "camera": "low angle",
+         "fx": []
+        }
+       ],
+       "visual": "collapse"
+      },
+      {
+       "text": "Then the city's doctors announced their cure.",
+       "shots": [
+        {
+         "words": "Then the city's doctors announced their cure.",
+         "scene": "Stern medieval physicians in dark robes and caps standing on the town hall steps, one raising a scroll before a worried crowd",
+         "camera": "medium",
+         "fx": []
+        }
+       ],
+       "visual": "medieval doctors"
+      },
+      {
+       "text": "It made everything worse.",
+       "shots": [
+        {
+         "words": "It made everything worse.",
+         "scene": "An even larger crowd dancing frantically in the square at dusk, torches burning, chaos",
+         "camera": "wide",
+         "fx": [
+          "smoke"
+         ]
+        }
+       ],
+       "visual": "chaos crowd"
+      },
+      {
+       "text": "Follow for part two.",
+       "shots": [
+        {
+         "words": "Follow for part two.",
+         "scene": "A single worn red shoe lying on the cobblestones in a beam of light",
+         "camera": "close-up",
+         "fx": []
+        }
+       ],
+       "visual": "red shoe"
+      }
+     ]
     },
     "ep": {
-      "name": "The Dancing Plague",
-      "part": 2,
-      "of": 2
+     "name": "The Dancing Plague",
+     "part": 1,
+     "of": 2
+    },
+    "used": [],
+    "seed_shift": 0
+   },
+   "problems": [
+    "rebuilt with the fixed voice: the first posted version read its delivery cues aloud and was too fast; deleted from TikTok, YouTube and Instagram on 9 Dec 2026"
+   ],
+   "tries": 0,
+   "date": "2026-12-09T19:20"
+  }
+ ],
+ "last_run": {
+  "time": "2026-12-09T18:11",
+  "mode": "auto",
+  "dry_run": false,
+  "errors": [],
+  "report": [
+   "Shorts Autopilot run 2026-12-09 18:11 UTC",
+   "• The city that couldn't stop dancing (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-1803-the-dancing-plague-of-1518-r3.mp4"
+  ],
+  "insights": [
+   "instagram: 2 posts, reactions 9, comments 0, engagementRate 225, views 34, shares 1, saves 7, totalTimeWatched 7.76, averageTimeWatched 42.22, reach 24",
+   "tiktok: 2 posts, reactions 7, comments 0, engagementRate 105.95, views 86, shares 0, reach 0, totalTimeWatched 6.88, averageTimeWatched 29.78",
+   "youtube: 3 posts, reactions 2, comments 0, engagementRate 5.26, views 38",
+   "top: tiktok 84 views - Hundreds of people danced non-stop for weeks until they coll",
+   "top: youtube 38 views - Why do we procrastinate on things we want to do? Send this t",
+   "top: instagram 28 views - Why do we procrastinate on things we want to do? Send this t",
+   "top: instagram 6 views - Hundreds of people danced non-stop for weeks until they coll",
+   "top: tiktok 2 views - Why do we procrastinate on things we want to do? Send this t"
+  ],
+  "log": [
+   "[18:03:09] Part 2 waits: its Part 1 is still held for rework",
+   "[18:03:09] No new standalone: Part 1 is being remade this run instead of a new video",
+   "[18:03:09] Retrying a held video: The city that couldn't stop dancing",
+   "[18:04:13] Voice cues: 10 emotion tags added",
+   "[18:04:23] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+   "[18:04:30] Gemini voice: word timings matched 98% of the script",
+   "[18:04:30] Voice pauses tightened: 11 cut, 2.1s shorter",
+   "[18:06:09] Depth model loaded",
+   "[18:07:42] Standalone pictures: 16 drawn for 16 shots, animated",
+   "[18:11:13] AI review: {'hook': 9, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
+   "[18:11:13] Quality check passed: The city that couldn't stop dancing (Part 1)",
+   "[18:11:24] Posting: The city that couldn't stop dancing (Part 1)",
+   "[18:11:24] Buffer channels found: tiktok, instagram, youtube",
+   "[18:11:35]   tiktok: posted (6b1999cdc66f35512b163036)",
+   "[18:11:41]   youtube: posted (6b1999d87abee60ab78437c3)",
+   "[18:11:52]   instagram: posted (6b1999dd5232f4ddc2aeddd7)",
+   "[18:11:52] Shorts Autopilot run 2026-12-09 18:11 UTC\n• The city that couldn't stop dancing (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-1803-the-dancing-plague-of-1518-r3.mp4",
+   "[18:11:52] Insights: 7 posts tracked; views by platform {'youtube': 38.0, 'instagram': 34.0, 'tiktok': 86.0}; YouTube {'subscribers': 4, 'views': 232, 'videos': 1}"
+  ]
+ },
+ "part2_pending": {
+  "idea": {
+   "topic": "The Dancing Plague of 1518",
+   "hook_text": "The cure? More dancing",
+   "title": "The cure for the dancing plague was more dancing",
+   "caption": "Strasbourg's 1518 'cure' was to let them dance even more. Could stress really do this to a body?",
+   "hashtags": [
+    "dancingplague",
+    "history",
+    "masshysteria",
+    "weirdhistory"
+   ],
+   "platform_hashtags": {
+    "tiktok": [
+     "historytok",
+     "dancingplague",
+     "weirdhistory",
+     "storytime"
+    ],
+    "youtube": [
+     "dancing plague 1518",
+     "history mysteries"
+    ],
+    "instagram": [
+     "historyfacts",
+     "weirdhistory",
+     "medievalhistory",
+     "historymystery"
+    ]
+   },
+   "sentences": [
+    {
+     "text": "The doctors' cure for the dancing plague? More dancing.",
+     "shots": [
+      {
+       "words": "The doctors' cure for the dancing plague?",
+       "scene": "Medieval physicians in dark robes leaning over an old book by candlelight",
+       "camera": "close-up",
+       "fx": [
+        "flicker"
+       ]
+      },
+      {
+       "words": "More dancing.",
+       "scene": "Medieval musicians with drums and fiddles playing while townspeople dance",
+       "camera": "medium",
+       "fx": []
+      }
+     ],
+     "visual": "medieval musicians"
+    },
+    {
+     "text": "Yesterday: in 1518, hundreds in Strasbourg couldn't stop dancing.",
+     "shots": [
+      {
+       "words": "Yesterday: in 1518, hundreds in Strasbourg",
+       "scene": "Wide view of the medieval Strasbourg town square with the Gothic cathedral spire",
+       "camera": "extreme wide",
+       "fx": []
+      },
+      {
+       "words": "couldn't stop dancing.",
+       "scene": "Exhausted medieval townspeople dancing in the cobbled street",
+       "camera": "medium",
+       "fx": [
+        "dust"
+       ]
+      }
+     ],
+     "visual": "medieval crowd"
+    },
+    {
+     "text": "Doctors blamed overheated blood and said the only cure was to dance it out.",
+     "shots": [
+      {
+       "words": "Doctors blamed overheated blood",
+       "scene": "A medieval physician pointing at a parchment chart of the human body with glowing red veins",
+       "camera": "close-up",
+       "fx": []
+      },
+      {
+       "words": "and said the only cure was to dance it out.",
+       "scene": "A medieval physician gesturing toward a dancing crowd, telling them to keep going",
+       "camera": "medium",
+       "fx": []
+      }
+     ],
+     "visual": "medieval medicine"
+    },
+    {
+     "text": "So the city cleared guild halls, built a wooden stage and even hired musicians.",
+     "shots": [
+      {
+       "words": "So the city cleared guild halls,",
+       "scene": "Workers carrying benches out of a large medieval guild hall with wooden beams",
+       "camera": "wide",
+       "fx": []
+      },
+      {
+       "words": "built a wooden stage",
+       "scene": "Carpenters hammering together a wooden stage in the town square",
+       "camera": "medium",
+       "fx": []
+      },
+      {
+       "words": "and even hired musicians.",
+       "scene": "A band of medieval musicians with pipes, drums and fiddles climbing onto the stage",
+       "camera": "low angle",
+       "fx": []
+      }
+     ],
+     "visual": "wooden stage"
+    },
+    {
+     "text": "More people joined.",
+     "shots": [
+      {
+       "words": "More people joined.",
+       "scene": "An even bigger crowd pouring into the square to dance, seen from above",
+       "camera": "top-down",
+       "fx": [
+        "dust"
+       ]
+      }
+     ],
+     "visual": "crowd"
+    },
+    {
+     "text": "Finally, the dancers were taken to a mountain shrine of Saint Vitus, given red shoes and prayed over.",
+     "shots": [
+      {
+       "words": "Finally, the dancers were taken to a mountain shrine of Saint Vitus,",
+       "scene": "A line of weary medieval people walking up a forest mountain path toward a small stone chapel",
+       "camera": "wide",
+       "fx": []
+      },
+      {
+       "words": "given red shoes",
+       "scene": "Hands holding out a pair of simple red leather shoes",
+       "camera": "close-up",
+       "fx": []
+      },
+      {
+       "words": "and prayed over.",
+       "scene": "Kneeling medieval dancers inside a candlelit stone chapel, heads bowed",
+       "camera": "medium",
+       "fx": [
+        "flicker"
+       ]
+      }
+     ],
+     "visual": "mountain chapel"
+    },
+    {
+     "text": "Slowly, the plague faded.",
+     "shots": [
+      {
+       "words": "Slowly, the plague faded.",
+       "scene": "A quiet empty town square at dawn, a few people resting on the steps",
+       "camera": "wide",
+       "fx": []
+      }
+     ],
+     "visual": "empty square"
+    },
+    {
+     "text": "Today, many historians think it was mass psychogenic illness: extreme stress from famine and disease, spreading from person to person.",
+     "shots": [
+      {
+       "words": "Today, many historians think it was mass psychogenic illness:",
+       "scene": "A glowing human brain with waves of light spreading outward",
+       "camera": "close-up",
+       "fx": []
+      },
+      {
+       "words": "extreme stress from famine and disease,",
+       "scene": "Empty market stalls and thin, worried medieval villagers in a hungry town",
+       "camera": "medium",
+       "fx": []
+      },
+      {
+       "words": "spreading from person to person.",
+       "scene": "A chain of medieval people, each catching the dance from the next, glowing lines between them",
+       "camera": "wide",
+       "fx": []
+      }
+     ],
+     "visual": "stress"
+    },
+    {
+     "text": "Could panic really move your body like that?",
+     "shots": [
+      {
+       "words": "Could panic really move your body like that?",
+       "scene": "A lone medieval dancer frozen mid-spin in a beam of light, looking straight at the viewer",
+       "camera": "low angle",
+       "fx": []
+      }
+     ],
+     "visual": "dancer"
     }
+   ]
   },
-  "standalone_count": 1
+  "ep": {
+   "name": "The Dancing Plague",
+   "part": 2,
+   "of": 2
+  }
+ },
+ "standalone_count": 1
 }
