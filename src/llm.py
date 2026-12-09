@@ -125,7 +125,46 @@ def _anthropic(p: dict, prompt: str, temperature: float, images):
     raise RuntimeError(last or f"{p['name']}: failed")
 
 
+def _google_open(p: dict, prompt: str, temperature: float, images):
+    """Google's open Gemma models through the same free Gemini API key, on their own separate quota."""
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        raise RuntimeError(f"{p['name']}: no key")
+    parts = [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(i).decode()}}
+             for i in (images or [])] + [{"text": prompt + "\n\nReply with valid JSON only, no other text."}]
+    last = ""
+    for model in p.get("vision_models" if images else "models", []) or p.get("models", []):
+        tag = f"{p['name']}/{model}"
+        if tag in _DEAD:
+            continue
+        for attempt in range(2):
+            try:
+                r = requests.post(API.format(model=model), headers={"x-goog-api-key": key}, timeout=180,
+                                  json={"contents": [{"role": "user", "parts": parts}],
+                                        "generationConfig": {"temperature": temperature}})
+            except requests.RequestException as e:
+                last = f"{tag}: {e}"
+                time.sleep(5)
+                continue
+            if r.status_code == 200:
+                try:
+                    data = r.json()
+                    return _parse("".join(x.get("text", "") for x in data["candidates"][0]["content"]["parts"]))
+                except Exception as e:  # noqa: BLE001
+                    last = f"{tag}: bad response {e}"
+                    break
+            last = f"{tag}: HTTP {r.status_code} {r.text[:200]}"
+            if r.status_code == 429 or r.status_code >= 500:
+                time.sleep(8 * (attempt + 1))
+                continue
+            _DEAD.add(tag)
+            break
+    raise RuntimeError(last or f"{p['name']}: failed")
+
+
 def _provider(p: dict, prompt: str, temperature: float, images):
+    if p.get("type") == "google":
+        return _google_open(p, prompt, temperature, images)
     if p.get("type") == "anthropic":
         return _anthropic(p, prompt, temperature, images)
     return _openai_compatible(p, prompt, temperature, images)

@@ -71,6 +71,10 @@ llm:
   # Other AI providers, tried in order when Gemini is busy or its daily quota is used up
   # (OpenAI chat-completions format). A provider whose key secret isn't set is skipped.
   providers:
+    - name: gemma                  # Google's free open models, same Gemini key, separate (bigger) daily quota
+      type: google
+      models: ["gemma-3-27b-it", "gemma-3-12b-it"]
+      vision_models: ["gemma-3-27b-it"]
     - name: claude                 # Anthropic's Claude API: add an ANTHROPIC_API_KEY secret (Claude Console) to use it
       type: anthropic
       key_env: ANTHROPIC_API_KEY
@@ -87,6 +91,15 @@ llm:
       key_env: GITHUB_TOKEN
       models: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
       vision_models: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
+    - name: cerebras               # optional, free (no card): add a CEREBRAS_API_KEY secret to use it
+      url: "https://api.cerebras.ai/v1/chat/completions"
+      key_env: CEREBRAS_API_KEY
+      models: ["gpt-oss-120b", "llama-3.3-70b"]
+    - name: mistral                # optional, free "Experiment" plan: add a MISTRAL_API_KEY secret to use it
+      url: "https://api.mistral.ai/v1/chat/completions"
+      key_env: MISTRAL_API_KEY
+      models: ["mistral-small-latest"]
+      vision_models: ["mistral-small-latest"]
     - name: groq                   # optional: add a GROQ_API_KEY secret to use it
       url: "https://api.groq.com/openai/v1/chat/completions"
       key_env: GROQ_API_KEY
