@@ -43,7 +43,10 @@ quality:
   max_seconds: 60
   ai_review: true        # Gemini looks at 5 frames and scores hook, visual match, polish, accuracy
   min_score: 6           # any score below this holds the video as a draft
-  max_repairs: 2         # a failed video is refurbished (script fix + new footage/pictures) up to 2 times;
+  max_repairs: 2
+  speech_check: true          # listen to the finished voice: extra/missing words, speed
+  max_words_per_second: 3.4   # natural narration is ~2.5-3.0
+  max_end_speedup: 1.2        # last quarter may be at most 20% faster than the rest         # a failed video is refurbished (script fix + new footage/pictures) up to 2 times;
                          # if it still fails it is saved as a draft, kept, and retried in the next run
 
 # Mark posts as AI-generated where the platform supports the label.
@@ -76,18 +79,24 @@ llm:
       type: google
       models: ["gemma-4-31b-it", "gemma-4-26b-a4b-it"]
       vision_models: ["gemma-4-31b-it"]
+    - name: groq                   # optional: add a GROQ_API_KEY secret to use it
+      url: "https://api.groq.com/openai/v1/chat/completions"
+      key_env: GROQ_API_KEY       # free, no card: 1,000 requests/day per model (console.groq.com)
+      json_mode: false            # Groq's strict JSON mode rejects long scripts; the answer is parsed instead
+      models: ["openai/gpt-oss-120b", "qwen/qwen3.8-27b"]
+      vision_models: ["meta-llama/llama-4-scout-17b-16e-instruct"]
+    - name: openrouter             # optional: add an OPENROUTER_API_KEY secret to use it
+      url: "https://openrouter.ai/api/v1/chat/completions"
+      key_env: OPENROUTER_API_KEY
+      json_mode: false
+      models: ["nvidia/nemotron-3-ultra-550b-a55b:free", "google/gemma-4-31b-it:free"]   # free, no card: 50 requests/day
+
     - name: claude                 # Anthropic's Claude API: add an ANTHROPIC_API_KEY secret (Claude Console) to use it
       type: anthropic
       key_env: ANTHROPIC_API_KEY
       models: ["claude-haiku-5-5", "claude-sonnet-5-5"]
       vision_models: ["claude-haiku-5-5"]
       first_for: ["check"]         # fact-checks go to Claude first when it is set up
-    - name: cloudflare             # Workers AI text models (same account and allowance as the pictures)
-      url: "https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT_ID}/ai/v1/chat/completions"
-      key_env: CF_API_TOKEN
-      models: ["@cf/openai/gpt-oss-120b"]
-      max_tokens: 16000            # it thinks before answering: long scripts need room or the answer comes back empty
-      vision_models: ["@cf/meta/llama-4-scout-17b-16e-instruct"]
     - name: github                 # GitHub Models (free with the workflow token); answered only "OK" in Dec 2026 tests, so it may need enabling in GitHub settings
       url: "https://models.github.ai/inference/chat/completions"
       key_env: GITHUB_TOKEN
@@ -102,18 +111,12 @@ llm:
       key_env: MISTRAL_API_KEY
       models: ["mistral-small-latest"]
       vision_models: ["mistral-small-latest"]
-    - name: groq                   # optional: add a GROQ_API_KEY secret to use it
-      url: "https://api.groq.com/openai/v1/chat/completions"
-      key_env: GROQ_API_KEY       # free, no card: 1,000 requests/day per model (console.groq.com)
-      json_mode: false            # Groq's strict JSON mode rejects long scripts; the answer is parsed instead
-      models: ["openai/gpt-oss-120b", "qwen/qwen3.8-27b"]
-      vision_models: ["meta-llama/llama-4-scout-17b-16e-instruct"]
-    - name: openrouter             # optional: add an OPENROUTER_API_KEY secret to use it
-      url: "https://openrouter.ai/api/v1/chat/completions"
-      key_env: OPENROUTER_API_KEY
-      json_mode: false
-      models: ["nvidia/nemotron-3-ultra-550b-a55b:free", "google/gemma-4-31b-it:free"]   # free, no card: 50 requests/day
-
+    - name: cloudflare             # Workers AI text models (same account and allowance as the pictures)
+      url: "https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT_ID}/ai/v1/chat/completions"
+      key_env: CF_API_TOKEN
+      models: ["@cf/openai/gpt-oss-120b"]
+      max_tokens: 16000            # it thinks before answering: long scripts need room or the answer comes back empty
+      vision_models: ["@cf/meta/llama-4-scout-17b-16e-instruct"]
 voice:
   # Free Microsoft Edge voices. Others: en-US-AndrewNeural, en-GB-RyanNeural,
   # en-US-AvaNeural, en-AU-WilliamNeural (run `edge-tts --list-voices` for all).
@@ -248,3 +251,20 @@ trends:
   youtube_queries: ["facts you didn't know", "history mystery", "science facts", "space facts", "psychology facts", "nature facts"]
   youtube_max_queries: 4
   youtube_days: 7
+
+# Background music: an original bed composed for each video (src/music.py, no licences or claims).
+# The mood is picked to fit the story, the art style and the voice direction (mystery, wonder,
+# tension, playful, epic, warm, eerie), builds to the reveal, and hangs unresolved on cliffhangers.
+# It is ducked under the voice so every word stays clear.
+music:
+  enabled: true
+  volume: 1.0            # the bed is already rendered quietly (about -30 LUFS)
+  duck_threshold: 0.02   # how readily the music dips when the voice speaks
+  duck_ratio: 6
+
+insights:
+  youtube_handle: "noggixfacts"
+  days: 60
+  # posts deleted from the platforms (link fragments or Buffer post ids): left out of the stats,
+  # the dashboard and the writers' lessons. 9 Dec 2026: the first dancing-plague posts.
+  deleted_posts: ["7716996947671928085", "DgsnmzoNscc", "kNI60pbCC54"]

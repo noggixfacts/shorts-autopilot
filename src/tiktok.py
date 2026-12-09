@@ -59,6 +59,7 @@ words, 2 for longer. Each shot shows exactly what its words say, literally, as o
 "words" (the exact words it covers, in order), "scene" (subject, action, setting, lighting, mood),
 "camera" (extreme close-up, close-up, medium, wide, extreme wide, low angle, top-down, macro),
 "fx" (from: dust, storm, stars, flicker, alarm, smoke, sparks; [] if none). Vary cameras and settings.
+Never show writing: no calendars, clocks with numbers, signs, letters, documents, newspapers, books with pages, labelled maps, charts or screens with words or numbers (picture models draw them as gibberish); show the idea with objects, faces, actions and places instead.
 No text, numbers, logos, brands or real famous people's faces in any picture.
 Also give every sentence "visual": a 1-3 word stock-footage query for the same literal subject.
 

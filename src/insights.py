@@ -67,7 +67,8 @@ def _youtube_channel(cfg: dict) -> dict:
         return {}
     handle = (cfg.get("insights") or {}).get("youtube_handle", "noggixfacts")
     r = requests.get("https://www.googleapis.com/youtube/v3/channels", timeout=30,
-                     params={"part": "statistics,snippet", "forHandle": handle, "key": key})
+                     params={"part": "statistics,snippet", "forHandle": handle},
+                     headers={"X-Goog-Api-Key": key})
     items = r.json().get("items") or []
     if not items:
         return {}
@@ -107,7 +108,10 @@ def collect(cfg: dict) -> dict:
     for p in posts:                         # Buffer stops refreshing old posts: keep their last numbers
         if p["metrics"] or p["id"] not in known:
             known[p["id"]] = p
-    allp = sorted(known.values(), key=lambda p: p.get("sent", ""), reverse=True)[:300]
+    gone = [str(x) for x in ((cfg.get("insights") or {}).get("deleted_posts") or [])]
+    allp = sorted((p for p in known.values()          # posts deleted from the platforms don't count
+                   if not any(g and (g in p.get("link", "") or g == p.get("id")) for g in gone)),
+                  key=lambda p: p.get("sent", ""), reverse=True)[:300]
 
     totals: dict = {}
     for p in allp:

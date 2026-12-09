@@ -21,7 +21,7 @@ from pathlib import Path
 import requests
 import yaml
 
-from . import captions, hooks, llm, motion, render, tts, writers
+from . import captions, hooks, llm, motion, music, render, tts, writers
 from .common import ROOT, State, duration, log, run, slug
 
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -55,7 +55,7 @@ Rules (these follow how the most-followed short-form series are written):
 - CLIFFHANGER: the second-to-last sentence is the cliffhanger from the planned beat (reveal, threat,
   revelation or decision), cut ONE beat before the answer, short and punchy (under 10 words), and it
   must spell out what makes it shocking (e.g. "Fresh footprints outside. Not mine." rather than just
-  "Footprints outside."). The last sentence is exactly "Part {next} tomorrow."
+  "Footprints outside."). The last sentence is exactly "Follow for part {next}."
 - Never answer the cliffhanger or a main mystery early; open a bigger question than you close.
 - For EVERY sentence give "shots": the pictures shown while that sentence is spoken. Use 1 shot
   for a sentence under 6 words, 2 shots for 6 to 12 words and 3 shots for longer ones (a new
@@ -76,7 +76,7 @@ Rules (these follow how the most-followed short-form series are written):
   the habitat, rover or solar panels when the words are about them. A flashback of Ellis shows only
   Ellis. Characters are always DOING the action in the words (running, kneeling, fixing, shielding
   their face), never just standing and posing. Outdoors, Maya always wears her clear bubble helmet.
-  No text or writing in any picture.
+  No text or writing in any picture. Never show writing: no calendars, clocks with numbers, signs, letters, documents, newspapers, books with pages, labelled maps, charts or screens with words or numbers (picture models draw them as gibberish); show the idea with objects, faces, actions and places instead.
 
 Return JSON only:
 {{"episode_title": "3 to 6 words",
@@ -109,6 +109,31 @@ def _cast(b: dict, n: int) -> dict:
     return out
 
 
+_QUOTED = re.compile(r"[\"\u201c\u2018'][^\"\u201d\u2019']{2,80}[\"\u201d\u2019']")
+_PRE = r"(?:(?:his|her|their|wall|desk|paper|wooden|old|road|street|shop|warning|handwritten|crumpled|torn)\s+){0,3}"
+_DET = r"(?:an?|the|his|her|their)\s+"
+_WRITING = [
+    (re.compile(r"(?i)\b(screens?|displays?|monitors?|tablets?|phones?|boards?|panels?|readouts?|terminals?)\s+"
+                r"(?:that\s+)?(?:shows?|showing|displays?|displaying|reads|reading|says|saying|with)\b[^.,;]*"),
+     r"\1 glowing with simple coloured shapes"),
+    (re.compile(r"(?i),?\s*(?:with|bearing|showing) the (?:words?|text|date|number)\b[^.,;]*"), ""),
+    (re.compile(r"(?i)\b(?:" + _DET + r")?" + _PRE + r"calendars?\b(?: pages?)?"), "a flurry of blank paper pages"),
+    (re.compile(r"(?i)\b(?:" + _DET + r")?" + _PRE + r"(?:newspapers?|headlines?)\b"), "a rolled-up blank paper"),
+    (re.compile(r"(?i)\b" + _DET + _PRE + r"signs?\b"), "a blank wooden signboard"),
+    (re.compile(r"(?i)\b(?:" + _DET + r")?" + _PRE + r"(?:documents?|letters?|scrolls? with writing|book pages?)\b"),
+     "a sealed envelope"),
+]
+
+
+def clean_scene(scene: str) -> str:
+    """Take writing out of a scene before it is drawn: quoted words and things that carry text
+    (calendars, signs, screens 'showing the text ...') come out as garbled letters."""
+    s = _QUOTED.sub("", scene)
+    for rx, repl in _WRITING:
+        s = rx.sub(repl, s)
+    return re.sub(r"\s{2,}", " ", s).strip()
+
+
 def _image_prompt(b: dict, scene: str, chars: list[str], camera: str = "", line: str = "") -> str:
     """One picture prompt. The base (dome, rover, panels) is NOT added to every shot any more,
     because that made every picture look the same; the scene says where the shot is.
@@ -123,7 +148,7 @@ def _image_prompt(b: dict, scene: str, chars: list[str], camera: str = "", line:
     cam = f"Camera: {camera} shot. " if camera else ""
     said = ""
     world = "World: the planet Mars, rust-red rocky desert, thin butterscotch sky. "
-    return (f"{b['style'].strip()}. {world}{cam}Scene: {scene} {said}{cast} "
+    return (f"{b['style'].strip()}. {world}{cam}Scene: {clean_scene(scene)} {said}{cast} "
             "Keep each character's design exactly consistent. Clearly stylised 3D animation, never photorealistic. "
             "Absolutely no text, letters, numbers or words "
             "anywhere, including on screens, displays and signs (screens show only simple symbols, graphs or a "
@@ -297,7 +322,27 @@ def make_picture(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes 
         pic = _cloudflare(prompt, seed, cfg, ref) or _pollinations(prompt, seed, cfg)
     if not pic and sc.get("use_gemini_images", False):   # Gemini's free plan has no image quota
         pic = _gemini_image(prompt, models, ref)
+    if pic and _blank(pic):              # a near-black or empty picture reads as a gap: draw it again
+        log("Picture came out blank or almost black; drawing it again")
+        again = (_pollinations(prompt, seed + 97, cfg) if ref is None else _cloudflare(prompt, seed + 97, cfg, ref)) \
+            or (_cloudflare(prompt, seed + 97, cfg, ref) if ref is None else _pollinations(prompt, seed + 97, cfg))
+        if again:          # a second dark take is probably meant to be dark (night, space): keep it
+            pic = again
     return pic
+
+
+def _blank(data: bytes) -> bool:
+    """True for a picture that is nearly black or one flat colour."""
+    try:
+        import cv2
+        import numpy as np
+        img = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_GRAYSCALE)
+        if img is None:
+            return False
+        small = cv2.resize(img, (64, 112))
+        return float(small.mean()) < 22 or float(small.std()) < 7
+    except Exception:  # noqa: BLE001
+        return False
 
 
 REF_PATH = "series/art/reference.png"
@@ -442,12 +487,16 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
     tag = f"{b.get('short_name', b['title'])} · PART {n}"
     ass = captions.build_ass(words, job / "captions.ass", cfg, hook=ep.get("hook_text", ""), tag=tag,
                              total=total, outro=f"FOLLOW FOR PART {n + 1}")
-    final = render.finish_scratch(silent, voice, ass, job / f"{name}.mp4", cfg)
+    bed = music.for_video(cfg, f"episode {n} of an animated survival-mystery series", ep.get("title", ""),
+                          ep.get("sentences", []), total, job / "music.mp3", style=str(b.get("style", "")),
+                          voice=str((vcfg["voice"].get("gemini") or {}).get("performance", "")), cliffhanger=True,
+                          seed=n + seed_shift)
+    final = render.finish_scratch(silent, voice, ass, job / f"{name}.mp4", cfg, music=bed)
 
     title = f"{b['title']} Part {n}: {ep.get('title', ep.get('episode_title', ''))}"
-    caption = (f"{ep.get('caption', '')}\n{b['title']}, part {n}. Part {n + 1} drops tomorrow, follow so you "
+    caption = (f"{ep.get('caption', '')}\n{b['title']}, part {n}. Part {n + 1} is next, follow so you "
                f"don't miss it." + ("" if n == 1 else " Start from Part 1 on our profile.")).strip()
-    return {"kind": "story", "path": final, "title": title[:95], "caption": caption,
+    return {"kind": "story", "voice": tts.LAST_VOICE, "path": final, "title": title[:95], "caption": caption,
             "hashtags": ep.get("hashtags", []) + ["series", "storytime"], "credit": "",
             "platform_hashtags": ep.get("platform_hashtags") or {},
             "topic": f"{b['title']} ep {n}", "ai_images": True,

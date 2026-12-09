@@ -90,6 +90,67 @@ def _cast(short: dict, cfg: dict) -> str:
         return ""
 
 
+def _spoken_script(short: dict) -> str:
+    """The words the narrator should have said, from the video's recipe."""
+    r = short.get("recipe") or {}
+    src = r.get("idea") if short.get("kind") in ("scratch", "tiktok") else r.get("ep")
+    src = src or r.get("idea") or r.get("ep") or {}
+    return " ".join(str(x.get("text", "")) for x in (src.get("sentences") or []) if isinstance(x, dict))
+
+
+def _speech_problems(path: Path, script: str, cfg: dict) -> list[str]:
+    """Listen to the finished video: words added or missing (e.g. a delivery cue read out loud),
+    speech that is too fast, or speech that speeds up towards the end."""
+    import difflib
+    q = cfg.get("quality", {})
+    if not script.strip() or not q.get("speech_check", True):
+        return []
+    from . import clip
+    _, heard = clip.transcribe(path, cfg)
+    if not heard:
+        return ["no speech heard in the voice track"]
+    norm = lambda w: re.sub(r"[^a-z0-9]", "", str(w).lower())  # noqa: E731
+    a = [norm(w) for w in script.split() if norm(w)]
+    b = [norm(w["word"]) for w in heard if norm(w["word"])]
+    hb = [w for w in heard if norm(w["word"])]
+    sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+    missing = extra = 0
+    extra_runs: list[str] = []
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        if op == "equal":
+            continue
+        has_num = any(any(ch.isdigit() for ch in t) for t in a[i1:i2] + b[j1:j2])
+        if has_num:                    # "1518" vs "fifteen eighteen": not a real difference
+            continue
+        if op in ("delete", "replace"):
+            missing += i2 - i1
+        if op in ("insert", "replace") and (j2 - j1) - (i2 - i1 if op == "replace" else 0) >= 1:
+            n = (j2 - j1) - (i2 - i1 if op == "replace" else 0)
+            extra += n
+            if n >= 2 or op == "insert":
+                extra_runs.append(" ".join(b[j1:j2])[:40])
+    problems = []
+    if missing > max(3, 0.12 * len(a)):
+        problems.append(f"voice skipped {missing} of the script's {len(a)} words")
+    if extra > max(2, 0.06 * len(a)) or len(extra_runs) >= 2:
+        problems.append("voice says words that aren't in the script (" + "; ".join(extra_runs[:3]) + ")")
+    # speed: words per second while talking, overall and in the last quarter vs the rest
+    t0, t1 = float(hb[0]["start"]), float(hb[-1]["end"])
+    span = max(t1 - t0, 1.0)
+    wps = len(hb) / span
+    k = int(len(hb) * 0.75)                       # last quarter of the WORDS vs the rest
+    first, last = hb[:k], hb[k:]
+    w_first = len(first) / max(float(first[-1]["end"]) - float(first[0]["start"]), 0.5) if first else wps
+    w_last = len(last) / max(float(last[-1]["end"]) - float(last[0]["start"]), 0.5) if last else wps
+    fast = float(q.get("max_words_per_second", 3.4))
+    if wps > fast:
+        problems.append(f"voice too fast ({wps:.1f} words/s, max {fast})")
+    if len(last) >= 6 and w_last > float(q.get("max_end_speedup", 1.25)) * w_first:
+        problems.append(f"voice speeds up at the end ({w_first:.1f} -> {w_last:.1f} words/s)")
+    log(f"Speech check: {wps:.1f} words/s (end {w_last:.1f}), {missing} missing, {extra} extra words")
+    return problems
+
+
 def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
     q = cfg.get("quality", {})
     path = Path(short["path"])
@@ -111,6 +172,10 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
         mid = [g for g, st in zip(gaps, starts) if 0.5 < st < total - 1.5]
         if mid:
             problems.append(f"voice drops out ({len(mid)} pause(s) up to {max(mid):.1f}s)")
+        try:
+            problems += _speech_problems(path, _spoken_script(short), cfg)
+        except Exception as e:  # noqa: BLE001  (never block posting because the listener failed)
+            log(f"Speech check skipped: {e}")
     vis = _ffmpeg_log(path, vf="blackdetect=d=1.2:pix_th=0.10,freezedetect=n=0.001:d=4")
     if "black_start" in vis:
         problems.append("black screen for over a second")

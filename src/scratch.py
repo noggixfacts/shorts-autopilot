@@ -9,7 +9,7 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from . import hooks, trends, writers, captions, llm, motion, render, stock, tts
+from . import hooks, music, trends, writers, captions, llm, motion, render, stock, tts
 from .common import State, duration, log, slug
 
 STRUCTURES = [
@@ -68,6 +68,8 @@ Write ONE new, original short. Rules:
   "fx": moving effects that fit, from: dust, storm, stars, flicker, alarm, smoke, sparks ([] if none).
   Vary camera and setting from shot to shot. No text, numbers, logos, brands or real famous people
   in any picture; family-friendly, no gore.
+  Never show writing: no calendars, clocks with numbers, signs, letters, documents, newspapers, books with pages, labelled maps, charts or screens with words or numbers (picture models draw them as gibberish);
+  show the idea with objects, faces, actions and places instead.
 - ALSO for every sentence give "visual" (a backup if pictures can't be drawn): a 1-3 word English stock-footage search query for
   something a camera can film (e.g. "brain scan", "night city traffic", "octopus").
   It must show the literal subject of that sentence ("stomach" for digestion, "clock ticking"
@@ -109,7 +111,7 @@ and if you are not sure of a detail, leave it out.
 Split it into two videos posted a day apart.
 PART 1 (75 to 95 words, 7 to 10 sentences): sentence 1 is a scroll-stopping hook under 10 words (no "Did you know").
   Build the tension fast, add one twist halfway, and stop ONE beat before the answer on a short,
-  punchy cliffhanger sentence. The last sentence is exactly "Part two tomorrow." Do NOT reveal the answer.
+  punchy cliffhanger sentence. The last sentence is exactly "Follow for part two." Do NOT reveal the answer.
 PART 2 (70 to 100 words): sentence 1 grabs new viewers and answers returning ones, under 12 words;
   sentence 2 is a one-line recap of Part 1 for new viewers. Then the reveal, explained clearly, with
   one more surprising detail, ending on a line that makes people comment or share.
@@ -121,6 +123,7 @@ words, 2 for 6 to 12, 3 for longer). Each shot shows exactly what the words say,
 striking picture: "words" (the exact words it covers, in order), "scene" (subject, action, setting,
 lighting, mood), "camera" (extreme close-up, close-up, medium, wide, extreme wide, low angle,
 top-down, macro), "fx" (from: dust, storm, stars, flicker, alarm, smoke, sparks; [] if none).
+Never show writing: no calendars, clocks with numbers, signs, letters, documents, newspapers, books with pages, labelled maps, charts or screens with words or numbers (picture models draw them as gibberish); show the idea with objects, faces, actions and places instead.
 Vary cameras and settings. No text, numbers, logos, brands or real famous people's faces in any
 picture; family-friendly, no gore. Also give every sentence "visual": a 1-3 word stock-footage
 search query for the same literal subject (a backup).
@@ -155,7 +158,7 @@ Check and fix:
    advice (keep it as explanation or history), gore, shock for its own sake, or claims about real
    people that aren't well documented. Keep the original insight line.
 6. Keep the shareable line, the loop/question ending and any series wording. If the draft ends with
-   "Part two tomorrow." it is Part 1 of a two-parter: keep its cliffhanger and that line, and never
+   "Follow for part two." it is Part 1 of a two-parter: keep its cliffhanger and that line, and never
    reveal the answer.
 7. hook_text: max 6 punchy words. title: max 60 characters, main keyword first.
 8. If the draft has "_improve" notes from the writers' room judge, apply them (without breaking 1-7),
@@ -247,7 +250,10 @@ def _two_part(cfg: dict, state: State, workdir: Path) -> dict | None:
     log(f"Two-parter: {name} (Part 1 today, Part 2 next standalone run)")
     state.data["part2_pending"] = {"idea": p2, "ep": {"name": name, "part": 2, "of": 2}}
     state.add_topic(raw["topic"])
-    return build(p1, {"name": name, "part": 1, "of": 2}, cfg, workdir)
+    short = build(p1, {"name": name, "part": 1, "of": 2}, cfg, workdir)
+    if short.get("music"):           # Part 2 keeps Part 1's music so the two feel like one story
+        state.data["part2_pending"]["ep"]["music"] = short["music"]
+    return short
 
 
 FACTCHECK = """You are a meticulous fact-checker for a facts channel. Check this two-part video script.
@@ -257,7 +263,7 @@ in, wrong dates or numbers, invented events, motives or quotes, legends told as 
 exaggerations presented as fact. Any claim you cannot confirm must be removed or framed as uncertain.
 - If everything is accurate: verdict "ok".
 - If there are a few fixable errors: verdict "fix", and return both parts corrected (same JSON format
-  and keys, Part 1 still ending on its cliffhanger and "Part two tomorrow.", 75 to 100 words each).
+  and keys, Part 1 still ending on its cliffhanger and "Follow for part two.", 75 to 100 words each).
 - If the core story is wrong or you cannot confirm it: verdict "reject".
 Return JSON only: {{"verdict": "ok" | "fix" | "reject", "errors": ["..."], "part1": null or SCRIPT, "part2": null or SCRIPT}}
 Script:
@@ -411,18 +417,26 @@ def build(idea: dict, ep: dict | None, cfg: dict, workdir: Path, avoid=(), suffi
         tag, outro = (f'{ep["name"]} #{ep["part"]}' if ep else ""), ""
     ass = captions.build_ass(words, job / "captions.ass", cfg, hook=idea.get("hook_text", ""),
                              tag=tag, total=total, outro=outro)
-    final = render.finish_scratch(silent, voice, ass, job / f"{name}.mp4", cfg)
+    bed = music.for_video(cfg, "standalone facts video" + (f", part {ep['part']} of a two-part story" if two else ""),
+                          idea.get("title", ""), idea["sentences"], total, job / "music.mp3",
+                          style=_style(cfg, idea.get("topic", "")),
+                          voice=str((cfg["voice"].get("gemini") or {}).get("performance", "")),
+                          cliffhanger=bool(two and ep["part"] == 1), seed=seed_shift,
+                          mood=(ep or {}).get("music", ""))
+    final = render.finish_scratch(silent, voice, ass, job / f"{name}.mp4", cfg, music=bed)
 
     title, caption = idea["title"], idea.get("caption", "")
     if two:
         title = f'{title} (Part {ep["part"]})'
-        caption = (f'{caption}\n' + ("Part 2 with the answer drops tomorrow, follow so you don't miss it."
+        caption = (f'{caption}\n' + ("Part 2 with the answer is next, follow so you don't miss it."
                                       if ep["part"] == 1 else "Missed Part 1? It's on our profile.")).strip()
     elif ep:
         title = f'{title} | {ep["name"]} #{ep["part"]}'
         caption = f'{caption}\n{ep["name"]}, part {ep["part"]}. Follow for part {ep["part"] + 1}.'.strip()
     return {
         "kind": "scratch",
+        "voice": tts.LAST_VOICE,
+        "music": bed.stem.replace("music-", "") if bed else "",
         "path": final,
         "title": title[:95],
         "caption": caption,
@@ -448,7 +462,8 @@ def _style(cfg: dict, topic: str) -> str:
 def _picture_prompt(cfg: dict, shot: dict, line: str, style: str = "") -> str:
     style = style or _style(cfg, "")
     cam = f"Camera: {shot['camera']} shot. " if shot.get("camera") else ""
-    return (f"{style.strip()}. {cam}Scene: {shot.get('scene', '')} "
+    from .story import clean_scene
+    return (f"{style.strip()}. {cam}Scene: {clean_scene(str(shot.get('scene', '')))} "
             "A clear main subject in the foreground with a separate background. Clearly stylised 3D animation, "
             "never photorealistic, never a photograph. Family-friendly, no gore. "
             "Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens "

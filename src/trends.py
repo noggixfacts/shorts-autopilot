@@ -70,14 +70,15 @@ def youtube_shorts_data(cfg: dict) -> list[dict]:
         try:
             r = requests.get(f"{YT}/search", timeout=30, params={
                 "part": "id", "q": f"{q} #shorts", "type": "video", "videoDuration": "short", "order": "viewCount",
-                "publishedAfter": after, "maxResults": 15, "relevanceLanguage": "en", "key": key})
+                "publishedAfter": after, "maxResults": 15, "relevanceLanguage": "en"}, headers={"X-Goog-Api-Key": key})
             ids += [it["id"]["videoId"] for it in r.json().get("items", []) if it.get("id", {}).get("videoId")]
         except Exception as e:  # noqa: BLE001
             log(f"YouTube trend search '{q}' failed: {e}")
     ids = list(dict.fromkeys(ids))[:50]
     if not ids:
         return []
-    r = requests.get(f"{YT}/videos", timeout=30, params={"part": "snippet,statistics", "id": ",".join(ids), "key": key})
+    r = requests.get(f"{YT}/videos", timeout=30, params={"part": "snippet,statistics", "id": ",".join(ids)},
+                     headers={"X-Goog-Api-Key": key})
     out = []
     now = dt.datetime.utcnow()
     for it in r.json().get("items", []):

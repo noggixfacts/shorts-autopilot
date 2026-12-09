@@ -19,8 +19,17 @@ MUSIC_DIR = ROOT / "assets" / "music"
 LOG_LINES: list[str] = []      # kept so each run's log can be saved with the history
 
 
+_SECRET = re.compile(r"(?i)((?:key|token|api_key|access_token|secret)=)[^&\s'\"]+|(Bearer\s+)[A-Za-z0-9._\-]+"
+                     r"|AIza[0-9A-Za-z_\-]{20,}|gsk_[0-9A-Za-z]{20,}|sk-[0-9A-Za-z_\-]{20,}")
+
+
+def _scrub(text: str) -> str:
+    """Logs are public (public repo): never let a key or token through, whatever printed it."""
+    return _SECRET.sub(lambda m: (m.group(1) or m.group(2) or "") + "[hidden]", text)
+
+
 def log(msg: str) -> None:
-    line = f"[{dt.datetime.utcnow():%H:%M:%S}] {msg}"
+    line = _scrub(f"[{dt.datetime.utcnow():%H:%M:%S}] {msg}")
     LOG_LINES.append(line[:600])
     print(line, flush=True)
 

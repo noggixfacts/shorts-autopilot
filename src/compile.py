@@ -12,7 +12,7 @@ from pathlib import Path
 
 import requests
 
-from . import captions, render, tts
+from . import music, captions, render, tts
 from .common import duration, env, log, run, slug
 
 
@@ -37,7 +37,13 @@ def _card(text_line: str, hook: str, bg_from: Path, job: Path, name: str, cfg: d
          f"zoompan=z='min(1+0.0008*on,1.08)':d={frames}:s={W}x{H}:fps={fps},format=yuv420p",
          "-frames:v", str(frames), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(silent)])
     ass = captions.build_ass(words, job / f"{name}.ass", cfg, hook=hook, total=total)
-    return render.finish_scratch(silent, voice, ass, job / f"{name}.mp4", cfg)
+    bed = None
+    if (cfg.get("music") or {}).get("enabled", True):
+        try:
+            bed = music.make("tension", total, job / f"{name}-music.mp3", cliffhanger=False)
+        except Exception as e:  # noqa: BLE001
+            log(f"Card music skipped: {e}")
+    return render.finish_scratch(silent, voice, ass, job / f"{name}.mp4", cfg, music=bed)
 
 
 def weekly(cfg: dict, state, workdir: Path) -> dict | None:

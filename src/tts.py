@@ -94,6 +94,7 @@ def tighten(out: Path, words: list[dict], max_gap: float = 0.28, edge: float = 0
     return [dict(w, start=shift(w["start"]), end=max(shift(w["end"]), shift(w["start"]) + 0.05)) for w in words]
 
 
+LAST_VOICE = ""   # which voice the last narration used (shown in run reports)
 GEMINI_TTS = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 TTS_MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
 
@@ -217,7 +218,9 @@ def _gemini_tts(text: str, out: Path, g: dict) -> bool:
         af = ["-af", f"atempo={speed:.3f}"] if abs(speed - 1) > 0.01 else []
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), *af, "-ar", "24000", "-ac", "1",
                         "-c:a", "libmp3lame", "-b:a", "160k", str(out)], check=True)
-        log(f"Voice: Gemini {model} ({g.get('voice', 'Charon')})")
+        global LAST_VOICE
+        LAST_VOICE = f"Gemini {model} ({g.get('voice', 'Charon')})"
+        log(f"Voice: {LAST_VOICE}")
         return True
     return False
 
@@ -323,6 +326,9 @@ def speak(text: str, out: Path, cfg: dict) -> list[dict]:
     else:
         voice = cfg["voice"]["name"]
         rate = cfg["voice"].get("rate", "+0%")
+        global LAST_VOICE
+        LAST_VOICE = f"standard voice {voice}"
+        log(f"Voice: {LAST_VOICE}")
         words = asyncio.run(_synth(text, voice, rate, out))
         if not words:
             log("No word timings from TTS; spacing captions evenly")

@@ -51,7 +51,7 @@ def youtube_candidates(cfg: dict, state: State) -> list[dict]:
             r = requests.get(f"{YT}/search", params={
                 "part": "id", "q": q, "type": "video", "videoLicense": "creativeCommon",
                 "order": "viewCount", "publishedAfter": after, "videoDuration": dur,
-                "maxResults": 15, "relevanceLanguage": "en", "key": key}, timeout=30)
+                "maxResults": 15, "relevanceLanguage": "en"}, headers={"X-Goog-Api-Key": key}, timeout=30)
             if r.status_code != 200:
                 log(f"YouTube search error {r.status_code}: {r.text[:200]}")
                 continue
@@ -60,8 +60,8 @@ def youtube_candidates(cfg: dict, state: State) -> list[dict]:
     out = []
     for i in range(0, len(ids), 50):
         r = requests.get(f"{YT}/videos", params={
-            "part": "snippet,statistics,contentDetails,status", "id": ",".join(ids[i:i + 50]),
-            "key": key}, timeout=30)
+            "part": "snippet,statistics,contentDetails,status", "id": ",".join(ids[i:i + 50])},
+            headers={"X-Goog-Api-Key": key}, timeout=30)
         if r.status_code != 200:
             continue
         for v in r.json().get("items", []):

@@ -299,7 +299,7 @@ def main() -> int:
                 pcfg = dict(pcfg, platforms={p: r for p, r in cfg["platforms"].items() if p in s["only_platforms"]})
             results = publish.post_everywhere(s, url, pcfg)
             state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": s["kind"],
-                            "title": s["title"], "file": s["path"].name, "results": results,
+                            "title": s["title"], "file": s["path"].name, "results": results, "voice": s.get("voice", ""),
                             "quality": "passed" if passed else problems})
             ok = [p for p, r in results.items() if r.startswith("ok")]
             bad = [p for p, r in results.items() if not r.startswith("ok")]
@@ -307,6 +307,8 @@ def main() -> int:
             line = f"• {s['title']} ({s['kind']})\n  {verb}: {', '.join(ok) or 'none'}"
             if bad:
                 line += f" | failed: {', '.join(bad)}"
+            if s.get("voice"):
+                line += f"\n  voice: {s['voice']}"
             if s.get("kind") == "story" and passed:
                 story.commit(state, s, cfg)            # episode counts only once it is good enough
             if s.get("held_item") and passed:

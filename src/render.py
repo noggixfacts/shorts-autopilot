@@ -53,14 +53,23 @@ def _music() -> Path | None:
     return random.choice(tracks) if tracks else None
 
 
-def finish_scratch(video: Path, voice: Path, ass: Path, out: Path, cfg: dict) -> Path:
-    """Burn captions, add voice (+ optional quiet music)."""
+def finish_scratch(video: Path, voice: Path, ass: Path, out: Path, cfg: dict, music: Path | None = None) -> Path:
+    """Burn captions, add voice and the video's own composed music bed (src/music.py), which is
+    ducked under the voice so every word stays clear."""
     workdir = out.parent
     fonts = _fonts_dir_for(workdir)
-    music = _music()
+    composed = music is not None
+    music = music or (None if (cfg.get("music") or {}).get("enabled", True) else _music())
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", video.name, "-i", voice.name]
     vf = f"[0:v]ass={ass.name}:fontsdir={fonts}[v]"
-    if music:
+    if music and composed:
+        m = cfg.get("music") or {}
+        cmd += ["-i", str(music.resolve())]
+        af = (f"[1:a]aformat=channel_layouts=stereo,asplit=2[v1][v2];[2:a]volume={m.get('volume', 1.0)}[m];"
+              f"[m][v2]sidechaincompress=threshold={m.get('duck_threshold', 0.02)}:ratio={m.get('duck_ratio', 6)}:"
+              f"attack=20:release=400[md];"
+              f"[v1][md]amix=inputs=2:duration=first:normalize=0:dropout_transition=0,loudnorm=I=-14:TP=-1.5[a]")
+    elif music:
         cmd += ["-stream_loop", "-1", "-i", str(music.resolve())]
         af = (f"[2:a]volume={cfg['video'].get('music_volume', 0.08)}[m];"
               f"[1:a][m]amix=inputs=2:duration=first:dropout_transition=0,loudnorm=I=-14:TP=-1.5[a]")
