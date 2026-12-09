@@ -464,7 +464,7 @@ def remake(short: dict, problems: list[str], cfg: dict, workdir: Path, attempt: 
     ep = r["ep"]
     if script_problem(problems):
         ep = fix_script(ep, problems, cfg, keep=", the same plot beat, characters, sol number and continuity, "
-                                               "and the cliffhanger ending")
+                                               "and the cliffhanger ending", length="85-110")
     return build(b, int(r["n"]), ep, cfg, workdir, seed_shift=1000 * attempt, suffix=f"-r{attempt}")
 
 

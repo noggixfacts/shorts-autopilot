@@ -25,8 +25,10 @@ def _parse(text: str):
         raise
 
 
-def ask_json(prompt: str, cfg: dict, temperature: float = 0.9, images: list[bytes] | None = None):
-    """images: optional JPEG frames sent with the prompt (for the quality check)."""
+def ask_json(prompt: str, cfg: dict, temperature: float = 0.9, images: list[bytes] | None = None,
+             search: bool = False):
+    """images: optional JPEG frames sent with the prompt (for the quality check).
+    search: let Gemini use Google Search (grounding) for current information, e.g. trends."""
     key = env("GEMINI_API_KEY")
     parts = [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(i).decode()}}
              for i in (images or [])] + [{"text": prompt}]
@@ -48,13 +50,17 @@ def ask_json(prompt: str, cfg: dict, temperature: float = 0.9, images: list[byte
                 r = requests.post(
                     API.format(model=model),
                     headers={"x-goog-api-key": key},
-                    json={
+                    json=({
+                        "contents": [{"role": "user", "parts": parts}],
+                        "tools": [{"google_search": {}}],           # JSON mode can't be combined with tools
+                        "generationConfig": {"temperature": temperature},
+                    } if search else {
                         "contents": [{"role": "user", "parts": parts}],
                         "generationConfig": {
                             "temperature": temperature,
                             "responseMimeType": "application/json",
                         },
-                    },
+                    }),
                     timeout=180,
                 )
             except requests.RequestException as e:

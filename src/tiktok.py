@@ -1,0 +1,159 @@
+"""A daily TikTok-only video, over a minute long, built around what is trending on TikTok.
+
+Why: TikTok's Creator Rewards Program only pays on original videos of one minute or more, and
+TikTok's For You feed rewards topics people are already watching and searching. Each day Gemini
+looks up this week's TikTok trends with Google Search, picks the one that fits the channel, and
+writes a 65-80 second story with drawn, moving pictures (same pipeline as the standalone videos).
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+from pathlib import Path
+
+from . import llm, scratch
+from .common import State, log
+
+TRENDS = """Use Google Search to find what is trending on TikTok right now (the week of {date}) that
+fits a channel about: {niche}.
+Look for trending topics, questions people are searching, popular story formats (for example
+"things you didn't know about...", storytime, "the real reason...") and the hashtags used with them.
+Only topics that can be told as true, family-friendly stories or explanations. Skip news about
+tragedies or disasters, politics, real private people, celebrity gossip and any health, money or
+legal advice.
+Return JSON only:
+{{"topics": [{{"topic": "...", "why_trending": "...", "hashtags": ["...", "..."]}}],
+  "formats": ["..."]}}
+Give 6 to 10 topics."""
+
+SCRIPT = """You write ONE TikTok-only video for a faceless channel called {channel}.
+Niche: {niche}
+Audience: {audience}
+Language: {language}
+What is trending on TikTok this week (from a search):
+{trends}
+Topics ALREADY covered (do NOT repeat or closely rephrase any of them):
+{avoid}
+
+Pick the trending topic or format that best fits the channel and give it the channel's angle: a true,
+surprising story or explanation. If none fits, pick an evergreen topic people search on TikTok.
+Length: 170 to 210 spoken words in 14 to 20 short sentences (65 to 80 seconds; it MUST run over one
+minute). Structure that holds viewers for a full minute:
+- Sentence 1: the hook, under 10 words, in the first 2 seconds (a bold claim, "you", or a question;
+  never "Did you know", "Here's", "Today").
+- Sentence 2: a promise of what they'll know by the end.
+- Three escalating beats; each ends by opening a small loop ("but that's not the weird part").
+- One reversal around the middle that changes how the story looks.
+- The payoff in the last 15 seconds, then a final question that invites comments.
+- One original insight in your own words (a connection, or why it matters today).
+- Only well-established facts; never invent numbers, studies, dates, names or quotes.
+- No health, medical, financial, legal or political advice; no gore or shock for its own sake.
+- Spoken style, talking to the viewer as "you". No emojis, hashtags or stage directions.
+For EVERY sentence give "shots" (the AI-drawn pictures shown while it is spoken): 1 shot for under 8
+words, 2 for longer. Each shot shows exactly what its words say, literally, as one striking picture:
+"words" (the exact words it covers, in order), "scene" (subject, action, setting, lighting, mood),
+"camera" (extreme close-up, close-up, medium, wide, extreme wide, low angle, top-down, macro),
+"fx" (from: dust, storm, stars, flicker, alarm, smoke, sparks; [] if none). Vary cameras and settings.
+No text, numbers, logos, brands or real famous people's faces in any picture.
+Also give every sentence "visual": a 1-3 word stock-footage query for the same literal subject.
+
+Return JSON only:
+{{"topic": "short label", "trend": "the trend this answers",
+  "hook_text": "on-screen hook, max 6 words",
+  "sentences": [{{"text": "...", "shots": [{{"words": "...", "scene": "...", "camera": "close-up", "fx": []}}], "visual": "..."}}],
+  "title": "max 60 characters, the main searchable keyword first",
+  "caption": "1-2 lines phrased like what people search on TikTok, plus a question for the comments",
+  "hashtags": ["4 tags"],
+  "platform_hashtags": {{"tiktok": ["4 or 5 tags people search on TikTok for this, including the trending one and a community tag like learnontiktok, sciencetok or historytok"]}}}}"""
+
+CHECK = """You are a meticulous fact-checker and editor for a TikTok facts channel. Check this script.
+1. Every factual claim must be accurate and well established; details from a different story, wrong
+   numbers or dates, invented events or quotes are errors.
+2. No health, financial, legal or political advice; no gore or shock content.
+3. It must be 165 to 215 spoken words (over one minute), keep its hook, loops, reversal and payoff.
+If all is fine: verdict "ok". If it has fixable problems: verdict "fix" and return the corrected script
+(same JSON keys and format). If the core story is wrong: verdict "reject".
+Return JSON only: {{"verdict": "ok" | "fix" | "reject", "errors": ["..."], "script": null or SCRIPT}}
+Script:
+{script}"""
+
+
+def _words(idea: dict) -> int:
+    return sum(len(str(s.get("text", "")).split()) for s in idea.get("sentences", []))
+
+
+def _cfg(cfg: dict) -> dict:
+    t = cfg.get("tiktok", {})
+    return dict(cfg, scratch=dict(cfg.get("scratch", {}), max_pictures=int(t.get("max_pictures", 22))))
+
+
+def _finish(short: dict) -> dict:
+    short["kind"] = "tiktok"
+    short["only_platforms"] = ["tiktok"]
+    short["recipe"]["kind"] = "tiktok"
+    return short
+
+
+def trends(cfg: dict) -> dict:
+    try:
+        t = llm.ask_json(TRENDS.format(date=dt.date.today().isoformat(), niche=cfg["channel"]["niche"]), cfg,
+                         temperature=0.4, search=True)
+        log(f"TikTok trends: {[x.get('topic') for x in (t.get('topics') or [])][:10]}")
+        return t
+    except Exception as e:  # noqa: BLE001
+        log(f"Trend search unavailable ({e}); writing from evergreen TikTok topics")
+        return {}
+
+
+def write(cfg: dict, state: State) -> dict:
+    ch = cfg["channel"]
+    tr = trends(cfg)
+    avoid = "\n".join(f"- {t}" for t in state.recent_topics()) or "- (none yet)"
+    idea: dict = {}
+    for attempt in range(2):
+        idea = llm.ask_json(SCRIPT.format(
+            channel=ch.get("name", "our channel"), niche=ch["niche"], audience=ch["audience"],
+            language=ch["language"], trends=json.dumps(tr, ensure_ascii=False)[:4000] or "(no trend data)",
+            avoid=avoid), cfg)
+        if _words(idea) >= 160 and idea.get("sentences"):
+            break
+        log(f"TikTok script too short ({_words(idea)} words); writing again")
+    try:
+        fc = llm.ask_json(CHECK.format(script=json.dumps(idea, ensure_ascii=False)), cfg, temperature=0.1)
+        verdict = str(fc.get("verdict", "")).lower()
+        log(f"TikTok fact-check: {verdict} {fc.get('errors') or ''}")
+        if verdict == "fix" and (fc.get("script") or {}).get("sentences") and _words(fc["script"]) >= 160:
+            for k, v in idea.items():
+                fc["script"].setdefault(k, v)
+            idea = fc["script"]
+        elif verdict == "reject":
+            raise RuntimeError("TikTok script failed the fact-check")
+    except RuntimeError:
+        raise
+    except Exception as e:  # noqa: BLE001
+        log(f"TikTok fact-check unavailable ({e})")
+    if _words(idea) < 160:
+        raise RuntimeError(f"TikTok script too short ({_words(idea)} words)")
+    return idea
+
+
+def make(cfg: dict, state: State, workdir: Path) -> dict:
+    idea = write(cfg, state)
+    state.add_topic(idea.get("topic", idea.get("title", "")))
+    log(f"TikTok video: {idea.get('title')} (trend: {idea.get('trend', '-')}, {_words(idea)} words)")
+    try:
+        short = scratch.build(idea, None, _cfg(cfg), workdir, suffix="-tiktok")
+    except scratch.PicturesUnavailable as e:
+        e.recipe["kind"] = "tiktok"
+        raise
+    return _finish(short)
+
+
+def remake(short: dict, problems: list[str], cfg: dict, workdir: Path, attempt: int) -> dict:
+    r = short["recipe"]
+    idea = r["idea"]
+    if scratch.script_problem(problems):
+        idea = scratch.fix_script(idea, problems, cfg, keep=", over one minute long", length="170-210")
+    new = scratch.build(idea, None, _cfg(cfg), workdir, suffix=f"-tiktok-r{attempt}",
+                        seed_shift=int(r.get("seed_shift", 0)) + 1000 * attempt)
+    return _finish(new)

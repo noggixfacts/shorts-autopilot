@@ -17,7 +17,7 @@ from pathlib import Path
 
 import requests
 
-from . import clip, compile, host, publish, qc, scratch, story
+from . import clip, compile, host, publish, qc, scratch, story, tiktok
 from .common import ROOT, State, load_config, log
 
 OUT = ROOT / "out"
@@ -64,7 +64,7 @@ def quality_pass(s: dict, cfg: dict, work: Path, tries: int) -> tuple[dict, bool
             break
         log(f"Repairing '{s['title']}' (attempt {attempt}): {problems}")
         try:
-            mod = story if s.get("kind") == "story" else scratch
+            mod = story if s.get("kind") == "story" else tiktok if s.get("kind") == "tiktok" else scratch
             new = mod.remake(s, problems, cfg, work, attempt)
             if s.get("held_item"):
                 new["held_item"] = s["held_item"]
@@ -79,7 +79,7 @@ def quality_pass(s: dict, cfg: dict, work: Path, tries: int) -> tuple[dict, bool
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "imagetest", "motiontest", "scripttest"])
+    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test", action="store_true",
                     help="practice run: quality-check and host the videos, but never post")
@@ -103,7 +103,8 @@ def main() -> int:
         from .common import LOG_LINES, STATE_FILE
         report = []
         for label, fn in (("EPISODE", lambda: story.make(cfg, state, None)),
-                          ("TWO-PARTER", lambda: scratch._checked_two_part(cfg, state))):
+                          ("TWO-PARTER", lambda: scratch._checked_two_part(cfg, state)),
+                          ("TIKTOK", lambda: tiktok.write(cfg, state))):
             try:
                 report.append(f"{label}: " + _json.dumps(fn(), ensure_ascii=False)[:9000])
             except Exception as e:  # noqa: BLE001
@@ -140,11 +141,24 @@ def main() -> int:
         n_clips = max(n_clips, 1)
 
     n_story = 1 if args.mode == "story" else 0
-    if n_story:
+    if n_story or args.mode == "tiktok":
         n_scratch, n_clips = 0, 0
 
     shorts: list[dict] = []
     errors: list[str] = []
+    postponed = []
+
+    if args.mode == "tiktok" and cfg.get("tiktok", {}).get("enabled", True):
+        try:                     # a trend-based TikTok-only video over a minute long (Creator Rewards)
+            shorts.append(tiktok.make(cfg, state, work))
+        except scratch.PicturesUnavailable as e:
+            log(f"TikTok video postponed: {e}")
+            postponed.append({"title": e.title, "recipe": e.recipe, "problems": ["pictures unavailable"],
+                              "tries": 0, "date": dt.datetime.utcnow().isoformat(timespec="minutes")})
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"tiktok: {e}")
+            log(f"TikTok video failed: {e}")
+            traceback.print_exc()
 
     for _ in range(n_story):
         try:
@@ -175,7 +189,6 @@ def main() -> int:
             if cfg["per_run"].get("fallback_to_scratch", True):
                 n_scratch += 1
 
-    postponed = []
     for _ in range(n_scratch):
         try:
             shorts.append(scratch.make(cfg, state, work))
@@ -196,8 +209,10 @@ def main() -> int:
         item = held.pop(0)
         try:
             log(f"Retrying a held video: {item.get('title', '')}")
-            old = {"kind": "scratch", "title": item.get("title", ""), "recipe": item["recipe"]}
-            s = scratch.remake(old, item.get("problems", []), cfg, work, int(item.get("tries", 0)) + 3)
+            kind = (item.get("recipe") or {}).get("kind", "scratch")
+            old = {"kind": kind, "title": item.get("title", ""), "recipe": item["recipe"]}
+            mod = tiktok if kind == "tiktok" else scratch
+            s = mod.remake(old, item.get("problems", []), cfg, work, int(item.get("tries", 0)) + 3)
             s["held_item"] = item
             shorts.append(s)
         except scratch.PicturesUnavailable:
@@ -248,6 +263,8 @@ def main() -> int:
             log(f"Posting: {s['title']}")
             passed, problems = verdicts.get(id(s), (True, []))
             pcfg = cfg if passed else dict(cfg, review_mode=True)   # failed check -> draft for Hamid
+            if s.get("only_platforms"):          # e.g. the TikTok-only video
+                pcfg = dict(pcfg, platforms={p: r for p, r in cfg["platforms"].items() if p in s["only_platforms"]})
             results = publish.post_everywhere(s, url, pcfg)
             state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": s["kind"],
                             "title": s["title"], "file": s["path"].name, "results": results,
@@ -265,7 +282,7 @@ def main() -> int:
             if not passed:
                 line += "\n  held as draft: " + "; ".join(problems)
                 item = s.get("held_item") or {"title": s["title"], "tries": 0}
-                if s.get("kind") == "scratch":           # keep the script; the next run rebuilds it
+                if s.get("kind") in ("scratch", "tiktok"):   # keep the script; the next run rebuilds it
                     item.update(recipe=s["recipe"], problems=problems,
                                 date=dt.datetime.utcnow().isoformat(timespec="minutes"),
                                 tries=int(item.get("tries", 0)) + (1 if s.get("held_item") else 0))

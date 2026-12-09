@@ -121,6 +121,14 @@ scratch:
     - "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette"
     - "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed"
 
+# Daily TikTok-only video (20:11 UTC run): over one minute (TikTok Creator Rewards only pays on
+# those), built around this week's TikTok trends found with Gemini + Google Search.
+tiktok:
+  enabled: true
+  min_seconds: 62
+  max_seconds: 110
+  max_pictures: 22       # ~3,500 of Cloudflare's 10,000 free daily units
+
 # Weekly long-form compilation of the series (Sunday's episode run): builds watch hours on YouTube
 # (Shorts-feed views don't count) and gives TikTok a video over 1 minute (Creator Rewards only pays on those).
 compilation:

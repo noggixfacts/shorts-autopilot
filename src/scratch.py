@@ -175,7 +175,8 @@ def _review(idea: dict, cfg: dict) -> dict:
         better = llm.ask_json(REVIEW.format(draft=json.dumps(idea, ensure_ascii=False)), cfg)
         sents = [s for s in better.get("sentences", []) if str(s.get("text", "")).strip()]
         words = sum(len(str(s["text"]).split()) for s in sents)
-        if len(sents) >= 4 and 50 <= words <= 130 and better.get("title"):
+        lo, hi = (int(x) for x in length.split("-"))
+        if len(sents) >= 4 and lo - 20 <= words <= hi + 30 and better.get("title"):
             better["topic"] = idea.get("topic", better.get("topic", ""))
             log(f"Editor pass applied ({words} words). Hook: {sents[0]['text']}")
             return better
@@ -499,7 +500,7 @@ Rewrite the script to fix exactly those problems while keeping the same topic{ke
 - If accuracy was flagged: remove or soften any claim that is not well established; never overstate health claims.
 - If the pictures did not match: make every "visual" (or "scene") a concrete, literal, filmable description of
   exactly what that sentence says.
-- If the length was wrong: keep it to 70-100 words.
+- If the length was wrong: keep it to {length} words.
 Return JSON only, with exactly the same keys and format as the script.
 Script:
 {script}"""
@@ -511,14 +512,15 @@ def script_problem(problems: list[str]) -> bool:
     return any(w in " ".join(problems).lower() for w in SCRIPT_ISSUES)
 
 
-def fix_script(script: dict, problems: list[str], cfg: dict, keep: str = "") -> dict:
+def fix_script(script: dict, problems: list[str], cfg: dict, keep: str = "", length: str = "70-100") -> dict:
     """Ask Gemini to repair a script using the quality-check reasons; keep the old one if the fix is unusable."""
     try:
-        better = llm.ask_json(FIX.format(problems="\n".join(f"- {p}" for p in problems), keep=keep,
+        better = llm.ask_json(FIX.format(problems="\n".join(f"- {p}" for p in problems), keep=keep, length=length,
                                          script=json.dumps(script, ensure_ascii=False)), cfg, temperature=0.6)
         sents = [s for s in better.get("sentences", []) if str(s.get("text", "")).strip()]
         words = sum(len(str(s["text"]).split()) for s in sents)
-        if len(sents) >= 4 and 50 <= words <= 130 and better.get("title"):
+        lo, hi = (int(x) for x in length.split("-"))
+        if len(sents) >= 4 and lo - 20 <= words <= hi + 30 and better.get("title"):
             for k, v in script.items():          # keep fields the fix left out (topic, sol, recap...)
                 better.setdefault(k, v)
             log(f"Script repaired ({words} words). Hook: {sents[0]['text']}")
