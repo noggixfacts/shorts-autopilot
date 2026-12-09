@@ -122,7 +122,8 @@ def write(cfg: dict, state: State) -> dict:
             break
         log(f"TikTok script too short ({_words(idea)} words); writing again")
     try:
-        fc = llm.ask_json(CHECK.format(script=json.dumps(idea, ensure_ascii=False)), cfg, temperature=0.1)
+        fc = llm.ask_json(CHECK.format(script=json.dumps(idea, ensure_ascii=False)), cfg, temperature=0.1,
+                          task="check")
         verdict = str(fc.get("verdict", "")).lower()
         log(f"TikTok fact-check: {verdict} {fc.get('errors') or ''}")
         if verdict == "fix" and (fc.get("script") or {}).get("sentences") and _words(fc["script"]) >= 160:

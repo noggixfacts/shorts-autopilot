@@ -112,7 +112,7 @@ def main() -> int:
                 q = 'What colour is this picture? Reply JSON {"colour": "..."}' if vision else 'Reply JSON {"ok": true}'
                 try:
                     out = (llm._gemini(q, cfg, 0.1, imgs, False) if p["name"] == "gemini"
-                           else llm._openai_compatible(p, q, 0.1, imgs))
+                           else llm._provider(p, q, 0.1, imgs))
                     report.append(f"{p['name']} {'vision' if vision else 'text'}: OK {out}")
                 except Exception as e:  # noqa: BLE001
                     report.append(f"{p['name']} {'vision' if vision else 'text'}: {str(e)[:160]}")

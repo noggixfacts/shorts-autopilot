@@ -71,6 +71,12 @@ llm:
   # Other AI providers, tried in order when Gemini is busy or its daily quota is used up
   # (OpenAI chat-completions format). A provider whose key secret isn't set is skipped.
   providers:
+    - name: claude                 # Anthropic's Claude API: add an ANTHROPIC_API_KEY secret (Claude Console) to use it
+      type: anthropic
+      key_env: ANTHROPIC_API_KEY
+      models: ["claude-haiku-5-5", "claude-sonnet-5-5"]
+      vision_models: ["claude-haiku-5-5"]
+      first_for: ["check"]         # fact-checks go to Claude first when it is set up
     - name: cloudflare             # Workers AI text models (same account and allowance as the pictures)
       url: "https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT_ID}/ai/v1/chat/completions"
       key_env: CF_API_TOKEN

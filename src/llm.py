@@ -87,6 +87,50 @@ def _gemini(prompt: str, cfg: dict, temperature: float, images, search: bool):
     raise RuntimeError(f"Gemini: {last}")
 
 
+def _anthropic(p: dict, prompt: str, temperature: float, images):
+    """Claude through Anthropic's Messages API (key from the Claude Console)."""
+    key = os.environ.get(p.get("key_env", "ANTHROPIC_API_KEY"), "").strip()
+    if not key:
+        raise RuntimeError(f"{p['name']}: no key")
+    content = [{"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                             "data": base64.b64encode(i).decode()}} for i in (images or [])]
+    content.append({"type": "text", "text": prompt + "\n\nReply with valid JSON only."})
+    last = ""
+    for model in p.get("vision_models" if images else "models", []) or p.get("models", []):
+        tag = f"{p['name']}/{model}"
+        if tag in _DEAD:
+            continue
+        for attempt in range(2):
+            try:
+                r = requests.post("https://api.anthropic.com/v1/messages", timeout=180, json={
+                    "model": model, "max_tokens": int(p.get("max_tokens", 4096)), "temperature": min(temperature, 1.0),
+                    "messages": [{"role": "user", "content": content}]},
+                    headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+            except requests.RequestException as e:
+                last = f"{tag}: {e}"
+                time.sleep(5)
+                continue
+            if r.status_code == 200:
+                try:
+                    return _parse("".join(b.get("text", "") for b in r.json().get("content", [])))
+                except Exception as e:  # noqa: BLE001
+                    last = f"{tag}: bad response {e}"
+                    break
+            last = f"{tag}: HTTP {r.status_code} {r.text[:200]}"
+            if r.status_code in (429, 529) or r.status_code >= 500:
+                time.sleep(10 * (attempt + 1))
+                continue
+            _DEAD.add(tag)
+            break
+    raise RuntimeError(last or f"{p['name']}: failed")
+
+
+def _provider(p: dict, prompt: str, temperature: float, images):
+    if p.get("type") == "anthropic":
+        return _anthropic(p, prompt, temperature, images)
+    return _openai_compatible(p, prompt, temperature, images)
+
+
 def _openai_compatible(p: dict, prompt: str, temperature: float, images):
     """One provider from config llm.providers (OpenAI chat-completions format)."""
     key = os.environ.get(p.get("key_env", ""), "").strip()
@@ -136,10 +180,21 @@ def _openai_compatible(p: dict, prompt: str, temperature: float, images):
 
 
 def ask_json(prompt: str, cfg: dict, temperature: float = 0.9, images: list[bytes] | None = None,
-             search: bool = False):
+             search: bool = False, task: str = ""):
     """images: optional JPEG frames sent with the prompt (for the quality check).
-    search: needs Google Search (current trends): only Gemini can do it, so no other provider is used."""
+    search: needs Google Search (current trends): only Gemini can do it, so no other provider is used.
+    task: e.g. "check" for fact-checks; providers listing it under `first_for` are asked before Gemini."""
     errors = []
+    if task and not search:
+        for p in cfg["llm"].get("providers", []):
+            if task in (p.get("first_for") or []):
+                try:
+                    out = _provider(p, prompt, temperature, images)
+                    log(f"AI answer from {p['name']} ({task})")
+                    return out
+                except Exception as e:  # noqa: BLE001
+                    if "no key" not in str(e):
+                        errors.append(str(e)[:200])
     if search and _GEMINI_OUT:
         raise RuntimeError("Google Search needs Gemini, whose daily quota is used up")
     for rnd in range(2):
@@ -154,7 +209,7 @@ def ask_json(prompt: str, cfg: dict, temperature: float = 0.9, images: list[byte
             continue
         for p in cfg["llm"].get("providers", []):
             try:
-                out = _openai_compatible(p, prompt, temperature, images)
+                out = _provider(p, prompt, temperature, images)
                 log(f"AI answer from {p['name']}")
                 return out
             except Exception as e:  # noqa: BLE001

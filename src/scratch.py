@@ -262,7 +262,7 @@ def _checked_two_part(cfg: dict, state: State) -> dict | None:
             continue
         try:
             fc = llm.ask_json(FACTCHECK.format(script=json.dumps({"part1": p1, "part2": p2}, ensure_ascii=False)),
-                              cfg, temperature=0.1)
+                              cfg, temperature=0.1, task="check")
         except Exception as e:  # noqa: BLE001
             log(f"Fact-check unavailable ({e}); not making a two-parter today")
             return None
