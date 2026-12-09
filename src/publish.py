@@ -57,7 +57,8 @@ def post_buffer(service: str, short: dict, url: str, cfg: dict) -> str:
     meta: dict = {}
     if service == "youtube":
         meta = {"youtube": {"title": short["title"][:100], "categoryId": str(cfg["youtube"]["category_id"]),
-                            "privacy": "public", "madeForKids": False, "type": "short",
+                            "privacy": "public", "madeForKids": False,
+                            "type": "video" if short.get("kind") == "compilation" else "short",
                             "isAiGenerated": ai}}
     elif service == "tiktok":
         meta = {"tiktok": {"title": short["title"][:90], "isAiGenerated": ai}}

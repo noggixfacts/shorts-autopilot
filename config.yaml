@@ -6,7 +6,7 @@
 channel:
   name: "Noggix Facts"        # handle @noggixfacts on every platform
   # What your channel is about. Broad mix: the AI rotates through all the pillars below.
-  niche: "viral short videos of every kind: surprising facts, science, psychology, history, technology, money, health, motivation, life hacks, animals, space and fun stories"
+  niche: "surprising true stories and facts explained with original insight: science, psychology, history, technology, the history of money, the human body, animals, space and inventions"
   audience: "curious people 16-40 worldwide"
   language: "English"
   # Recurring themes the AI rotates through so videos don't repeat. Add or remove freely.
@@ -16,12 +16,12 @@ channel:
     - "strange facts about space and the universe"
     - "weird moments from history"
     - "technology and AI explained simply"
-    - "money, business and success lessons"
-    - "health and body facts (well established only)"
-    - "life hacks and useful everyday tips"
+    - "the surprising history of money, inventions and famous businesses (stories, never advice)"
+    - "how the human body works (well-established science, never personal health advice)"
+    - "the science behind everyday things"
     - "animal superpowers and nature"
-    - "motivation and short inspiring stories"
-    - "would-you-rather and fun quiz questions"
+    - "true stories of survival, discovery and invention"
+    - "unsolved and solved mysteries"
   # Hashtags added to every post (without #).
   always_hashtags: ["shorts"]   # plus 3-5 specific topic tags from the script; generic tags like viral/fyp do not help
 
@@ -113,6 +113,21 @@ scratch:
   stock_fallback: false  # never post stock footage: without pictures the video waits for the next run
   two_part_cycle: 3      # standalone days run Part 1, Part 2 (the answer), then a single video; 0 = off
   art_style: "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field"
+  # Visual looks rotated by topic so the channel never looks template-made (all clearly animated,
+  # never photorealistic, which keeps the cartoon exemption from AI labels).
+  art_styles:
+    - "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field"
+    - "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly"
+    - "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette"
+    - "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed"
+
+# Weekly long-form compilation of the series (Sunday's episode run): builds watch hours on YouTube
+# (Shorts-feed views don't count) and gives TikTok a video over 1 minute (Creator Rewards only pays on those).
+compilation:
+  enabled: true
+  weekday: 6             # 0 = Monday ... 6 = Sunday (UTC)
+  min_episodes: 4
+  days: 8
 
 # Daily story series. The 00:41 UTC run makes the next episode; the 16:41 UTC run makes a
 # standalone video. Pictures come only from AI image services (no real footage); if too few can

@@ -17,7 +17,7 @@ from pathlib import Path
 
 import requests
 
-from . import clip, host, publish, qc, scratch, story
+from . import clip, compile, host, publish, qc, scratch, story
 from .common import ROOT, State, load_config, log
 
 OUT = ROOT / "out"
@@ -29,6 +29,8 @@ def post_text(short: dict, cfg: dict, platform: str | None = None) -> str:
     clean = lambda t: str(t).strip("# ").replace(" ", "")
     own = (short.get("platform_hashtags") or {}).get(platform or "") or short.get("hashtags", [])
     extra = rules.get("extra", cfg["channel"].get("always_hashtags", []) if not platform else [])
+    if short.get("kind") == "compilation":        # a long video: #shorts would be wrong
+        extra = [e for e in extra if str(e).lower() != "shorts"]
     tags = [t for t in dict.fromkeys(clean(t) for t in list(own) if clean(t))]
     tags = [t for t in tags if t.lower() not in {e.lower() for e in extra}]
     if platform and platform != "youtube":
@@ -153,6 +155,16 @@ def main() -> int:
             traceback.print_exc()
             n_scratch += 1          # still post something today
 
+    if args.mode == "story":
+        try:                     # Sundays: the week's episodes as one long video (watch hours, 1-min+ TikTok)
+            comp = compile.weekly(cfg, state, work)
+            if comp:
+                shorts.append(comp)
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"compilation: {e}")
+            log(f"Weekly compilation failed: {e}")
+            traceback.print_exc()
+
     for _ in range(n_clips):
         try:
             shorts += clip.make(cfg, state, work)
@@ -205,6 +217,10 @@ def main() -> int:
     if not args.dry_run or args.test:
         checked = []
         for s in shorts:
+            if s.get("skip_qc"):              # built only from episodes that already passed
+                checked.append(s)
+                verdicts[id(s)] = (True, [])
+                continue
             tries = 1 if s.get("held_item") else int(cfg.get("quality", {}).get("max_repairs", 2))
             if s.get("kind") == "story":      # each redraw costs ~3,000 of the 10,000 free daily image units
                 tries = min(tries, int(cfg.get("story", {}).get("max_repairs", 1)))

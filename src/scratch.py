@@ -42,6 +42,12 @@ Write ONE new, original short. Rules:
   so viewers stay past the middle; close every loop you open.
 - Only well-established, verifiable facts. Never invent statistics, studies, dates or quotes;
   if unsure of a number, leave it out.
+- Add ONE original insight in your own words, not just a list of facts: a surprising connection,
+  a vivid comparison, or why it matters to the viewer today. This is what makes the channel
+  original rather than mass-produced.
+- Never give personal health, medical, financial, investment, legal or political advice; explain
+  how things work and what happened. No gore, no shock for its own sake, no people or animals in
+  exaggerated distress, no fake disasters or made-up quotes from real people.
 - Include one natural shareable moment ("send this to someone who..." or a relatable line).
 - The last sentence loops back into the first sentence so the video replays seamlessly,
   or ends on a question that invites comments.
@@ -97,6 +103,8 @@ PART 2 (70 to 100 words): sentence 1 grabs new viewers and answers returning one
   sentence 2 is a one-line recap of Part 1 for new viewers. Then the reveal, explained clearly, with
   one more surprising detail, ending on a line that makes people comment or share.
 Both parts: talk to the viewer as "you", spoken style, short sentences, no emojis or stage directions.
+Part 2 adds one original insight in your own words (a connection or why it matters today). Never
+give health, financial, legal or political advice; no gore or shock for its own sake.
 For EVERY sentence give "shots": the AI-drawn pictures shown while it is spoken (1 shot for under 6
 words, 2 for 6 to 12, 3 for longer). Each shot shows exactly what the words say, literally, as one
 striking picture: "words" (the exact words it covers, in order), "scene" (subject, action, setting,
@@ -132,10 +140,13 @@ Check and fix:
 4. Each shot "scene" must literally show what its words say (a concrete subject and action, never
    a generic scene), with varied cameras; shot "words" must cover the sentence in order. Each
    "visual" must be a concrete, filmable 1-3 word stock-footage query for the same subject.
-5. Keep the shareable line, the loop/question ending and any series wording. If the draft ends with
+5. Monetization safety: remove any personal health/medical, financial/investment, legal or political
+   advice (keep it as explanation or history), gore, shock for its own sake, or claims about real
+   people that aren't well documented. Keep the original insight line.
+6. Keep the shareable line, the loop/question ending and any series wording. If the draft ends with
    "Part two tomorrow." it is Part 1 of a two-parter: keep its cliffhanger and that line, and never
    reveal the answer.
-6. hook_text: max 6 punchy words. title: max 60 characters, main keyword first.
+7. hook_text: max 6 punchy words. title: max 60 characters, main keyword first.
 Return JSON only, with the same keys and format as the draft.
 Draft:
 {draft}"""
@@ -400,9 +411,17 @@ def build(idea: dict, ep: dict | None, cfg: dict, workdir: Path, avoid=(), suffi
     }
 
 
-def _picture_prompt(cfg: dict, shot: dict, line: str) -> str:
-    style = cfg.get("scratch", {}).get("art_style") or (
+def _style(cfg: dict, topic: str) -> str:
+    sc = cfg.get("scratch", {})
+    styles = sc.get("art_styles") or []
+    if styles:                         # one look per video, rotated by topic
+        return styles[sum(map(ord, topic or "")) % len(styles)]
+    return sc.get("art_style") or (
         "Cinematic 3D animated film still, dramatic lighting, vivid colour, high detail, shallow depth of field")
+
+
+def _picture_prompt(cfg: dict, shot: dict, line: str, style: str = "") -> str:
+    style = style or _style(cfg, "")
     cam = f"Camera: {shot['camera']} shot. " if shot.get("camera") else ""
     return (f"{style.strip()}. {cam}Scene: {shot.get('scene', '')} "
             "A clear main subject in the foreground with a separate background. Clearly stylised 3D animation, "
@@ -434,7 +453,7 @@ def _ai_parts(idea: dict, spans: list[tuple[float, float]], cfg: dict, job: Path
         if i >= 3 and not any(images):        # nothing drawn so far: don't waste time
             log("No pictures could be drawn (allowance used up or service down); using stock footage")
             return None
-        pic = story.make_picture(_picture_prompt(cfg, shot, line), seed0 + i, cfg, None)
+        pic = story.make_picture(_picture_prompt(cfg, shot, line, _style(cfg, idea.get("topic", ""))), seed0 + i, cfg, None)
         img = None
         if pic:
             img = job / f"scene_{i:02d}.png"
