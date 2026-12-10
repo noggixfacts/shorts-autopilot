@@ -8,7 +8,8 @@
     "The placebo effect and fake surgery",
     "Human bone strength",
     "The Dancing Plague of 1518",
-    "Nancy Grace Roman Space Telescope"
+    "Nancy Grace Roman Space Telescope",
+    "Stranded on Mars ep 1"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -154,545 +155,103 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-10T02:59",
+      "kind": "story",
+      "title": "Stranded on Mars Part 1: Why did my commander leave me on Mars?",
+      "file": "20261210-0236-stranded-on-mars-ep001.mp4",
+      "results": {
+        "tiktok": "ok:6b1a157b40c646cba9885942",
+        "youtube": "ok:6b1a1586033b52d9fd760631",
+        "instagram": "ok:6b1a1588bb66ce25c467265a"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Kore)",
+      "quality": "passed"
+    },
+    {
+      "date": "2026-12-10T02:59",
+      "kind": "tiktok",
+      "title": "Roman Space Telescope Dark Energy Mystery",
+      "file": "20261210-0241-nancy-grace-roman-space-telescope-tiktok-r3.mp4",
+      "results": {
+        "tiktok": "ok:6b1a15931299f579c176757c"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
     "stranded-on-mars": {
-      "episode": 0,
+      "episode": 1,
       "sol": 1,
-      "recaps": []
+      "recaps": [
+        [
+          1,
+          "Maya wakes up alone on Mars after a planet-wide dust storm, discovering Commander Ellis deliberately launched the crew's rocket without her. Looking outside Hab-1, she spots fresh bootprints in the red dust that do not belong to her."
+        ]
+      ]
     }
   },
-  "held": [
-    {
-      "title": "Roman Space Telescope Dark Energy Mystery",
-      "tries": 0,
-      "recipe": {
-        "kind": "tiktok",
-        "idea": {
-          "topic": "Nancy Grace Roman Space Telescope",
-          "trend": "Hidden World Comparison (Wide vs Deep Field)",
-          "hook_text": "Webb zooms. Roman sees all.",
-          "sentences": [
-            {
-              "text": "Webb zooms deep. Roman sees the whole sky.",
-              "shots": [
-                {
-                  "words": "Webb zooms deep",
-                  "scene": "A sleek gold hexagonal mirror floating in black space, narrow beam of light shooting deep into a colorful nebula.",
-                  "camera": "close-up",
-                  "fx": [
-                    "stars"
-                  ]
-                },
-                {
-                  "words": "Roman sees the whole sky",
-                  "scene": "A silver barrel-shaped telescope unfolding massive solar arrays, projecting a giant transparent grid covering half the starfield.",
-                  "camera": "wide",
-                  "fx": [
-                    "stars"
-                  ]
-                }
-              ],
-              "visual": "space telescope comparison"
-            },
-            {
-              "text": "By the end you will understand why this telescope might rewrite the history of the universe.",
-              "shots": [
-                {
-                  "words": "By the end you will understand",
-                  "scene": "A human silhouette standing on a dark hilltop, head tilted up, starlight reflecting in eyes.",
-                  "camera": "medium",
-                  "fx": [
-                    "stars"
-                  ]
-                },
-                {
-                  "words": "why this telescope might rewrite the history of the universe",
-                  "scene": "A cosmic timeline fracturing and reassembling into a new branching structure of light.",
-                  "camera": "wide",
-                  "fx": [
-                    "sparks"
-                  ]
-                }
-              ],
-              "visual": "cosmic history rewrite"
-            },
-            {
-              "text": "Think of James Webb as a microscope pointed at the cosmos.",
-              "shots": [
-                {
-                  "words": "Think of James Webb as a microscope",
-                  "scene": "A classic brass microscope morphing into a golden honeycomb mirror in zero gravity.",
-                  "camera": "macro",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "pointed at the cosmos",
-                  "scene": "The mirror aims at a single glittering jewel-like galaxy cluster in infinite dark.",
-                  "camera": "close-up",
-                  "fx": [
-                    "stars"
-                  ]
-                }
-              ],
-              "visual": "microscope to telescope"
-            },
-            {
-              "text": "It stares at a grain of sand held at arm's length.",
-              "shots": [
-                {
-                  "words": "It stares at a grain of sand",
-                  "scene": "A human hand against starry background holding a single glowing grain of sand between fingers.",
-                  "camera": "extreme close-up",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "held at arm's length",
-                  "scene": "Wide shot of the tiny grain against the vast Milky Way arching overhead.",
-                  "camera": "wide",
-                  "fx": [
-                    "stars"
-                  ]
-                }
-              ],
-              "visual": "grain of sand sky"
-            },
-            {
-              "text": "Roman acts like a wide-angle lens capturing the entire beach in a single snapshot.",
-              "shots": [
-                {
-                  "words": "Roman acts like a wide-angle lens",
-                  "scene": "The silver telescope barrel rotates, a massive circular lens cap irising open like a giant eye.",
-                  "camera": "low angle",
-                  "fx": []
-                },
-                {
-                  "words": "capturing the entire beach in a single snapshot",
-                  "scene": "A vast starry beach stretches to horizon, all instantly lit by a single camera flash pulse.",
-                  "camera": "extreme wide",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "wide angle lens space"
-            },
-            {
-              "text": "Its field of view is 100 times larger than Webb's infrared eye.",
-              "shots": [
-                {
-                  "words": "Its field of view is 100 times larger",
-                  "scene": "Two overlapping circles in the void, one tiny gold, one massive silver, expanding to show scale difference.",
-                  "camera": "top-down",
-                  "fx": [
-                    "stars"
-                  ]
-                },
-                {
-                  "words": "than Webb's infrared eye",
-                  "scene": "The gold circle pulses red infrared light, the silver circle bathes in broad white starlight.",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "field of view comparison"
-            },
-            {
-              "text": "But size alone is not the revolution waiting in orbit.",
-              "shots": [
-                {
-                  "words": "But size alone is not the revolution",
-                  "scene": "The massive silver telescope floating silent, a single red warning light blinking on its side.",
-                  "camera": "medium",
-                  "fx": [
-                    "alarm"
-                  ]
-                },
-                {
-                  "words": "waiting in orbit",
-                  "scene": "Earth curve below, the satellite drifting into shadow of the terminator line.",
-                  "camera": "wide",
-                  "fx": []
-                }
-              ],
-              "visual": "satellite in orbit"
-            },
-            {
-              "text": "That massive view lets it track the precise positions of millions of galaxies simultaneously.",
-              "shots": [
-                {
-                  "words": "That massive view lets it track the precise positions",
-                  "scene": "Thousands of glowing galaxy spirals lock into place on a 3D grid, coordinates snapping on.",
-                  "camera": "extreme wide",
-                  "fx": [
-                    "sparks"
-                  ]
-                },
-                {
-                  "words": "of millions of galaxies simultaneously",
-                  "scene": "The grid pulses, connecting distant clusters into a glowing web structure.",
-                  "camera": "wide",
-                  "fx": [
-                    "stars"
-                  ]
-                }
-              ],
-              "visual": "galaxy mapping grid"
-            },
-            {
-              "text": "It builds a 3D movie of the cosmic web growing across time.",
-              "shots": [
-                {
-                  "words": "It builds a 3D movie of the cosmic web",
-                  "scene": "Filaments of light bridge clusters, forming a neural network across the dark, thickening.",
-                  "camera": "wide",
-                  "fx": [
-                    "sparks"
-                  ]
-                },
-                {
-                  "words": "growing across time",
-                  "scene": "The web evolves rapidly, nodes merging, voids expanding, a timelapse of structure formation.",
-                  "camera": "extreme wide",
-                  "fx": [
-                    "storm"
-                  ]
-                }
-              ],
-              "visual": "cosmic web evolution"
-            },
-            {
-              "text": "Here is the twist: this map tests if dark energy is actually constant.",
-              "shots": [
-                {
-                  "words": "Here is the twist this map tests",
-                  "scene": "A glowing geometric map folds into a question mark shape made of dark matter filaments.",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "if dark energy is actually constant",
-                  "scene": "A mysterious dark pressure pushing the web apart, flickering between steady and surging rhythm.",
-                  "camera": "medium",
-                  "fx": [
-                    "storm"
-                  ]
-                }
-              ],
-              "visual": "dark energy mystery"
-            },
-            {
-              "text": "Every current model assumes it never changes, a fixed push forever.",
-              "shots": [
-                {
-                  "words": "Every current model assumes it never changes",
-                  "scene": "Rows of identical equations carved in stone tablets floating in space, unchanging.",
-                  "camera": "wide",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "a fixed push forever",
-                  "scene": "A single arrow vector pushing the cosmic web outward at a steady, metronome pace.",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "physics equations space"
-            },
-            {
-              "text": "If Roman detects a shift, the standard model of cosmology cracks.",
-              "shots": [
-                {
-                  "words": "If Roman detects a shift",
-                  "scene": "The silver telescope sensor flares bright, detecting a ripple in the dark energy field.",
-                  "camera": "extreme close-up",
-                  "fx": [
-                    "sparks"
-                  ]
-                },
-                {
-                  "words": "the standard model of cosmology cracks",
-                  "scene": "The stone tablets from previous shot fracture and float apart like broken ice.",
-                  "camera": "wide",
-                  "fx": [
-                    "smoke"
-                  ]
-                }
-              ],
-              "visual": "cosmology model breaking"
-            },
-            {
-              "text": "We are not simply upgrading a camera; we are stress-testing the fundamental fabric of reality.",
-              "shots": [
-                {
-                  "words": "We are not simply upgrading a camera",
-                  "scene": "A technician's gloved hand wiping a lens, but the reflection shows the entire universe bending.",
-                  "camera": "macro",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "we are stress-testing the fundamental fabric of reality",
-                  "scene": "The fabric of space-time visualized as a rubber sheet stretching, weights placed, measuring the tear point.",
-                  "camera": "top-down",
-                  "fx": [
-                    "storm"
-                  ]
-                }
-              ],
-              "visual": "fabric of reality test"
-            },
-            {
-              "text": "Launching in 2027, it turns the universe into a laboratory.",
-              "shots": [
-                {
-                  "words": "Launching in 2027",
-                  "scene": "A heavy rocket roaring upward through clouds, fairing separating to reveal the silver telescope.",
-                  "camera": "low angle",
-                  "fx": [
-                    "smoke"
-                  ]
-                },
-                {
-                  "words": "it turns the universe into a laboratory",
-                  "scene": "The deployed telescope orbits Earth, beaming data down to a glowing global network of screens.",
-                  "camera": "extreme wide",
-                  "fx": [
-                    "stars"
-                  ]
-                }
-              ],
-              "visual": "rocket launch telescope"
-            },
-            {
-              "text": "What happens to the fate of everything if dark energy grows stronger with time?",
-              "shots": [
-                {
-                  "words": "What happens to the fate of everything",
-                  "scene": "The cosmic web accelerating expansion, galaxies ripping apart, stars fading into isolation.",
-                  "camera": "extreme wide",
-                  "fx": [
-                    "storm"
-                  ]
-                },
-                {
-                  "words": "if dark energy grows stronger with time",
-                  "scene": "A final lone photon stretching into red nothingness across a tearing void.",
-                  "camera": "macro",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "big rip universe end"
-            }
-          ],
-          "title": "Roman Space Telescope Dark Energy Mystery",
-          "caption": "Why the new NASA telescope changes everything we know about the universe. What if dark energy isn't constant?",
-          "hashtags": [
-            "#spacefacts",
-            "#nasa",
-            "#darkenergy",
-            "#telescope"
-          ],
-          "platform_hashtags": {
-            "tiktok": [
-              "#learnontiktok",
-              "#space",
-              "#nasa",
-              "#darkenergy",
-              "#sciencetok"
-            ]
-          }
-        },
-        "ep": null,
-        "used": [],
-        "seed_shift": 3000
-      },
-      "problems": [
-        "AI review: visual_match 2/10, polish 4/10 (pictures don't match: 'CAPTURING THE ENTIRE' shows A cute white cartoon character standing on a beach under a starry sky.; 'REVOLUTION WAITING IN' shows A metallic sci-fi cylinder with a glowing red lens.; Severe visual mismatch: Frame 3 features a random cartoon character on a beach which is completely unrelated to the topic.; Generic AI filler: Frames 4, 6, and 8 use unrelated sci-fi/abstract imagery that does not illustrate the specific scientific concepts mentioned.)"
-      ],
-      "date": "2026-12-09T22:18"
-    }
-  ],
+  "held": [],
   "last_run": {
-    "time": "2026-12-09T22:18",
-    "mode": "tiktok",
+    "time": "2026-12-10T02:59",
+    "mode": "story",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-09 22:13 UTC",
-      "• Roman Space Telescope Dark Energy Mystery (tiktok)\n  drafted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 2/10, polish 4/10 (pictures don't match: 'CAPTURING THE ENTIRE' shows A cute white cartoon character standing on a beach under a starry sky.; 'REVOLUTION WAITING IN' shows A metallic sci-fi cylinder with a glowing red lens.; Severe visual mismatch: Frame 3 features a random cartoon character on a beach which is completely unrelated to the topic.; Generic AI filler: Frames 4, 6, and 8 use unrelated sci-fi/abstract imagery that does not illustrate the specific scientific concepts mentioned.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-2201-nancy-grace-roman-space-telescope-tiktok-r2.mp4",
-      "• The city that couldn't stop dancing (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261209-2146-the-dancing-plague-of-1518-r3.mp4"
+      "Shorts Autopilot run 2026-12-10 02:54 UTC",
+      "• Stranded on Mars Part 1: Why did my commander leave me on Mars? (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-0236-stranded-on-mars-ep001.mp4",
+      "• Roman Space Telescope Dark Energy Mystery (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-0241-nancy-grace-roman-space-telescope-tiktok-r3.mp4"
     ],
     "insights": [
-      "instagram: 2 posts, reactions 5, comments 0, engagementRate 50, views 28, shares 1, saves 4, totalTimeWatched 5.36, averageTimeWatched 13.4, reach 20",
-      "tiktok: 2 posts, reactions 2, comments 0, engagementRate 100, views 2, shares 0, reach 0, totalTimeWatched 1.65, averageTimeWatched 24.79",
-      "youtube: 3 posts, reactions 2, comments 0, engagementRate 5.26, views 38",
+      "instagram: 3 posts, reactions 5, comments 0, engagementRate 50, views 28, shares 1, saves 4, totalTimeWatched 5.36, averageTimeWatched 13.4, reach 20",
+      "tiktok: 3 posts, reactions 2, comments 0, engagementRate 100, views 2, shares 0, reach 0, totalTimeWatched 1.65, averageTimeWatched 24.79",
+      "youtube: 4 posts, reactions 2, comments 0, engagementRate 5.26, views 38",
       "top: youtube 38 views - Why do we procrastinate on things we want to do? Send this t",
       "top: instagram 28 views - Why do we procrastinate on things we want to do? Send this t",
       "top: tiktok 2 views - Why do we procrastinate on things we want to do? Send this t",
-      "top: youtube 0 views - In 1518 a whole city started dancing and couldn't stop. What",
-      "top: instagram 0 views - In 1518 a whole city started dancing and couldn't stop. What"
+      "top: youtube 0 views - Someone walked past the habitat, but my crew left hours ago.",
+      "top: tiktok 0 views - In 1518 a whole city started dancing and couldn't stop. What"
     ],
     "log": [
-      "[21:14:38] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[21:14:38] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30",
-      "[21:15:53] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[21:15:53] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[21:15:53] Trend research for YouTube Shorts with web search (Groq) unavailable (Groq search HTTP 404 {\"error\":{\"message\":\"The model `groq/compound-mini` does not exist or you do no)",
-      "[21:17:24] AI answer from gemma",
-      "[21:17:24] Trends on YouTube Shorts (today's real trend data): ['The Physics of Ship Anchors', 'The Evolution of the Bicycle', 'The Invention of the Matchstick', 'Stealth Technology in Submarines', 'The Nancy Grace Roman Space Telescope', 'The History of Photography and Ansel Adams', 'The Evolution of Cinematic Special Effects', 'The Microscopic World of Food']",
-      "[21:17:24] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[21:17:24] Trend research for TikTok with web search (Groq) unavailable (Groq search HTTP 404 {\"error\":{\"message\":\"The model `groq/compound-mini` does not exist or you do no)",
-      "[21:18:48] AI answer from gemma",
-      "[21:18:48] Trends on TikTok (today's real trend data): ['The Nancy Grace Roman Space Telescope', 'The Concept of Primitive Accumulation', 'The Evolution of Internet Domain Names (.xyz, .xxx)', 'Ansel Adams and the Science of Light', 'The Tech Behind Remote Play (PlayStation Portal)', \"The Psychology of Visual Perception ('You Can See Everything')\"]",
-      "[21:18:48] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[21:18:48] Trend research for Instagram Reels with web search (Groq) unavailable (Groq search HTTP 404 {\"error\":{\"message\":\"The model `groq/compound-mini` does not exist or you do no)",
-      "[21:20:35] AI answer from gemma",
-      "[21:20:35] Trends on Instagram Reels (today's real trend data): ['The Nancy Grace Roman Space Telescope', 'The Concept of Primitive Accumulation', 'The Evolution of Internet Domain Extensions (.xyz, .xxx)', \"The Science of Ansel Adams' Photography\", 'How the S&P 500 Actually Works', 'The Tech Behind Remote Play (PlayStation Portal)', \"The 'Everything Store' Philosophy\", 'The Scale of the Ramayana Epic']",
-      "[21:22:06] AI answer from gemma",
-      "[21:22:06] Cross-platform picks: The Nancy Grace Roman Space Telescope (YT 9/TT 8/IG 9); The Physics of Ship Anchors (YT 10/TT 7/IG 8); The History of Primitive Accumulation (YT 7/TT 9/IG 9); The Evolution of Internet Domain Names (YT 8/TT 8/IG 8); Ansel Adams and the Science of Light (YT 7/TT 8/IG 10); The Invention of the S&P 500 Index (YT 8/TT 7/IG 9)",
-      "[21:22:27] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 212 column 7 (char 7883))",
-      "[21:31:45] AI answer from gemma",
-      "[21:31:45] Writers' room: 2 TikTok drafts (openrouter, gemma); judge picked openrouter (scores {1: 62.0, 2: 48.0}): Draft 1 uses higher-stakes language ('stress-testing the fundamental fabric of reality') and a tighter narrative arc that moves from a simple analogy to an existential crisis.",
-      "[21:39:28] AI answer from openrouter",
-      "[21:39:28] TikTok fact-check: ok ",
-      "[21:39:28] TikTok video: Roman Space Telescope Dark Energy Mystery (trend: Hidden World Comparison (Wide vs Deep Field), 182 words)",
-      "[21:39:47] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[21:39:50] Gemini voice: word timings matched 97% of the script",
-      "[21:39:51] Voice pauses tightened: 14 cut, 3.2s shorter",
-      "[21:41:27] Depth model loaded",
-      "[21:43:03] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[21:44:29] AI answer from gemma",
-      "[21:44:29] Music: wonder (The video focuses on the awe of space exploration and scientific discovery, matching the narrator's sense of wonder and the vivid, cinematic visuals.)",
-      "[21:46:40] Retrying a held video: The city that couldn't stop dancing",
-      "[21:46:51] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[21:46:53] Gemini voice: word timings matched 97% of the script",
-      "[21:46:53] Voice pauses tightened: 10 cut, 5.4s shorter",
-      "[21:48:19] Standalone pictures: 16 drawn for 16 shots, animated",
-      "[21:48:55] AI answer from gemma",
-      "[21:48:55] Music: eerie (The subject matter involves a disturbing, unexplained phenomenon where people dance until they collapse or die.)",
-      "[21:50:13] Speech check: 2.6 words/s (end 2.6), 3 missing, 2 extra words",
-      "[21:51:19] AI answer from gemma",
-      "[21:51:19] AI review: {'hook': 6, 'visual_match': 3, 'polish': 5, 'accuracy': 7} verdict=hold problems=[\"pictures don't match: 'THINK OF JAMES' shows A golden laboratory microscope.; 'CAPTURING THE ENTIRE' shows A cartoon boy standing on a beach with a glowing lightbulb on his head.\", 'Severe visual mismatches: a microscope is used to represent the James Webb Space Telescope, and a cartoon boy is used in a scientific explanation.', 'Inconsistent visual style, jumping from realistic space renders to cartoons and abstract AI art.']",
-      "[21:51:19] Quality check FAILED: Roman Space Telescope Dark Energy Mystery -> [\"AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THINK OF JAMES' shows A golden laboratory microscope.; 'CAPTURING THE ENTIRE' shows A cartoon boy standing on a beach with a glowing lightbulb on his head.; Severe visual mismatches: a microscope is used to represent the James Webb Space Telescope, and a cartoon boy is used in a scientific explanation.; Inconsistent visual style, jumping from realistic space renders to cartoons and abstract AI art.)\"]",
-      "[21:51:19] Repairing 'Roman Space Telescope Dark Energy Mystery' (attempt 1): [\"AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THINK OF JAMES' shows A golden laboratory microscope.; 'CAPTURING THE ENTIRE' shows A cartoon boy standing on a beach with a glowing lightbulb on his head.; Severe visual mismatches: a microscope is used to represent the James Webb Space Telescope, and a cartoon boy is used in a scientific explanation.; Inconsistent visual style, jumping from realistic space renders to cartoons and abstract AI art.)\"]",
-      "[21:51:35] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[21:51:38] Gemini voice: word timings matched 98% of the script",
-      "[21:51:39] Voice pauses tightened: 7 cut, 2.0s shorter",
-      "[21:52:42] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. Your other requests in progress are using the",
-      "[21:52:43] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[21:52:54] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[21:52:55] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[21:53:06] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: HTTP 400 {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (c00ecdf1-2717-4fba-85ae-f88835093",
-      "[21:53:14] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[21:53:14] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[21:53:24] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[21:53:25] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[21:53:36] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[21:53:36] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[21:53:45] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[21:53:46] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[21:53:58] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[21:53:58] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[21:54:09] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[21:54:09] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[21:54:24] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[21:54:24] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[21:54:36] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[21:54:37] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[21:56:17] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[21:57:16] AI answer from gemma",
-      "[21:57:16] Music: mystery (The script centers on a cosmic puzzle and the suspense of potentially overturning the fundamental laws of the universe.)",
-      "[21:59:22] Speech check: 2.8 words/s (end 2.7), 3 missing, 2 extra words",
-      "[22:01:13] AI answer from gemma",
-      "[22:01:13] AI review: {'hook': 7, 'visual_match': 3, 'polish': 6, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'WEBB ZOOMS DEEP.' shows A golden microscope; 'THINK OF JAMES' shows A 3D animated man standing on a beach at night\", 'Severe visual mismatches: Frame 2 shows a microscope instead of a space telescope.', 'Frames 3 and 4 show a random cartoon man instead of imagery related to the James Webb Space Telescope or data capture.', 'Visual style is inconsistent, jumping between realistic renders and cartoon characters.']",
-      "[22:01:13] Quality check FAILED: Roman Space Telescope Dark Energy Mystery -> [\"AI review: visual_match 3/10 (pictures don't match: 'WEBB ZOOMS DEEP.' shows A golden microscope; 'THINK OF JAMES' shows A 3D animated man standing on a beach at night; Severe visual mismatches: Frame 2 shows a microscope instead of a space telescope.; Frames 3 and 4 show a random cartoon man instead of imagery related to the James Webb Space Telescope or data capture.)\"]",
-      "[22:01:13] Repairing 'Roman Space Telescope Dark Energy Mystery' (attempt 2): [\"AI review: visual_match 3/10 (pictures don't match: 'WEBB ZOOMS DEEP.' shows A golden microscope; 'THINK OF JAMES' shows A 3D animated man standing on a beach at night; Severe visual mismatches: Frame 2 shows a microscope instead of a space telescope.; Frames 3 and 4 show a random cartoon man instead of imagery related to the James Webb Space Telescope or data capture.)\"]",
-      "[22:01:30] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[22:01:33] Gemini voice: word timings matched 98% of the script",
-      "[22:01:33] Voice pauses tightened: 10 cut, 2.1s shorter",
-      "[22:01:34] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:01:34] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:01:45] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:01:46] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:01:56] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:01:56] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:02:07] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:02:08] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:02:19] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:02:19] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:02:32] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:02:33] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:02:44] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:02:45] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:02:52] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: HTTP 400 {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (b54df2b8-6ca7-4b7a-ac5f-e305fbdf3",
-      "[22:03:04] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:03:04] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:03:15] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:03:15] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:03:25] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:03:29] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:03:42] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:03:42] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:03:54] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:03:54] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:04:04] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:04:04] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:04:15] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:04:16] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:04:28] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:04:28] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:04:38] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:04:38] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:04:49] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:04:50] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:05:00] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:05:01] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:05:12] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:05:12] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:05:24] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:05:25] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:05:36] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:05:36] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:05:49] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[22:05:49] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[22:07:38] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[22:08:46] AI answer from gemma",
-      "[22:08:46] Music: wonder (It perfectly matches the narrator's expression of awe, the scientific subject of space, and the vivid, cinematic visual style.)",
-      "[22:11:06] Speech check: 2.6 words/s (end 2.6), 5 missing, 2 extra words",
-      "[22:12:05] AI answer from gemma",
-      "[22:12:05] AI review: {'hook': 6, 'visual_match': 2, 'polish': 4, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'CAPTURING THE ENTIRE' shows A cute white cartoon character standing on a beach under a starry sky.; 'REVOLUTION WAITING IN' shows A metallic sci-fi cylinder with a glowing red lens.\", 'Severe visual mismatch: Frame 3 features a random cartoon character on a beach which is completely unrelated to the topic.', 'Generic AI filler: Frames 4, 6, and 8 use unrelated sci-fi/abstract imagery that does not illustrate the specific scientific concepts mentioned.', 'Inconsistent ",
-      "[22:12:05] Quality check FAILED: Roman Space Telescope Dark Energy Mystery -> [\"AI review: visual_match 2/10, polish 4/10 (pictures don't match: 'CAPTURING THE ENTIRE' shows A cute white cartoon character standing on a beach under a starry sky.; 'REVOLUTION WAITING IN' shows A metallic sci-fi cylinder with a glowing red lens.; Severe visual mismatch: Frame 3 features a random cartoon character on a beach which is completely unrelated to the topic.; Generic AI filler: Frames 4, 6, and 8 use unrelated sci-fi/abstract imagery that does not illustrate the specific scientific concepts mentioned.)\"]",
-      "[22:12:09] Speech check: 2.3 words/s (end 2.4), 3 missing, 0 extra words",
-      "[22:13:40] AI answer from gemma",
-      "[22:13:40] AI review: {'hook': 9, 'visual_match': 10, 'polish': 10, 'accuracy': 10} verdict=post problems=[]",
-      "[22:13:40] Quality check passed: The city that couldn't stop dancing (Part 1)",
-      "[22:15:23] 20261209-2201-nancy-grace-roman-space-telescope-tiktok-r2.mp4: 56 MB is too big to host; re-encoded at 4594 kbps",
-      "[22:15:30] Hosting 20261209-2201-nancy-grace-roman-space-telescope-tiktok-r2.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
-      "[22:17:55] 20261209-2201-nancy-grace-roman-space-telescope-tiktok-r2.mp4: 42 MB is too big to host; re-encoded at 3009 kbps",
-      "[22:18:15] Posting: Roman Space Telescope Dark Energy Mystery",
-      "[22:18:15] Buffer channels found: tiktok, instagram, youtube",
-      "[22:18:16]   tiktok: drafted (6b19d3a809eb5b8168a1f403)",
-      "[22:18:16] Posting: The city that couldn't stop dancing (Part 1)",
-      "[22:18:27]   tiktok: posted (6b19d3a903c5bc798ebd84b7)",
-      "[22:18:30]   youtube: posted (6b19d3b4658bb36a5f6a52a0)",
-      "[22:18:41]   instagram: posted (6b19d3b661ea0ae765d0aee1)",
-      "[22:18:41] Shorts Autopilot run 2026-12-09 22:13 UTC\n• Roman Space Telescope Dark Energy Mystery (tiktok)\n  drafted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 2/10, polish 4/10 (pictures don't match: 'CAPTURING THE ENTIRE' shows A cute white cartoon character standing on a beach under a starry sky.; 'REVOLUTION WAITING IN' shows A metallic sci-fi cylinder with a glowing red lens.; Severe visual mismatch: Frame 3 features a random cartoon character on a beach which is completely unrelated to the topic.; Generic AI filler: Frames 4, 6, and 8 us",
-      "[22:18:41] Insights: 7 posts tracked; views by platform {'youtube': 38.0, 'instagram': 28.0, 'tiktok': 2.0}; YouTube {'subscribers': 4, 'views': 232, 'videos': 1}"
+      "[02:36:17] Writers' room: 3 episode drafts (gemini, groq, openrouter); judge picked gemini (scores {1: 58.0, 2: 42.0, 3: 46.0}): Draft 1 balances high-stakes cinematic storytelling with emotional micro-details like Bolt's guilty chirp, sustaining narrative momentum far better than the clipped or didactic alternatives.",
+      "[02:36:17] Story: Stranded on Mars episode 1: Left Behind on Mars",
+      "[02:36:33] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[02:36:37] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[02:36:37] Gemini voice: word timings matched 94% of the script",
+      "[02:36:37] Voice pauses tightened: 10 cut, 5.5s shorter",
+      "[02:36:38] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[02:36:38] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[02:36:38] Pollinations free balance used up for today; using Cloudflare",
+      "[02:39:04] Depth model loaded",
+      "[02:40:09] Story motion: 20 of 20 shots with parallax and effects",
+      "[02:40:09] Story pictures: 20 drawn for 20 shots (10 sentences)",
+      "[02:40:29] Music: tension (The story centers on high-stakes survival with a ticking clock, intentional abandonment, and an impending unknown threat ending on a cliffhanger.)",
+      "[02:41:44] Retrying a held video: Roman Space Telescope Dark Energy Mystery",
+      "[02:42:01] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[02:42:05] Gemini voice: word timings matched 98% of the script",
+      "[02:42:05] Voice pauses tightened: 9 cut, 3.0s shorter",
+      "[02:47:13] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[02:49:24] Music: wonder (The script and visual style center on the awe-inspiring scale of the cosmos and the scientific marvel of mapping the universe.)",
+      "[02:51:33] Speech check: 2.5 words/s (end 2.6), 2 missing, 0 extra words",
+      "[02:53:38] AI review: {'hook': 7, 'visual_match': 7, 'polish': 6, 'accuracy': 7} verdict=post problems=['Airlock hatch is open to Mars in frame 3 while helmet is off', 'Missing lower subtitle text on frame 6']",
+      "[02:53:38] Quality check passed: Stranded on Mars Part 1: Why did my commander leave me on Mars?",
+      "[02:53:46] Speech check: 2.6 words/s (end 2.6), 3 missing, 2 extra words",
+      "[02:54:43] AI review: {'hook': 8, 'visual_match': 8, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
+      "[02:54:43] Quality check passed: Roman Space Telescope Dark Energy Mystery",
+      "[02:56:28] 20261210-0241-nancy-grace-roman-space-telescope-tiktok-r3.mp4: 55 MB is too big to host; re-encoded at 4614 kbps",
+      "[02:56:32] Hosting 20261210-0241-nancy-grace-roman-space-telescope-tiktok-r3.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
+      "[02:58:55] 20261210-0241-nancy-grace-roman-space-telescope-tiktok-r3.mp4: 42 MB is too big to host; re-encoded at 3023 kbps",
+      "[02:59:06] Posting: Stranded on Mars Part 1: Why did my commander leave me on Mars?",
+      "[02:59:07] Buffer channels found: tiktok, instagram, youtube",
+      "[02:59:17]   tiktok: posted (6b1a157b40c646cba9885942)",
+      "[02:59:20]   youtube: posted (6b1a1586033b52d9fd760631)",
+      "[02:59:31]   instagram: posted (6b1a1588bb66ce25c467265a)",
+      "[02:59:31] Posting: Roman Space Telescope Dark Energy Mystery",
+      "[02:59:41]   tiktok: posted (6b1a15931299f579c176757c)",
+      "[02:59:41] Shorts Autopilot run 2026-12-10 02:54 UTC\n• Stranded on Mars Part 1: Why did my commander leave me on Mars? (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-0236-stranded-on-mars-ep001.mp4\n• Roman Space Telescope Dark Energy Mystery (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-0241-nancy-grace-roman-space-telescop",
+      "[02:59:42] Insights: 10 posts tracked; views by platform {'youtube': 38.0, 'tiktok': 2.0, 'instagram': 28.0}; YouTube {'subscribers': 4, 'views': 232, 'videos': 3}"
     ]
   },
   "part2_pending": {
