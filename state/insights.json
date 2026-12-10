@@ -1,20 +1,93 @@
 {
- "updated": "2026-12-10T02:59Z",
+ "updated": "2026-12-10T18:24Z",
  "posts": [
   {
-   "id": "6b1a1586033b52d9fd760631",
+   "id": "6b1aee5e3fbcff3fb6ce823b",
    "platform": "youtube",
    "channel": "Noggix Facts",
-   "sent": "2026-12-10T02:59",
-   "title": "Someone walked past the habitat, but my crew left hours ago... Who do you think made those",
-   "link": "https://www.youtube.com/watch?v=ncAWIymCwGM",
+   "sent": "2026-12-10T18:24",
+   "title": "Strasbourg's 1518 'cure' was to let them dance even more. Could stress really do this to a",
+   "link": "https://www.youtube.com/watch?v=nwv3gaMjTsw",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-10T02:59"
+   "updated": "2026-12-10T18:24"
+  },
+  {
+   "id": "6b1a15931299f579c176757c",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-10T03:01",
+   "title": "Why the new NASA telescope changes everything we know about the universe. What if dark ene",
+   "link": "https://tiktok.com/@noggix.facts/video/7717504642065730834",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 17,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-10T03:14"
+  },
+  {
+   "id": "6b1a1588bb66ce25c467265a",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-10T03:00",
+   "title": "Someone walked past the habitat, but my crew left hours ago... Who do you think made those",
+   "link": "https://www.instagram.com/reel/DgwIwprJGDi/",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0,
+    "reach": 0
+   },
+   "updated": "2026-12-10T05:00"
+  },
+  {
+   "id": "6b1a157b40c646cba9885942",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-10T03:00",
+   "title": "Someone walked past the habitat, but my crew left hours ago... Who do you think made those",
+   "link": "https://tiktok.com/@noggix.facts/video/7717504517717249298",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 7,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-10T03:14"
+  },
+  {
+   "id": "6b1a1586033b52d9fd760631",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-10T02:59",
+   "title": "Someone walked past the habitat, but my crew left hours ago... Who do you think made those",
+   "link": "https://www.youtube.com/shorts/ncAWIymCwGM",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-10T10:36"
   },
   {
    "id": "6b19d3a903c5bc798ebd84b7",
@@ -24,16 +97,16 @@
    "title": "In 1518 a whole city started dancing and couldn't stop. What do you think caused it?",
    "link": "https://tiktok.com/@noggix.facts/video/7717432173636242709",
    "metrics": {
-    "reactions": 0,
+    "reactions": 4,
     "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
+    "engagementRate": 5.41,
+    "views": 74,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
+    "totalTimeWatched": 6.1,
+    "averageTimeWatched": 4.95
    },
-   "updated": "2026-12-09T22:18"
+   "updated": "2026-12-10T03:14"
   },
   {
    "id": "6b19d3b661ea0ae765d0aee1",
@@ -42,8 +115,18 @@
    "sent": "2026-12-09T22:19",
    "title": "In 1518 a whole city started dancing and couldn't stop. What do you think caused it?",
    "link": "https://www.instagram.com/reel/DgvopijAXMF/",
-   "metrics": {},
-   "updated": "2026-12-09T22:18"
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 4,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 0.18,
+    "averageTimeWatched": 2.76,
+    "reach": 4
+   },
+   "updated": "2026-12-10T05:00"
   },
   {
    "id": "6b19d3b4658bb36a5f6a52a0",
@@ -58,7 +141,7 @@
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-09T22:20"
+   "updated": "2026-12-10T10:36"
   },
   {
    "id": "6b1999dd5232f4ddc2aeddd7",
@@ -117,11 +200,11 @@
     "engagementRate": 100,
     "views": 2,
     "shares": 0,
-    "reach": 0,
+    "reach": 1,
     "totalTimeWatched": 1.65,
     "averageTimeWatched": 24.79
    },
-   "updated": "2026-12-09T04:13"
+   "updated": "2026-12-10T03:14"
   },
   {
    "id": "6b165a3ed51de05ba65fc544",
@@ -133,15 +216,15 @@
    "metrics": {
     "reactions": 5,
     "comments": 0,
-    "engagementRate": 50,
-    "views": 28,
+    "engagementRate": 47.62,
+    "views": 29,
     "shares": 1,
     "saves": 4,
-    "totalTimeWatched": 5.36,
-    "averageTimeWatched": 13.4,
-    "reach": 20
+    "totalTimeWatched": 5.42,
+    "averageTimeWatched": 12.51,
+    "reach": 21
    },
-   "updated": "2026-12-09T04:59"
+   "updated": "2026-12-10T05:00"
   },
   {
    "id": "6b165a3d85735df213a1b1eb",
@@ -153,10 +236,10 @@
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 5.26,
-    "views": 38
+    "engagementRate": 4.76,
+    "views": 42
    },
-   "updated": "2026-12-09T08:35"
+   "updated": "2026-12-10T10:36"
   }
  ],
  "history": [
@@ -204,46 +287,46 @@
    "date": "2026-12-10",
    "totals": {
     "youtube": {
-     "posts": 4,
+     "posts": 5,
      "reactions": 2.0,
      "comments": 0.0,
-     "engagementRate": 5.26,
-     "views": 38.0
+     "engagementRate": 4.76,
+     "views": 42.0
     },
     "tiktok": {
-     "posts": 3,
-     "reactions": 2.0,
+     "posts": 5,
+     "reactions": 6.0,
      "comments": 0.0,
-     "engagementRate": 100.0,
-     "views": 2.0,
+     "engagementRate": 105.41,
+     "views": 100.0,
      "shares": 0.0,
-     "reach": 0.0,
-     "totalTimeWatched": 1.65,
-     "averageTimeWatched": 24.79
+     "reach": 1.0,
+     "totalTimeWatched": 7.75,
+     "averageTimeWatched": 29.74
     },
     "instagram": {
-     "posts": 3,
+     "posts": 4,
      "reactions": 5.0,
      "comments": 0.0,
-     "engagementRate": 50.0,
-     "views": 28.0,
+     "engagementRate": 47.62,
+     "views": 33.0,
      "shares": 1.0,
      "saves": 4.0,
-     "totalTimeWatched": 5.36,
-     "averageTimeWatched": 13.4,
-     "reach": 20.0
+     "totalTimeWatched": 5.6,
+     "averageTimeWatched": 15.27,
+     "reach": 25.0
     }
    },
    "youtube_channel": {
     "subscribers": 4,
-    "views": 232,
+    "views": 42,
     "videos": 3
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
-  "views": 232,
+  "views": 42,
   "videos": 3
  },
  "notes": []
