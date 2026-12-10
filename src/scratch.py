@@ -9,7 +9,7 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from . import hooks, music, trends, writers, captions, llm, motion, render, stock, tts
+from . import hooks, music, trends, writers, captions, llm, motion, render, stock, tts, laptop
 from .common import State, duration, log, slug
 
 STRUCTURES = [
@@ -490,10 +490,20 @@ def _ai_parts(idea: dict, spans: list[tuple[float, float]], cfg: dict, job: Path
         plan = _merge(plan, limit)
     seed0 = (sum(map(ord, idea.get("topic", ""))) % 5000) * 7 + seed_shift
     images: list[Path | None] = []
+    clips: list[Path | None] = []
     for i, (_, shot, line) in enumerate(plan):
         if i >= 3 and not any(images):        # nothing drawn so far: don't waste time
             log("No pictures could be drawn (allowance used up or service down); using stock footage")
             return None
+        clip = laptop.clip_for(str(shot.get("scene", "")), job)
+        clips.append(clip)
+        if clip:                              # an AI video clip made on the laptop: no picture needed
+            try:
+                images.append(laptop.first_frame(clip, job / f"scene_{i:02d}.png"))
+                continue
+            except Exception as e:  # noqa: BLE001
+                log(f"Laptop clip {i} unreadable ({e}); drawing a picture")
+                clips[-1] = None
         pic = story.make_picture(_picture_prompt(cfg, shot, line, _style(cfg, idea.get("topic", ""))), seed0 + i, cfg, None)
         img = None
         if pic:
@@ -512,12 +522,21 @@ def _ai_parts(idea: dict, spans: list[tuple[float, float]], cfg: dict, job: Path
         frames = max(round((t0 + seconds) * fps) - round(t0 * fps), 2)
         t0 += seconds
         seg = job / f"seg_{i:02d}.mp4"
+        if i < len(clips) and clips[i]:
+            try:
+                parts.append(laptop.segment(clips[i], frames, seg, cfg, i, last=(i == len(plan) - 1)))
+                continue
+            except Exception as e:  # noqa: BLE001
+                log(f"Laptop clip {i} failed ({e}); animating its picture instead")
         try:
             parts.append(motion.animate(img, frames, seg, cfg, i, motion.pick_fx(shot, line, keywords=False),
                                         last=(i == len(plan) - 1)))
         except Exception as e:  # noqa: BLE001
             log(f"Moving shot {i} failed ({e}); using a simple zoom")
             parts.append(story.image_segment(img, frames / fps, seg, cfg, i))
+    used = sum(1 for c in clips if c)
+    if used:
+        log(f"Laptop AI video clips used for {used} of {len(plan)} shots")
     log(f"Standalone pictures: {len(drawn)} drawn for {len(plan)} shots, animated")
     return parts
 
