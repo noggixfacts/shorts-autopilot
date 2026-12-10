@@ -179,6 +179,19 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-10T18:24",
+      "kind": "scratch",
+      "title": "The cure for the dancing plague was more dancing (Part 2)",
+      "file": "20261210-1812-the-dancing-plague-of-1518.mp4",
+      "results": {
+        "tiktok": "ok:6b1aee537ff66efb3694edb0",
+        "youtube": "ok:6b1aee5e3fbcff3fb6ce823b",
+        "instagram": "ok:6b1aee60469d3ea2d4f25223"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -195,275 +208,45 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-10T02:59",
-    "mode": "story",
+    "time": "2026-12-10T18:24",
+    "mode": "auto",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-10 02:54 UTC",
-      "• Stranded on Mars Part 1: Why did my commander leave me on Mars? (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-0236-stranded-on-mars-ep001.mp4",
-      "• Roman Space Telescope Dark Energy Mystery (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-0241-nancy-grace-roman-space-telescope-tiktok-r3.mp4"
+      "Shorts Autopilot run 2026-12-10 18:24 UTC",
+      "• The cure for the dancing plague was more dancing (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-1812-the-dancing-plague-of-1518.mp4"
     ],
     "insights": [
-      "instagram: 3 posts, reactions 5, comments 0, engagementRate 50, views 28, shares 1, saves 4, totalTimeWatched 5.36, averageTimeWatched 13.4, reach 20",
-      "tiktok: 3 posts, reactions 2, comments 0, engagementRate 100, views 2, shares 0, reach 0, totalTimeWatched 1.65, averageTimeWatched 24.79",
-      "youtube: 4 posts, reactions 2, comments 0, engagementRate 5.26, views 38",
-      "top: youtube 38 views - Why do we procrastinate on things we want to do? Send this t",
-      "top: instagram 28 views - Why do we procrastinate on things we want to do? Send this t",
-      "top: tiktok 2 views - Why do we procrastinate on things we want to do? Send this t",
-      "top: youtube 0 views - Someone walked past the habitat, but my crew left hours ago.",
-      "top: tiktok 0 views - In 1518 a whole city started dancing and couldn't stop. What"
+      "instagram: 4 posts, reactions 5, comments 0, engagementRate 47.62, views 33, shares 1, saves 4, totalTimeWatched 5.6, averageTimeWatched 15.27, reach 25",
+      "tiktok: 5 posts, reactions 6, comments 0, engagementRate 105.41, views 100, shares 0, reach 1, totalTimeWatched 7.75, averageTimeWatched 29.74",
+      "youtube: 5 posts, reactions 2, comments 0, engagementRate 4.76, views 42",
+      "top: tiktok 74 views - In 1518 a whole city started dancing and couldn't stop. What",
+      "top: youtube 42 views - Why do we procrastinate on things we want to do? Send this t",
+      "top: instagram 29 views - Why do we procrastinate on things we want to do? Send this t",
+      "top: tiktok 17 views - Why the new NASA telescope changes everything we know about ",
+      "top: tiktok 7 views - Someone walked past the habitat, but my crew left hours ago."
     ],
     "log": [
-      "[02:36:17] Writers' room: 3 episode drafts (gemini, groq, openrouter); judge picked gemini (scores {1: 58.0, 2: 42.0, 3: 46.0}): Draft 1 balances high-stakes cinematic storytelling with emotional micro-details like Bolt's guilty chirp, sustaining narrative momentum far better than the clipped or didactic alternatives.",
-      "[02:36:17] Story: Stranded on Mars episode 1: Left Behind on Mars",
-      "[02:36:33] Voice: Gemini gemini-3.8-flash-tts (Kore)",
-      "[02:36:37] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[02:36:37] Gemini voice: word timings matched 94% of the script",
-      "[02:36:37] Voice pauses tightened: 10 cut, 5.5s shorter",
-      "[02:36:38] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[02:36:38] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[02:36:38] Pollinations free balance used up for today; using Cloudflare",
-      "[02:39:04] Depth model loaded",
-      "[02:40:09] Story motion: 20 of 20 shots with parallax and effects",
-      "[02:40:09] Story pictures: 20 drawn for 20 shots (10 sentences)",
-      "[02:40:29] Music: tension (The story centers on high-stakes survival with a ticking clock, intentional abandonment, and an impending unknown threat ending on a cliffhanger.)",
-      "[02:41:44] Retrying a held video: Roman Space Telescope Dark Energy Mystery",
-      "[02:42:01] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[02:42:05] Gemini voice: word timings matched 98% of the script",
-      "[02:42:05] Voice pauses tightened: 9 cut, 3.0s shorter",
-      "[02:47:13] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[02:49:24] Music: wonder (The script and visual style center on the awe-inspiring scale of the cosmos and the scientific marvel of mapping the universe.)",
-      "[02:51:33] Speech check: 2.5 words/s (end 2.6), 2 missing, 0 extra words",
-      "[02:53:38] AI review: {'hook': 7, 'visual_match': 7, 'polish': 6, 'accuracy': 7} verdict=post problems=['Airlock hatch is open to Mars in frame 3 while helmet is off', 'Missing lower subtitle text on frame 6']",
-      "[02:53:38] Quality check passed: Stranded on Mars Part 1: Why did my commander leave me on Mars?",
-      "[02:53:46] Speech check: 2.6 words/s (end 2.6), 3 missing, 2 extra words",
-      "[02:54:43] AI review: {'hook': 8, 'visual_match': 8, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
-      "[02:54:43] Quality check passed: Roman Space Telescope Dark Energy Mystery",
-      "[02:56:28] 20261210-0241-nancy-grace-roman-space-telescope-tiktok-r3.mp4: 55 MB is too big to host; re-encoded at 4614 kbps",
-      "[02:56:32] Hosting 20261210-0241-nancy-grace-roman-space-telescope-tiktok-r3.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
-      "[02:58:55] 20261210-0241-nancy-grace-roman-space-telescope-tiktok-r3.mp4: 42 MB is too big to host; re-encoded at 3023 kbps",
-      "[02:59:06] Posting: Stranded on Mars Part 1: Why did my commander leave me on Mars?",
-      "[02:59:07] Buffer channels found: tiktok, instagram, youtube",
-      "[02:59:17]   tiktok: posted (6b1a157b40c646cba9885942)",
-      "[02:59:20]   youtube: posted (6b1a1586033b52d9fd760631)",
-      "[02:59:31]   instagram: posted (6b1a1588bb66ce25c467265a)",
-      "[02:59:31] Posting: Roman Space Telescope Dark Energy Mystery",
-      "[02:59:41]   tiktok: posted (6b1a15931299f579c176757c)",
-      "[02:59:41] Shorts Autopilot run 2026-12-10 02:54 UTC\n• Stranded on Mars Part 1: Why did my commander leave me on Mars? (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-0236-stranded-on-mars-ep001.mp4\n• Roman Space Telescope Dark Energy Mystery (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-0241-nancy-grace-roman-space-telescop",
-      "[02:59:42] Insights: 10 posts tracked; views by platform {'youtube': 38.0, 'tiktok': 2.0, 'instagram': 28.0}; YouTube {'subscribers': 4, 'views': 232, 'videos': 3}"
+      "[18:12:02] Two-parter: making Part 2 of The Dancing Plague",
+      "[18:12:14] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[18:12:17] Gemini voice: word timings matched 98% of the script",
+      "[18:12:17] Voice pauses tightened: 8 cut, 1.7s shorter",
+      "[18:17:05] Laptop AI video clips used for 16 of 16 shots",
+      "[18:17:05] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[18:20:39] Music: mystery (The story explores a curious historical puzzle of mass psychogenic illness, blending bizarre events with serious psychological intrigue.)",
+      "[18:21:43] Speech check: 2.2 words/s (end 2.4), 2 missing, 0 extra words",
+      "[18:24:06] AI review: {'hook': 6, 'visual_match': 7, 'polish': 7, 'accuracy': 7} verdict=post problems=[]",
+      "[18:24:06] Quality check passed: The cure for the dancing plague was more dancing (Part 2)",
+      "[18:24:18] Posting: The cure for the dancing plague was more dancing (Part 2)",
+      "[18:24:18] Buffer channels found: tiktok, instagram, youtube",
+      "[18:24:29]   tiktok: posted (6b1aee537ff66efb3694edb0)",
+      "[18:24:32]   youtube: posted (6b1aee5e3fbcff3fb6ce823b)",
+      "[18:24:42]   instagram: posted (6b1aee60469d3ea2d4f25223)",
+      "[18:24:42] Shorts Autopilot run 2026-12-10 18:24 UTC\n• The cure for the dancing plague was more dancing (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-1812-the-dancing-plague-of-1518.mp4",
+      "[18:24:43] Insights: 14 posts tracked; views by platform {'youtube': 42.0, 'tiktok': 100.0, 'instagram': 33.0}; YouTube {'subscribers': 4, 'views': 42, 'videos': 3}"
     ]
   },
-  "part2_pending": {
-    "idea": {
-      "topic": "The Dancing Plague of 1518",
-      "hook_text": "The cure? More dancing",
-      "title": "The cure for the dancing plague was more dancing",
-      "caption": "Strasbourg's 1518 'cure' was to let them dance even more. Could stress really do this to a body?",
-      "hashtags": [
-        "dancingplague",
-        "history",
-        "masshysteria",
-        "weirdhistory"
-      ],
-      "platform_hashtags": {
-        "tiktok": [
-          "historytok",
-          "dancingplague",
-          "weirdhistory",
-          "storytime"
-        ],
-        "youtube": [
-          "dancing plague 1518",
-          "history mysteries"
-        ],
-        "instagram": [
-          "historyfacts",
-          "weirdhistory",
-          "medievalhistory",
-          "historymystery"
-        ]
-      },
-      "sentences": [
-        {
-          "text": "The doctors' cure for the dancing plague? More dancing.",
-          "shots": [
-            {
-              "words": "The doctors' cure for the dancing plague?",
-              "scene": "Medieval physicians in dark robes leaning over an old book by candlelight",
-              "camera": "close-up",
-              "fx": [
-                "flicker"
-              ]
-            },
-            {
-              "words": "More dancing.",
-              "scene": "Medieval musicians with drums and fiddles playing while townspeople dance",
-              "camera": "medium",
-              "fx": []
-            }
-          ],
-          "visual": "medieval musicians"
-        },
-        {
-          "text": "Yesterday: in 1518, hundreds in Strasbourg couldn't stop dancing.",
-          "shots": [
-            {
-              "words": "Yesterday: in 1518, hundreds in Strasbourg",
-              "scene": "Wide view of the medieval Strasbourg town square with the Gothic cathedral spire",
-              "camera": "extreme wide",
-              "fx": []
-            },
-            {
-              "words": "couldn't stop dancing.",
-              "scene": "Exhausted medieval townspeople dancing in the cobbled street",
-              "camera": "medium",
-              "fx": [
-                "dust"
-              ]
-            }
-          ],
-          "visual": "medieval crowd"
-        },
-        {
-          "text": "Doctors blamed overheated blood and said the only cure was to dance it out.",
-          "shots": [
-            {
-              "words": "Doctors blamed overheated blood",
-              "scene": "A medieval physician pointing at a parchment chart of the human body with glowing red veins",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "and said the only cure was to dance it out.",
-              "scene": "A medieval physician gesturing toward a dancing crowd, telling them to keep going",
-              "camera": "medium",
-              "fx": []
-            }
-          ],
-          "visual": "medieval medicine"
-        },
-        {
-          "text": "So the city cleared guild halls, built a wooden stage and even hired musicians.",
-          "shots": [
-            {
-              "words": "So the city cleared guild halls,",
-              "scene": "Workers carrying benches out of a large medieval guild hall with wooden beams",
-              "camera": "wide",
-              "fx": []
-            },
-            {
-              "words": "built a wooden stage",
-              "scene": "Carpenters hammering together a wooden stage in the town square",
-              "camera": "medium",
-              "fx": []
-            },
-            {
-              "words": "and even hired musicians.",
-              "scene": "A band of medieval musicians with pipes, drums and fiddles climbing onto the stage",
-              "camera": "low angle",
-              "fx": []
-            }
-          ],
-          "visual": "wooden stage"
-        },
-        {
-          "text": "More people joined.",
-          "shots": [
-            {
-              "words": "More people joined.",
-              "scene": "An even bigger crowd pouring into the square to dance, seen from above",
-              "camera": "top-down",
-              "fx": [
-                "dust"
-              ]
-            }
-          ],
-          "visual": "crowd"
-        },
-        {
-          "text": "Finally, the dancers were taken to a mountain shrine of Saint Vitus, given red shoes and prayed over.",
-          "shots": [
-            {
-              "words": "Finally, the dancers were taken to a mountain shrine of Saint Vitus,",
-              "scene": "A line of weary medieval people walking up a forest mountain path toward a small stone chapel",
-              "camera": "wide",
-              "fx": []
-            },
-            {
-              "words": "given red shoes",
-              "scene": "Hands holding out a pair of simple red leather shoes",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "and prayed over.",
-              "scene": "Kneeling medieval dancers inside a candlelit stone chapel, heads bowed",
-              "camera": "medium",
-              "fx": [
-                "flicker"
-              ]
-            }
-          ],
-          "visual": "mountain chapel"
-        },
-        {
-          "text": "Slowly, the plague faded.",
-          "shots": [
-            {
-              "words": "Slowly, the plague faded.",
-              "scene": "A quiet empty town square at dawn, a few people resting on the steps",
-              "camera": "wide",
-              "fx": []
-            }
-          ],
-          "visual": "empty square"
-        },
-        {
-          "text": "Today, many historians think it was mass psychogenic illness: extreme stress from famine and disease, spreading from person to person.",
-          "shots": [
-            {
-              "words": "Today, many historians think it was mass psychogenic illness:",
-              "scene": "A glowing human brain with waves of light spreading outward",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "extreme stress from famine and disease,",
-              "scene": "Empty market stalls and thin, worried medieval villagers in a hungry town",
-              "camera": "medium",
-              "fx": []
-            },
-            {
-              "words": "spreading from person to person.",
-              "scene": "A chain of medieval people, each catching the dance from the next, glowing lines between them",
-              "camera": "wide",
-              "fx": []
-            }
-          ],
-          "visual": "stress"
-        },
-        {
-          "text": "Could panic really move your body like that?",
-          "shots": [
-            {
-              "words": "Could panic really move your body like that?",
-              "scene": "A lone medieval dancer frozen mid-spin in a beam of light, looking straight at the viewer",
-              "camera": "low angle",
-              "fx": []
-            }
-          ],
-          "visual": "dancer"
-        }
-      ]
-    },
-    "ep": {
-      "name": "The Dancing Plague",
-      "part": 2,
-      "of": 2
-    }
-  },
-  "standalone_count": 1,
+  "standalone_count": 2,
   "trends": {
     "date": "2026-12-09",
     "common": [
