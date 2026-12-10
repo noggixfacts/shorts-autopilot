@@ -232,6 +232,8 @@ def _cloudflare(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes |
     w, h = 768, 1344                     # 9:16, upscaled later
     for model in cfg.get("story", {}).get("cf_models", ["@cf/black-forest-labs/flux-2-klein-4b",
                                                         "@cf/black-forest-labs/flux-1-schnell"]):
+        if ref and "flux-2" not in model:   # can't take the reference: it would draw strangers as Maya/Bolt
+            continue
         url = CF_RUN.format(acct=acct, model=model)
         for attempt in range(2):         # the safety filter sometimes flags a harmless scene: retry once
             p = prompt if attempt == 0 else ("Family-friendly animated film still, gentle and wholesome. " + prompt)
@@ -324,19 +326,25 @@ def image_segment(img: Path, seconds: float, out: Path, cfg: dict, index: int) -
     return out
 
 
-def make_picture(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes | None:
+def make_picture(prompt: str, seed: int, cfg: dict, ref: bytes | None, empty_prompt: str = "") -> bytes | None:
     sc = cfg.get("story", {})
     models = sc.get("image_models", ["gemini-2.5-flash-image"])
     if ref is None:        # no character to keep consistent: Pollinations' Z-Image first (sharpest free model)
         pic = _pollinations(prompt, seed, cfg) or _cloudflare(prompt, seed, cfg, ref)
-    else:                  # series shots use the character reference, which only Cloudflare's model takes
-        pic = _cloudflare(prompt, seed, cfg, ref) or _pollinations(prompt, seed, cfg)
+    else:                  # series shots use the character reference, which only Cloudflare's FLUX.2 takes
+        # Models without the reference draw strangers (the Ep 1 drafts failed on exactly that), so:
+        # another seed first (a flagged output usually clears), then the same shot with nobody in it.
+        pic = _cloudflare(prompt, seed, cfg, ref) or _cloudflare(prompt, seed + 311, cfg, ref)
+        if not pic and empty_prompt and not CF_OUT:
+            log("Character shot not drawn with the reference; drawing the place without characters")
+            pic = _pollinations(empty_prompt, seed, cfg) or _cloudflare(empty_prompt, seed, cfg, None)
+        # with today's allowance used up nothing is drawn: the episode is postponed, never off-model
     if not pic and sc.get("use_gemini_images", False):   # Gemini's free plan has no image quota
         pic = _gemini_image(prompt, models, ref)
     if pic and _blank(pic):              # a near-black or empty picture reads as a gap: draw it again
         log("Picture came out blank or almost black; drawing it again")
         again = (_pollinations(prompt, seed + 97, cfg) if ref is None else _cloudflare(prompt, seed + 97, cfg, ref)) \
-            or (_cloudflare(prompt, seed + 97, cfg, ref) if ref is None else _pollinations(prompt, seed + 97, cfg))
+            or (_cloudflare(prompt, seed + 97, cfg, ref) if ref is None else None)
         if again:          # a second dark take is probably meant to be dark (night, space): keep it
             pic = again
     return pic
@@ -461,8 +469,20 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
             if key in cast and key not in chars and any(nm in text for nm in names):
                 chars.append(key)
         use_ref = ref if any(c in ("maya", "bolt") for c in chars) else None   # never for Ellis-only shots
-        pic = make_picture(_image_prompt(b, str(shot.get("scene", "")), chars, str(shot.get("camera", "")), line),
-                           seed0 + i, cfg, use_ref)
+        if use_ref:   # a described character who isn't in the reference blends into Maya (grey-haired "Maya")
+            chars = [c for c in chars if c in ("maya", "bolt")]
+        scene = str(shot.get("scene", ""))
+        empty = ""
+        if use_ref:   # backup picture for this shot: the place and objects only, nobody in it
+            bare = scene
+            for names in aliases.values():
+                for nm in names:
+                    if nm.strip() and len(nm.strip()) > 3:
+                        bare = re.sub(rf"(?i)\b{re.escape(nm.strip())}('s)?\b", "", bare)
+            empty = _image_prompt(b, "Only the setting and objects, no figures: " + bare, [],
+                                  str(shot.get("camera", "")), line)
+        pic = make_picture(_image_prompt(b, scene, chars, str(shot.get("camera", "")), line),
+                           seed0 + i, cfg, use_ref, empty_prompt=empty)
         if pic:
             img = job / f"scene_{i:02d}.png"
             img.write_bytes(pic)

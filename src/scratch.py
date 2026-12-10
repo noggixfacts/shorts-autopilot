@@ -464,7 +464,8 @@ def _picture_prompt(cfg: dict, shot: dict, line: str, style: str = "") -> str:
     cam = f"Camera: {shot['camera']} shot. " if shot.get("camera") else ""
     from .story import clean_scene
     return (f"{style.strip()}. {cam}Scene: {clean_scene(str(shot.get('scene', '')))} "
-            "A clear main subject in the foreground with a separate background. Clearly stylised 3D animation, "
+            "The main subject is exactly what the scene names, in the foreground with a separate background; "
+            "add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, "
             "never photorealistic, never a photograph. Family-friendly, no gore. "
             "Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens "
             "and signs. No real famous people or brands.")
