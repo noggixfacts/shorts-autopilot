@@ -315,11 +315,62 @@ def two_part_script(cfg: dict, state: State, avoid_extra: list[str] | None = Non
                            and bool((d.get("part2") or {}).get("sentences")) and bool(d.get("topic")), label="two-part")
 
 
+def plan_standalone(cfg: dict, state: State) -> dict:
+    """Write (not film) the next standalone the way make() would: a two-parter's Part 1 or a single video."""
+    cycle = int(cfg.get("scratch", {}).get("two_part_cycle", 3))
+    if cycle and int(state.data.get("standalone_count", 0)) % cycle == 0:
+        raw = _checked_two_part(cfg, state)
+        if raw:
+            p1, p2 = raw["part1"], raw["part2"]
+            for p in (p1, p2):
+                p["topic"] = raw["topic"]
+            return {"kind": "two", "idea": _review(p1, cfg), "part2": _review(p2, cfg), "topic": raw["topic"],
+                    "name": str(raw.get("series_name") or raw["topic"])[:40]}
+    idea, ep = _write_single(cfg, state)
+    return {"kind": "single", "idea": idea, "ep": ep}
+
+
+def _use_plan(cfg: dict, state: State, workdir: Path) -> dict | None:
+    """Build today's standalone from the script planned ahead (so the laptop's clips match), if any."""
+    pl = (state.data.get("planned") or {}).pop("standalone", None)
+    if not pl or state.data.get("part2_pending"):
+        return None
+    log(f"Using the planned standalone script ({pl.get('kind')}): {(pl.get('idea') or {}).get('title', '')}")
+    if pl["kind"] == "two":
+        name = pl["name"]
+        state.data["part2_pending"] = {"idea": pl["part2"], "ep": {"name": name, "part": 2, "of": 2}}
+        state.add_topic(pl["topic"])
+        short = build(pl["idea"], {"name": name, "part": 1, "of": 2}, cfg, workdir)
+        if short.get("music"):
+            state.data["part2_pending"]["ep"]["music"] = short["music"]
+        return short
+    ep = pl.get("ep")
+    short = build(pl["idea"], ep, cfg, workdir)
+    if ep:
+        state.data.setdefault("series", {})[ep["name"]] = ep["part"]
+    state.add_topic(pl["idea"]["topic"])
+    return short
+
+
 def make(cfg: dict, state: State, workdir: Path) -> dict:
-    two = _two_part(cfg, state, workdir)          # may raise SkipToday before counting
+    two = _two_part(cfg, state, workdir) if state.data.get("part2_pending") else None  # may raise SkipToday
+    if not two:
+        two = _use_plan(cfg, state, workdir)
+    if not two:
+        two = _two_part(cfg, state, workdir)
     state.data["standalone_count"] = int(state.data.get("standalone_count", 0)) + 1
     if two:
         return two
+    idea, ep = _write_single(cfg, state)
+    log(f"Scratch topic: {idea['topic']}")
+    short = build(idea, ep, cfg, workdir)
+    if ep:
+        state.data.setdefault("series", {})[ep["name"]] = ep["part"]
+    state.add_topic(idea["topic"])
+    return short
+
+
+def _write_single(cfg: dict, state: State) -> tuple[dict, dict | None]:
     ch = cfg["channel"]
     structure = STRUCTURES[len(state.data["topics"]) % len(STRUCTURES)]
     series_line, ep = _pick_series(cfg, state)
@@ -334,13 +385,7 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
         viral=hooks.VIRAL_RULES, lessons=writers.lessons(cfg))
     idea = writers.best_of(prompt, cfg, lambda d: len(d.get("sentences") or []) >= 4 and bool(d.get("topic")),
                            label="standalone")
-    idea = _review(idea, cfg)
-    log(f"Scratch topic: {idea['topic']}")
-    short = build(idea, ep, cfg, workdir)
-    if ep:
-        state.data.setdefault("series", {})[ep["name"]] = ep["part"]
-    state.add_topic(idea["topic"])
-    return short
+    return _review(idea, cfg), ep
 
 
 class SkipToday(Exception):

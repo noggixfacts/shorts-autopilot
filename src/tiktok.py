@@ -157,7 +157,10 @@ def write(cfg: dict, state: State) -> dict:
 
 
 def make(cfg: dict, state: State, workdir: Path) -> dict:
-    idea = write(cfg, state)
+    pl = (state.data.get("planned") or {}).pop("tiktok", None)
+    idea = pl["idea"] if pl and pl.get("idea") else write(cfg, state)
+    if pl:
+        log("Using the planned TikTok script")
     state.add_topic(idea.get("topic", idea.get("title", "")))
     log(f"TikTok video: {idea.get('title')} (trend: {idea.get('trend', '-')}, {_words(idea)} words)")
     try:

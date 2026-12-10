@@ -33,16 +33,33 @@ def clip_for(scene: str, job: Path) -> Path | None:
     try:
         if not scene or not _fetch():
             return None
-        name = f"clips/{key(scene)}.mp4"
-        data = subprocess.run(["git", "show", f"origin/laptop:{name}"], capture_output=True)
-        if data.returncode != 0 or len(data.stdout) < 20000:
-            return None
-        out = job / f"laptop_{key(scene)}.mp4"
-        out.write_bytes(data.stdout)
-        return out
+        for ext in ("mp4", "webp"):      # the laptop pushes animated WebP; mp4 also accepted
+            data = subprocess.run(["git", "show", f"origin/laptop:clips/{key(scene)}.{ext}"], capture_output=True)
+            if data.returncode != 0 or len(data.stdout) < 20000:
+                continue
+            out = job / f"laptop_{key(scene)}.mp4"
+            if ext == "mp4":
+                out.write_bytes(data.stdout)
+            else:
+                _webp_to_mp4(data.stdout, out, job)
+            return out
+        return None
     except Exception as e:  # noqa: BLE001
         log(f"Laptop clip lookup failed ({e})")
         return None
+
+
+def _webp_to_mp4(data: bytes, out: Path, job: Path) -> None:
+    import io
+    from PIL import Image
+    tmp = job / f"{out.stem}_frames"
+    tmp.mkdir(exist_ok=True)
+    im = Image.open(io.BytesIO(data))
+    for i in range(getattr(im, "n_frames", 1)):
+        im.seek(i)
+        im.convert("RGB").save(tmp / f"{i:03d}.png")
+    run(["ffmpeg", "-y", "-v", "error", "-framerate", "16", "-i", str(tmp / "%03d.png"), "-c:v", "libx264", "-crf", "14",
+         "-pix_fmt", "yuv420p", str(out)])
 
 
 def first_frame(clip: Path, out: Path) -> Path:

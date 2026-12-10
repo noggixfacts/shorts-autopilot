@@ -79,7 +79,7 @@ def quality_pass(s: dict, cfg: dict, work: Path, tries: int) -> tuple[dict, bool
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest", "insights"])
+    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest", "insights", "plan"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test", action="store_true",
                     help="practice run: quality-check and host the videos, but never post")
@@ -126,6 +126,21 @@ def main() -> int:
         log("\n".join(report))
         state.data["last_run"] = {"time": dt.datetime.utcnow().isoformat(timespec="minutes"), "mode": args.mode,
                                   "dry_run": True, "errors": [], "report": report, "log": LOG_LINES[-150:]}
+        state.save()
+        host.save_file(STATE_FILE, "state/history.json", "Update history [skip ci]")
+        return 0
+
+    if args.mode == "plan":          # write tomorrow's scripts now so the laptop can animate them overnight
+        from .common import LOG_LINES, STATE_FILE
+        from . import plan as planner
+        try:
+            report, errs = planner.plan(cfg, state), []
+        except Exception as e:  # noqa: BLE001
+            report, errs = [], [f"plan: {e}"]
+            log(f"Planning failed: {e}")
+            traceback.print_exc()
+        state.data["last_run"] = {"time": dt.datetime.utcnow().isoformat(timespec="minutes"), "mode": args.mode,
+                                  "dry_run": args.dry_run, "errors": errs, "report": report, "log": LOG_LINES[-150:]}
         state.save()
         host.save_file(STATE_FILE, "state/history.json", "Update history [skip ci]")
         return 0
