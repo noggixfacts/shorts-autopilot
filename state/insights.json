@@ -1,20 +1,64 @@
 {
- "updated": "2026-12-09T22:18Z",
+ "updated": "2026-12-10T02:59Z",
  "posts": [
   {
-   "id": "6b19d3b4658bb36a5f6a52a0",
+   "id": "6b1a1586033b52d9fd760631",
    "platform": "youtube",
    "channel": "Noggix Facts",
-   "sent": "2026-12-09T22:18",
-   "title": "In 1518 a whole city started dancing and couldn't stop. What do you think caused it?",
-   "link": "https://www.youtube.com/watch?v=i-wgWq3WJ5c",
+   "sent": "2026-12-10T02:59",
+   "title": "Someone walked past the habitat, but my crew left hours ago... Who do you think made those",
+   "link": "https://www.youtube.com/watch?v=ncAWIymCwGM",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
     "views": 0
    },
+   "updated": "2026-12-10T02:59"
+  },
+  {
+   "id": "6b19d3a903c5bc798ebd84b7",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-09T22:20",
+   "title": "In 1518 a whole city started dancing and couldn't stop. What do you think caused it?",
+   "link": "https://tiktok.com/@noggix.facts/video/7717432173636242709",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
    "updated": "2026-12-09T22:18"
+  },
+  {
+   "id": "6b19d3b661ea0ae765d0aee1",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-09T22:19",
+   "title": "In 1518 a whole city started dancing and couldn't stop. What do you think caused it?",
+   "link": "https://www.instagram.com/reel/DgvopijAXMF/",
+   "metrics": {},
+   "updated": "2026-12-09T22:18"
+  },
+  {
+   "id": "6b19d3b4658bb36a5f6a52a0",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-09T22:18",
+   "title": "In 1518 a whole city started dancing and couldn't stop. What do you think caused it?",
+   "link": "https://www.youtube.com/shorts/i-wgWq3WJ5c",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-09T22:20"
   },
   {
    "id": "6b1999dd5232f4ddc2aeddd7",
@@ -155,12 +199,52 @@
     "views": 232,
     "videos": 1
    }
+  },
+  {
+   "date": "2026-12-10",
+   "totals": {
+    "youtube": {
+     "posts": 4,
+     "reactions": 2.0,
+     "comments": 0.0,
+     "engagementRate": 5.26,
+     "views": 38.0
+    },
+    "tiktok": {
+     "posts": 3,
+     "reactions": 2.0,
+     "comments": 0.0,
+     "engagementRate": 100.0,
+     "views": 2.0,
+     "shares": 0.0,
+     "reach": 0.0,
+     "totalTimeWatched": 1.65,
+     "averageTimeWatched": 24.79
+    },
+    "instagram": {
+     "posts": 3,
+     "reactions": 5.0,
+     "comments": 0.0,
+     "engagementRate": 50.0,
+     "views": 28.0,
+     "shares": 1.0,
+     "saves": 4.0,
+     "totalTimeWatched": 5.36,
+     "averageTimeWatched": 13.4,
+     "reach": 20.0
+    }
+   },
+   "youtube_channel": {
+    "subscribers": 4,
+    "views": 232,
+    "videos": 3
+   }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
   "views": 232,
-  "videos": 1
+  "videos": 3
  },
  "notes": []
 }
