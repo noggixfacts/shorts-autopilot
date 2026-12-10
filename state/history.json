@@ -9,7 +9,8 @@
     "Human bone strength",
     "The Dancing Plague of 1518",
     "Nancy Grace Roman Space Telescope",
-    "Stranded on Mars ep 1"
+    "Stranded on Mars ep 1",
+    "Chocolate Microscopic Structure"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -192,6 +193,19 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-10T22:29",
+      "kind": "tiktok",
+      "title": "What Chocolate Looks Like Under a Microscope",
+      "file": "20261210-2214-chocolate-microscopic-structure-tiktok-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b1b27bdffb008d725856c0e"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "AI review: visual_match 3/10 (Frame 2 is completely unrelated to the topic (shows glowing spheres in a cave); Frame 6 does not show an 'organized lattice', just a hand over chocolate)"
+      ]
     }
   ],
   "story": {
@@ -206,19 +220,358 @@
       ]
     }
   },
-  "held": [],
+  "held": [
+    {
+      "title": "What Chocolate Looks Like Under a Microscope",
+      "tries": 0,
+      "recipe": {
+        "kind": "tiktok",
+        "idea": {
+          "topic": "Chocolate Microscopic Structure",
+          "trend": "Microscopic Reveal of Everyday Food",
+          "hook_text": "Chocolate's Secret Microscopic World",
+          "sentences": [
+            {
+              "text": "Do you know what's inside your chocolate?",
+              "shots": [
+                {
+                  "words": "Do you know what's inside your chocolate?",
+                  "scene": "A high-quality dark chocolate bar sitting on a white marble surface",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "dark chocolate bar"
+            },
+            {
+              "text": "Under a microscope, it's not just a solid block, but a complex network of fat crystals.",
+              "shots": [
+                {
+                  "words": "Under a microscope, it's not just a solid block",
+                  "scene": "A microscope lens zooming into a thin slice of chocolate",
+                  "camera": "macro",
+                  "fx": []
+                },
+                {
+                  "words": "but a complex network of fat crystals",
+                  "scene": "Actual microscopic footage of cocoa butter crystals appearing as small, interlocking grains",
+                  "camera": "microscope",
+                  "fx": []
+                }
+              ],
+              "visual": "chocolate microscope footage"
+            },
+            {
+              "text": "This microscopic structure determines if your chocolate snaps or melts.",
+              "shots": [
+                {
+                  "words": "This microscopic structure determines",
+                  "scene": "Split screen showing a smooth chocolate surface and a microscopic crystal view",
+                  "camera": "medium",
+                  "fx": []
+                },
+                {
+                  "words": "if your chocolate snaps or melts",
+                  "scene": "A chocolate square snapping cleanly in half",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "chocolate snapping"
+            },
+            {
+              "text": "Cocoa butter can crystallize into six different forms, but only one—Form Five—is ideal.",
+              "shots": [
+                {
+                  "words": "Cocoa butter can crystallize into six different forms",
+                  "scene": "A scientific diagram labeling forms I through VI of cocoa butter crystals",
+                  "camera": "wide",
+                  "fx": []
+                },
+                {
+                  "words": "but only one—Form Five—is ideal",
+                  "scene": "The 'Form V' section of the diagram highlighting in a bright color",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "cocoa butter crystal diagram"
+            },
+            {
+              "text": "Form Five creates the glossy finish and the satisfying snap we love.",
+              "shots": [
+                {
+                  "words": "Form Five creates the glossy finish",
+                  "scene": "Light reflecting off the smooth, shiny surface of a tempered chocolate truffle",
+                  "camera": "macro",
+                  "fx": []
+                },
+                {
+                  "words": "and the satisfying snap we love",
+                  "scene": "Close-up of a chocolate bar breaking with a sharp sound",
+                  "camera": "extreme close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "glossy tempered chocolate"
+            },
+            {
+              "text": "If the chocolate isn't tempered correctly, other unstable forms take over.",
+              "shots": [
+                {
+                  "words": "If the chocolate isn't tempered correctly",
+                  "scene": "A piece of chocolate that looks dull and matte instead of shiny",
+                  "camera": "close-up",
+                  "fx": []
+                },
+                {
+                  "words": "other unstable forms take over",
+                  "scene": "Microscopic view of irregular, clumped fat crystals",
+                  "camera": "microscope",
+                  "fx": []
+                }
+              ],
+              "visual": "untempered chocolate"
+            },
+            {
+              "text": "These unstable forms make the texture grainy or soft, ruining the experience.",
+              "shots": [
+                {
+                  "words": "These unstable forms make the texture grainy",
+                  "scene": "Macro shot of chocolate with visible white sugar or fat grains on the surface",
+                  "camera": "macro",
+                  "fx": []
+                },
+                {
+                  "words": "or soft, ruining the experience",
+                  "scene": "A finger pressing into a piece of soft, untempered chocolate, leaving a deep dent",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "grainy chocolate texture"
+            },
+            {
+              "text": "Even tempered chocolate can change over time, leading to a phenomenon called fat bloom.",
+              "shots": [
+                {
+                  "words": "Even tempered chocolate can change over time",
+                  "scene": "A time-lapse of a chocolate bar sitting in a room, slowly developing white streaks",
+                  "camera": "medium",
+                  "fx": []
+                },
+                {
+                  "words": "leading to a phenomenon called fat bloom",
+                  "scene": "Close-up of the white, powdery streaks on an old chocolate bar",
+                  "camera": "macro",
+                  "fx": []
+                }
+              ],
+              "visual": "chocolate fat bloom"
+            },
+            {
+              "text": "This happens when the crystals shift into Form Six, the most stable but least desirable state.",
+              "shots": [
+                {
+                  "words": "This happens when the crystals shift into Form Six",
+                  "scene": "Microscopic image showing the transition from organized lattices to larger, coarser crystals",
+                  "camera": "microscope",
+                  "fx": []
+                },
+                {
+                  "words": "the most stable but least desirable state",
+                  "scene": "A piece of bloomed chocolate being broken, showing a crumbly interior",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "form six crystals"
+            },
+            {
+              "text": "To get Form Five, chocolatiers use tempering, a precise process of heating and cooling.",
+              "shots": [
+                {
+                  "words": "To get Form Five, chocolatiers use tempering",
+                  "scene": "A chef spreading melted chocolate across a marble slab",
+                  "camera": "wide",
+                  "fx": []
+                },
+                {
+                  "words": "a precise process of heating and cooling",
+                  "scene": "Chocolate being stirred in a bowl with a digital thermometer inserted",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "chocolate tempering process"
+            },
+            {
+              "text": "They melt all crystals, cool to seed the right ones, and reheat slightly to remove unstable forms.",
+              "shots": [
+                {
+                  "words": "They melt all crystals",
+                  "scene": "Chocolate melting in a double boiler",
+                  "camera": "close-up",
+                  "fx": []
+                },
+                {
+                  "words": "cool to seed the right ones, and reheat slightly to remove unstable forms",
+                  "scene": "A thermometer showing the temperature dropping and then rising slightly",
+                  "camera": "extreme close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "temperature control"
+            },
+            {
+              "text": "This precise temperature control locks the cocoa butter into a tight, organized lattice.",
+              "shots": [
+                {
+                  "words": "This precise temperature control locks the cocoa butter",
+                  "scene": "A hand stirring smooth, glossy chocolate",
+                  "camera": "medium",
+                  "fx": []
+                },
+                {
+                  "words": "into a tight, organized lattice",
+                  "scene": "Polarized light microscopy image showing the structured arrangement of cocoa butter",
+                  "camera": "microscope",
+                  "fx": []
+                }
+              ],
+              "visual": "organized crystal lattice"
+            },
+            {
+              "text": "When you bite into it, those lattices shatter, creating that signature snap.",
+              "shots": [
+                {
+                  "words": "When you bite into it, those lattices shatter",
+                  "scene": "Extreme slow motion of a chocolate bar breaking",
+                  "camera": "extreme close-up",
+                  "fx": []
+                },
+                {
+                  "words": "creating that signature snap",
+                  "scene": "The two broken pieces of chocolate falling apart",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "chocolate breaking slow motion"
+            },
+            {
+              "text": "Then, because Form Five melts just below body temperature, it dissolves instantly on your tongue.",
+              "shots": [
+                {
+                  "words": "Then, because Form Five melts just below body temperature",
+                  "scene": "A piece of chocolate resting on a tongue",
+                  "camera": "macro",
+                  "fx": []
+                },
+                {
+                  "words": "it dissolves instantly on your tongue",
+                  "scene": "The chocolate melting into a smooth liquid",
+                  "camera": "extreme close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "chocolate melting"
+            },
+            {
+              "text": "Cheap compound chocolates often use vegetable fats that don't form these crystals.",
+              "shots": [
+                {
+                  "words": "Cheap compound chocolates often use vegetable fats",
+                  "scene": "A generic, cheap chocolate bar in plastic packaging",
+                  "camera": "medium",
+                  "fx": []
+                },
+                {
+                  "words": "that don't form these crystals",
+                  "scene": "Microscopic view of amorphous, non-crystalline vegetable fat",
+                  "camera": "microscope",
+                  "fx": []
+                }
+              ],
+              "visual": "compound chocolate microscopic"
+            },
+            {
+              "text": "That’s why they feel waxy and don't have that clean break.",
+              "shots": [
+                {
+                  "words": "That’s why they feel waxy",
+                  "scene": "A person touching a piece of compound chocolate, showing a waxy residue",
+                  "camera": "macro",
+                  "fx": []
+                },
+                {
+                  "words": "and don't have that clean break",
+                  "scene": "The compound chocolate bending and stretching before finally tearing",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "waxy chocolate bending"
+            },
+            {
+              "text": "So, the next time you enjoy a piece, remember the precise science hidden in every bite.",
+              "shots": [
+                {
+                  "words": "So, the next time you enjoy a piece",
+                  "scene": "A person taking a bite of a high-quality chocolate square",
+                  "camera": "medium",
+                  "fx": []
+                },
+                {
+                  "words": "remember the precise science hidden in every bite",
+                  "scene": "Final shot of the chocolate bar with a microscopic overlay of crystals",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "chocolate and science"
+            }
+          ],
+          "title": "What Chocolate Looks Like Under a Microscope",
+          "caption": "Why does real chocolate snap? It's all about the microscopic crystals. Here is the science of tempering! #foodscience #microscope",
+          "hashtags": [
+            "#learnontiktok",
+            "#surprisingfacts",
+            "#sciencetok",
+            "#foodscience"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "#learnontiktok",
+              "#microscopic",
+              "#oddlysatisfying",
+              "#foodscience",
+              "#sciencetok"
+            ]
+          }
+        },
+        "ep": null,
+        "used": [],
+        "seed_shift": 3000
+      },
+      "problems": [
+        "AI review: visual_match 3/10 (Frame 2 is completely unrelated to the topic (shows glowing spheres in a cave); Frame 6 does not show an 'organized lattice', just a hand over chocolate)"
+      ],
+      "date": "2026-12-10T22:29"
+    }
+  ],
   "last_run": {
-    "time": "2026-12-10T18:24",
-    "mode": "auto",
+    "time": "2026-12-10T22:29",
+    "mode": "tiktok",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-10 18:24 UTC",
-      "• The cure for the dancing plague was more dancing (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-1812-the-dancing-plague-of-1518.mp4"
+      "Shorts Autopilot run 2026-12-10 22:26 UTC",
+      "• What Chocolate Looks Like Under a Microscope (tiktok)\n  drafted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 3/10 (Frame 2 is completely unrelated to the topic (shows glowing spheres in a cave); Frame 6 does not show an 'organized lattice', just a hand over chocolate)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-2214-chocolate-microscopic-structure-tiktok-r2.mp4"
     ],
     "insights": [
-      "instagram: 4 posts, reactions 5, comments 0, engagementRate 47.62, views 33, shares 1, saves 4, totalTimeWatched 5.6, averageTimeWatched 15.27, reach 25",
-      "tiktok: 5 posts, reactions 6, comments 0, engagementRate 105.41, views 100, shares 0, reach 1, totalTimeWatched 7.75, averageTimeWatched 29.74",
+      "instagram: 5 posts, reactions 5, comments 0, engagementRate 47.62, views 33, shares 1, saves 4, totalTimeWatched 5.6, averageTimeWatched 15.27, reach 25",
+      "tiktok: 6 posts, reactions 6, comments 0, engagementRate 105.41, views 100, shares 0, reach 1, totalTimeWatched 7.75, averageTimeWatched 29.74",
       "youtube: 5 posts, reactions 2, comments 0, engagementRate 4.76, views 42",
       "top: tiktok 74 views - In 1518 a whole city started dancing and couldn't stop. What",
       "top: youtube 42 views - Why do we procrastinate on things we want to do? Send this t",
@@ -227,347 +580,408 @@
       "top: tiktok 7 views - Someone walked past the habitat, but my crew left hours ago."
     ],
     "log": [
-      "[18:12:02] Two-parter: making Part 2 of The Dancing Plague",
-      "[18:12:14] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[18:12:17] Gemini voice: word timings matched 98% of the script",
-      "[18:12:17] Voice pauses tightened: 8 cut, 1.7s shorter",
-      "[18:17:05] Laptop AI video clips used for 16 of 16 shots",
-      "[18:17:05] Standalone pictures: 16 drawn for 16 shots, animated",
-      "[18:20:39] Music: mystery (The story explores a curious historical puzzle of mass psychogenic illness, blending bizarre events with serious psychological intrigue.)",
-      "[18:21:43] Speech check: 2.2 words/s (end 2.4), 2 missing, 0 extra words",
-      "[18:24:06] AI review: {'hook': 6, 'visual_match': 7, 'polish': 7, 'accuracy': 7} verdict=post problems=[]",
-      "[18:24:06] Quality check passed: The cure for the dancing plague was more dancing (Part 2)",
-      "[18:24:18] Posting: The cure for the dancing plague was more dancing (Part 2)",
-      "[18:24:18] Buffer channels found: tiktok, instagram, youtube",
-      "[18:24:29]   tiktok: posted (6b1aee537ff66efb3694edb0)",
-      "[18:24:32]   youtube: posted (6b1aee5e3fbcff3fb6ce823b)",
-      "[18:24:42]   instagram: posted (6b1aee60469d3ea2d4f25223)",
-      "[18:24:42] Shorts Autopilot run 2026-12-10 18:24 UTC\n• The cure for the dancing plague was more dancing (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-1812-the-dancing-plague-of-1518.mp4",
-      "[18:24:43] Insights: 14 posts tracked; views by platform {'youtube': 42.0, 'tiktok': 100.0, 'instagram': 33.0}; YouTube {'subscribers': 4, 'views': 42, 'videos': 3}"
+      "[21:21:15] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[21:21:15] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30",
+      "[21:22:29] Gemini daily quota used up; using the other AI providers for the rest of this run",
+      "[21:22:29] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
+      "[21:23:53] AI answer from gemma",
+      "[21:23:53] Trends on YouTube Shorts (today's real trend data): ['Underwater Bridge Engineering', 'The Physics of Massive Ship Anchors', 'Underwater Tunneling Technology', 'The History of Domain Name Extensions (.xyz, .xxx)', 'The Concept of Primitive Accumulation', 'Microscopic Worlds: Everyday Objects', 'The Engineering of Ship Salvage', 'The Science of Nature Photography (Ansel Adams)']",
+      "[21:23:53] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[21:25:19] AI answer from gemma",
+      "[21:25:19] Trends on TikTok (today's real trend data): ['The Secret History of Internet Domain Extensions', 'Primitive Accumulation: How the Modern Economy Started', 'The Science of Landscape Photography (Ansel Adams)', 'The Architecture of Digital Libraries', 'The Economics of Global Cinema', 'The Evolution of the Social Graph', 'The Logistics of Empire: Jeff Bezos and the Invention of Modern Shipping', 'The Art of Visual Storytelling in Comics']",
+      "[21:25:19] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[21:26:43] AI answer from gemma",
+      "[21:26:43] Trends on Instagram Reels (today's real trend data): ['The Logic of Internet Domain Extensions (.xxx, .xyz)', 'The Concept of Primitive Accumulation', 'The Global Influence of the Ramayana', 'Ansel Adams and the Science of Light', 'The Economic Scale of the Indian Film Industry', \"The Quest for Universal Knowledge (Anna's Archive)\", 'The Evolution of Modern Logistics (Amazon/Bezos)']",
+      "[21:28:09] AI answer from gemma",
+      "[21:28:09] Cross-platform picks: Underwater Bridge Engineering (YT 10/TT 8/IG 8); The Physics of Massive Ship Anchors (YT 9/TT 8/IG 8); The Secret Logic of Domain Extensions (YT 7/TT 9/IG 9); Primitive Accumulation: The Origin of Wealth (YT 7/TT 9/IG 8); The Science of Light: The Zone System (YT 8/TT 7/IG 9); Microscopic Realities of Everyday Food (YT 9/TT 9/IG 9)",
+      "[21:28:22] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 228 column 7 (char 7947))",
+      "[21:35:59] AI answer from gemma",
+      "[21:35:59] Writers' room: 2 TikTok drafts (openrouter, gemma); judge picked openrouter (scores {1: 68.0, 2: 57.0}): Draft 1 takes a mundane object and frames it as a high-stakes scientific miracle with superior sensory language and a highly shareable 'intellectual' payoff.",
+      "[21:47:57] AI answer from openrouter",
+      "[21:47:57] TikTok fact-check: fix [\"Claim that flavor molecules are 'trapped for months' in crystal lattices is inaccurate; flavor compounds reside in cocoa solids and are released upon melting, not stored long-term in crystals.\", \"Statement that vegetable fats 'never crystallize at all' is false; they crystallize differently and do not require tempering, but they do solidify.\", \"Description of Form Six as something that 'looks perfect but takes months to appear' misrepresents fat bloom; Form VI is the most stable polymorph that can appear over time or from improper tempering, causing gray cru",
+      "[21:47:57] TikTok video: What Chocolate Looks Like Under a Microscope (trend: Microscopic Reveal of Everyday Food, 238 words)",
+      "[21:48:18] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[21:48:26] Gemini voice: word timings matched 97% of the script",
+      "[21:48:26] Voice pauses tightened: 12 cut, 3.6s shorter",
+      "[21:48:29] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[21:48:30] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[21:48:30] Pollinations free balance used up for today; using Cloudflare",
+      "[21:50:41] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: HTTP 400 {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (34ad7d87-42d1-4fef-a00c-baad9399e",
+      "[21:51:40] Depth model loaded",
+      "[21:54:28] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[21:55:32] AI answer from gemma",
+      "[21:55:32] Music: mystery (The moody art style and suspenseful narration frame the scientific explanation of chocolate crystals as a curious puzzle unfolding.)",
+      "[21:59:38] Speech check: 2.4 words/s (end 2.6), 4 missing, 1 extra words",
+      "[22:00:44] AI answer from gemma",
+      "[22:00:44] AI review: {'hook': 6, 'visual_match': 1, 'polish': 5, 'accuracy': 1} verdict=hold problems=[\"pictures don't match: 'A LANDSCAPE OF' shows Cartoonish purple and blue crystals; 'THEM ARE DISASTERS.' shows Abstract geometric shapes and knots on a dark background\", 'Visuals are completely unrelated to the topic; the video uses random AI/cartoon art instead of actual microscope images of chocolate.', 'The content is highly misleading as it presents fantasy landscapes as scientific facts.', \"Poor grammar in captions (e.g., 'THEM ARE DISASTERS').\"]",
+      "[22:00:44] Quality check FAILED: What Chocolate Looks Like Under a Microscope -> [\"AI review: visual_match 1/10, polish 5/10, accuracy 1/10 (pictures don't match: 'A LANDSCAPE OF' shows Cartoonish purple and blue crystals; 'THEM ARE DISASTERS.' shows Abstract geometric shapes and knots on a dark background; Visuals are completely unrelated to the topic; the video uses random AI/cartoon art instead of actual microscope images of chocolate.; The content is highly misleading as it presents fantasy landscapes as scientific facts.)\"]",
+      "[22:00:44] Repairing 'What Chocolate Looks Like Under a Microscope' (attempt 1): [\"AI review: visual_match 1/10, polish 5/10, accuracy 1/10 (pictures don't match: 'A LANDSCAPE OF' shows Cartoonish purple and blue crystals; 'THEM ARE DISASTERS.' shows Abstract geometric shapes and knots on a dark background; Visuals are completely unrelated to the topic; the video uses random AI/cartoon art instead of actual microscope images of chocolate.; The content is highly misleading as it presents fantasy landscapes as scientific facts.)\"]",
+      "[22:03:13] AI answer from gemma",
+      "[22:03:13] Script repaired (221 words). Hook: Do you know what's inside your chocolate?",
+      "[22:03:31] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[22:03:37] Gemini voice: word timings matched 99% of the script",
+      "[22:03:38] Voice pauses tightened: 5 cut, 1.0s shorter",
+      "[22:06:13] Picture came out blank or almost black; drawing it again",
+      "[22:09:34] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[22:09:57] AI answer from gemma",
+      "[22:09:57] Music: wonder (The script focuses on the awe of scientific discovery and the hidden complexity of chocolate, matching the narrator's emotional delivery.)",
+      "[22:13:35] Speech check: 2.6 words/s (end 2.7), 3 missing, 3 extra words",
+      "[22:14:39] AI answer from gemma",
+      "[22:14:39] AI review: {'hook': 7, 'visual_match': 5, 'polish': 9, 'accuracy': 10} verdict=hold problems=[\"Frame 6 is a visual mismatch: the caption mentions an 'organized lattice' (a microscopic structure), but the image shows a macro shot of melted chocolate in a pot.\"]",
+      "[22:14:39] Quality check FAILED: What Chocolate Looks Like Under a Microscope -> [\"AI review: visual_match 5/10 (Frame 6 is a visual mismatch: the caption mentions an 'organized lattice' (a microscopic structure), but the image shows a macro shot of melted chocolate in a pot.)\"]",
+      "[22:14:39] Repairing 'What Chocolate Looks Like Under a Microscope' (attempt 2): [\"AI review: visual_match 5/10 (Frame 6 is a visual mismatch: the caption mentions an 'organized lattice' (a microscopic structure), but the image shows a macro shot of melted chocolate in a pot.)\"]",
+      "[22:14:58] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[22:15:04] Gemini voice: word timings matched 99% of the script",
+      "[22:15:05] Voice pauses tightened: 11 cut, 2.8s shorter",
+      "[22:17:41] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: HTTP 400 {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (71cde010-49cf-42f1-8c23-b6a6e8107",
+      "[22:20:54] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[22:21:41] AI answer from gemma",
+      "[22:21:41] Music: mystery (The moody visual style and suspenseful narration frame the scientific explanation as a curious exploration of a hidden world.)",
+      "[22:25:21] Speech check: 2.6 words/s (end 2.8), 3 missing, 3 extra words",
+      "[22:26:35] AI answer from gemma",
+      "[22:26:35] AI review: {'hook': 8, 'visual_match': 3, 'polish': 8, 'accuracy': 9} verdict=hold problems=['Frame 2 is completely unrelated to the topic (shows glowing spheres in a cave)', \"Frame 6 does not show an 'organized lattice', just a hand over chocolate\"]",
+      "[22:26:35] Quality check FAILED: What Chocolate Looks Like Under a Microscope -> [\"AI review: visual_match 3/10 (Frame 2 is completely unrelated to the topic (shows glowing spheres in a cave); Frame 6 does not show an 'organized lattice', just a hand over chocolate)\"]",
+      "[22:29:05] 20261210-2214-chocolate-microscopic-structure-tiktok-r2.mp4: 67 MB is too big to host; re-encoded at 3808 kbps",
+      "[22:29:16] Posting: What Chocolate Looks Like Under a Microscope",
+      "[22:29:17] Buffer channels found: tiktok, instagram, youtube",
+      "[22:29:17]   tiktok: drafted (6b1b27bdffb008d725856c0e)",
+      "[22:29:17] Shorts Autopilot run 2026-12-10 22:26 UTC\n• What Chocolate Looks Like Under a Microscope (tiktok)\n  drafted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 3/10 (Frame 2 is completely unrelated to the topic (shows glowing spheres in a cave); Frame 6 does not show an 'organized lattice', just a hand over chocolate)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-2214-chocolate-microscopic-structure-tiktok-r2.mp4",
+      "[22:29:18] Insights: 16 posts tracked; views by platform {'instagram': 33.0, 'tiktok': 100.0, 'youtube': 42.0}; YouTube {'subscribers': 4, 'views': 42, 'videos': 4}"
     ]
   },
   "standalone_count": 2,
   "trends": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "common": [
       {
-        "topic": "The Nancy Grace Roman Space Telescope",
-        "angle": "Contrast its 'wide-angle lens' capability with the James Webb's 'zoom lens' to explain how we will finally map dark energy.",
+        "topic": "Underwater Bridge Engineering",
+        "angle": "The 'impossible' physics of creating stable foundations in rushing, deep-water environments using cofferdams and caissons.",
         "emotion": "awe",
-        "format": "The 'Hidden World' (comparing cosmic views)",
-        "hook": "The universe is about to look completely different because of this...",
-        "scores": {
-          "youtube": 9,
-          "tiktok": 8,
-          "instagram": 9
-        },
-        "why": "High search volume on Wikipedia and strong visual appeal for space enthusiasts across all platforms.",
-        "hashtags": {
-          "youtube": [
-            "#spacefacts",
-            "#astronomy",
-            "#science"
-          ],
-          "tiktok": [
-            "#learnontiktok",
-            "#space",
-            "#nasa"
-          ],
-          "instagram": [
-            "#cosmos",
-            "#stargazing",
-            "#technology"
-          ]
-        }
-      },
-      {
-        "topic": "The Physics of Ship Anchors",
-        "angle": "The engineering paradox: how a relatively small piece of metal uses friction and weight to stop a massive vessel.",
-        "emotion": "surprise",
-        "format": "The 'Paradox' Explainer (Small thing vs Big thing)",
-        "hook": "How does a tiny 20-ton anchor stop a 200,000-ton ship?",
+        "format": "The 'Impossible Feat' Breakdown",
+        "hook": "How do you build a bridge pillar in 50 feet of rushing water without it washing away? 😱",
         "scores": {
           "youtube": 10,
-          "tiktok": 7,
+          "tiktok": 8,
           "instagram": 8
         },
-        "why": "Massive viral success on YouTube Shorts; the 'how it works' engineering angle is evergreen for curiosity-driven viewers.",
+        "why": "Massive scale engineering is currently exploding on YouTube; the visual 'how-it-works' nature translates perfectly to the curiosity-driven audiences of TikTok and Reels.",
         "hashtags": {
           "youtube": [
             "#engineering",
-            "#physics",
-            "#howitworks"
-          ],
-          "tiktok": [
-            "#techsecrets",
-            "#didyouknow",
+            "#howitworks",
             "#sciencefacts"
           ],
+          "tiktok": [
+            "#learnontiktok",
+            "#megastructures",
+            "#didyouknow"
+          ],
           "instagram": [
-            "#maritime",
-            "#engineeringmarvels",
-            "#physicsfacts"
+            "#civilengineering",
+            "#architecture",
+            "#amazingfacts"
           ]
         }
       },
       {
-        "topic": "The History of Primitive Accumulation",
-        "angle": "The original insight into how the first concentrations of wealth were created to spark the Industrial Revolution.",
+        "topic": "The Physics of Massive Ship Anchors",
+        "angle": "Explaining the counter-intuitive science of how a 20-ton anchor can stop a 200,000-ton vessel through friction and weight distribution.",
         "emotion": "surprise",
-        "format": "Fast-paced 'Storytime' with historical overlays",
-        "hook": "Most people think money started this way, but the truth is much stranger...",
+        "format": "The 'Counter-Intuitive' Science Fact",
+        "hook": "A 20-ton anchor vs. a 200,000-ton ship. You won't believe how the small one wins.",
+        "scores": {
+          "youtube": 9,
+          "tiktok": 8,
+          "instagram": 8
+        },
+        "why": "High performance on YouTube for 'massive scale' content; the 'small vs large' paradox is a classic high-retention hook for short-form video.",
+        "hashtags": {
+          "youtube": [
+            "#physics",
+            "#maritime",
+            "#science"
+          ],
+          "tiktok": [
+            "#surprisingfacts",
+            "#techtok",
+            "#ocean"
+          ],
+          "instagram": [
+            "#sciencefacts",
+            "#engineering",
+            "#ships"
+          ]
+        }
+      },
+      {
+        "topic": "The Secret Logic of Domain Extensions",
+        "angle": "The history and technical evolution of TLDs, explaining why we moved from .com to niche extensions like .xyz and .xxx.",
+        "emotion": "surprise",
+        "format": "The 'Hidden History' of a Common Object",
+        "hook": "You use these every single day, but the reason the internet is organized this way is actually wild...",
         "scores": {
           "youtube": 7,
           "tiktok": 9,
           "instagram": 9
         },
-        "why": "Trending on Wikipedia; fits the 'history of money' niche without providing financial advice.",
-        "hashtags": {
-          "youtube": [
-            "#history",
-            "#economics",
-            "#moneyhistory"
-          ],
-          "tiktok": [
-            "#historybuff",
-            "#learnontiktok",
-            "#wealth"
-          ],
-          "instagram": [
-            "#educational",
-            "#worldhistory",
-            "#economics101"
-          ]
-        }
-      },
-      {
-        "topic": "The Evolution of Internet Domain Names",
-        "angle": "The surprising logic and history behind the expansion from .com to .xyz and .xxx.",
-        "emotion": "surprise",
-        "format": "Visual Evolution Timeline",
-        "hook": "You've seen .com and .org, but have you ever wondered why .xyz exists?",
-        "scores": {
-          "youtube": 8,
-          "tiktok": 8,
-          "instagram": 8
-        },
-        "why": "Strong Wikipedia signals; blends technology and psychology of branding, making it highly shareable.",
+        "why": "Trending across Wikipedia and suggested for all three platforms; appeals to the 'digital native' curiosity of TikTok and Instagram users.",
         "hashtags": {
           "youtube": [
             "#technology",
             "#internet",
+            "#hiddenhistory"
+          ],
+          "tiktok": [
+            "#techtok",
+            "#webdesign",
             "#didyouknow"
           ],
-          "tiktok": [
-            "#techfacts",
-            "#webdesign",
-            "#internet history"
-          ],
           "instagram": [
-            "#techtrends",
-            "#digitalworld",
-            "#coding"
+            "#techfacts",
+            "#internetgrowth",
+            "#digitalhistory"
           ]
         }
       },
       {
-        "topic": "Ansel Adams and the Science of Light",
-        "angle": "How Adams invented the 'Zone System' to treat photography as a precise chemical and mathematical science.",
-        "emotion": "awe",
-        "format": "The 'Secret Mechanism' (How a master creates a result)",
-        "hook": "This man didn't just take photos; he invented a way to see light...",
+        "topic": "Primitive Accumulation: The Origin of Wealth",
+        "angle": "A historical deep-dive into the economic theory of how the first massive concentrations of wealth were created to start the modern economy.",
+        "emotion": "tension",
+        "format": "The 'Rabbit Hole' Educational Story",
+        "hook": "Ever wonder how the first billion-dollar fortunes were actually made? It wasn't just hard work.",
         "scores": {
           "youtube": 7,
-          "tiktok": 8,
-          "instagram": 10
+          "tiktok": 9,
+          "instagram": 8
         },
-        "why": "High Wikipedia interest; Instagram's visual nature makes the 'Zone System' explanation highly satisfying.",
+        "why": "High interest in 'history of money' and economic origins on Wikipedia; fits the 'edutainment' rabbit-hole style popular on TikTok.",
         "hashtags": {
           "youtube": [
-            "#photography",
-            "#science",
-            "#art"
+            "#historyofmoney",
+            "#economics",
+            "#educational"
           ],
           "tiktok": [
-            "#creativeprocess",
-            "#learnontiktok",
-            "#visuals"
+            "#historytok",
+            "#moneyfacts",
+            "#learnontiktok"
           ],
           "instagram": [
-            "#anseladams",
-            "#photographylovers",
-            "#blackandwhite"
+            "#economicshistory",
+            "#wealth",
+            "#knowledge"
           ]
         }
       },
       {
-        "topic": "The Invention of the S&P 500 Index",
-        "angle": "The logistical invention of the 'index'—how a simple list of companies became the global heartbeat of economic health.",
-        "emotion": "surprise",
-        "format": "The 'Secret Mechanism' (How a system works)",
-        "hook": "What if I told you a simple list of companies controls the world's economy?",
+        "topic": "The Science of Light: The Zone System",
+        "angle": "How Ansel Adams used a mathematical approach to light and chemistry to create the world's most iconic nature photographs.",
+        "emotion": "awe",
+        "format": "The 'Genius Method' Breakdown",
+        "hook": "This man didn't just take photos; he used a secret mathematical system to 'paint' with light.",
         "scores": {
           "youtube": 8,
           "tiktok": 7,
           "instagram": 9
         },
-        "why": "Google Trends signal; focuses on the invention/system rather than investment tips, keeping it monetization-safe.",
+        "why": "Combines art, science, and history; highly visual nature makes it a perfect fit for Instagram's aesthetic-driven audience.",
         "hashtags": {
           "youtube": [
-            "#financehistory",
-            "#economics",
-            "#invention"
+            "#photography",
+            "#science",
+            "#anseladams"
           ],
           "tiktok": [
-            "#moneyfacts",
-            "#businesshistory",
-            "#didyouknow"
+            "#artscience",
+            "#photographyhacks",
+            "#history"
           ],
           "instagram": [
-            "#economicgrowth",
-            "#marketinsights",
-            "#historyofmoney"
+            "#visualarts",
+            "#photographylovers",
+            "#scienceoflight"
+          ]
+        }
+      },
+      {
+        "topic": "Microscopic Realities of Everyday Food",
+        "angle": "Revealing the alien-like structures of common items (like chocolate) under a microscope to challenge our perception of reality.",
+        "emotion": "surprise",
+        "format": "The 'Microscopic Reveal'",
+        "hook": "You've eaten chocolate a thousand times, but you've never seen it look like THIS 🔬",
+        "scores": {
+          "youtube": 9,
+          "tiktok": 9,
+          "instagram": 9
+        },
+        "why": "Strong visual hook with immediate payoff; 'satisfying' and 'surprising' visuals are evergreen winners across all three platforms.",
+        "hashtags": {
+          "youtube": [
+            "#microscope",
+            "#sciencefacts",
+            "#satisfying"
+          ],
+          "tiktok": [
+            "#microscopic",
+            "#oddlysatisfying",
+            "#science"
+          ],
+          "instagram": [
+            "#microworld",
+            "#visuals",
+            "#didyouknow"
           ]
         }
       }
     ],
     "formats": [
-      "The 'Paradox' Explainer (Small thing vs Big thing)",
-      "Visual Evolution Timeline (Simple to Complex)",
-      "The 'Secret Mechanism' (Revealing the hidden logic of a system)",
-      "High-Contrast Comparison (Wide vs Zoom / Old vs New)"
+      "The 'Impossible Feat' (Engineering/Scale focus)",
+      "The 'Microscopic Reveal' (Visual curiosity)",
+      "The 'Rabbit Hole' (Deep dive into a hidden historical/economic concept)",
+      "The 'Genius Method' (Explaining a specific technical system used by a master)"
     ],
     "hook_styles": [
-      "The Engineering Paradox: 'How does [Small X] stop [Massive Y]?'",
-      "The Hidden Logic: 'You use this every day, but you didn't know it started like this...'",
-      "The Cosmic Shift: 'The [World/Universe] is about to look different because of this...'",
-      "The Secret Origin: 'Most people think [X] happened, but the truth is much stranger...'"
+      "The Paradox (Small vs Large)",
+      "The Hidden Truth (You use this every day, but...)",
+      "The Direct Question (How do you build...?)",
+      "The Visual Challenge (You've seen X, but never like THIS)"
     ],
     "platform_notes": {
-      "youtube": "Prioritize high-contrast engineering and 'how it works' visuals to capture the current Shorts trend.",
-      "tiktok": "Focus on 'educational storytelling' and curiosity gaps in the first 3 seconds to maintain retention.",
-      "instagram": "Lean into the aesthetic and artistic side of science (like the Ansel Adams and Space topics) for higher shareability."
+      "youtube": "Prioritize specific measurements (e.g., '200,000 tons') and shock emojis in titles to maximize CTR.",
+      "tiktok": "Jump straight into the 'weird' part of the fact; use fast-paced cuts and dynamic captions to prevent scrolling.",
+      "instagram": "Focus on high-quality visual aesthetics and 'saveable' educational value."
     },
     "youtube_top": [
       {
+        "title": "गहरी नदी के ५० फुट बहते पानी के बीच Bridge का पिलर कैसे बनाते हैं? 😱 #shorts #shortsfeed",
+        "views": 38029606,
+        "views_per_day": 6831980,
+        "likes": 993546,
+        "comments": 1001,
+        "channel": "FACT RADAR"
+      },
+      {
+        "title": "गहरी नदी के १०० फुट बहते पानी के नीचे Train की सुरंग कैसे खोदते हैं? 😱 #shorts #shortsfeed",
+        "views": 13794312,
+        "views_per_day": 3867842,
+        "likes": 401744,
+        "comments": 448,
+        "channel": "FACT RADAR"
+      },
+      {
+        "title": "बिना किसी Crane के २ लाख टन के विशाल Ship को पानी से बाहर कैसे निकालते हैं? 😱 #shorts #shortsfeed",
+        "views": 2419592,
+        "views_per_day": 1837586,
+        "likes": 72972,
+        "comments": 171,
+        "channel": "FACT RADAR"
+      },
+      {
         "title": "सिर्फ़ २० टन का छोटा Anchor २ लाख टन के विशाल Ship को कैसे रोकता है? 😱 #shorts #shortsfeed",
-        "views": 7766918,
-        "views_per_day": 1462192,
-        "likes": 224782,
-        "comments": 240,
+        "views": 8771234,
+        "views_per_day": 1388640,
+        "likes": 250106,
+        "comments": 259,
         "channel": "FACT RADAR"
       },
       {
         "title": "विज्ञान के 15 हैरान कर देने वाले प्रयोग 😱 | Science Experiments You Must See! #shorts #sciencefacts",
-        "views": 6046322,
-        "views_per_day": 1243068,
+        "views": 6048486,
+        "views_per_day": 1030649,
         "likes": 0,
-        "comments": 151,
+        "comments": 152,
         "channel": "Science Lab Hindi"
       },
       {
+        "title": "Can Concrete Really Hide a Body? #shorts",
+        "views": 1769010,
+        "views_per_day": 746863,
+        "likes": 12913,
+        "comments": 11,
+        "channel": "FACT REVERSE"
+      },
+      {
         "title": "10 weird things you didn't know about Ariana Grande #shorts",
-        "views": 2115766,
-        "views_per_day": 496682,
-        "likes": 53402,
-        "comments": 128,
+        "views": 2202804,
+        "views_per_day": 418435,
+        "likes": 55704,
+        "comments": 134,
         "channel": "PanelCast"
       },
       {
         "title": "Is Drinking Water After Eating Bad? #shorts  #facts #viral #science #ytshorts #documentary",
-        "views": 1834533,
-        "views_per_day": 391574,
-        "likes": 56826,
-        "comments": 801,
+        "views": 1917095,
+        "views_per_day": 336946,
+        "likes": 59558,
+        "comments": 838,
         "channel": "Meanwhile Mayank"
-      },
-      {
-        "title": "Why Do We Pour Water Into Water Motor#shorts #ytshorts #science #facts #motor #water #pump #borewell",
-        "views": 801661,
-        "views_per_day": 349333,
-        "likes": 3798,
-        "comments": 2,
-        "channel": "IT'S NEXUS"
-      },
-      {
-        "title": "चॉकलेट Under The Microscope 😜🔬 #shorts #chocolate #millionaire #facts",
-        "views": 1661572,
-        "views_per_day": 342437,
-        "likes": 0,
-        "comments": 1021,
-        "channel": "Desi Facts 70"
-      },
-      {
-        "title": "The Evolution of Bicycles 🚲 | From Wooden Bikes to Electric Bikes  #shorts#bicycleevolution",
-        "views": 1997433,
-        "views_per_day": 317450,
-        "likes": 0,
-        "comments": 29,
-        "channel": "3D crime today"
-      },
-      {
-        "title": "Human Anatomy: The Terrifying Truth Behind This Bizarre Medical! #shorts #youtubeshorts #ytshor",
-        "views": 1353075,
-        "views_per_day": 316346,
-        "likes": 23594,
-        "comments": 40,
-        "channel": "Fact Shorts Telugu"
       }
     ],
     "tiktok": {
       "platform": "TikTok",
       "topics": [
         {
-          "topic": "The Nancy Grace Roman Space Telescope",
-          "why": "Fits the space and technology niche perfectly. It allows for a visual explanation of how this telescope differs from James Webb, focusing on its wide field of view to uncover dark energy.",
-          "evidence": "wikipedia_most_read_yesterday"
+          "topic": "The Secret History of Internet Domain Extensions",
+          "why": "Explains the technology and logic behind why we have different TLDs like .xyz and .xxx, fitting the technology and inventions niche.",
+          "evidence": ".xxx and .xyz appearing in Wikipedia most read yesterday"
         },
         {
-          "topic": "The Concept of Primitive Accumulation",
-          "why": "Fits the history of money niche. It explains the surprising historical process of how wealth was first concentrated, providing an original insight into modern economics without giving financial advice.",
-          "evidence": "wikipedia_most_read_yesterday"
+          "topic": "Primitive Accumulation: How the Modern Economy Started",
+          "why": "A deep dive into the history of money and economics, explaining the transition to capitalism in a surprising, educational way.",
+          "evidence": "Primitive accumulation in Wikipedia most read yesterday"
         },
         {
-          "topic": "The Evolution of Internet Domain Names (.xyz, .xxx)",
-          "why": "Fits the technology niche. A surprising look at how the internet's naming system expanded beyond .com and the logic/history behind these specific extensions.",
-          "evidence": "wikipedia_most_read_yesterday"
+          "topic": "The Science of Landscape Photography (Ansel Adams)",
+          "why": "Combines art with the science of light, chemistry, and nature, fitting the science and inventions niche.",
+          "evidence": "Ansel Adams in Wikipedia most read yesterday"
         },
         {
-          "topic": "Ansel Adams and the Science of Light",
-          "why": "Fits the inventions and history niche. Explaining the 'Zone System' Adams invented to control contrast in photography as a blend of art and science.",
-          "evidence": "wikipedia_most_read_yesterday"
+          "topic": "The Architecture of Digital Libraries",
+          "why": "Explores the technology of information archiving and how the internet organizes the world's knowledge.",
+          "evidence": "Anna's Archive in Wikipedia most read yesterday"
         },
         {
-          "topic": "The Tech Behind Remote Play (PlayStation Portal)",
-          "why": "Fits the technology niche. A breakdown of how low-latency streaming works to allow a handheld device to mirror a console in real-time.",
-          "evidence": "google_trends_today"
+          "topic": "The Economics of Global Cinema",
+          "why": "Explains the 'history of money' through the lens of the film industry and how high-grossing films impact global economies.",
+          "evidence": "List of highest-grossing Indian films in Wikipedia most read yesterday"
         },
         {
-          "topic": "The Psychology of Visual Perception ('You Can See Everything')",
-          "why": "Fits the psychology and human body niche. An exploration of how the brain interprets visual data and the limits of human sight.",
-          "evidence": "wikipedia_most_read_yesterday"
+          "topic": "The Evolution of the Social Graph",
+          "why": "Uses the history of Mark Zuckerberg's platforms to explain the psychology of human connection and network technology.",
+          "evidence": "mark zuckerberg in google_trends_today"
+        },
+        {
+          "topic": "The Logistics of Empire: Jeff Bezos and the Invention of Modern Shipping",
+          "why": "Focuses on the technology and inventions involved in global logistics and the history of e-commerce.",
+          "evidence": "Jeff Bezos in Wikipedia most read yesterday"
+        },
+        {
+          "topic": "The Art of Visual Storytelling in Comics",
+          "why": "Explores the history and psychological impact of noir-style visual storytelling and graphic novels.",
+          "evidence": "Frank Miller in Wikipedia most read yesterday"
         }
       ],
       "formats": [
-        "Split-screen with satisfying 'oddly satisfying' footage on bottom and AI-generated historical/space visuals on top",
-        "Fast-paced 'Storytime' with a voiceover and rapid-fire image overlays",
-        "The 'Wait for it' loop where the conclusion of the fact leads directly back into the hook"
+        "Fast-paced 'Did You Know' style with stock footage and dynamic captions",
+        "Split-screen with satisfying ASMR/gameplay footage (Minecraft/Sand cutting) to maintain retention",
+        "The 'Storytime' format using AI-generated historical imagery",
+        "Comparison videos (Then vs. Now) regarding technology and money"
       ],
       "hooks": [
-        "The universe is about to look very different because of this...",
-        "You've seen .com and .org, but have you ever wondered why .xyz exists?",
-        "Most people think money started this way, but the truth is much stranger...",
-        "This man didn't just take photos; he invented a way to see light..."
+        "You use this every single day, but you have no idea where it actually came from...",
+        "The weird reason why the internet is organized this way...",
+        "This is the hidden secret behind how the world's richest people actually made their money...",
+        "Most people think [Topic] is simple, but the true story is actually insane."
       ],
       "hashtags": [
         "#learnontiktok",
-        "#spacefacts",
-        "#historybuff",
-        "#techsecrets",
-        "#didyouknow",
-        "#psychologyfacts"
+        "#surprisingfacts",
+        "#historytok",
+        "#techtok",
+        "#educational",
+        "#didyouknow"
       ],
-      "notes": "Current TikTok trends favor 'educational storytelling' that feels like a secret being revealed. Avoid overly academic tones; use 'curiosity gaps' in the first 3 seconds to maintain retention.",
+      "notes": "Current TikTok trends favor 'edutainment' that feels like a rabbit hole. Avoid long introductions; jump straight into the 'weird' part of the fact to stop the scroll.",
       "researched_with": "today's real trend data"
     }
   }
