@@ -1,20 +1,49 @@
 {
- "updated": "2026-12-10T18:24Z",
+ "updated": "2026-12-10T22:29Z",
  "posts": [
+  {
+   "id": "6b1aee60469d3ea2d4f25223",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-10T18:27",
+   "title": "Strasbourg's 1518 'cure' was to let them dance even more. Could stress really do this to a",
+   "link": "https://www.instagram.com/reel/DgxytQ5xpl2/",
+   "metrics": {},
+   "updated": "2026-12-10T18:24"
+  },
+  {
+   "id": "6b1aee537ff66efb3694edb0",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-10T18:26",
+   "title": "Strasbourg's 1518 'cure' was to let them dance even more. Could stress really do this to a",
+   "link": "https://tiktok.com/@noggix.facts/video/7717742949475306773",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-10T18:24"
+  },
   {
    "id": "6b1aee5e3fbcff3fb6ce823b",
    "platform": "youtube",
    "channel": "Noggix Facts",
    "sent": "2026-12-10T18:24",
    "title": "Strasbourg's 1518 'cure' was to let them dance even more. Could stress really do this to a",
-   "link": "https://www.youtube.com/watch?v=nwv3gaMjTsw",
+   "link": "https://www.youtube.com/shorts/nwv3gaMjTsw",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-10T18:24"
+   "updated": "2026-12-10T18:25"
   },
   {
    "id": "6b1a15931299f579c176757c",
@@ -286,26 +315,8 @@
   {
    "date": "2026-12-10",
    "totals": {
-    "youtube": {
-     "posts": 5,
-     "reactions": 2.0,
-     "comments": 0.0,
-     "engagementRate": 4.76,
-     "views": 42.0
-    },
-    "tiktok": {
-     "posts": 5,
-     "reactions": 6.0,
-     "comments": 0.0,
-     "engagementRate": 105.41,
-     "views": 100.0,
-     "shares": 0.0,
-     "reach": 1.0,
-     "totalTimeWatched": 7.75,
-     "averageTimeWatched": 29.74
-    },
     "instagram": {
-     "posts": 4,
+     "posts": 5,
      "reactions": 5.0,
      "comments": 0.0,
      "engagementRate": 47.62,
@@ -315,19 +326,37 @@
      "totalTimeWatched": 5.6,
      "averageTimeWatched": 15.27,
      "reach": 25.0
+    },
+    "tiktok": {
+     "posts": 6,
+     "reactions": 6.0,
+     "comments": 0.0,
+     "engagementRate": 105.41,
+     "views": 100.0,
+     "shares": 0.0,
+     "reach": 1.0,
+     "totalTimeWatched": 7.75,
+     "averageTimeWatched": 29.74
+    },
+    "youtube": {
+     "posts": 5,
+     "reactions": 2.0,
+     "comments": 0.0,
+     "engagementRate": 4.76,
+     "views": 42.0
     }
    },
    "youtube_channel": {
     "subscribers": 4,
     "views": 42,
-    "videos": 3
+    "videos": 4
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
   "views": 42,
-  "videos": 3
+  "videos": 4
  },
  "notes": []
 }
