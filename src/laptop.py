@@ -38,6 +38,32 @@ def has_clip(scene: str) -> bool:
         return False
 
 
+def has_picture(scene: str) -> bool:
+    try:
+        if not scene or not _fetch():
+            return False
+        return subprocess.run(["git", "cat-file", "-e", f"origin/laptop:pictures/{key(scene)}.png"],
+                              capture_output=True).returncode == 0
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def picture_for(scene: str, out: Path) -> Path | None:
+    """The laptop's picture for this shot (Z-Image Turbo, drawn overnight, no daily allowance), or None.
+    Used before Cloudflare/Pollinations, which stay as the backup."""
+    try:
+        if not scene or not _fetch():
+            return None
+        data = subprocess.run(["git", "show", f"origin/laptop:pictures/{key(scene)}.png"], capture_output=True)
+        if data.returncode != 0 or len(data.stdout) < 20000:
+            return None
+        out.write_bytes(data.stdout)
+        return out
+    except Exception as e:  # noqa: BLE001
+        log(f"Laptop picture lookup failed ({e})")
+        return None
+
+
 def too_still(clip: Path) -> bool:
     """True when the AI clip barely moves (it would look like a frozen picture)."""
     try:

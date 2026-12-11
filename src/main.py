@@ -55,6 +55,33 @@ def notify(lines: list[str]) -> None:
         pass
 
 
+def _post_key(title: str, part=None) -> tuple[str, str]:
+    """(base title, part) so a held video can be matched with a video already posted live."""
+    import re
+    t = str(title or "").strip()
+    m = re.search(r"\(Part (\d+)\)\s*$", t)
+    if m:
+        part, t = part or m.group(1), t[:m.start()]
+    return t.split(" | ")[0].strip().lower()[:60], str(part or "")
+
+
+def already_posted(state: State, item: dict) -> bool:
+    """True when a video with this title (and part) already went out live, so retrying the held
+    copy would post it twice (9 Dec 2026: Part 1 of the dancing plague was posted at 18:11 and 22:18)."""
+    recipe = item.get("recipe") or {}
+    ep = recipe.get("ep") or {}
+    title = (recipe.get("idea") or {}).get("title") or item.get("title", "")
+    want = _post_key(title, ep.get("part") if ep.get("of") else None)
+    if not want[0]:
+        return False
+    for p in state.data.get("posts", []):
+        live = p.get("quality") in (None, "passed")          # a failed check only made drafts
+        sent = any(str(r).startswith("ok") for r in (p.get("results") or {}).values())
+        if live and sent and _post_key(p.get("title", "")) == want:
+            return True
+    return False
+
+
 def quality_pass(s: dict, cfg: dict, work: Path, tries: int) -> tuple[dict, bool, list[str]]:
     """Check a video; if it fails, refurbish it (fix the script and/or new footage or pictures)
     and check again, up to `tries` times. Returns the best version and the final verdict."""
@@ -252,6 +279,14 @@ def main() -> int:
 
     # Give one video that failed in an earlier run another chance (kept so nothing is wasted).
     held = state.data.setdefault("held", [])
+    made_now = {_post_key(s.get("title", "")) for s in shorts}
+    for item in list(held):
+        ep = (item.get("recipe") or {}).get("ep") or {}
+        key = _post_key((item.get("recipe") or {}).get("idea", {}).get("title") or item.get("title", ""),
+                        ep.get("part") if ep.get("of") else None)
+        if already_posted(state, item) or key in made_now:
+            log(f"Dropping a held video that was already posted or made this run: {item.get('title', '')}")
+            held.remove(item)
     if held and not args.dry_run:
         item = held.pop(0)
         try:

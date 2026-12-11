@@ -8,7 +8,8 @@ on:
     - cron: "41 16 * * *"   # posts ~5pm London / noon New York
     - cron: "41 0 * * *"    # posts ~7:40pm New York / 11:40am Melbourne
     - cron: "11 20 * * *"   # TikTok-only 1-minute trend video, ~3:10pm New York / 7:10am Melbourne
-    - cron: "31 8 * * *"    # plan: write the next standalone + TikTok scripts for the laptop to animate overnight
+    - cron: "31 22 * * *"   # plan: write the next standalone + TikTok scripts for the laptop, which starts at 10am
+                            # Melbourne (9:31am summer / 8:31am winter); its clips are ready long before the 16:41 run
   push:
     branches: [test-run]      # pushing to this branch starts a practice (no-post) story run
   workflow_dispatch:          # lets you start a run by hand from the Actions tab
@@ -106,7 +107,7 @@ jobs:
           MODE="${{ github.event.inputs.mode || 'auto' }}"
           if [ "${{ github.event.schedule }}" = "41 0 * * *" ]; then MODE=story; fi
           if [ "${{ github.event.schedule }}" = "11 20 * * *" ]; then MODE=tiktok; fi
-          if [ "${{ github.event.schedule }}" = "31 8 * * *" ]; then MODE=plan; fi
+          if [ "${{ github.event.schedule }}" = "31 22 * * *" ]; then MODE=plan; fi
           if [ "${{ github.ref_name }}" = "test-run" ]; then MODE=$(cat .test-mode 2>/dev/null || echo story); ARGS_DRY="--dry-run --test"; fi
           ARGS="--mode $MODE"
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi

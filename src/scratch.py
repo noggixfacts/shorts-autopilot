@@ -540,9 +540,10 @@ def _ai_parts(idea: dict, spans: list[tuple[float, float]], cfg: dict, job: Path
         for shot, c in zip(shots, counts):
             plan.append(((b - a) * c / sum(counts), shot, str(shot.get("words") or s["text"])))
     limit = int(cfg.get("scratch", {}).get("max_pictures", 16))
-    have = sum(1 for _, shot, _ in plan if laptop.has_clip(str(shot.get("scene", ""))))
+    have = sum(1 for _, shot, _ in plan if laptop.has_clip(str(shot.get("scene", "")))
+               or laptop.has_picture(str(shot.get("scene", ""))))
     if len(plan) > limit and have < len(plan):  # keeps the daily free picture allowance in budget
-        plan = _merge(plan, limit)              # (laptop clips cost no pictures, so no merging then)
+        plan = _merge(plan, limit)              # (laptop clips and pictures cost nothing, so no merging then)
     seed0 = (sum(map(ord, idea.get("topic", ""))) % 5000) * 7 + seed_shift
     images: list[Path | None] = []
     clips: list[Path | None] = []
@@ -564,6 +565,10 @@ def _ai_parts(idea: dict, spans: list[tuple[float, float]], cfg: dict, job: Path
             except Exception as e:  # noqa: BLE001
                 log(f"Laptop clip {i} unreadable ({e}); drawing a picture")
                 clips[-1] = None
+        lp = laptop.picture_for(str(shot.get("scene", "")), job / f"scene_{i:02d}.png")
+        if lp:                                # drawn on the laptop overnight: no cloud allowance used
+            images.append(lp)
+            continue
         pic = story.make_picture(_picture_prompt(cfg, shot, line, _style(cfg, idea.get("topic", ""))), seed0 + i, cfg, None)
         img = None
         if pic:
