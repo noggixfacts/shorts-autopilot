@@ -218,6 +218,29 @@ def _cf_decode(r: requests.Response) -> bytes | None:
 
 CF_OUT = False
 
+# Paid image spending today (Workers Paid + Pollinations credit, Dec 2026). main.py points SPEND at
+# state["spend"] so the count survives between the day's runs; the caps are in config.yaml "spend".
+SPEND: dict = {}
+
+
+def _spend_today() -> dict:
+    import datetime as _dt
+    day = _dt.datetime.utcnow().strftime("%Y-%m-%d")
+    if SPEND.get("date") != day:
+        SPEND.clear()
+        SPEND.update(date=day, cf_neurons=0, poll_usd=0.0)
+    return SPEND
+
+
+def _cf_cost(model: str, cfg: dict) -> int:
+    est = (cfg.get("spend", {}).get("cf_neurons_per_picture") or {})
+    return int(next((v for k, v in est.items() if k in model), 400))
+
+
+def _cf_affordable(model: str, cfg: dict) -> bool:
+    cap = int(cfg.get("spend", {}).get("cf_daily_neurons", 40000))
+    return _spend_today()["cf_neurons"] + _cf_cost(model, cfg) <= cap
+
 
 def _cloudflare(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes | None:
     """Cloudflare Workers AI (free daily allowance). FLUX.2 klein takes a reference picture,
@@ -233,6 +256,12 @@ def _cloudflare(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes |
     for model in cfg.get("story", {}).get("cf_models", ["@cf/black-forest-labs/flux-2-klein-4b",
                                                         "@cf/black-forest-labs/flux-1-schnell"]):
         if ref and "flux-2" not in model:   # can't take the reference: it would draw strangers as Maya/Bolt
+            continue
+        if not ref and any(m in model for m in cfg.get("story", {}).get("cf_ref_only", [])):
+            continue                        # the dearer model is kept for character shots
+
+        if not _cf_affordable(model, cfg):  # today's paid cap: try the cheaper model next, or stop
+            log(f"Cloudflare {model}: today's spending cap reached; trying a cheaper model")
             continue
         url = CF_RUN.format(acct=acct, model=model)
         for attempt in range(2):         # the safety filter sometimes flags a harmless scene: retry once
@@ -253,6 +282,7 @@ def _cloudflare(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes |
                 break
             if r.status_code == 200:
                 data = _cf_decode(r)
+                _spend_today()["cf_neurons"] += _cf_cost(model, cfg)   # charged even if the reply is unusable
                 if data:
                     return data
                 log(f"Cloudflare {model}: no picture in reply")
@@ -278,13 +308,20 @@ def _pollinations(prompt: str, seed: int, cfg: dict) -> bytes | None:
     global _POLL_OUT
     if _POLL_OUT:                       # free balance used up this run: go straight to the other source
         return None
+    prices = cfg.get("spend", {}).get("pollinations_usd_per_picture") or {}
+    cap = float(cfg.get("spend", {}).get("pollinations_daily_usd", 0.25))
     for model in cfg.get("pollinations", {}).get("models", ["zimage", "flux"]):
+        price = float(prices.get(model, 0.004))
+        if _spend_today()["poll_usd"] + price > cap:
+            log(f"Pollinations {model}: today's spending cap reached")
+            continue
         url = ("https://gen.pollinations.ai/image/" + urllib.parse.quote(prompt[:1800])
                + f"?width=768&height=1344&seed={seed}&model={model}&nologo=true&private=true&enhance=false")
         for attempt in range(2):
             try:
                 r = requests.get(url, headers={"Authorization": f"Bearer {token}"}, timeout=180)
                 if r.status_code == 200 and _is_image(r.content):
+                    _spend_today()["poll_usd"] = round(_spend_today()["poll_usd"] + price, 4)
                     return r.content
                 log(f"Pollinations {model} HTTP {r.status_code} {r.text[:120] if r.status_code != 200 else ''}")
                 if r.status_code == 402 and "balance" in r.text.lower():   # today's free balance is spent

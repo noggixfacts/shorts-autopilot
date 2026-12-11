@@ -148,6 +148,7 @@ def main() -> int:
 
     cfg = load_config()
     state = State()
+    story.SPEND = state.data.setdefault("spend", {})   # paid pictures today, shared by the day's runs
     work = ROOT / "work"
     work.mkdir(exist_ok=True)
     OUT.mkdir(exist_ok=True)
@@ -426,6 +427,10 @@ def main() -> int:
                 line += f"\n  quality: {'passed' if v and v[0] else v[1] if v else 'not checked'}"
                 line += f"\n  video: {urls.get(s['path'].name, '')}"
             report.append(line)
+    sp = story._spend_today()
+    cf_usd = max(sp["cf_neurons"] - 10000, 0) * 0.011 / 1000    # Workers Paid: 10,000 neurons a day included
+    report.append(f"Paid pictures today: Cloudflare ~{sp['cf_neurons']:,} neurons (~${cf_usd:.2f}), "
+                  f"Pollinations ~${sp['poll_usd']:.2f}")
     if errors:
         report.append("Problems: " + " | ".join(errors)[:1200])
     log("\n".join(report))
