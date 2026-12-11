@@ -112,8 +112,11 @@ Split it into two videos posted a day apart.
 PART 1 (75 to 95 words, 7 to 10 sentences): sentence 1 is a scroll-stopping hook under 10 words (no "Did you know").
   Build the tension fast, add one twist halfway, and stop ONE beat before the answer on a short,
   punchy cliffhanger sentence. The last sentence is exactly "Follow for part two." Do NOT reveal the answer.
-PART 2 (70 to 100 words): sentence 1 grabs new viewers and answers returning ones, under 12 words;
-  sentence 2 is a one-line recap of Part 1 for new viewers. Then the reveal, explained clearly, with
+PART 2 (70 to 100 words): opens like a storyteller picking the story back up, in ONE flowing
+  thought that both reminds viewers where Part 1 stopped and pulls them into the answer, e.g. "In 1518,
+  a whole city couldn't stop dancing, and the doctors' cure made it worse." Never open with a bare
+  question or a label like "Yesterday:" or "Last time:", and never jump between unrelated beats; every
+  sentence leads naturally into the next. Then the reveal, explained clearly, with
   one more surprising detail, ending on a line that makes people comment or share.
 Both parts: talk to the viewer as "you", spoken style, short sentences, no emojis or stage directions.
 Part 2 adds one original insight in your own words (a connection or why it matters today). Never
