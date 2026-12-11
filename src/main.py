@@ -65,6 +65,30 @@ def _post_key(title: str, part=None) -> tuple[str, str]:
     return t.split(" | ")[0].strip().lower()[:60], str(part or "")
 
 
+_STOP = {"about", "after", "again", "could", "every", "from", "have", "into", "just", "more", "most", "never",
+          "only", "over", "part", "really", "secret", "science", "story", "that", "their", "there", "these", "they",
+          "this", "what", "when", "where", "which", "while", "with", "would", "your", "knew", "know", "aren't",
+          "isn't", "don't", "facts", "fact", "truth", "real", "true", "actually", "why", "how"}
+
+
+def _words(*texts) -> set[str]:
+    import re
+    w = set()
+    for t in texts:
+        for x in re.findall(r"[a-z']+", str(t or "").lower()):
+            x = x.strip("'")
+            if len(x) > 3 and x not in _STOP:
+                w.add(x[:-1] if x.endswith("s") and len(x) > 4 else x)   # showers ~ shower
+    return w
+
+
+def same_subject(a: set[str], b: set[str]) -> bool:
+    """Two videos about the same thing, even with different titles (11 Dec 2026: a held 'Meteor Showers:
+    Earth vs Comet Debris' video and a new 'The Science of Meteor Showers' two-parter)."""
+    common = a & b
+    return len(common) >= 2 and len(common) >= 0.6 * min(len(a), len(b))
+
+
 def already_posted(state: State, item: dict) -> bool:
     """True when a video with this title (and part) already went out live, so retrying the held
     copy would post it twice (9 Dec 2026: Part 1 of the dancing plague was posted at 18:11 and 22:18)."""
@@ -74,10 +98,20 @@ def already_posted(state: State, item: dict) -> bool:
     want = _post_key(title, ep.get("part") if ep.get("of") else None)
     if not want[0]:
         return False
+    subject = _words(title, (recipe.get("idea") or {}).get("topic"))
+    recent = (dt.datetime.utcnow() - dt.timedelta(days=14)).isoformat(timespec="minutes")
     for p in state.data.get("posts", []):
         live = p.get("quality") in (None, "passed")          # a failed check only made drafts
         sent = any(str(r).startswith("ok") for r in (p.get("results") or {}).values())
-        if live and sent and _post_key(p.get("title", "")) == want:
+        if not (live and sent):
+            continue
+        key = _post_key(p.get("title", ""))
+        if key == want:
+            return True
+        # same subject posted live lately: only a different part of the same two-parter may follow
+        other_part = bool(want[1] and key[1] and want[1] != key[1])
+        if (str(p.get("date", "")) >= recent and not other_part
+                and same_subject(subject, _words(p.get("title"), p.get("topic")))):
             return True
     return False
 
@@ -280,11 +314,15 @@ def main() -> int:
     # Give one video that failed in an earlier run another chance (kept so nothing is wasted).
     held = state.data.setdefault("held", [])
     made_now = {_post_key(s.get("title", "")) for s in shorts}
+    made_words = [(_post_key(s.get("title", ""))[1], _words(s.get("title"), s.get("topic"))) for s in shorts]
     for item in list(held):
-        ep = (item.get("recipe") or {}).get("ep") or {}
-        key = _post_key((item.get("recipe") or {}).get("idea", {}).get("title") or item.get("title", ""),
-                        ep.get("part") if ep.get("of") else None)
-        if already_posted(state, item) or key in made_now:
+        recipe = item.get("recipe") or {}
+        ep = recipe.get("ep") or {}
+        title = (recipe.get("idea") or {}).get("title") or item.get("title", "")
+        key = _post_key(title, ep.get("part") if ep.get("of") else None)
+        words = _words(title, (recipe.get("idea") or {}).get("topic"))
+        clash = any(same_subject(words, w) and not (key[1] and part and key[1] != part) for part, w in made_words)
+        if already_posted(state, item) or key in made_now or clash:
             log(f"Dropping a held video that was already posted or made this run: {item.get('title', '')}")
             held.remove(item)
     if held and not args.dry_run:
@@ -349,7 +387,7 @@ def main() -> int:
                 pcfg = dict(pcfg, platforms={p: r for p, r in cfg["platforms"].items() if p in s["only_platforms"]})
             results = publish.post_everywhere(s, url, pcfg)
             state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": s["kind"],
-                            "title": s["title"], "file": s["path"].name, "results": results, "voice": s.get("voice", ""),
+                            "title": s["title"], "topic": s.get("topic", ""), "file": s["path"].name, "results": results, "voice": s.get("voice", ""),
                             "quality": "passed" if passed else problems})
             ok = [p for p, r in results.items() if r.startswith("ok")]
             bad = [p for p, r in results.items() if not r.startswith("ok")]
