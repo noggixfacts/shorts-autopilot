@@ -12,6 +12,12 @@ import math
 from . import laptop, scratch, tiktok
 from .common import State, log
 
+VOICE = {"speaker": "Aiden", "instruct": (
+    "A warm, natural male storyteller narrating a true story short, like a great documentary narrator talking "
+    "to one friend. Relaxed, conversational and clear, at a steady, unhurried pace; real human rhythm with "
+    "small natural pauses at commas and full stops, curiosity and quiet intensity on the surprising parts, "
+    "never theatrical, never rushed, never robotic.")}
+
 CAMERA_MOVES = {"close-up": "slow push in", "medium": "gentle handheld drift", "extreme wide": "sweeping aerial fly-through",
                 "wide": "steady dolly forward", "low angle": "slow upward tilt", "top-down": "slow overhead rotation"}
 
@@ -61,7 +67,13 @@ def plan(cfg: dict, state: State) -> list[str]:
     videos = [{"name": "standalone", "shots": shots_for(std["idea"], cfg)}]
     if planned.get("tiktok"):
         videos.append({"name": "tiktok", "shots": shots_for(planned["tiktok"]["idea"], tiktok._cfg(cfg))})
-    state.data["laptop_job"] = {"date": today, "width": 544, "height": 960, "videos": videos}
+    narration = []
+    for name, idea in (("standalone", std["idea"]), ("tiktok", (planned.get("tiktok") or {}).get("idea"))):
+        if idea:      # exactly the text scratch.build() speaks, so the laptop's recording matches it
+            text = " ".join(str(s["text"]).strip() for s in idea["sentences"] if str(s.get("text", "")).strip())
+            narration.append({"name": name, "key": laptop.key(text), "text": text})
+    state.data["laptop_job"] = {"date": today, "width": 544, "height": 960, "videos": videos,
+                                "voice": VOICE, "narration": narration}
     n = sum(len(v["shots"]) for v in videos)
     report.append(f"laptop job: {n} shots")
     log("Planned: " + "; ".join(report))

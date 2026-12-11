@@ -318,8 +318,35 @@ def _gemini_voice(text: str, out: Path, cfg: dict) -> list[dict] | None:
     return words
 
 
+def _laptop_voice(text: str, out: Path, cfg: dict) -> list[dict] | None:
+    """Narration recorded overnight on Hamid's laptop (Qwen3-TTS, a natural storyteller voice)."""
+    import subprocess
+    from . import laptop
+    wav = laptop.voice_for(text, out.parent)
+    if not wav:
+        return None
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-af", "loudnorm=I=-16:TP=-1.5",
+                    "-c:a", "libmp3lame", "-b:a", "192k", str(out)], check=True)
+    try:
+        from . import clip
+        _, heard = clip.transcribe(out, dict(cfg, clips=dict(cfg.get("clips", {}), whisper_model="base")))
+    except Exception as e:  # noqa: BLE001
+        log(f"Laptop voice: no word timings ({e}); not used")
+        return None
+    words, share, _, _ = _align(text, heard)
+    if share < 0.85:
+        log(f"Laptop voice rejected (matched only {share:.0%} of the script)")
+        return None
+    global LAST_VOICE
+    LAST_VOICE = "laptop Qwen3-TTS (Aiden)"
+    log(f"Voice: {LAST_VOICE}, word timings matched {share:.0%} of the script")
+    return words
+
+
 def speak(text: str, out: Path, cfg: dict) -> list[dict]:
-    words = _gemini_voice(text, out, cfg)      # most natural voice when available
+    words = _laptop_voice(text, out, cfg)      # recorded overnight on the laptop, when there is one
+    if words is None:
+        words = _gemini_voice(text, out, cfg)  # otherwise the cloud voice
     max_pause = float(cfg["voice"].get("max_pause", 0.28))
     if words is not None:                      # acted pauses carry the emotion: keep them, just not dead air
         max_pause = float((cfg["voice"].get("gemini") or {}).get("max_pause", 0.55))

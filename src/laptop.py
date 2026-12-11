@@ -86,6 +86,22 @@ def _webp_to_mp4(data: bytes, out: Path, job: Path) -> None:
          "-pix_fmt", "yuv420p", str(out)])
 
 
+def voice_for(text: str, job: Path) -> Path | None:
+    """The laptop's narration of exactly this text (voice/<key>.wav on the laptop branch), or None."""
+    try:
+        if not text or not _fetch():
+            return None
+        data = subprocess.run(["git", "show", f"origin/laptop:voice/{key(text)}.wav"], capture_output=True)
+        if data.returncode != 0 or len(data.stdout) < 50000:
+            return None
+        out = job / f"laptop_voice_{key(text)}.wav"
+        out.write_bytes(data.stdout)
+        return out
+    except Exception as e:  # noqa: BLE001
+        log(f"Laptop voice lookup failed ({e})")
+        return None
+
+
 def first_frame(clip: Path, out: Path) -> Path:
     run(["ffmpeg", "-y", "-v", "error", "-i", str(clip), "-frames:v", "1", str(out)])
     return out
