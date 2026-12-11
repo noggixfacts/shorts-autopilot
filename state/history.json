@@ -10,7 +10,8 @@
     "The Dancing Plague of 1518",
     "Nancy Grace Roman Space Telescope",
     "Stranded on Mars ep 1",
-    "Chocolate Microscopic Structure"
+    "Chocolate Microscopic Structure",
+    "Meteor Showers: Earth vs Comet Debris"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -206,6 +207,32 @@
       "quality": [
         "AI review: visual_match 3/10 (Frame 2 is completely unrelated to the topic (shows glowing spheres in a cave); Frame 6 does not show an 'organized lattice', just a hand over chocolate)"
       ]
+    },
+    {
+      "date": "2026-12-11T18:43",
+      "kind": "scratch",
+      "title": "Meteor Showers: Earth's Violent Cosmic Collision (Part 1)",
+      "topic": "Meteor Showers: Earth vs Comet Debris",
+      "file": "20261211-1817-meteor-showers-earth-vs-comet-debris.mp4",
+      "results": {
+        "tiktok": "ok:6b1c4426493a6639d48cbd89",
+        "youtube": "ok:6b1c44302db604a5089793cd",
+        "instagram": "ok:6b1c4433b64bd9c0f1de3a42"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
+    },
+    {
+      "date": "2026-12-11T18:43",
+      "kind": "tiktok",
+      "title": "What Chocolate Looks Like Under a Microscope",
+      "topic": "Chocolate Microscopic Structure",
+      "file": "20261211-1822-chocolate-microscopic-structure-tiktok-r3.mp4",
+      "results": {
+        "tiktok": "ok:6b1c443e8f298016c6581939"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -220,596 +247,22 @@
       ]
     }
   },
-  "held": [
-    {
-      "title": "Meteor Showers: Why Shooting Stars Aren't Stars",
-      "recipe": {
-        "kind": "scratch",
-        "idea": {
-          "topic": "Meteor Showers: Earth vs Comet Debris",
-          "hook_text": "Shooting stars aren't stars",
-          "sentences": [
-            {
-              "text": "Shooting stars aren't actually stars.",
-              "shots": [
-                {
-                  "words": "Shooting stars aren't actually stars.",
-                  "scene": "Wide shot of a dark night sky with multiple bright white streaks cutting across the stars",
-                  "camera": "wide",
-                  "fx": [
-                    "stars"
-                  ]
-                }
-              ],
-              "visual": "meteor shower night"
-            },
-            {
-              "text": "Every August, the Perseids streak overhead.",
-              "shots": [
-                {
-                  "words": "Every August, the Perseids streak overhead.",
-                  "scene": "Low angle silhouette of a person looking up at a sky filled with radiating meteor trails",
-                  "camera": "low angle",
-                  "fx": [
-                    "stars"
-                  ]
-                }
-              ],
-              "visual": "perseid meteor shower"
-            },
-            {
-              "text": "But you're not seeing stars falling.",
-              "shots": [
-                {
-                  "words": "But you're not seeing stars falling.",
-                  "scene": "Macro shot of a rough, dark, porous meteorite rock resting on black sand",
-                  "camera": "macro",
-                  "fx": []
-                }
-              ],
-              "visual": "meteorite rock"
-            },
-            {
-              "text": "Earth is plowing through debris left by Comet Swift-Tuttle.",
-              "shots": [
-                {
-                  "words": "Earth is plowing through debris",
-                  "scene": "Earth moving through a glittering cloud of ice and dust particles in deep space",
-                  "camera": "wide",
-                  "fx": [
-                    "dust",
-                    "stars"
-                  ]
-                },
-                {
-                  "words": "left by Comet Swift-Tuttle.",
-                  "scene": "A dirty ice comet nucleus venting gas and trailing a massive cloud of debris",
-                  "camera": "medium",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "comet debris cloud"
-            },
-            {
-              "text": "Most are just sand grains hitting at 130,000 miles per hour.",
-              "shots": [
-                {
-                  "words": "Most are just sand grains",
-                  "scene": "Extreme close-up of tiny, jagged mineral grains floating in a void",
-                  "camera": "extreme close-up",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "hitting at 130,000 miles per hour.",
-                  "scene": "A grain slamming into the atmosphere, creating a blinding white shockwave of plasma",
-                  "camera": "close-up",
-                  "fx": [
-                    "sparks",
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "meteor hypersonic entry"
-            },
-            {
-              "text": "But why do they glow so bright?",
-              "shots": [
-                {
-                  "words": "But why do they glow so bright?",
-                  "scene": "Close-up of a brilliant white meteor trail illuminating the surrounding clouds",
-                  "camera": "medium",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "bright meteor trail"
-            },
-            {
-              "text": "The flash is just air compressing until it glows white hot.",
-              "shots": [
-                {
-                  "words": "The flash is just air compressing",
-                  "scene": "Animation of air molecules stacking violently against a fast-moving pebble",
-                  "camera": "macro",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "until it glows white hot.",
-                  "scene": "The compressed air erupting into a sphere of brilliant white plasma energy",
-                  "camera": "extreme close-up",
-                  "fx": [
-                    "sparks"
-                  ]
-                }
-              ],
-              "visual": "plasma compression"
-            },
-            {
-              "text": "Some grains broke off centuries ago, even before the Civil War.",
-              "shots": [
-                {
-                  "words": "Some grains broke off centuries ago,",
-                  "scene": "Time-lapse of a comet orbiting the sun in a vast elliptical loop",
-                  "camera": "extreme wide",
-                  "fx": [
-                    "stars"
-                  ]
-                },
-                {
-                  "words": "even before the Civil War.",
-                  "scene": "Sepia-toned silhouette of soldiers in period uniforms under a night sky with a faint comet",
-                  "camera": "medium",
-                  "fx": [
-                    "smoke"
-                  ]
-                }
-              ],
-              "visual": "civil war night sky"
-            },
-            {
-              "text": "You're watching history vaporize in real time.",
-              "shots": [
-                {
-                  "words": "You're watching history vaporize",
-                  "scene": "A bright meteor trail dissolving into thin orange gas and disappearing",
-                  "camera": "medium",
-                  "fx": [
-                    "smoke"
-                  ]
-                },
-                {
-                  "words": "in real time.",
-                  "scene": "Extreme close-up of a human eye reflecting a falling star that vanishes in a blink",
-                  "camera": "extreme close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "meteor dissolving"
-            },
-            {
-              "text": "Next time you wish on one, thank a dirty snowball.",
-              "shots": [
-                {
-                  "words": "Next time you wish on one,",
-                  "scene": "Silhouette of a hand reaching toward a starry sky",
-                  "camera": "low angle",
-                  "fx": [
-                    "stars"
-                  ]
-                },
-                {
-                  "words": "thank a dirty snowball.",
-                  "scene": "Close-up of a rotating comet nucleus made of ice and dark rock",
-                  "camera": "medium",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "comet nucleus"
-            }
-          ],
-          "title": "Meteor Showers: Why Shooting Stars Aren't Stars",
-          "caption": "Why do meteor showers happen on the same dates every year? The answer changes how you see shooting stars forever. Send to someone who makes wishes on them.",
-          "hashtags": [
-            "space",
-            "astronomy",
-            "meteors",
-            "science",
-            "history"
-          ],
-          "platform_hashtags": {
-            "tiktok": [
-              "learnontiktok",
-              "space",
-              "meteorshower",
-              "sciencetok"
-            ],
-            "youtube": [
-              "spacefacts",
-              "astronomy"
-            ],
-            "instagram": [
-              "spacefacts",
-              "didyouknow",
-              "universe",
-              "astrophotography"
-            ]
-          }
-        },
-        "ep": null,
-        "used": [],
-        "seed_shift": 0
-      },
-      "problems": [
-        "pictures unavailable"
-      ],
-      "tries": 0,
-      "date": "2026-12-11T02:45"
-    },
-    {
-      "title": "What Chocolate Looks Like Under a Microscope",
-      "tries": 0,
-      "recipe": {
-        "kind": "tiktok",
-        "idea": {
-          "topic": "Chocolate Microscopic Structure",
-          "trend": "Microscopic Reveal of Everyday Food",
-          "hook_text": "Chocolate's Secret Microscopic World",
-          "sentences": [
-            {
-              "text": "Do you know what's inside your chocolate?",
-              "shots": [
-                {
-                  "words": "Do you know what's inside your chocolate?",
-                  "scene": "A high-quality dark chocolate bar sitting on a white marble surface",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "dark chocolate bar"
-            },
-            {
-              "text": "Under a microscope, it's not just a solid block, but a complex network of fat crystals.",
-              "shots": [
-                {
-                  "words": "Under a microscope, it's not just a solid block",
-                  "scene": "A microscope lens zooming into a thin slice of chocolate",
-                  "camera": "macro",
-                  "fx": []
-                },
-                {
-                  "words": "but a complex network of fat crystals",
-                  "scene": "Actual microscopic footage of cocoa butter crystals appearing as small, interlocking grains",
-                  "camera": "microscope",
-                  "fx": []
-                }
-              ],
-              "visual": "chocolate microscope footage"
-            },
-            {
-              "text": "This microscopic structure determines if your chocolate snaps or melts.",
-              "shots": [
-                {
-                  "words": "This microscopic structure determines",
-                  "scene": "Split screen showing a smooth chocolate surface and a microscopic crystal view",
-                  "camera": "medium",
-                  "fx": []
-                },
-                {
-                  "words": "if your chocolate snaps or melts",
-                  "scene": "A chocolate square snapping cleanly in half",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "chocolate snapping"
-            },
-            {
-              "text": "Cocoa butter can crystallize into six different forms, but only one—Form Five—is ideal.",
-              "shots": [
-                {
-                  "words": "Cocoa butter can crystallize into six different forms",
-                  "scene": "A scientific diagram labeling forms I through VI of cocoa butter crystals",
-                  "camera": "wide",
-                  "fx": []
-                },
-                {
-                  "words": "but only one—Form Five—is ideal",
-                  "scene": "The 'Form V' section of the diagram highlighting in a bright color",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "cocoa butter crystal diagram"
-            },
-            {
-              "text": "Form Five creates the glossy finish and the satisfying snap we love.",
-              "shots": [
-                {
-                  "words": "Form Five creates the glossy finish",
-                  "scene": "Light reflecting off the smooth, shiny surface of a tempered chocolate truffle",
-                  "camera": "macro",
-                  "fx": []
-                },
-                {
-                  "words": "and the satisfying snap we love",
-                  "scene": "Close-up of a chocolate bar breaking with a sharp sound",
-                  "camera": "extreme close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "glossy tempered chocolate"
-            },
-            {
-              "text": "If the chocolate isn't tempered correctly, other unstable forms take over.",
-              "shots": [
-                {
-                  "words": "If the chocolate isn't tempered correctly",
-                  "scene": "A piece of chocolate that looks dull and matte instead of shiny",
-                  "camera": "close-up",
-                  "fx": []
-                },
-                {
-                  "words": "other unstable forms take over",
-                  "scene": "Microscopic view of irregular, clumped fat crystals",
-                  "camera": "microscope",
-                  "fx": []
-                }
-              ],
-              "visual": "untempered chocolate"
-            },
-            {
-              "text": "These unstable forms make the texture grainy or soft, ruining the experience.",
-              "shots": [
-                {
-                  "words": "These unstable forms make the texture grainy",
-                  "scene": "Macro shot of chocolate with visible white sugar or fat grains on the surface",
-                  "camera": "macro",
-                  "fx": []
-                },
-                {
-                  "words": "or soft, ruining the experience",
-                  "scene": "A finger pressing into a piece of soft, untempered chocolate, leaving a deep dent",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "grainy chocolate texture"
-            },
-            {
-              "text": "Even tempered chocolate can change over time, leading to a phenomenon called fat bloom.",
-              "shots": [
-                {
-                  "words": "Even tempered chocolate can change over time",
-                  "scene": "A time-lapse of a chocolate bar sitting in a room, slowly developing white streaks",
-                  "camera": "medium",
-                  "fx": []
-                },
-                {
-                  "words": "leading to a phenomenon called fat bloom",
-                  "scene": "Close-up of the white, powdery streaks on an old chocolate bar",
-                  "camera": "macro",
-                  "fx": []
-                }
-              ],
-              "visual": "chocolate fat bloom"
-            },
-            {
-              "text": "This happens when the crystals shift into Form Six, the most stable but least desirable state.",
-              "shots": [
-                {
-                  "words": "This happens when the crystals shift into Form Six",
-                  "scene": "Microscopic image showing the transition from organized lattices to larger, coarser crystals",
-                  "camera": "microscope",
-                  "fx": []
-                },
-                {
-                  "words": "the most stable but least desirable state",
-                  "scene": "A piece of bloomed chocolate being broken, showing a crumbly interior",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "form six crystals"
-            },
-            {
-              "text": "To get Form Five, chocolatiers use tempering, a precise process of heating and cooling.",
-              "shots": [
-                {
-                  "words": "To get Form Five, chocolatiers use tempering",
-                  "scene": "A chef spreading melted chocolate across a marble slab",
-                  "camera": "wide",
-                  "fx": []
-                },
-                {
-                  "words": "a precise process of heating and cooling",
-                  "scene": "Chocolate being stirred in a bowl with a digital thermometer inserted",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "chocolate tempering process"
-            },
-            {
-              "text": "They melt all crystals, cool to seed the right ones, and reheat slightly to remove unstable forms.",
-              "shots": [
-                {
-                  "words": "They melt all crystals",
-                  "scene": "Chocolate melting in a double boiler",
-                  "camera": "close-up",
-                  "fx": []
-                },
-                {
-                  "words": "cool to seed the right ones, and reheat slightly to remove unstable forms",
-                  "scene": "A thermometer showing the temperature dropping and then rising slightly",
-                  "camera": "extreme close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "temperature control"
-            },
-            {
-              "text": "This precise temperature control locks the cocoa butter into a tight, organized lattice.",
-              "shots": [
-                {
-                  "words": "This precise temperature control locks the cocoa butter",
-                  "scene": "A hand stirring smooth, glossy chocolate",
-                  "camera": "medium",
-                  "fx": []
-                },
-                {
-                  "words": "into a tight, organized lattice",
-                  "scene": "Polarized light microscopy image showing the structured arrangement of cocoa butter",
-                  "camera": "microscope",
-                  "fx": []
-                }
-              ],
-              "visual": "organized crystal lattice"
-            },
-            {
-              "text": "When you bite into it, those lattices shatter, creating that signature snap.",
-              "shots": [
-                {
-                  "words": "When you bite into it, those lattices shatter",
-                  "scene": "Extreme slow motion of a chocolate bar breaking",
-                  "camera": "extreme close-up",
-                  "fx": []
-                },
-                {
-                  "words": "creating that signature snap",
-                  "scene": "The two broken pieces of chocolate falling apart",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "chocolate breaking slow motion"
-            },
-            {
-              "text": "Then, because Form Five melts just below body temperature, it dissolves instantly on your tongue.",
-              "shots": [
-                {
-                  "words": "Then, because Form Five melts just below body temperature",
-                  "scene": "A piece of chocolate resting on a tongue",
-                  "camera": "macro",
-                  "fx": []
-                },
-                {
-                  "words": "it dissolves instantly on your tongue",
-                  "scene": "The chocolate melting into a smooth liquid",
-                  "camera": "extreme close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "chocolate melting"
-            },
-            {
-              "text": "Cheap compound chocolates often use vegetable fats that don't form these crystals.",
-              "shots": [
-                {
-                  "words": "Cheap compound chocolates often use vegetable fats",
-                  "scene": "A generic, cheap chocolate bar in plastic packaging",
-                  "camera": "medium",
-                  "fx": []
-                },
-                {
-                  "words": "that don't form these crystals",
-                  "scene": "Microscopic view of amorphous, non-crystalline vegetable fat",
-                  "camera": "microscope",
-                  "fx": []
-                }
-              ],
-              "visual": "compound chocolate microscopic"
-            },
-            {
-              "text": "That’s why they feel waxy and don't have that clean break.",
-              "shots": [
-                {
-                  "words": "That’s why they feel waxy",
-                  "scene": "A person touching a piece of compound chocolate, showing a waxy residue",
-                  "camera": "macro",
-                  "fx": []
-                },
-                {
-                  "words": "and don't have that clean break",
-                  "scene": "The compound chocolate bending and stretching before finally tearing",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "waxy chocolate bending"
-            },
-            {
-              "text": "So, the next time you enjoy a piece, remember the precise science hidden in every bite.",
-              "shots": [
-                {
-                  "words": "So, the next time you enjoy a piece",
-                  "scene": "A person taking a bite of a high-quality chocolate square",
-                  "camera": "medium",
-                  "fx": []
-                },
-                {
-                  "words": "remember the precise science hidden in every bite",
-                  "scene": "Final shot of the chocolate bar with a microscopic overlay of crystals",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "chocolate and science"
-            }
-          ],
-          "title": "What Chocolate Looks Like Under a Microscope",
-          "caption": "Why does real chocolate snap? It's all about the microscopic crystals. Here is the science of tempering! #foodscience #microscope",
-          "hashtags": [
-            "#learnontiktok",
-            "#surprisingfacts",
-            "#sciencetok",
-            "#foodscience"
-          ],
-          "platform_hashtags": {
-            "tiktok": [
-              "#learnontiktok",
-              "#microscopic",
-              "#oddlysatisfying",
-              "#foodscience",
-              "#sciencetok"
-            ]
-          }
-        },
-        "ep": null,
-        "used": [],
-        "seed_shift": 3000
-      },
-      "problems": [
-        "AI review: visual_match 3/10 (Frame 2 is completely unrelated to the topic (shows glowing spheres in a cave); Frame 6 does not show an 'organized lattice', just a hand over chocolate)"
-      ],
-      "date": "2026-12-10T22:29"
-    }
-  ],
+  "held": [],
   "last_run": {
-    "time": "2026-12-11T02:46",
-    "mode": "story",
+    "time": "2026-12-11T18:43",
+    "mode": "auto",
     "dry_run": false,
-    "errors": [
-      "story: Only 0 of 16 story pictures could be drawn today"
-    ],
+    "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-11 02:46 UTC",
-      "Problems: story: Only 0 of 16 story pictures could be drawn today"
+      "Shorts Autopilot run 2026-12-11 18:36 UTC",
+      "• Meteor Showers: Earth's Violent Cosmic Collision (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261211-1817-meteor-showers-earth-vs-comet-debris.mp4",
+      "• What Chocolate Looks Like Under a Microscope (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261211-1822-chocolate-microscopic-structure-tiktok-r3.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.13"
     ],
     "insights": [
       "instagram: 5 posts, reactions 9, comments 0, engagementRate 79.67, views 89, shares 2, saves 4, totalTimeWatched 15.95, averageTimeWatched 46.74, reach 63",
       "tiktok: 6 posts, reactions 23, comments 0, engagementRate 79.57, views 649, shares 0, reach 1, totalTimeWatched 139.82, averageTimeWatched 62.97",
-      "youtube: 5 posts, reactions 2, comments 0, engagementRate 4.76, views 42",
+      "youtube: 6 posts, reactions 3, comments 0, engagementRate 38.09, views 48",
       "top: tiktok 272 views - In 1518 a whole city started dancing and couldn't stop. What",
       "top: tiktok 196 views - Why the new NASA telescope changes everything we know about ",
       "top: tiktok 92 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
@@ -817,55 +270,47 @@
       "top: youtube 42 views - Why do we procrastinate on things we want to do? Send this t"
     ],
     "log": [
-      "[02:26:41] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: HTTP 429 {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org)",
-      "[02:30:30] Writers' room: 2 episode drafts (gemini, openrouter); judge picked gemini (scores {1: 57.0, 2: 43.0}): Draft 1 pairs a far punchier scroll-stopping hook with smooth narrative escalation, keeping the science exposition embedded organically during the crisis rather than awkwardly after it.",
-      "[02:30:30] Story: Stranded on Mars episode 2: The Ghost in the Storm",
-      "[02:30:47] Voice: Gemini gemini-3.8-flash-tts (Kore)",
-      "[02:30:52] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[02:30:52] Gemini voice: word timings matched 92% of the script",
-      "[02:30:52] Voice pauses tightened: 6 cut, 1.3s shorter",
-      "[02:30:52] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you ",
-      "[02:30:52] Cloudflare free daily allowance used up (resets 00:00 UTC)",
-      "[02:30:53] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[02:30:53] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[02:30:53] Pollinations free balance used up for today; using Cloudflare",
-      "[02:30:53] Story episode postponed: Only 0 of 16 story pictures could be drawn today",
-      "[02:30:55] Wikipedia top articles unavailable: 'items'",
-      "[02:30:55] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[02:30:55] Free trend signals: google_trends_today 30",
-      "[02:32:09] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[02:32:09] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[02:33:38] AI answer from gemma",
-      "[02:33:38] Trends on YouTube Shorts (today's real trend data): ['Mega-Engineering: Underwater Infrastructure', 'Maritime Technology and Logistics', 'Celestial Events: Meteor Showers', 'Marine Biology: Great White Sharks', 'The Microscopic World of Everyday Objects', 'Visual Science Experiments', 'Animal Defense Mechanisms and Toxins', 'The Physics of Scale']",
-      "[02:33:38] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[02:35:19] AI answer from gemma",
-      "[02:35:19] Trends on TikTok (today's real trend data): ['The Science of Meteor Showers', 'Great White Shark Sensory Biology', 'The Evolution of 3D Game Engines (Crystal Dynamics)', \"The Psychology of 'Vaporware' (Half Life 3)\", 'The History of Crossover Narratives (Kingdom Hearts)', 'The Invention of Emergent Gameplay (Dead Rising)']",
-      "[02:35:19] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[02:36:20] AI answer from gemma",
-      "[02:36:20] Trends on Instagram Reels (today's real trend data): ['The Science of Meteor Showers', 'The Sensory Superpowers of Great White Sharks', 'The Psychology of Anticipation', 'The Evolution of 3D Game Engines', \"The History of the 'Zombie' Trope in Tech/Gaming\", 'The Physics of Stadium Acoustics']",
-      "[02:38:00] AI answer from gemma",
-      "[02:38:00] Cross-platform picks: The Science of Meteor Showers (YT 9/TT 10/IG 10); Great White Shark Electroreception (YT 8/TT 9/IG 9); The Physics of Mega-Anchors (YT 10/TT 8/IG 8); The Zeigarnik Effect (Psychology of Anticipation) (YT 7/TT 10/IG 9); Underwater Bridge Pillars (The Caisson Method) (YT 10/TT 7/IG 7); The Evolution of 3D Digital Space (YT 7/TT 9/IG 8)",
-      "[02:42:33] AI answer from gemma",
-      "[02:42:33] Writers' room: 3 standalone drafts (groq, openrouter, gemma); judge picked openrouter (scores {1: 44.0, 2: 65.0, 3: 43.0}): It uses a strong pattern-interrupt hook and transforms a dry scientific fact into an emotional experience of 'watching history vaporize'.",
-      "[02:45:32] AI answer from gemma",
-      "[02:45:32] Editor pass applied (83 words). Hook: Shooting stars aren't actually stars.",
-      "[02:45:32] Scratch topic: Meteor Showers: Earth vs Comet Debris",
-      "[02:45:42] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[02:45:44] Gemini voice: word timings matched 96% of the script",
-      "[02:45:44] Voice pauses tightened: 5 cut, 1.1s shorter",
-      "[02:45:44] No pictures could be drawn (allowance used up or service down); using stock footage",
-      "[02:45:44] Standalone postponed: no AI pictures available; video postponed to the next run",
-      "[02:45:44] Retrying a held video: What Chocolate Looks Like Under a Microscope",
-      "[02:46:04] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[02:46:10] Gemini voice: word timings matched 99% of the script",
-      "[02:46:10] Voice pauses tightened: 4 cut, 0.5s shorter",
-      "[02:46:10] No pictures could be drawn (allowance used up or service down); using stock footage",
-      "[02:46:10] Held video waits: no pictures available yet",
-      "[02:46:10] Shorts Autopilot run 2026-12-11 02:46 UTC\nProblems: story: Only 0 of 16 story pictures could be drawn today",
-      "[02:46:11] Insights: 16 posts tracked; views by platform {'instagram': 89.0, 'tiktok': 649.0, 'youtube': 42.0}; YouTube {'subscribers': 4, 'views': 42, 'videos': 4}"
+      "[18:10:27] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 44 column 26 (char 8227))",
+      "[18:14:33] Writers' room: 2 two-part drafts (gemini, openrouter); judge picked openrouter (scores {1: 47.0, 2: 65.0}): Draft 2 delivers vivid historical drama and modern real-world stakes while maintaining scientific accuracy, whereas Draft 1 is disqualified for claiming meteor debris is stationary in space.",
+      "[18:16:09] Fact-check of 'Meteor Showers: Earth vs Comet Debris': fix [\"Part 1 conflates Earth's orbital speed (~67,000 mph) with the collision/atmospheric entry speed of cometary meteoroids, which exceed 130,000 mph (59 km/s) for the Perseids and 160,000 mph for the Leonids.\", 'Part 1 misleadingly states that the August dust ribbon (the Perseids from Comet Swift-Tuttle) hides the historic monster storm, whereas Part 2 reveals that the 1833 storm was the November Leonids (from Comet Tempel-Tuttle).', 'Part 1 was under the required 75 to 100 word count (73 words).']",
+      "[18:17:15] Editor pass applied (71 words). Hook: Right now, Earth is plowing through comet debris.",
+      "[18:17:41] Editor pass applied (73 words). Hook: In 1833, the entire night sky caught fire.",
+      "[18:17:41] Two-parter: Cosmic Collision Course (Part 1 today, Part 2 next standalone run)",
+      "[18:17:53] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[18:17:57] Gemini voice: trimmed extra speech ('But' at the start, 0 words at the end)",
+      "[18:17:57] Gemini voice: word timings matched 92% of the script",
+      "[18:17:57] Voice pauses tightened: 5 cut, 1.3s shorter",
+      "[18:19:01] Depth model loaded",
+      "[18:20:19] Standalone pictures: 11 drawn for 11 shots, animated",
+      "[18:20:50] Music: tension (The script focuses on violent cosmic impacts and ends on an unresolved cliffhanger warning of terrifying storms.)",
+      "[18:22:31] Dropping a held video that was already posted or made this run: Meteor Showers: Why Shooting Stars Aren't Stars",
+      "[18:22:31] Retrying a held video: What Chocolate Looks Like Under a Microscope",
+      "[18:22:51] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[18:22:58] Gemini voice: word timings matched 98% of the script",
+      "[18:22:58] Voice pauses tightened: 13 cut, 3.8s shorter",
+      "[18:27:50] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[18:28:53] Music: wonder (The script explores the fascinating scientific architecture hidden inside an everyday treat, perfectly matching the narrator's sense of awe.)",
+      "[18:32:48] Speech check: 1.9 words/s (end 1.8), 1 missing, 1 extra words",
+      "[18:33:57] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 10} verdict=post problems=[]",
+      "[18:33:57] Quality check passed: Meteor Showers: Earth's Violent Cosmic Collision (Part 1)",
+      "[18:34:10] Speech check: 2.5 words/s (end 2.7), 3 missing, 3 extra words",
+      "[18:36:18] AI review: {'hook': 6, 'visual_match': 7, 'polish': 7, 'accuracy': 7} verdict=post problems=[]",
+      "[18:36:18] Quality check passed: What Chocolate Looks Like Under a Microscope",
+      "[18:39:14] 20261211-1822-chocolate-microscopic-structure-tiktok-r3.mp4: 70 MB is too big to host; re-encoded at 3636 kbps",
+      "[18:39:19] Hosting 20261211-1822-chocolate-microscopic-structure-tiktok-r3.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
+      "[18:42:35] 20261211-1822-chocolate-microscopic-structure-tiktok-r3.mp4: 42 MB is too big to host; re-encoded at 2371 kbps",
+      "[18:42:44] Posting: Meteor Showers: Earth's Violent Cosmic Collision (Part 1)",
+      "[18:42:45] Buffer channels found: tiktok, instagram, youtube",
+      "[18:42:56]   tiktok: posted (6b1c4426493a6639d48cbd89)",
+      "[18:42:58]   youtube: posted (6b1c44302db604a5089793cd)",
+      "[18:43:09]   instagram: posted (6b1c4433b64bd9c0f1de3a42)",
+      "[18:43:09] Posting: What Chocolate Looks Like Under a Microscope",
+      "[18:43:20]   tiktok: posted (6b1c443e8f298016c6581939)",
+      "[18:43:20] Shorts Autopilot run 2026-12-11 18:36 UTC\n• Meteor Showers: Earth's Violent Cosmic Collision (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261211-1817-meteor-showers-earth-vs-comet-debris.mp4\n• What Chocolate Looks Like Under a Microscope (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261211-1822-chocolate-microsc",
+      "[18:43:21] Insights: 17 posts tracked; views by platform {'youtube': 48.0, 'instagram': 89.0, 'tiktok': 649.0}; YouTube {'subscribers': 4, 'views': 48, 'videos': 5}"
     ]
   },
-  "standalone_count": 3,
+  "standalone_count": 4,
   "trends": {
     "date": "2026-12-11",
     "common": [
@@ -1190,6 +635,193 @@
       ],
       "notes": "Current TikTok trends favor 'edutainment' that bridges the gap between pop culture (like gaming) and hard science/psychology. Using a gaming trend to explain a psychological principle (like the Zeigarnik Effect) is a high-growth strategy.",
       "researched_with": "today's real trend data"
+    }
+  },
+  "spend": {
+    "date": "2026-12-11",
+    "cf_neurons": 0,
+    "poll_usd": 0.132
+  },
+  "part2_pending": {
+    "idea": {
+      "hook_text": "The night the sky burned",
+      "sentences": [
+        {
+          "text": "In 1833, the entire night sky caught fire.",
+          "shots": [
+            {
+              "words": "In 1833,",
+              "scene": "Vintage calendar flips backward rapidly past aged 1833 newspaper headlines",
+              "camera": "close-up",
+              "fx": [
+                "flicker"
+              ]
+            },
+            {
+              "words": "the entire night sky caught fire.",
+              "scene": "Atmosphere ablaze with thousands of crisscrossing glowing fireballs",
+              "camera": "wide",
+              "fx": [
+                "sparks",
+                "stars"
+              ]
+            }
+          ],
+          "visual": "Meteor storm sky"
+        },
+        {
+          "text": "Earth plowed directly through a dense filament shed by Comet Tempel-Tuttle.",
+          "shots": [
+            {
+              "words": "Earth plowed directly through",
+              "scene": "Globe hurtling through space into an illuminated dense wall of space debris",
+              "camera": "wide",
+              "fx": [
+                "dust",
+                "stars"
+              ]
+            },
+            {
+              "words": "a dense filament shed by Comet Tempel-Tuttle.",
+              "scene": "Glowing comet trailing a thick braided ribbon of cosmic gravel",
+              "camera": "medium",
+              "fx": [
+                "dust",
+                "stars"
+              ]
+            }
+          ],
+          "visual": "Comet dust trail"
+        },
+        {
+          "text": "Over seventy thousand meteors fell every hour, convincing panicked witnesses that judgment day had arrived.",
+          "shots": [
+            {
+              "words": "Over seventy thousand meteors fell every hour,",
+              "scene": "Continuous blinding rain of white-hot meteors streaking across the dark zenith",
+              "camera": "low angle",
+              "fx": [
+                "sparks",
+                "flicker"
+              ]
+            },
+            {
+              "words": "convincing panicked witnesses that judgment day had arrived.",
+              "scene": "Nineteenth-century townspeople kneeling on church steps praying toward the illuminated sky",
+              "camera": "medium",
+              "fx": [
+                "smoke",
+                "flicker"
+              ]
+            }
+          ],
+          "visual": "Leonid meteor storm"
+        },
+        {
+          "text": "Planetary gravity herds these tiny particles into concentrated streams that can sandblast spacecraft.",
+          "shots": [
+            {
+              "words": "Planetary gravity herds these tiny particles",
+              "scene": "Gas giant Jupiter pulling dispersed cometary particles into a narrow tight band",
+              "camera": "wide",
+              "fx": [
+                "stars",
+                "dust"
+              ]
+            },
+            {
+              "words": "into concentrated streams that can sandblast spacecraft.",
+              "scene": "High-speed space grit chipping away at reflective satellite hull in orbit",
+              "camera": "extreme close-up",
+              "fx": [
+                "sparks",
+                "dust"
+              ]
+            }
+          ],
+          "visual": "Satellite micro meteoroid"
+        },
+        {
+          "text": "Today, astronomers track these debris clouds to protect critical satellites from total destruction.",
+          "shots": [
+            {
+              "words": "Today, astronomers track these debris clouds",
+              "scene": "Scientist monitoring 3D orbital simulation screens showing cometary debris trajectories",
+              "camera": "medium",
+              "fx": [
+                "flicker"
+              ]
+            },
+            {
+              "words": "to protect critical satellites from total destruction.",
+              "scene": "Orbital communications satellite angling its solar arrays away from incoming debris path",
+              "camera": "wide",
+              "fx": [
+                "stars"
+              ]
+            }
+          ],
+          "visual": "Satellite orbit tracking"
+        },
+        {
+          "text": "Which would scare you more: a burning sky or a silent satellite blackout?",
+          "shots": [
+            {
+              "words": "Which would scare you more:",
+              "scene": "Human silhouette looking up in shock toward glowing night clouds",
+              "camera": "close-up",
+              "fx": [
+                "flicker"
+              ]
+            },
+            {
+              "words": "a burning sky or a silent satellite blackout?",
+              "scene": "Split screen displaying violent meteor shower beside modern city plunged into sudden darkness",
+              "camera": "wide",
+              "fx": [
+                "stars",
+                "flicker"
+              ]
+            }
+          ],
+          "visual": "City blackout night"
+        }
+      ],
+      "title": "Leonid Meteor Storm: When the Sky Burned",
+      "caption": "In 1833, seventy thousand meteors fell every hour. Today, those same comet trails threaten our satellite grid.",
+      "hashtags": [
+        "meteorshower",
+        "spacefacts",
+        "astronomy",
+        "historytok",
+        "leonids"
+      ],
+      "platform_hashtags": {
+        "tiktok": [
+          "space",
+          "meteorshower",
+          "historytok",
+          "learnontiktok"
+        ],
+        "youtube": [
+          "spacefacts",
+          "astronomy",
+          "meteors"
+        ],
+        "instagram": [
+          "spacefacts",
+          "historyfacts",
+          "didyouknow",
+          "astronomy"
+        ]
+      },
+      "topic": "Meteor Showers: Earth vs Comet Debris"
+    },
+    "ep": {
+      "name": "Cosmic Collision Course",
+      "part": 2,
+      "of": 2,
+      "music": "tension"
     }
   }
 }
