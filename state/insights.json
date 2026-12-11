@@ -1,20 +1,68 @@
 {
- "updated": "2026-12-11T18:43Z",
+ "updated": "2026-12-11T21:38Z",
  "posts": [
+  {
+   "id": "6b1c4433b64bd9c0f1de3a42",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-11T18:45",
+   "title": "Shooting stars look peaceful, but physics calls them a 130,000 mph atmospheric collision. ",
+   "link": "https://www.instagram.com/reel/Dg0ZqLRoX5s/",
+   "metrics": {},
+   "updated": "2026-12-11T18:42"
+  },
+  {
+   "id": "6b1c443e8f298016c6581939",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-11T18:44",
+   "title": "Why does real chocolate snap? It's all about the microscopic crystals. Here is the science",
+   "link": "https://tiktok.com/@noggix.facts/video/7718118899023121716",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-11T18:43"
+  },
+  {
+   "id": "6b1c4426493a6639d48cbd89",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-11T18:44",
+   "title": "Shooting stars look peaceful, but physics calls them a 130,000 mph atmospheric collision. ",
+   "link": "https://tiktok.com/@noggix.facts/video/7718118792127155476",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-11T18:42"
+  },
   {
    "id": "6b1c44302db604a5089793cd",
    "platform": "youtube",
    "channel": "Noggix Facts",
    "sent": "2026-12-11T18:42",
    "title": "Shooting stars look peaceful, but physics calls them a 130,000 mph atmospheric collision. ",
-   "link": "https://www.youtube.com/watch?v=r2O3OeTmRgY",
+   "link": "https://www.youtube.com/shorts/r2O3OeTmRgY",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-11T18:42"
+   "updated": "2026-12-11T18:44"
   },
   {
    "id": "6b1aee60469d3ea2d4f25223",
@@ -380,15 +428,8 @@
   {
    "date": "2026-12-11",
    "totals": {
-    "youtube": {
-     "posts": 6,
-     "reactions": 3.0,
-     "comments": 0.0,
-     "engagementRate": 38.09,
-     "views": 48.0
-    },
     "instagram": {
-     "posts": 5,
+     "posts": 6,
      "reactions": 9.0,
      "comments": 0.0,
      "engagementRate": 79.67,
@@ -400,7 +441,7 @@
      "reach": 63.0
     },
     "tiktok": {
-     "posts": 6,
+     "posts": 8,
      "reactions": 23.0,
      "comments": 0.0,
      "engagementRate": 79.57,
@@ -409,6 +450,13 @@
      "reach": 1.0,
      "totalTimeWatched": 139.82,
      "averageTimeWatched": 62.97
+    },
+    "youtube": {
+     "posts": 6,
+     "reactions": 3.0,
+     "comments": 0.0,
+     "engagementRate": 38.09,
+     "views": 48.0
     }
    },
    "youtube_channel": {
