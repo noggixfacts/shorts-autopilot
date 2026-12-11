@@ -11,7 +11,8 @@
     "Nancy Grace Roman Space Telescope",
     "Stranded on Mars ep 1",
     "Chocolate Microscopic Structure",
-    "Meteor Showers: Earth vs Comet Debris"
+    "Meteor Showers: Earth vs Comet Debris",
+    "Great White Shark Electroreception"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -233,6 +234,18 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-11T21:38",
+      "kind": "tiktok",
+      "title": "Great White Shark Secret Sense Explained",
+      "topic": "Great White Shark Electroreception",
+      "file": "20261211-2120-great-white-shark-electroreception-tiktok.mp4",
+      "results": {
+        "tiktok": "ok:6b1c6d602db604a508a3dee8"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -249,19 +262,18 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-11T18:43",
-    "mode": "auto",
+    "time": "2026-12-11T21:38",
+    "mode": "tiktok",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-11 18:36 UTC",
-      "• Meteor Showers: Earth's Violent Cosmic Collision (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261211-1817-meteor-showers-earth-vs-comet-debris.mp4",
-      "• What Chocolate Looks Like Under a Microscope (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261211-1822-chocolate-microscopic-structure-tiktok-r3.mp4",
-      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.13"
+      "Shorts Autopilot run 2026-12-11 21:32 UTC",
+      "• Great White Shark Secret Sense Explained (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261211-2120-great-white-shark-electroreception-tiktok.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.22"
     ],
     "insights": [
-      "instagram: 5 posts, reactions 9, comments 0, engagementRate 79.67, views 89, shares 2, saves 4, totalTimeWatched 15.95, averageTimeWatched 46.74, reach 63",
-      "tiktok: 6 posts, reactions 23, comments 0, engagementRate 79.57, views 649, shares 0, reach 1, totalTimeWatched 139.82, averageTimeWatched 62.97",
+      "instagram: 6 posts, reactions 9, comments 0, engagementRate 79.67, views 89, shares 2, saves 4, totalTimeWatched 15.95, averageTimeWatched 46.74, reach 63",
+      "tiktok: 8 posts, reactions 23, comments 0, engagementRate 79.57, views 649, shares 0, reach 1, totalTimeWatched 139.82, averageTimeWatched 62.97",
       "youtube: 6 posts, reactions 3, comments 0, engagementRate 38.09, views 48",
       "top: tiktok 272 views - In 1518 a whole city started dancing and couldn't stop. What",
       "top: tiktok 196 views - Why the new NASA telescope changes everything we know about ",
@@ -270,44 +282,27 @@
       "top: youtube 42 views - Why do we procrastinate on things we want to do? Send this t"
     ],
     "log": [
-      "[18:10:27] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 44 column 26 (char 8227))",
-      "[18:14:33] Writers' room: 2 two-part drafts (gemini, openrouter); judge picked openrouter (scores {1: 47.0, 2: 65.0}): Draft 2 delivers vivid historical drama and modern real-world stakes while maintaining scientific accuracy, whereas Draft 1 is disqualified for claiming meteor debris is stationary in space.",
-      "[18:16:09] Fact-check of 'Meteor Showers: Earth vs Comet Debris': fix [\"Part 1 conflates Earth's orbital speed (~67,000 mph) with the collision/atmospheric entry speed of cometary meteoroids, which exceed 130,000 mph (59 km/s) for the Perseids and 160,000 mph for the Leonids.\", 'Part 1 misleadingly states that the August dust ribbon (the Perseids from Comet Swift-Tuttle) hides the historic monster storm, whereas Part 2 reveals that the 1833 storm was the November Leonids (from Comet Tempel-Tuttle).', 'Part 1 was under the required 75 to 100 word count (73 words).']",
-      "[18:17:15] Editor pass applied (71 words). Hook: Right now, Earth is plowing through comet debris.",
-      "[18:17:41] Editor pass applied (73 words). Hook: In 1833, the entire night sky caught fire.",
-      "[18:17:41] Two-parter: Cosmic Collision Course (Part 1 today, Part 2 next standalone run)",
-      "[18:17:53] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[18:17:57] Gemini voice: trimmed extra speech ('But' at the start, 0 words at the end)",
-      "[18:17:57] Gemini voice: word timings matched 92% of the script",
-      "[18:17:57] Voice pauses tightened: 5 cut, 1.3s shorter",
-      "[18:19:01] Depth model loaded",
-      "[18:20:19] Standalone pictures: 11 drawn for 11 shots, animated",
-      "[18:20:50] Music: tension (The script focuses on violent cosmic impacts and ends on an unresolved cliffhanger warning of terrifying storms.)",
-      "[18:22:31] Dropping a held video that was already posted or made this run: Meteor Showers: Why Shooting Stars Aren't Stars",
-      "[18:22:31] Retrying a held video: What Chocolate Looks Like Under a Microscope",
-      "[18:22:51] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[18:22:58] Gemini voice: word timings matched 98% of the script",
-      "[18:22:58] Voice pauses tightened: 13 cut, 3.8s shorter",
-      "[18:27:50] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[18:28:53] Music: wonder (The script explores the fascinating scientific architecture hidden inside an everyday treat, perfectly matching the narrator's sense of awe.)",
-      "[18:32:48] Speech check: 1.9 words/s (end 1.8), 1 missing, 1 extra words",
-      "[18:33:57] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 10} verdict=post problems=[]",
-      "[18:33:57] Quality check passed: Meteor Showers: Earth's Violent Cosmic Collision (Part 1)",
-      "[18:34:10] Speech check: 2.5 words/s (end 2.7), 3 missing, 3 extra words",
-      "[18:36:18] AI review: {'hook': 6, 'visual_match': 7, 'polish': 7, 'accuracy': 7} verdict=post problems=[]",
-      "[18:36:18] Quality check passed: What Chocolate Looks Like Under a Microscope",
-      "[18:39:14] 20261211-1822-chocolate-microscopic-structure-tiktok-r3.mp4: 70 MB is too big to host; re-encoded at 3636 kbps",
-      "[18:39:19] Hosting 20261211-1822-chocolate-microscopic-structure-tiktok-r3.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
-      "[18:42:35] 20261211-1822-chocolate-microscopic-structure-tiktok-r3.mp4: 42 MB is too big to host; re-encoded at 2371 kbps",
-      "[18:42:44] Posting: Meteor Showers: Earth's Violent Cosmic Collision (Part 1)",
-      "[18:42:45] Buffer channels found: tiktok, instagram, youtube",
-      "[18:42:56]   tiktok: posted (6b1c4426493a6639d48cbd89)",
-      "[18:42:58]   youtube: posted (6b1c44302db604a5089793cd)",
-      "[18:43:09]   instagram: posted (6b1c4433b64bd9c0f1de3a42)",
-      "[18:43:09] Posting: What Chocolate Looks Like Under a Microscope",
-      "[18:43:20]   tiktok: posted (6b1c443e8f298016c6581939)",
-      "[18:43:20] Shorts Autopilot run 2026-12-11 18:36 UTC\n• Meteor Showers: Earth's Violent Cosmic Collision (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261211-1817-meteor-showers-earth-vs-comet-debris.mp4\n• What Chocolate Looks Like Under a Microscope (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261211-1822-chocolate-microsc",
-      "[18:43:21] Insights: 17 posts tracked; views by platform {'youtube': 48.0, 'instagram': 89.0, 'tiktok': 649.0}; YouTube {'subscribers': 4, 'views': 48, 'videos': 5}"
+      "[21:16:27] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 233 column 11 (char 7938))",
+      "[21:19:19] Writers' room: 2 TikTok drafts (gemini, openrouter); judge picked gemini (scores {1: 58.0, 2: 43.0}): Draft 1 builds intense, visceral escalation around a genuine sensory mechanism, whereas Draft 2 is disqualified for fabricated claims regarding copper conductivity and reef-distance detection.",
+      "[21:20:23] TikTok fact-check: fix ['The blanket claim that sharks do not hunt by smelling blood is misleading; sharks rely heavily on olfaction for long-distance tracking, though electroreception governs terminal strikes and targeting hidden prey.', 'Great white adults primarily hunt seals and fish near the surface or midwater; hunting prey buried in seabed sand is typical of benthic sharks such as hammerheads and rays.', \"The sensitivity figure 'one five-billionth of a volt' omitted the measurement unit for voltage gradient (5 nanovolts per centimeter).\"]",
+      "[21:20:23] TikTok video: Great White Shark Secret Sense Explained (trend: Great White Shark Sensory Biology, 231 words)",
+      "[21:20:43] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[21:20:49] Gemini voice: word timings matched 97% of the script",
+      "[21:20:49] Voice pauses tightened: 14 cut, 3.0s shorter",
+      "[21:22:23] Depth model loaded",
+      "[21:24:51] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[21:26:00] Music: wonder (The script reveals the astonishing science behind shark electroreception, matching a sense of scientific awe and fascination with nature.)",
+      "[21:29:50] Speech check: 2.6 words/s (end 2.5), 6 missing, 2 extra words",
+      "[21:32:34] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
+      "[21:32:34] Quality check passed: Great White Shark Secret Sense Explained",
+      "[21:35:15] 20261211-2120-great-white-shark-electroreception-tiktok.mp4: 68 MB is too big to host; re-encoded at 3727 kbps",
+      "[21:35:19] Hosting 20261211-2120-great-white-shark-electroreception-tiktok.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
+      "[21:38:31] 20261211-2120-great-white-shark-electroreception-tiktok.mp4: 42 MB is too big to host; re-encoded at 2431 kbps",
+      "[21:38:40] Posting: Great White Shark Secret Sense Explained",
+      "[21:38:40] Buffer channels found: tiktok, instagram, youtube",
+      "[21:38:50]   tiktok: posted (6b1c6d602db604a508a3dee8)",
+      "[21:38:50] Shorts Autopilot run 2026-12-11 21:32 UTC\n• Great White Shark Secret Sense Explained (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261211-2120-great-white-shark-electroreception-tiktok.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.22",
+      "[21:38:51] Insights: 20 posts tracked; views by platform {'instagram': 89.0, 'tiktok': 649.0, 'youtube': 48.0}; YouTube {'subscribers': 4, 'views': 48, 'videos': 5}"
     ]
   },
   "standalone_count": 4,
@@ -640,7 +635,7 @@
   "spend": {
     "date": "2026-12-11",
     "cf_neurons": 0,
-    "poll_usd": 0.132
+    "poll_usd": 0.22
   },
   "part2_pending": {
     "idea": {
