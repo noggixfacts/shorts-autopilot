@@ -12,13 +12,13 @@ import math
 from . import laptop, scratch, tiktok
 from .common import State, log
 
-CAMERA_MOVES = {"close-up": "slow push in", "medium": "gentle handheld drift", "extreme wide": "slow aerial drift",
-                "wide": "slow pan", "low angle": "slow upward tilt", "top-down": "slow overhead rotation"}
+CAMERA_MOVES = {"close-up": "slow push in", "medium": "gentle handheld drift", "extreme wide": "sweeping aerial fly-through",
+                "wide": "steady dolly forward", "low angle": "slow upward tilt", "top-down": "slow overhead rotation"}
 
 
 def _frames(words: str) -> int:
-    sec = max(len(str(words).split()) / 2.6 + 0.4, 1.6)
-    return min(int(math.ceil((max(sec * 16 + 4, 33) - 1) / 4) * 4 + 1), 57)
+    sec = max(len(str(words).split()) / 2.2 + 0.5, 2.0)
+    return min(int(math.ceil((max(sec * 16 + 4, 37) - 1) / 4) * 4 + 1), 69)
 
 
 def shots_for(idea: dict, cfg: dict) -> list[dict]:
@@ -33,8 +33,9 @@ def shots_for(idea: dict, cfg: dict) -> list[dict]:
             out.append({"key": laptop.key(sh["scene"]), "words": words,
                         "picture": scratch._picture_prompt(cfg, sh, words, style),
                         "motion": (f"{style.split('.')[0]}. {sh['scene']}. The scene comes alive with natural, lively "
-                                   f"motion: people move, gesture and react, cloth and hair sway, light flickers. "
-                                   f"{cam}. Smooth and cinematic, no text."),
+                                   f"motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, "
+                                   f"birds fly. The camera keeps moving the whole time: {cam}. Never a still frame. "
+                                   f"Smooth and cinematic, no text."),
                         "frames": _frames(words), "seed": 4100 + len(out)})
     return out
 

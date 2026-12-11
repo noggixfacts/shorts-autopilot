@@ -28,6 +28,30 @@ def _fetch() -> bool:
     return _FETCHED
 
 
+def has_clip(scene: str) -> bool:
+    try:
+        if not scene or not _fetch():
+            return False
+        return any(subprocess.run(["git", "cat-file", "-e", f"origin/laptop:clips/{key(scene)}.{ext}"],
+                                  capture_output=True).returncode == 0 for ext in ("mp4", "webp"))
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def too_still(clip: Path) -> bool:
+    """True when the AI clip barely moves (it would look like a frozen picture)."""
+    try:
+        import numpy as np
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(clip), "-vf", "fps=4,scale=96:170,format=gray",
+                              "-f", "rawvideo", "-"], capture_output=True).stdout
+        f = np.frombuffer(raw, np.uint8).reshape(-1, 170, 96).astype(np.float32)
+        if len(f) < 3:
+            return True
+        return float(np.abs(f[-1] - f[0]).mean()) < 4.0 and float(np.abs(f[len(f) // 2] - f[0]).mean()) < 4.0
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def clip_for(scene: str, job: Path) -> Path | None:
     """The laptop's clip for this shot, copied into the job folder, or None."""
     try:
@@ -80,10 +104,18 @@ def segment(clip: Path, frames: int, out: Path, cfg: dict, index: int, last: boo
     W, H, fps = v["width"], v["height"], v["fps"]
     need = frames / fps
     have = max(_duration(clip), 0.5)
-    slow = min(max(need / have, 1.0), 1.5)
-    vf = (f"setpts={slow:.4f}*PTS,minterpolate=fps={fps}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,"
-          f"scale={W}:{H}:flags=lanczos,unsharp=5:5:0.5:5:5:0.0,setsar=1,{LOOK},"
-          f"tpad=stop_mode=clone:stop_duration={need + 1:.2f}")
+    slow = min(max(need / have, 1.0), 1.3)
+    # a clip shorter than its line plays forward then backward (never a frozen hold), and the whole
+    # shot gets a slow push-in so the picture keeps moving
+    base = f"setpts={slow:.4f}*PTS"
+    if have * slow < need:
+        base = (f"split[f][r];[r]reverse,setpts=PTS-STARTPTS[rv];[f][rv]concat=n=2:v=1,"
+                f"split[a][b];[b]reverse,setpts=PTS-STARTPTS[bb];[a][bb]concat=n=2:v=1,setpts={slow:.4f}*PTS")
+    n = frames
+    vf = (f"{base},minterpolate=fps={fps}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,"
+          f"scale={int(W * 1.12)}:{int(H * 1.12)}:flags=lanczos,"
+          f"crop={W}:{H}:x='(iw-{W})/2*(1-n/{n})':y='(ih-{H})/2*(1-n/{n})',"
+          f"unsharp=5:5:0.5:5:5:0.0,setsar=1,{LOOK},tpad=stop_mode=clone:stop_duration={need + 1:.2f}")
     fade = 2 / fps
     if index > 0:
         vf += f",fade=t=in:st=0:d={fade:.3f}:color=0x1a0d08"

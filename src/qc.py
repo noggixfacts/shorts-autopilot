@@ -176,11 +176,11 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
             problems += _speech_problems(path, _spoken_script(short), cfg)
         except Exception as e:  # noqa: BLE001  (never block posting because the listener failed)
             log(f"Speech check skipped: {e}")
-    vis = _ffmpeg_log(path, vf="blackdetect=d=1.2:pix_th=0.10,freezedetect=n=0.001:d=4")
+    vis = _ffmpeg_log(path, vf="blackdetect=d=1.2:pix_th=0.10,crop=iw:ih*0.45:0:ih*0.08,freezedetect=n=0.001:d=2.5")
     if "black_start" in vis:
         problems.append("black screen for over a second")
     if "freeze_start" in vis:
-        problems.append("frozen picture for over 4 seconds")
+        problems.append("frozen picture for over 2.5 seconds")
 
     if q.get("ai_review", True):
         try:

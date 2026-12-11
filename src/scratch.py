@@ -531,8 +531,9 @@ def _ai_parts(idea: dict, spans: list[tuple[float, float]], cfg: dict, job: Path
         for shot, c in zip(shots, counts):
             plan.append(((b - a) * c / sum(counts), shot, str(shot.get("words") or s["text"])))
     limit = int(cfg.get("scratch", {}).get("max_pictures", 16))
-    if len(plan) > limit:                     # keeps the daily free picture allowance in budget
-        plan = _merge(plan, limit)
+    have = sum(1 for _, shot, _ in plan if laptop.has_clip(str(shot.get("scene", ""))))
+    if len(plan) > limit and have < len(plan):  # keeps the daily free picture allowance in budget
+        plan = _merge(plan, limit)              # (laptop clips cost no pictures, so no merging then)
     seed0 = (sum(map(ord, idea.get("topic", ""))) % 5000) * 7 + seed_shift
     images: list[Path | None] = []
     clips: list[Path | None] = []
@@ -542,6 +543,11 @@ def _ai_parts(idea: dict, spans: list[tuple[float, float]], cfg: dict, job: Path
             return None
         clip = laptop.clip_for(str(shot.get("scene", "")), job)
         clips.append(clip)
+        if clip and laptop.too_still(clip):  # the AI barely moved it: animate its first frame instead
+            log(f"Laptop clip {i} is almost still; animating its first frame instead")
+            images.append(laptop.first_frame(clip, job / f"scene_{i:02d}.png"))
+            clips[-1] = None
+            continue
         if clip:                              # an AI video clip made on the laptop: no picture needed
             try:
                 images.append(laptop.first_frame(clip, job / f"scene_{i:02d}.png"))
