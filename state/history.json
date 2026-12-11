@@ -262,47 +262,20 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-11T21:38",
-    "mode": "tiktok",
+    "time": "2026-12-11T23:40",
+    "mode": "plan",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-11 21:32 UTC",
-      "• Great White Shark Secret Sense Explained (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261211-2120-great-white-shark-electroreception-tiktok.mp4",
-      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.22"
-    ],
-    "insights": [
-      "instagram: 6 posts, reactions 9, comments 0, engagementRate 79.67, views 89, shares 2, saves 4, totalTimeWatched 15.95, averageTimeWatched 46.74, reach 63",
-      "tiktok: 8 posts, reactions 23, comments 0, engagementRate 79.57, views 649, shares 0, reach 1, totalTimeWatched 139.82, averageTimeWatched 62.97",
-      "youtube: 6 posts, reactions 3, comments 0, engagementRate 38.09, views 48",
-      "top: tiktok 272 views - In 1518 a whole city started dancing and couldn't stop. What",
-      "top: tiktok 196 views - Why the new NASA telescope changes everything we know about ",
-      "top: tiktok 92 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
-      "top: tiktok 86 views - Someone walked past the habitat, but my crew left hours ago.",
-      "top: youtube 42 views - Why do we procrastinate on things we want to do? Send this t"
+      "standalone (part2): Leonid Meteor Storm: When the Sky Burned",
+      "tiktok: Ship Anchors Don't Work How You Think",
+      "laptop job: 41 shots"
     ],
     "log": [
-      "[21:16:27] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 233 column 11 (char 7938))",
-      "[21:19:19] Writers' room: 2 TikTok drafts (gemini, openrouter); judge picked gemini (scores {1: 58.0, 2: 43.0}): Draft 1 builds intense, visceral escalation around a genuine sensory mechanism, whereas Draft 2 is disqualified for fabricated claims regarding copper conductivity and reef-distance detection.",
-      "[21:20:23] TikTok fact-check: fix ['The blanket claim that sharks do not hunt by smelling blood is misleading; sharks rely heavily on olfaction for long-distance tracking, though electroreception governs terminal strikes and targeting hidden prey.', 'Great white adults primarily hunt seals and fish near the surface or midwater; hunting prey buried in seabed sand is typical of benthic sharks such as hammerheads and rays.', \"The sensitivity figure 'one five-billionth of a volt' omitted the measurement unit for voltage gradient (5 nanovolts per centimeter).\"]",
-      "[21:20:23] TikTok video: Great White Shark Secret Sense Explained (trend: Great White Shark Sensory Biology, 231 words)",
-      "[21:20:43] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[21:20:49] Gemini voice: word timings matched 97% of the script",
-      "[21:20:49] Voice pauses tightened: 14 cut, 3.0s shorter",
-      "[21:22:23] Depth model loaded",
-      "[21:24:51] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[21:26:00] Music: wonder (The script reveals the astonishing science behind shark electroreception, matching a sense of scientific awe and fascination with nature.)",
-      "[21:29:50] Speech check: 2.6 words/s (end 2.5), 6 missing, 2 extra words",
-      "[21:32:34] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
-      "[21:32:34] Quality check passed: Great White Shark Secret Sense Explained",
-      "[21:35:15] 20261211-2120-great-white-shark-electroreception-tiktok.mp4: 68 MB is too big to host; re-encoded at 3727 kbps",
-      "[21:35:19] Hosting 20261211-2120-great-white-shark-electroreception-tiktok.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
-      "[21:38:31] 20261211-2120-great-white-shark-electroreception-tiktok.mp4: 42 MB is too big to host; re-encoded at 2431 kbps",
-      "[21:38:40] Posting: Great White Shark Secret Sense Explained",
-      "[21:38:40] Buffer channels found: tiktok, instagram, youtube",
-      "[21:38:50]   tiktok: posted (6b1c6d602db604a508a3dee8)",
-      "[21:38:50] Shorts Autopilot run 2026-12-11 21:32 UTC\n• Great White Shark Secret Sense Explained (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261211-2120-great-white-shark-electroreception-tiktok.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.22",
-      "[21:38:51] Insights: 20 posts tracked; views by platform {'instagram': 89.0, 'tiktok': 649.0, 'youtube': 48.0}; YouTube {'subscribers': 4, 'views': 48, 'videos': 5}"
+      "[23:36:46] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 228 column 20 (char 8052))",
+      "[23:39:17] Writers' room: 2 TikTok drafts (gemini, openrouter); judge picked gemini (scores {1: 62.0, 2: 38.0}): Draft 1 delivers an authentic, highly shareable physics breakdown with strong escalation, while Draft 2 is disqualified for major factual inaccuracies about anchor chain lengths and ship mechanics.",
+      "[23:40:59] TikTok fact-check: fix [\"A snagged anchor under ocean swell shock-loads snaps the anchor chain or tears out the deck windlass, it does not 'snap the vessel instantly'.\"]",
+      "[23:40:59] Planned: standalone (part2): Leonid Meteor Storm: When the Sky Burned; tiktok: Ship Anchors Don't Work How You Think; laptop job: 41 shots"
     ]
   },
   "standalone_count": 4,
@@ -818,5 +791,682 @@
       "of": 2,
       "music": "tension"
     }
+  },
+  "planned": {
+    "tiktok": {
+      "idea": {
+        "topic": "The Physics of Ship Anchors",
+        "trend": "The Physics of Mega-Anchors",
+        "hook_text": "Ship anchors do NOT stop ships",
+        "sentences": [
+          {
+            "text": "Ship anchors do not stop the ship.",
+            "shots": [
+              {
+                "words": "Ship anchors do not stop the ship.",
+                "scene": "A massive dark iron ship anchor suspended over churning turquoise sea spray, dramatic natural lighting",
+                "camera": "low angle",
+                "fx": [
+                  "storm"
+                ]
+              }
+            ],
+            "visual": "ship anchor drop"
+          },
+          {
+            "text": "You will soon understand why that giant iron claw is useless without one invisible physics trick.",
+            "shots": [
+              {
+                "words": "You will soon understand why that giant iron claw",
+                "scene": "Close view of weathered black steel anchor flukes dripping seawater in harsh overcast daylight",
+                "camera": "close-up",
+                "fx": []
+              },
+              {
+                "words": "is useless without one invisible physics trick.",
+                "scene": "Massive cargo ship hull towering over open ocean waves under heavy grey clouds",
+                "camera": "extreme wide",
+                "fx": []
+              }
+            ],
+            "visual": "cargo ship ocean"
+          },
+          {
+            "text": "When a massive cargo vessel parks in deep water, everyone pictures an anchor biting into ocean rock.",
+            "shots": [
+              {
+                "words": "When a massive cargo vessel parks in deep water,",
+                "scene": "Enormous container ship floating stationary on calm deep navy blue ocean water",
+                "camera": "wide",
+                "fx": []
+              },
+              {
+                "words": "everyone pictures an anchor biting into ocean rock.",
+                "scene": "Sunlight rays piercing underwater illuminating sharp underwater rocks on the sea bed",
+                "camera": "medium",
+                "fx": []
+              }
+            ],
+            "visual": "underwater ocean floor"
+          },
+          {
+            "text": "If steel actually snagged rock like that, violent ocean swells would snap the chain instantly.",
+            "shots": [
+              {
+                "words": "If steel actually snagged rock like that,",
+                "scene": "Tense thick steel chain links under immense pressure groaning against hawse pipe rim",
+                "camera": "close-up",
+                "fx": [
+                  "sparks"
+                ]
+              },
+              {
+                "words": "violent ocean swells would snap the chain instantly.",
+                "scene": "Massive ocean swells crashing violently against the black bow of a giant vessel",
+                "camera": "wide",
+                "fx": [
+                  "storm"
+                ]
+              }
+            ],
+            "visual": "rough ocean storm"
+          },
+          {
+            "text": "The true stopping power is not the anchor, but the giant chain attached to it.",
+            "shots": [
+              {
+                "words": "The true stopping power is not the anchor,",
+                "scene": "Anchor submerged in murky seabed silt without tension, resting silently",
+                "camera": "medium",
+                "fx": [
+                  "dust"
+                ]
+              },
+              {
+                "words": "but the giant chain attached to it.",
+                "scene": "Colossal forged iron chain links vanishing downward into deep dark water",
+                "camera": "top-down",
+                "fx": []
+              }
+            ],
+            "visual": "massive anchor chain"
+          },
+          {
+            "text": "Each single link of that forged metal can weigh over five hundred pounds.",
+            "shots": [
+              {
+                "words": "Each single link of that forged metal",
+                "scene": "Human worker standing beside a single gargantuan steel chain link showing massive size contrast",
+                "camera": "medium",
+                "fx": []
+              },
+              {
+                "words": "can weigh over five hundred pounds.",
+                "scene": "Heavy black cast steel chain link resting on industrial wooden dock planking",
+                "camera": "macro",
+                "fx": []
+              }
+            ],
+            "visual": "giant steel chain"
+          },
+          {
+            "text": "Sailors feed out three to five times more chain than the actual depth of the ocean floor.",
+            "shots": [
+              {
+                "words": "Sailors feed out three to five times more chain",
+                "scene": "Windlass winch spinning rapidly as heavy chain pours out into foaming ocean water",
+                "camera": "medium",
+                "fx": [
+                  "sparks",
+                  "smoke"
+                ]
+              },
+              {
+                "words": "than the actual depth of the ocean floor.",
+                "scene": "Underwater perspective looking down the dizzying abyss toward the distant seafloor",
+                "camera": "extreme wide",
+                "fx": []
+              }
+            ],
+            "visual": "anchor chain deploying"
+          },
+          {
+            "text": "This dead weight settles flat along the seafloor, forming a massive curve called a catenary line.",
+            "shots": [
+              {
+                "words": "This dead weight settles flat along the seafloor,",
+                "scene": "Endless heavy black chain resting horizontally in thick underwater silt and mud",
+                "camera": "low angle",
+                "fx": [
+                  "dust"
+                ]
+              },
+              {
+                "words": "forming a massive curve called a catenary line.",
+                "scene": "Underwater profile showing the sweeping graceful arc of heavy chain hanging in blue water",
+                "camera": "wide",
+                "fx": []
+              }
+            ],
+            "visual": "underwater catenary curve"
+          },
+          {
+            "text": "But that is not even the strangest part.",
+            "shots": [
+              {
+                "words": "But that is not",
+                "scene": "Silhouetted silhouette of ship bow cutting through mist at dusk",
+                "camera": "wide",
+                "fx": []
+              },
+              {
+                "words": "even the strangest part.",
+                "scene": "Deep sea darkness where gentle current sweeps sand across iron chain links",
+                "camera": "close-up",
+                "fx": [
+                  "dust"
+                ]
+              }
+            ],
+            "visual": "dark sea floor"
+          },
+          {
+            "text": "The anchor only acts as a temporary stopper so the chain stays stretched out flat.",
+            "shots": [
+              {
+                "words": "The anchor only acts as a temporary stopper",
+                "scene": "Anchor flukes resting horizontally buried halfway in seabed sand",
+                "camera": "close-up",
+                "fx": [
+                  "dust"
+                ]
+              },
+              {
+                "words": "so the chain stays stretched out flat.",
+                "scene": "Straight trail of enormous chain links disappearing into underwater gloom",
+                "camera": "wide",
+                "fx": []
+              }
+            ],
+            "visual": "seabed anchor chain"
+          },
+          {
+            "text": "Millions of pounds of wave energy get swallowed entirely by the friction of chain grinding into seabed mud.",
+            "shots": [
+              {
+                "words": "Millions of pounds of wave energy get swallowed entirely",
+                "scene": "Gigantic ship hull pitching gently in heavy ocean swells without drifting backward",
+                "camera": "wide",
+                "fx": [
+                  "storm"
+                ]
+              },
+              {
+                "words": "by the friction of chain grinding into seabed mud.",
+                "scene": "Heavy iron link shifting slightly, displacing underwater sand plumes and silt",
+                "camera": "extreme close-up",
+                "fx": [
+                  "dust"
+                ]
+              }
+            ],
+            "visual": "underwater sand friction"
+          },
+          {
+            "text": "If you pull an anchor straight upward toward the surface, it slips out like a butter knife.",
+            "shots": [
+              {
+                "words": "If you pull an anchor straight upward toward the surface,",
+                "scene": "Anchor lifting vertically from the ocean floor, flukes collapsing backward naturally",
+                "camera": "medium",
+                "fx": [
+                  "dust"
+                ]
+              },
+              {
+                "words": "it slips out like a butter knife.",
+                "scene": "Smooth seabed mud showing clean depression where anchor effortlessly lifted away",
+                "camera": "top-down",
+                "fx": []
+              }
+            ],
+            "visual": "retrieving ship anchor"
+          },
+          {
+            "text": "Ocean engineers solved an impossible problem by realizing you cannot fight violent momentum with rigid strength.",
+            "shots": [
+              {
+                "words": "Ocean engineers solved an impossible problem",
+                "scene": "Modern cargo mega-ship floating safely near rocky harbor mouth during sunset",
+                "camera": "extreme wide",
+                "fx": []
+              },
+              {
+                "words": "by realizing you cannot fight violent momentum with rigid strength.",
+                "scene": "Flexible heavy iron chain links flexing naturally across undulating underwater topography",
+                "camera": "low angle",
+                "fx": []
+              }
+            ],
+            "visual": "maritime engineering ship"
+          },
+          {
+            "text": "You survive by laying down sheer, resting gravity along the ocean floor.",
+            "shots": [
+              {
+                "words": "You survive by laying down sheer,",
+                "scene": "Massive pile of chain links resting inert on ocean sediment",
+                "camera": "close-up",
+                "fx": []
+              },
+              {
+                "words": "resting gravity along the ocean floor.",
+                "scene": "Wide panoramic vista of tranquil deep ocean seabed bathed in ethereal god rays",
+                "camera": "wide",
+                "fx": []
+              }
+            ],
+            "visual": "deep ocean seabed"
+          },
+          {
+            "text": "Did you imagine anchors hooked into underwater rocks?",
+            "shots": [
+              {
+                "words": "Did you imagine anchors",
+                "scene": "Massive black anchor hanging quietly from the bow of a moving vessel",
+                "camera": "close-up",
+                "fx": []
+              },
+              {
+                "words": "hooked into underwater rocks?",
+                "scene": "Dramatic silhouette of giant anchor flukes contrasting against shimmering water surface",
+                "camera": "low angle",
+                "fx": []
+              }
+            ],
+            "visual": "ship anchor hanging"
+          }
+        ],
+        "title": "Ship Anchors Don't Work How You Think",
+        "caption": "How a small anchor actually stops a 200,000-ton cargo ship. Did you think anchors hooked into rocks like in cartoons?",
+        "hashtags": [
+          "#physics",
+          "#learnontiktok",
+          "#engineering",
+          "#maritime"
+        ],
+        "platform_hashtags": {
+          "tiktok": [
+            "#physics",
+            "#learnontiktok",
+            "#maritime",
+            "#howitworks",
+            "#didyouknow"
+          ]
+        }
+      },
+      "date": "2026-12-11T23:35"
+    }
+  },
+  "laptop_job": {
+    "date": "2026-12-11T23:35",
+    "width": 544,
+    "height": 960,
+    "videos": [
+      {
+        "name": "standalone",
+        "shots": [
+          {
+            "key": "1d58058d6eb1e5",
+            "words": "In 1833,",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Vintage a flurry of blank paper pages flips backward rapidly past aged 1833 a rolled-up blank paper a rolled-up blank paper The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Vintage calendar flips backward rapidly past aged 1833 newspaper headlines. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 37,
+            "seed": 4100
+          },
+          {
+            "key": "c6515442ba5216",
+            "words": "the entire night sky caught fire.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Atmosphere ablaze with thousands of crisscrossing glowing fireballs The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Atmosphere ablaze with thousands of crisscrossing glowing fireballs. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
+            "seed": 4101
+          },
+          {
+            "key": "46fbccfaf6add9",
+            "words": "Earth plowed directly through",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Globe hurtling through space into an illuminated dense wall of space debris The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Globe hurtling through space into an illuminated dense wall of space debris. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
+            "seed": 4102
+          },
+          {
+            "key": "8a5cf50d1bfbe8",
+            "words": "a dense filament shed by Comet Tempel-Tuttle.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Glowing comet trailing a thick braided ribbon of cosmic gravel The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Glowing comet trailing a thick braided ribbon of cosmic gravel. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4103
+          },
+          {
+            "key": "243a4a3226bdaf",
+            "words": "Over seventy thousand meteors fell every hour,",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: low angle shot. Scene: Continuous blinding rain of white-hot meteors streaking across the dark zenith The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Continuous blinding rain of white-hot meteors streaking across the dark zenith. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4104
+          },
+          {
+            "key": "0818da333b1ef0",
+            "words": "convincing panicked witnesses that judgment day had arrived.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Nineteenth-century townspeople kneeling on church steps praying toward the illuminated sky The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Nineteenth-century townspeople kneeling on church steps praying toward the illuminated sky. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4105
+          },
+          {
+            "key": "bb1c088ec0fd33",
+            "words": "Planetary gravity herds these tiny particles",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Gas giant Jupiter pulling dispersed cometary particles into a narrow tight band The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Gas giant Jupiter pulling dispersed cometary particles into a narrow tight band. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
+            "seed": 4106
+          },
+          {
+            "key": "0731dd836d1bbe",
+            "words": "into concentrated streams that can sandblast spacecraft.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme close-up shot. Scene: High-speed space grit chipping away at reflective satellite hull in orbit The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. High-speed space grit chipping away at reflective satellite hull in orbit. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4107
+          },
+          {
+            "key": "619ab69e08b6c1",
+            "words": "Today, astronomers track these debris clouds",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Scientist monitoring 3D orbital simulation screens glowing with simple coloured shapes The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Scientist monitoring 3D orbital simulation screens showing cometary debris trajectories. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
+            "seed": 4108
+          },
+          {
+            "key": "ffd80bfa652b41",
+            "words": "to protect critical satellites from total destruction.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Orbital communications satellite angling its solar arrays away from incoming debris path The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Orbital communications satellite angling its solar arrays away from incoming debris path. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4109
+          },
+          {
+            "key": "a61753a3aa9d16",
+            "words": "Which would scare you more:",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Human silhouette looking up in shock toward glowing night clouds The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Human silhouette looking up in shock toward glowing night clouds. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
+            "seed": 4110
+          },
+          {
+            "key": "c569a7bc5caa4f",
+            "words": "a burning sky or a silent satellite blackout?",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Split screen glowing with simple coloured shapes The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Split screen displaying violent meteor shower beside modern city plunged into sudden darkness. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4111
+          }
+        ]
+      },
+      {
+        "name": "tiktok",
+        "shots": [
+          {
+            "key": "248cc97c8007bd",
+            "words": "Ship anchors do not stop the ship.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: low angle shot. Scene: A massive dark iron ship anchor suspended over churning turquoise sea spray, dramatic natural lighting The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. A massive dark iron ship anchor suspended over churning turquoise sea spray, dramatic natural lighting. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4100
+          },
+          {
+            "key": "f6dcbe2fc7083e",
+            "words": "You will soon understand why that giant iron claw",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Close view of weathered black steel anchor flukes dripping seawater in harsh overcast daylight The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Close view of weathered black steel anchor flukes dripping seawater in harsh overcast daylight. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4101
+          },
+          {
+            "key": "7e6ac672353204",
+            "words": "is useless without one invisible physics trick.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme wide shot. Scene: Massive cargo ship hull towering over open ocean waves under heavy grey clouds The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Massive cargo ship hull towering over open ocean waves under heavy grey clouds. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: sweeping aerial fly-through. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4102
+          },
+          {
+            "key": "52a5edcdcd5a54",
+            "words": "When a massive cargo vessel parks in deep water,",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Enormous container ship floating stationary on calm deep navy blue ocean water The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Enormous container ship floating stationary on calm deep navy blue ocean water. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4103
+          },
+          {
+            "key": "1c140a1a2d62b8",
+            "words": "everyone pictures an anchor biting into ocean rock.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Sunlight rays piercing underwater illuminating sharp underwater rocks on the sea bed The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Sunlight rays piercing underwater illuminating sharp underwater rocks on the sea bed. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4104
+          },
+          {
+            "key": "2cc52a6ad6b3b9",
+            "words": "If steel actually snagged rock like that,",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Tense thick steel chain links under immense pressure groaning against hawse pipe rim The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Tense thick steel chain links under immense pressure groaning against hawse pipe rim. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4105
+          },
+          {
+            "key": "ae1b8695e464df",
+            "words": "violent ocean swells would snap the chain instantly.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Massive ocean swells crashing violently against the black bow of a giant vessel The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Massive ocean swells crashing violently against the black bow of a giant vessel. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4106
+          },
+          {
+            "key": "565673fdba4844",
+            "words": "The true stopping power is not the anchor,",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Anchor submerged in murky seabed silt without tension, resting silently The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Anchor submerged in murky seabed silt without tension, resting silently. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4107
+          },
+          {
+            "key": "e3ae16dc2316cf",
+            "words": "but the giant chain attached to it.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: top-down shot. Scene: Colossal forged iron chain links vanishing downward into deep dark water The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Colossal forged iron chain links vanishing downward into deep dark water. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow overhead rotation. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4108
+          },
+          {
+            "key": "12f0aa4472dfa0",
+            "words": "Each single link of that forged metal",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Human worker standing beside a single gargantuan steel chain link showing massive size contrast The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Human worker standing beside a single gargantuan steel chain link showing massive size contrast. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4109
+          },
+          {
+            "key": "1457d2463e04f6",
+            "words": "can weigh over five hundred pounds.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: macro shot. Scene: Heavy black cast steel chain link resting on industrial wooden dock planking The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Heavy black cast steel chain link resting on industrial wooden dock planking. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
+            "seed": 4110
+          },
+          {
+            "key": "e8ee0ce7d5244d",
+            "words": "Sailors feed out three to five times more chain",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Windlass winch spinning rapidly as heavy chain pours out into foaming ocean water The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Windlass winch spinning rapidly as heavy chain pours out into foaming ocean water. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4111
+          },
+          {
+            "key": "bb245107c049da",
+            "words": "than the actual depth of the ocean floor.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme wide shot. Scene: Underwater perspective looking down the dizzying abyss toward the distant seafloor The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Underwater perspective looking down the dizzying abyss toward the distant seafloor. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: sweeping aerial fly-through. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4112
+          },
+          {
+            "key": "85531f3d0c4ff3",
+            "words": "This dead weight settles flat along the seafloor,",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: low angle shot. Scene: Endless heavy black chain resting horizontally in thick underwater silt and mud The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Endless heavy black chain resting horizontally in thick underwater silt and mud. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4113
+          },
+          {
+            "key": "8245ea12d99d46",
+            "words": "forming a massive curve called a catenary line.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Underwater profile showing the sweeping graceful arc of heavy chain hanging in blue water The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Underwater profile showing the sweeping graceful arc of heavy chain hanging in blue water. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4114
+          },
+          {
+            "key": "11e6f70b485174",
+            "words": "But that is not",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Silhouetted silhouette of ship bow cutting through mist at dusk The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Silhouetted silhouette of ship bow cutting through mist at dusk. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
+            "seed": 4115
+          },
+          {
+            "key": "d06c5ca563f4b7",
+            "words": "even the strangest part.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Deep sea darkness where gentle current sweeps sand across iron chain links The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Deep sea darkness where gentle current sweeps sand across iron chain links. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
+            "seed": 4116
+          },
+          {
+            "key": "d36c27af74a1c6",
+            "words": "The anchor only acts as a temporary stopper",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Anchor flukes resting horizontally buried halfway in seabed sand The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Anchor flukes resting horizontally buried halfway in seabed sand. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4117
+          },
+          {
+            "key": "ab0533b00e61b6",
+            "words": "so the chain stays stretched out flat.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Straight trail of enormous chain links disappearing into underwater gloom The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Straight trail of enormous chain links disappearing into underwater gloom. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4118
+          },
+          {
+            "key": "cafbaab763da29",
+            "words": "Millions of pounds of wave energy get swallowed entirely",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Gigantic ship hull pitching gently in heavy ocean swells without drifting backward The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Gigantic ship hull pitching gently in heavy ocean swells without drifting backward. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4119
+          },
+          {
+            "key": "008e8882e71e00",
+            "words": "by the friction of chain grinding into seabed mud.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme close-up shot. Scene: Heavy iron link shifting slightly, displacing underwater sand plumes and silt The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Heavy iron link shifting slightly, displacing underwater sand plumes and silt. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4120
+          },
+          {
+            "key": "dd7dfb64734375",
+            "words": "If you pull an anchor straight upward toward the surface,",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Anchor lifting vertically from the ocean floor, flukes collapsing backward naturally The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Anchor lifting vertically from the ocean floor, flukes collapsing backward naturally. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4121
+          },
+          {
+            "key": "8e11daee3fafe4",
+            "words": "it slips out like a butter knife.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: top-down shot. Scene: Smooth seabed mud showing clean depression where anchor effortlessly lifted away The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Smooth seabed mud showing clean depression where anchor effortlessly lifted away. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow overhead rotation. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4122
+          },
+          {
+            "key": "cc0157e2faa4bb",
+            "words": "Ocean engineers solved an impossible problem",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme wide shot. Scene: Modern cargo mega-ship floating safely near rocky harbor mouth during sunset The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Modern cargo mega-ship floating safely near rocky harbor mouth during sunset. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: sweeping aerial fly-through. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
+            "seed": 4123
+          },
+          {
+            "key": "d6bb4deb024770",
+            "words": "by realizing you cannot fight violent momentum with rigid strength.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: low angle shot. Scene: Flexible heavy iron chain links flexing naturally across undulating underwater topography The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Flexible heavy iron chain links flexing naturally across undulating underwater topography. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4124
+          },
+          {
+            "key": "71e64bbf7c868a",
+            "words": "You survive by laying down sheer,",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Massive pile of chain links resting inert on ocean sediment The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Massive pile of chain links resting inert on ocean sediment. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
+            "seed": 4125
+          },
+          {
+            "key": "3c09842b65232c",
+            "words": "resting gravity along the ocean floor.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Wide panoramic vista of tranquil deep ocean seabed bathed in ethereal god rays The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Wide panoramic vista of tranquil deep ocean seabed bathed in ethereal god rays. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
+            "seed": 4126
+          },
+          {
+            "key": "a59a64ff16314b",
+            "words": "Did you imagine anchors",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Massive black anchor hanging quietly from the bow of a moving vessel The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Massive black anchor hanging quietly from the bow of a moving vessel. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
+            "seed": 4127
+          },
+          {
+            "key": "313dbfb21d8d16",
+            "words": "hooked into underwater rocks?",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: low angle shot. Scene: Dramatic silhouette of giant anchor flukes contrasting against shimmering water surface The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Dramatic silhouette of giant anchor flukes contrasting against shimmering water surface. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
+            "seed": 4128
+          }
+        ]
+      }
+    ],
+    "voice": {
+      "speaker": "Aiden",
+      "instruct": "A warm, natural male storyteller narrating a true story short, like a great documentary narrator talking to one friend. Relaxed, conversational and clear, at a steady, unhurried pace; real human rhythm with small natural pauses at commas and full stops, curiosity and quiet intensity on the surprising parts, never theatrical, never rushed, never robotic."
+    },
+    "narration": [
+      {
+        "name": "standalone",
+        "key": "b46deea160dfaf",
+        "text": "In 1833, the entire night sky caught fire. Earth plowed directly through a dense filament shed by Comet Tempel-Tuttle. Over seventy thousand meteors fell every hour, convincing panicked witnesses that judgment day had arrived. Planetary gravity herds these tiny particles into concentrated streams that can sandblast spacecraft. Today, astronomers track these debris clouds to protect critical satellites from total destruction. Which would scare you more: a burning sky or a silent satellite blackout?"
+      },
+      {
+        "name": "tiktok",
+        "key": "791fad5480cba8",
+        "text": "Ship anchors do not stop the ship. You will soon understand why that giant iron claw is useless without one invisible physics trick. When a massive cargo vessel parks in deep water, everyone pictures an anchor biting into ocean rock. If steel actually snagged rock like that, violent ocean swells would snap the chain instantly. The true stopping power is not the anchor, but the giant chain attached to it. Each single link of that forged metal can weigh over five hundred pounds. Sailors feed out three to five times more chain than the actual depth of the ocean floor. This dead weight settles flat along the seafloor, forming a massive curve called a catenary line. But that is not even the strangest part. The anchor only acts as a temporary stopper so the chain stays stretched out flat. Millions of pounds of wave energy get swallowed entirely by the friction of chain grinding into seabed mud. If you pull an anchor straight upward toward the surface, it slips out like a butter knife. Ocean engineers solved an impossible problem by realizing you cannot fight violent momentum with rigid strength. You survive by laying down sheer, resting gravity along the ocean floor. Did you imagine anchors hooked into underwater rocks?"
+      }
+    ]
   }
 }
