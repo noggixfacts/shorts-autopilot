@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-11T02:46Z",
+ "updated": "2026-12-11T18:43Z",
  "posts": [
+  {
+   "id": "6b1c44302db604a5089793cd",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-11T18:42",
+   "title": "Shooting stars look peaceful, but physics calls them a 130,000 mph atmospheric collision. ",
+   "link": "https://www.youtube.com/watch?v=r2O3OeTmRgY",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-11T18:42"
+  },
   {
    "id": "6b1aee60469d3ea2d4f25223",
    "platform": "instagram",
@@ -19,7 +34,7 @@
     "averageTimeWatched": 5.21,
     "reach": 11
    },
-   "updated": "2026-12-11T01:59"
+   "updated": "2026-12-11T05:00"
   },
   {
    "id": "6b1aee537ff66efb3694edb0",
@@ -48,12 +63,12 @@
    "title": "Strasbourg's 1518 'cure' was to let them dance even more. Could stress really do this to a",
    "link": "https://www.youtube.com/shorts/nwv3gaMjTsw",
    "metrics": {
-    "reactions": 0,
+    "reactions": 1,
     "comments": 0,
-    "engagementRate": 0,
-    "views": 0
+    "engagementRate": 33.33,
+    "views": 3
    },
-   "updated": "2026-12-10T18:25"
+   "updated": "2026-12-11T12:45"
   },
   {
    "id": "6b1a15931299f579c176757c",
@@ -92,7 +107,7 @@
     "averageTimeWatched": 9.76,
     "reach": 13
    },
-   "updated": "2026-12-11T01:59"
+   "updated": "2026-12-11T05:00"
   },
   {
    "id": "6b1a157b40c646cba9885942",
@@ -124,9 +139,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0
+    "views": 1
    },
-   "updated": "2026-12-10T10:36"
+   "updated": "2026-12-11T12:45"
   },
   {
    "id": "6b19d3a903c5bc798ebd84b7",
@@ -165,7 +180,7 @@
     "averageTimeWatched": 20.52,
     "reach": 18
    },
-   "updated": "2026-12-11T01:59"
+   "updated": "2026-12-11T05:00"
   },
   {
    "id": "6b19d3b4658bb36a5f6a52a0",
@@ -178,9 +193,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0
+    "views": 2
    },
-   "updated": "2026-12-10T10:36"
+   "updated": "2026-12-11T12:45"
   },
   {
    "id": "6b1999dd5232f4ddc2aeddd7",
@@ -263,7 +278,7 @@
     "averageTimeWatched": 11.25,
     "reach": 21
    },
-   "updated": "2026-12-11T01:59"
+   "updated": "2026-12-11T05:00"
   },
   {
    "id": "6b165a3d85735df213a1b1eb",
@@ -278,7 +293,7 @@
     "engagementRate": 4.76,
     "views": 42
    },
-   "updated": "2026-12-10T10:36"
+   "updated": "2026-12-11T12:45"
   }
  ],
  "history": [
@@ -365,6 +380,13 @@
   {
    "date": "2026-12-11",
    "totals": {
+    "youtube": {
+     "posts": 6,
+     "reactions": 3.0,
+     "comments": 0.0,
+     "engagementRate": 38.09,
+     "views": 48.0
+    },
     "instagram": {
      "posts": 5,
      "reactions": 9.0,
@@ -387,26 +409,19 @@
      "reach": 1.0,
      "totalTimeWatched": 139.82,
      "averageTimeWatched": 62.97
-    },
-    "youtube": {
-     "posts": 5,
-     "reactions": 2.0,
-     "comments": 0.0,
-     "engagementRate": 4.76,
-     "views": 42.0
     }
    },
    "youtube_channel": {
     "subscribers": 4,
-    "views": 42,
-    "videos": 4
+    "views": 48,
+    "videos": 5
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
-  "views": 42,
-  "videos": 4
+  "views": 48,
+  "videos": 5
  },
  "notes": []
 }
