@@ -222,6 +222,241 @@
   },
   "held": [
     {
+      "title": "Meteor Showers: Why Shooting Stars Aren't Stars",
+      "recipe": {
+        "kind": "scratch",
+        "idea": {
+          "topic": "Meteor Showers: Earth vs Comet Debris",
+          "hook_text": "Shooting stars aren't stars",
+          "sentences": [
+            {
+              "text": "Shooting stars aren't actually stars.",
+              "shots": [
+                {
+                  "words": "Shooting stars aren't actually stars.",
+                  "scene": "Wide shot of a dark night sky with multiple bright white streaks cutting across the stars",
+                  "camera": "wide",
+                  "fx": [
+                    "stars"
+                  ]
+                }
+              ],
+              "visual": "meteor shower night"
+            },
+            {
+              "text": "Every August, the Perseids streak overhead.",
+              "shots": [
+                {
+                  "words": "Every August, the Perseids streak overhead.",
+                  "scene": "Low angle silhouette of a person looking up at a sky filled with radiating meteor trails",
+                  "camera": "low angle",
+                  "fx": [
+                    "stars"
+                  ]
+                }
+              ],
+              "visual": "perseid meteor shower"
+            },
+            {
+              "text": "But you're not seeing stars falling.",
+              "shots": [
+                {
+                  "words": "But you're not seeing stars falling.",
+                  "scene": "Macro shot of a rough, dark, porous meteorite rock resting on black sand",
+                  "camera": "macro",
+                  "fx": []
+                }
+              ],
+              "visual": "meteorite rock"
+            },
+            {
+              "text": "Earth is plowing through debris left by Comet Swift-Tuttle.",
+              "shots": [
+                {
+                  "words": "Earth is plowing through debris",
+                  "scene": "Earth moving through a glittering cloud of ice and dust particles in deep space",
+                  "camera": "wide",
+                  "fx": [
+                    "dust",
+                    "stars"
+                  ]
+                },
+                {
+                  "words": "left by Comet Swift-Tuttle.",
+                  "scene": "A dirty ice comet nucleus venting gas and trailing a massive cloud of debris",
+                  "camera": "medium",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "comet debris cloud"
+            },
+            {
+              "text": "Most are just sand grains hitting at 130,000 miles per hour.",
+              "shots": [
+                {
+                  "words": "Most are just sand grains",
+                  "scene": "Extreme close-up of tiny, jagged mineral grains floating in a void",
+                  "camera": "extreme close-up",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "hitting at 130,000 miles per hour.",
+                  "scene": "A grain slamming into the atmosphere, creating a blinding white shockwave of plasma",
+                  "camera": "close-up",
+                  "fx": [
+                    "sparks",
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "meteor hypersonic entry"
+            },
+            {
+              "text": "But why do they glow so bright?",
+              "shots": [
+                {
+                  "words": "But why do they glow so bright?",
+                  "scene": "Close-up of a brilliant white meteor trail illuminating the surrounding clouds",
+                  "camera": "medium",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "bright meteor trail"
+            },
+            {
+              "text": "The flash is just air compressing until it glows white hot.",
+              "shots": [
+                {
+                  "words": "The flash is just air compressing",
+                  "scene": "Animation of air molecules stacking violently against a fast-moving pebble",
+                  "camera": "macro",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "until it glows white hot.",
+                  "scene": "The compressed air erupting into a sphere of brilliant white plasma energy",
+                  "camera": "extreme close-up",
+                  "fx": [
+                    "sparks"
+                  ]
+                }
+              ],
+              "visual": "plasma compression"
+            },
+            {
+              "text": "Some grains broke off centuries ago, even before the Civil War.",
+              "shots": [
+                {
+                  "words": "Some grains broke off centuries ago,",
+                  "scene": "Time-lapse of a comet orbiting the sun in a vast elliptical loop",
+                  "camera": "extreme wide",
+                  "fx": [
+                    "stars"
+                  ]
+                },
+                {
+                  "words": "even before the Civil War.",
+                  "scene": "Sepia-toned silhouette of soldiers in period uniforms under a night sky with a faint comet",
+                  "camera": "medium",
+                  "fx": [
+                    "smoke"
+                  ]
+                }
+              ],
+              "visual": "civil war night sky"
+            },
+            {
+              "text": "You're watching history vaporize in real time.",
+              "shots": [
+                {
+                  "words": "You're watching history vaporize",
+                  "scene": "A bright meteor trail dissolving into thin orange gas and disappearing",
+                  "camera": "medium",
+                  "fx": [
+                    "smoke"
+                  ]
+                },
+                {
+                  "words": "in real time.",
+                  "scene": "Extreme close-up of a human eye reflecting a falling star that vanishes in a blink",
+                  "camera": "extreme close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "meteor dissolving"
+            },
+            {
+              "text": "Next time you wish on one, thank a dirty snowball.",
+              "shots": [
+                {
+                  "words": "Next time you wish on one,",
+                  "scene": "Silhouette of a hand reaching toward a starry sky",
+                  "camera": "low angle",
+                  "fx": [
+                    "stars"
+                  ]
+                },
+                {
+                  "words": "thank a dirty snowball.",
+                  "scene": "Close-up of a rotating comet nucleus made of ice and dark rock",
+                  "camera": "medium",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "comet nucleus"
+            }
+          ],
+          "title": "Meteor Showers: Why Shooting Stars Aren't Stars",
+          "caption": "Why do meteor showers happen on the same dates every year? The answer changes how you see shooting stars forever. Send to someone who makes wishes on them.",
+          "hashtags": [
+            "space",
+            "astronomy",
+            "meteors",
+            "science",
+            "history"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "learnontiktok",
+              "space",
+              "meteorshower",
+              "sciencetok"
+            ],
+            "youtube": [
+              "spacefacts",
+              "astronomy"
+            ],
+            "instagram": [
+              "spacefacts",
+              "didyouknow",
+              "universe",
+              "astrophotography"
+            ]
+          }
+        },
+        "ep": null,
+        "used": [],
+        "seed_shift": 0
+      },
+      "problems": [
+        "pictures unavailable"
+      ],
+      "tries": 0,
+      "date": "2026-12-11T02:45"
+    },
+    {
       "title": "What Chocolate Looks Like Under a Microscope",
       "tries": 0,
       "recipe": {
@@ -561,427 +796,399 @@
     }
   ],
   "last_run": {
-    "time": "2026-12-10T22:29",
-    "mode": "tiktok",
+    "time": "2026-12-11T02:46",
+    "mode": "story",
     "dry_run": false,
-    "errors": [],
+    "errors": [
+      "story: Only 0 of 16 story pictures could be drawn today"
+    ],
     "report": [
-      "Shorts Autopilot run 2026-12-10 22:26 UTC",
-      "• What Chocolate Looks Like Under a Microscope (tiktok)\n  drafted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 3/10 (Frame 2 is completely unrelated to the topic (shows glowing spheres in a cave); Frame 6 does not show an 'organized lattice', just a hand over chocolate)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-2214-chocolate-microscopic-structure-tiktok-r2.mp4"
+      "Shorts Autopilot run 2026-12-11 02:46 UTC",
+      "Problems: story: Only 0 of 16 story pictures could be drawn today"
     ],
     "insights": [
-      "instagram: 5 posts, reactions 5, comments 0, engagementRate 47.62, views 33, shares 1, saves 4, totalTimeWatched 5.6, averageTimeWatched 15.27, reach 25",
-      "tiktok: 6 posts, reactions 6, comments 0, engagementRate 105.41, views 100, shares 0, reach 1, totalTimeWatched 7.75, averageTimeWatched 29.74",
+      "instagram: 5 posts, reactions 9, comments 0, engagementRate 79.67, views 89, shares 2, saves 4, totalTimeWatched 15.95, averageTimeWatched 46.74, reach 63",
+      "tiktok: 6 posts, reactions 23, comments 0, engagementRate 79.57, views 649, shares 0, reach 1, totalTimeWatched 139.82, averageTimeWatched 62.97",
       "youtube: 5 posts, reactions 2, comments 0, engagementRate 4.76, views 42",
-      "top: tiktok 74 views - In 1518 a whole city started dancing and couldn't stop. What",
-      "top: youtube 42 views - Why do we procrastinate on things we want to do? Send this t",
-      "top: instagram 29 views - Why do we procrastinate on things we want to do? Send this t",
-      "top: tiktok 17 views - Why the new NASA telescope changes everything we know about ",
-      "top: tiktok 7 views - Someone walked past the habitat, but my crew left hours ago."
+      "top: tiktok 272 views - In 1518 a whole city started dancing and couldn't stop. What",
+      "top: tiktok 196 views - Why the new NASA telescope changes everything we know about ",
+      "top: tiktok 92 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
+      "top: tiktok 86 views - Someone walked past the habitat, but my crew left hours ago.",
+      "top: youtube 42 views - Why do we procrastinate on things we want to do? Send this t"
     ],
     "log": [
-      "[21:21:15] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[21:21:15] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30",
-      "[21:22:29] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[21:22:29] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[21:23:53] AI answer from gemma",
-      "[21:23:53] Trends on YouTube Shorts (today's real trend data): ['Underwater Bridge Engineering', 'The Physics of Massive Ship Anchors', 'Underwater Tunneling Technology', 'The History of Domain Name Extensions (.xyz, .xxx)', 'The Concept of Primitive Accumulation', 'Microscopic Worlds: Everyday Objects', 'The Engineering of Ship Salvage', 'The Science of Nature Photography (Ansel Adams)']",
-      "[21:23:53] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[21:25:19] AI answer from gemma",
-      "[21:25:19] Trends on TikTok (today's real trend data): ['The Secret History of Internet Domain Extensions', 'Primitive Accumulation: How the Modern Economy Started', 'The Science of Landscape Photography (Ansel Adams)', 'The Architecture of Digital Libraries', 'The Economics of Global Cinema', 'The Evolution of the Social Graph', 'The Logistics of Empire: Jeff Bezos and the Invention of Modern Shipping', 'The Art of Visual Storytelling in Comics']",
-      "[21:25:19] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[21:26:43] AI answer from gemma",
-      "[21:26:43] Trends on Instagram Reels (today's real trend data): ['The Logic of Internet Domain Extensions (.xxx, .xyz)', 'The Concept of Primitive Accumulation', 'The Global Influence of the Ramayana', 'Ansel Adams and the Science of Light', 'The Economic Scale of the Indian Film Industry', \"The Quest for Universal Knowledge (Anna's Archive)\", 'The Evolution of Modern Logistics (Amazon/Bezos)']",
-      "[21:28:09] AI answer from gemma",
-      "[21:28:09] Cross-platform picks: Underwater Bridge Engineering (YT 10/TT 8/IG 8); The Physics of Massive Ship Anchors (YT 9/TT 8/IG 8); The Secret Logic of Domain Extensions (YT 7/TT 9/IG 9); Primitive Accumulation: The Origin of Wealth (YT 7/TT 9/IG 8); The Science of Light: The Zone System (YT 8/TT 7/IG 9); Microscopic Realities of Everyday Food (YT 9/TT 9/IG 9)",
-      "[21:28:22] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 228 column 7 (char 7947))",
-      "[21:35:59] AI answer from gemma",
-      "[21:35:59] Writers' room: 2 TikTok drafts (openrouter, gemma); judge picked openrouter (scores {1: 68.0, 2: 57.0}): Draft 1 takes a mundane object and frames it as a high-stakes scientific miracle with superior sensory language and a highly shareable 'intellectual' payoff.",
-      "[21:47:57] AI answer from openrouter",
-      "[21:47:57] TikTok fact-check: fix [\"Claim that flavor molecules are 'trapped for months' in crystal lattices is inaccurate; flavor compounds reside in cocoa solids and are released upon melting, not stored long-term in crystals.\", \"Statement that vegetable fats 'never crystallize at all' is false; they crystallize differently and do not require tempering, but they do solidify.\", \"Description of Form Six as something that 'looks perfect but takes months to appear' misrepresents fat bloom; Form VI is the most stable polymorph that can appear over time or from improper tempering, causing gray cru",
-      "[21:47:57] TikTok video: What Chocolate Looks Like Under a Microscope (trend: Microscopic Reveal of Everyday Food, 238 words)",
-      "[21:48:18] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[21:48:26] Gemini voice: word timings matched 97% of the script",
-      "[21:48:26] Voice pauses tightened: 12 cut, 3.6s shorter",
-      "[21:48:29] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
-      "[21:48:30] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
-      "[21:48:30] Pollinations free balance used up for today; using Cloudflare",
-      "[21:50:41] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: HTTP 400 {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (34ad7d87-42d1-4fef-a00c-baad9399e",
-      "[21:51:40] Depth model loaded",
-      "[21:54:28] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[21:55:32] AI answer from gemma",
-      "[21:55:32] Music: mystery (The moody art style and suspenseful narration frame the scientific explanation of chocolate crystals as a curious puzzle unfolding.)",
-      "[21:59:38] Speech check: 2.4 words/s (end 2.6), 4 missing, 1 extra words",
-      "[22:00:44] AI answer from gemma",
-      "[22:00:44] AI review: {'hook': 6, 'visual_match': 1, 'polish': 5, 'accuracy': 1} verdict=hold problems=[\"pictures don't match: 'A LANDSCAPE OF' shows Cartoonish purple and blue crystals; 'THEM ARE DISASTERS.' shows Abstract geometric shapes and knots on a dark background\", 'Visuals are completely unrelated to the topic; the video uses random AI/cartoon art instead of actual microscope images of chocolate.', 'The content is highly misleading as it presents fantasy landscapes as scientific facts.', \"Poor grammar in captions (e.g., 'THEM ARE DISASTERS').\"]",
-      "[22:00:44] Quality check FAILED: What Chocolate Looks Like Under a Microscope -> [\"AI review: visual_match 1/10, polish 5/10, accuracy 1/10 (pictures don't match: 'A LANDSCAPE OF' shows Cartoonish purple and blue crystals; 'THEM ARE DISASTERS.' shows Abstract geometric shapes and knots on a dark background; Visuals are completely unrelated to the topic; the video uses random AI/cartoon art instead of actual microscope images of chocolate.; The content is highly misleading as it presents fantasy landscapes as scientific facts.)\"]",
-      "[22:00:44] Repairing 'What Chocolate Looks Like Under a Microscope' (attempt 1): [\"AI review: visual_match 1/10, polish 5/10, accuracy 1/10 (pictures don't match: 'A LANDSCAPE OF' shows Cartoonish purple and blue crystals; 'THEM ARE DISASTERS.' shows Abstract geometric shapes and knots on a dark background; Visuals are completely unrelated to the topic; the video uses random AI/cartoon art instead of actual microscope images of chocolate.; The content is highly misleading as it presents fantasy landscapes as scientific facts.)\"]",
-      "[22:03:13] AI answer from gemma",
-      "[22:03:13] Script repaired (221 words). Hook: Do you know what's inside your chocolate?",
-      "[22:03:31] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[22:03:37] Gemini voice: word timings matched 99% of the script",
-      "[22:03:38] Voice pauses tightened: 5 cut, 1.0s shorter",
-      "[22:06:13] Picture came out blank or almost black; drawing it again",
-      "[22:09:34] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[22:09:57] AI answer from gemma",
-      "[22:09:57] Music: wonder (The script focuses on the awe of scientific discovery and the hidden complexity of chocolate, matching the narrator's emotional delivery.)",
-      "[22:13:35] Speech check: 2.6 words/s (end 2.7), 3 missing, 3 extra words",
-      "[22:14:39] AI answer from gemma",
-      "[22:14:39] AI review: {'hook': 7, 'visual_match': 5, 'polish': 9, 'accuracy': 10} verdict=hold problems=[\"Frame 6 is a visual mismatch: the caption mentions an 'organized lattice' (a microscopic structure), but the image shows a macro shot of melted chocolate in a pot.\"]",
-      "[22:14:39] Quality check FAILED: What Chocolate Looks Like Under a Microscope -> [\"AI review: visual_match 5/10 (Frame 6 is a visual mismatch: the caption mentions an 'organized lattice' (a microscopic structure), but the image shows a macro shot of melted chocolate in a pot.)\"]",
-      "[22:14:39] Repairing 'What Chocolate Looks Like Under a Microscope' (attempt 2): [\"AI review: visual_match 5/10 (Frame 6 is a visual mismatch: the caption mentions an 'organized lattice' (a microscopic structure), but the image shows a macro shot of melted chocolate in a pot.)\"]",
-      "[22:14:58] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[22:15:04] Gemini voice: word timings matched 99% of the script",
-      "[22:15:05] Voice pauses tightened: 11 cut, 2.8s shorter",
-      "[22:17:41] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: HTTP 400 {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (71cde010-49cf-42f1-8c23-b6a6e8107",
-      "[22:20:54] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[22:21:41] AI answer from gemma",
-      "[22:21:41] Music: mystery (The moody visual style and suspenseful narration frame the scientific explanation as a curious exploration of a hidden world.)",
-      "[22:25:21] Speech check: 2.6 words/s (end 2.8), 3 missing, 3 extra words",
-      "[22:26:35] AI answer from gemma",
-      "[22:26:35] AI review: {'hook': 8, 'visual_match': 3, 'polish': 8, 'accuracy': 9} verdict=hold problems=['Frame 2 is completely unrelated to the topic (shows glowing spheres in a cave)', \"Frame 6 does not show an 'organized lattice', just a hand over chocolate\"]",
-      "[22:26:35] Quality check FAILED: What Chocolate Looks Like Under a Microscope -> [\"AI review: visual_match 3/10 (Frame 2 is completely unrelated to the topic (shows glowing spheres in a cave); Frame 6 does not show an 'organized lattice', just a hand over chocolate)\"]",
-      "[22:29:05] 20261210-2214-chocolate-microscopic-structure-tiktok-r2.mp4: 67 MB is too big to host; re-encoded at 3808 kbps",
-      "[22:29:16] Posting: What Chocolate Looks Like Under a Microscope",
-      "[22:29:17] Buffer channels found: tiktok, instagram, youtube",
-      "[22:29:17]   tiktok: drafted (6b1b27bdffb008d725856c0e)",
-      "[22:29:17] Shorts Autopilot run 2026-12-10 22:26 UTC\n• What Chocolate Looks Like Under a Microscope (tiktok)\n  drafted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 3/10 (Frame 2 is completely unrelated to the topic (shows glowing spheres in a cave); Frame 6 does not show an 'organized lattice', just a hand over chocolate)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261210-2214-chocolate-microscopic-structure-tiktok-r2.mp4",
-      "[22:29:18] Insights: 16 posts tracked; views by platform {'instagram': 33.0, 'tiktok': 100.0, 'youtube': 42.0}; YouTube {'subscribers': 4, 'views': 42, 'videos': 4}"
+      "[02:26:41] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: HTTP 429 {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org)",
+      "[02:30:30] Writers' room: 2 episode drafts (gemini, openrouter); judge picked gemini (scores {1: 57.0, 2: 43.0}): Draft 1 pairs a far punchier scroll-stopping hook with smooth narrative escalation, keeping the science exposition embedded organically during the crisis rather than awkwardly after it.",
+      "[02:30:30] Story: Stranded on Mars episode 2: The Ghost in the Storm",
+      "[02:30:47] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[02:30:52] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[02:30:52] Gemini voice: word timings matched 92% of the script",
+      "[02:30:52] Voice pauses tightened: 6 cut, 1.3s shorter",
+      "[02:30:52] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you ",
+      "[02:30:52] Cloudflare free daily allowance used up (resets 00:00 UTC)",
+      "[02:30:53] Pollinations zimage HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0040 available. One balance must cover it: you have $0.0000 i",
+      "[02:30:53] Pollinations flux HTTP 402 {\"success\":false,\"error\":{\"message\":\"This request needs $0.0020 available. One balance must cover it: you have $0.0000 i",
+      "[02:30:53] Pollinations free balance used up for today; using Cloudflare",
+      "[02:30:53] Story episode postponed: Only 0 of 16 story pictures could be drawn today",
+      "[02:30:55] Wikipedia top articles unavailable: 'items'",
+      "[02:30:55] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[02:30:55] Free trend signals: google_trends_today 30",
+      "[02:32:09] Gemini daily quota used up; using the other AI providers for the rest of this run",
+      "[02:32:09] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
+      "[02:33:38] AI answer from gemma",
+      "[02:33:38] Trends on YouTube Shorts (today's real trend data): ['Mega-Engineering: Underwater Infrastructure', 'Maritime Technology and Logistics', 'Celestial Events: Meteor Showers', 'Marine Biology: Great White Sharks', 'The Microscopic World of Everyday Objects', 'Visual Science Experiments', 'Animal Defense Mechanisms and Toxins', 'The Physics of Scale']",
+      "[02:33:38] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[02:35:19] AI answer from gemma",
+      "[02:35:19] Trends on TikTok (today's real trend data): ['The Science of Meteor Showers', 'Great White Shark Sensory Biology', 'The Evolution of 3D Game Engines (Crystal Dynamics)', \"The Psychology of 'Vaporware' (Half Life 3)\", 'The History of Crossover Narratives (Kingdom Hearts)', 'The Invention of Emergent Gameplay (Dead Rising)']",
+      "[02:35:19] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[02:36:20] AI answer from gemma",
+      "[02:36:20] Trends on Instagram Reels (today's real trend data): ['The Science of Meteor Showers', 'The Sensory Superpowers of Great White Sharks', 'The Psychology of Anticipation', 'The Evolution of 3D Game Engines', \"The History of the 'Zombie' Trope in Tech/Gaming\", 'The Physics of Stadium Acoustics']",
+      "[02:38:00] AI answer from gemma",
+      "[02:38:00] Cross-platform picks: The Science of Meteor Showers (YT 9/TT 10/IG 10); Great White Shark Electroreception (YT 8/TT 9/IG 9); The Physics of Mega-Anchors (YT 10/TT 8/IG 8); The Zeigarnik Effect (Psychology of Anticipation) (YT 7/TT 10/IG 9); Underwater Bridge Pillars (The Caisson Method) (YT 10/TT 7/IG 7); The Evolution of 3D Digital Space (YT 7/TT 9/IG 8)",
+      "[02:42:33] AI answer from gemma",
+      "[02:42:33] Writers' room: 3 standalone drafts (groq, openrouter, gemma); judge picked openrouter (scores {1: 44.0, 2: 65.0, 3: 43.0}): It uses a strong pattern-interrupt hook and transforms a dry scientific fact into an emotional experience of 'watching history vaporize'.",
+      "[02:45:32] AI answer from gemma",
+      "[02:45:32] Editor pass applied (83 words). Hook: Shooting stars aren't actually stars.",
+      "[02:45:32] Scratch topic: Meteor Showers: Earth vs Comet Debris",
+      "[02:45:42] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[02:45:44] Gemini voice: word timings matched 96% of the script",
+      "[02:45:44] Voice pauses tightened: 5 cut, 1.1s shorter",
+      "[02:45:44] No pictures could be drawn (allowance used up or service down); using stock footage",
+      "[02:45:44] Standalone postponed: no AI pictures available; video postponed to the next run",
+      "[02:45:44] Retrying a held video: What Chocolate Looks Like Under a Microscope",
+      "[02:46:04] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[02:46:10] Gemini voice: word timings matched 99% of the script",
+      "[02:46:10] Voice pauses tightened: 4 cut, 0.5s shorter",
+      "[02:46:10] No pictures could be drawn (allowance used up or service down); using stock footage",
+      "[02:46:10] Held video waits: no pictures available yet",
+      "[02:46:10] Shorts Autopilot run 2026-12-11 02:46 UTC\nProblems: story: Only 0 of 16 story pictures could be drawn today",
+      "[02:46:11] Insights: 16 posts tracked; views by platform {'instagram': 89.0, 'tiktok': 649.0, 'youtube': 42.0}; YouTube {'subscribers': 4, 'views': 42, 'videos': 4}"
     ]
   },
-  "standalone_count": 2,
+  "standalone_count": 3,
   "trends": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "common": [
       {
-        "topic": "Underwater Bridge Engineering",
-        "angle": "The 'impossible' physics of creating stable foundations in rushing, deep-water environments using cofferdams and caissons.",
+        "topic": "The Science of Meteor Showers",
+        "angle": "Shift the perspective from 'falling stars' to the reality that Earth is physically colliding with the ancient debris trail of a comet.",
         "emotion": "awe",
-        "format": "The 'Impossible Feat' Breakdown",
-        "hook": "How do you build a bridge pillar in 50 feet of rushing water without it washing away? 😱",
+        "format": "Time-sensitive 'Look up tonight' alert with space B-roll",
+        "hook": "You've been told these are falling stars, but the truth is actually way weirder.",
+        "scores": {
+          "youtube": 9,
+          "tiktok": 10,
+          "instagram": 10
+        },
+        "why": "Trending across all three platforms and Google Trends; fits the space niche and provides a clear 'reveal' moment.",
+        "hashtags": {
+          "youtube": [
+            "#spacefacts",
+            "#astronomy",
+            "#shortsfeed"
+          ],
+          "tiktok": [
+            "#learnontiktok",
+            "#space",
+            "#meteorshower"
+          ],
+          "instagram": [
+            "#spacefacts",
+            "#didyouknow",
+            "#universe"
+          ]
+        }
+      },
+      {
+        "topic": "Great White Shark Electroreception",
+        "angle": "Explain the Ampullae of Lorenzini—the 'sixth sense' that allows sharks to detect the heartbeat of prey buried under sand.",
+        "emotion": "surprise",
+        "format": "Split-screen: Satisfying shark footage on bottom, biological diagram on top",
+        "hook": "Great White Sharks have a secret sense that humans can't even imagine.",
+        "scores": {
+          "youtube": 8,
+          "tiktok": 9,
+          "instagram": 9
+        },
+        "why": "Strong trending signal in AU/Global trends; fits the animal niche and offers a 'superpower' angle that drives retention.",
+        "hashtags": {
+          "youtube": [
+            "#animalfacts",
+            "#sciencefacts",
+            "#nature"
+          ],
+          "tiktok": [
+            "#sharkweek",
+            "#animalfacts",
+            "#biology"
+          ],
+          "instagram": [
+            "#animalplanet",
+            "#didyouknow",
+            "#oceanlife"
+          ]
+        }
+      },
+      {
+        "topic": "The Physics of Mega-Anchors",
+        "angle": "The 'Physics of Scale'—how a relatively small anchor uses friction and seabed geology to stop a 200,000-ton vessel.",
+        "emotion": "awe",
+        "format": "Comparison of scale (Small tool vs. Massive object)",
+        "hook": "How can something this small stop a ship that weighs 200,000 tons?",
         "scores": {
           "youtube": 10,
           "tiktok": 8,
           "instagram": 8
         },
-        "why": "Massive scale engineering is currently exploding on YouTube; the visual 'how-it-works' nature translates perfectly to the curiosity-driven audiences of TikTok and Reels.",
+        "why": "Massive view counts on YouTube for maritime engineering; translates well to other platforms as a 'how it works' curiosity.",
         "hashtags": {
           "youtube": [
             "#engineering",
             "#howitworks",
-            "#sciencefacts"
-          ],
-          "tiktok": [
-            "#learnontiktok",
-            "#megastructures",
-            "#didyouknow"
-          ],
-          "instagram": [
-            "#civilengineering",
-            "#architecture",
             "#amazingfacts"
-          ]
-        }
-      },
-      {
-        "topic": "The Physics of Massive Ship Anchors",
-        "angle": "Explaining the counter-intuitive science of how a 20-ton anchor can stop a 200,000-ton vessel through friction and weight distribution.",
-        "emotion": "surprise",
-        "format": "The 'Counter-Intuitive' Science Fact",
-        "hook": "A 20-ton anchor vs. a 200,000-ton ship. You won't believe how the small one wins.",
-        "scores": {
-          "youtube": 9,
-          "tiktok": 8,
-          "instagram": 8
-        },
-        "why": "High performance on YouTube for 'massive scale' content; the 'small vs large' paradox is a classic high-retention hook for short-form video.",
-        "hashtags": {
-          "youtube": [
+          ],
+          "tiktok": [
             "#physics",
-            "#maritime",
-            "#science"
-          ],
-          "tiktok": [
-            "#surprisingfacts",
-            "#techtok",
-            "#ocean"
-          ],
-          "instagram": [
-            "#sciencefacts",
-            "#engineering",
-            "#ships"
-          ]
-        }
-      },
-      {
-        "topic": "The Secret Logic of Domain Extensions",
-        "angle": "The history and technical evolution of TLDs, explaining why we moved from .com to niche extensions like .xyz and .xxx.",
-        "emotion": "surprise",
-        "format": "The 'Hidden History' of a Common Object",
-        "hook": "You use these every single day, but the reason the internet is organized this way is actually wild...",
-        "scores": {
-          "youtube": 7,
-          "tiktok": 9,
-          "instagram": 9
-        },
-        "why": "Trending across Wikipedia and suggested for all three platforms; appeals to the 'digital native' curiosity of TikTok and Instagram users.",
-        "hashtags": {
-          "youtube": [
-            "#technology",
-            "#internet",
-            "#hiddenhistory"
-          ],
-          "tiktok": [
-            "#techtok",
-            "#webdesign",
-            "#didyouknow"
+            "#learnontiktok",
+            "#maritime"
           ],
           "instagram": [
             "#techfacts",
-            "#internetgrowth",
-            "#digitalhistory"
+            "#engineering",
+            "#didyouknow"
           ]
         }
       },
       {
-        "topic": "Primitive Accumulation: The Origin of Wealth",
-        "angle": "A historical deep-dive into the economic theory of how the first massive concentrations of wealth were created to start the modern economy.",
+        "topic": "The Zeigarnik Effect (Psychology of Anticipation)",
+        "angle": "Use the 'Vaporware' phenomenon (like Half-Life 3) to explain why the human brain obsessively remembers unfinished tasks.",
+        "emotion": "surprise",
+        "format": "Fast-cut B-roll of gaming/tech with AI voiceover",
+        "hook": "There is a psychological reason why you can't stop waiting for things that never come out.",
+        "scores": {
+          "youtube": 7,
+          "tiktok": 10,
+          "instagram": 9
+        },
+        "why": "Bridges the gap between pop-culture trends (gaming) and hard psychology, which is a high-growth strategy on TikTok and Reels.",
+        "hashtags": {
+          "youtube": [
+            "#psychologyfacts",
+            "#brainscience",
+            "#shorts"
+          ],
+          "tiktok": [
+            "#psychology",
+            "#gaminghistory",
+            "#mindblown"
+          ],
+          "instagram": [
+            "#psychologyfacts",
+            "#humanbrain",
+            "#didyouknow"
+          ]
+        }
+      },
+      {
+        "topic": "Underwater Bridge Pillars (The Caisson Method)",
+        "angle": "The engineering 'magic' of creating a dry, pressurized chamber at the bottom of a river to build foundations.",
         "emotion": "tension",
-        "format": "The 'Rabbit Hole' Educational Story",
-        "hook": "Ever wonder how the first billion-dollar fortunes were actually made? It wasn't just hard work.",
+        "format": "Step-by-step visual breakdown of the engineering process",
+        "hook": "How do you build a concrete pillar 50 feet underwater without the ocean getting in?",
+        "scores": {
+          "youtube": 10,
+          "tiktok": 7,
+          "instagram": 7
+        },
+        "why": "Dominating YouTube Shorts right now with 30M+ views; high 'satisfaction' factor in the visual process.",
+        "hashtags": {
+          "youtube": [
+            "#engineering",
+            "#megastructures",
+            "#shortsfeed"
+          ],
+          "tiktok": [
+            "#howitsmade",
+            "#construction",
+            "#science"
+          ],
+          "instagram": [
+            "#architecture",
+            "#engineering",
+            "#tech"
+          ]
+        }
+      },
+      {
+        "topic": "The Evolution of 3D Digital Space",
+        "angle": "How early game engines (like Crystal Dynamics) tricked the human eye into perceiving depth using polygons and perspective.",
+        "emotion": "surprise",
+        "format": "The 'Myth vs. Reality' comparison loop (Old graphics vs. New)",
+        "hook": "This is the hidden technology that changed how we perceive digital reality forever.",
         "scores": {
           "youtube": 7,
           "tiktok": 9,
           "instagram": 8
         },
-        "why": "High interest in 'history of money' and economic origins on Wikipedia; fits the 'edutainment' rabbit-hole style popular on TikTok.",
+        "why": "Trending in UK/AU trends; fits the technology/invention niche and appeals to the nostalgia/tech-curious demographic.",
         "hashtags": {
           "youtube": [
-            "#historyofmoney",
-            "#economics",
-            "#educational"
+            "#techhistory",
+            "#gaming",
+            "#inventions"
           ],
           "tiktok": [
-            "#historytok",
-            "#moneyfacts",
-            "#learnontiktok"
+            "#gaminghistory",
+            "#techfacts",
+            "#evolution"
           ],
           "instagram": [
-            "#economicshistory",
-            "#wealth",
-            "#knowledge"
-          ]
-        }
-      },
-      {
-        "topic": "The Science of Light: The Zone System",
-        "angle": "How Ansel Adams used a mathematical approach to light and chemistry to create the world's most iconic nature photographs.",
-        "emotion": "awe",
-        "format": "The 'Genius Method' Breakdown",
-        "hook": "This man didn't just take photos; he used a secret mathematical system to 'paint' with light.",
-        "scores": {
-          "youtube": 8,
-          "tiktok": 7,
-          "instagram": 9
-        },
-        "why": "Combines art, science, and history; highly visual nature makes it a perfect fit for Instagram's aesthetic-driven audience.",
-        "hashtags": {
-          "youtube": [
-            "#photography",
-            "#science",
-            "#anseladams"
-          ],
-          "tiktok": [
-            "#artscience",
-            "#photographyhacks",
-            "#history"
-          ],
-          "instagram": [
-            "#visualarts",
-            "#photographylovers",
-            "#scienceoflight"
-          ]
-        }
-      },
-      {
-        "topic": "Microscopic Realities of Everyday Food",
-        "angle": "Revealing the alien-like structures of common items (like chocolate) under a microscope to challenge our perception of reality.",
-        "emotion": "surprise",
-        "format": "The 'Microscopic Reveal'",
-        "hook": "You've eaten chocolate a thousand times, but you've never seen it look like THIS 🔬",
-        "scores": {
-          "youtube": 9,
-          "tiktok": 9,
-          "instagram": 9
-        },
-        "why": "Strong visual hook with immediate payoff; 'satisfying' and 'surprising' visuals are evergreen winners across all three platforms.",
-        "hashtags": {
-          "youtube": [
-            "#microscope",
-            "#sciencefacts",
-            "#satisfying"
-          ],
-          "tiktok": [
-            "#microscopic",
-            "#oddlysatisfying",
-            "#science"
-          ],
-          "instagram": [
-            "#microworld",
-            "#visuals",
+            "#techhistory",
+            "#digitalart",
             "#didyouknow"
           ]
         }
       }
     ],
     "formats": [
-      "The 'Impossible Feat' (Engineering/Scale focus)",
-      "The 'Microscopic Reveal' (Visual curiosity)",
-      "The 'Rabbit Hole' (Deep dive into a hidden historical/economic concept)",
-      "The 'Genius Method' (Explaining a specific technical system used by a master)"
+      "Split-screen: Satisfying visual/B-roll on bottom, educational explanation on top",
+      "Scale Comparison: Small component vs. Massive result",
+      "Step-by-step visual breakdown of a complex process",
+      "Fast-cut B-roll with dynamic captions and AI narration"
     ],
     "hook_styles": [
-      "The Paradox (Small vs Large)",
-      "The Hidden Truth (You use this every day, but...)",
-      "The Direct Question (How do you build...?)",
-      "The Visual Challenge (You've seen X, but never like THIS)"
+      "The 'Common Myth' Flip: 'You've been told X, but the truth is Y'",
+      "The 'Impossible' Question: 'How can [Small Thing] do [Massive Thing]?'",
+      "The 'Secret Sense' Reveal: 'There is a hidden reason/sense that...'",
+      "The 'Urgency' Alert: 'Don't forget to look at [X] on [Date]!'"
     ],
     "platform_notes": {
-      "youtube": "Prioritize specific measurements (e.g., '200,000 tons') and shock emojis in titles to maximize CTR.",
-      "tiktok": "Jump straight into the 'weird' part of the fact; use fast-paced cuts and dynamic captions to prevent scrolling.",
-      "instagram": "Focus on high-quality visual aesthetics and 'saveable' educational value."
+      "youtube": "Engineering and 'How it Works' content is currently viral; prioritize high-scale visuals and industrial processes.",
+      "tiktok": "Edutainment that bridges pop culture (gaming/movies) with science/psychology is the highest growth path.",
+      "instagram": "Focus on high-contrast captions and fast pacing (cuts every 2-3 seconds) to maintain retention."
     },
     "youtube_top": [
       {
         "title": "गहरी नदी के ५० फुट बहते पानी के बीच Bridge का पिलर कैसे बनाते हैं? 😱 #shorts #shortsfeed",
-        "views": 38029606,
-        "views_per_day": 6831980,
-        "likes": 993546,
-        "comments": 1001,
+        "views": 38430470,
+        "views_per_day": 6647178,
+        "likes": 1003878,
+        "comments": 1012,
         "channel": "FACT RADAR"
       },
       {
         "title": "गहरी नदी के १०० फुट बहते पानी के नीचे Train की सुरंग कैसे खोदते हैं? 😱 #shorts #shortsfeed",
-        "views": 13794312,
-        "views_per_day": 3867842,
-        "likes": 401744,
-        "comments": 448,
+        "views": 13907770,
+        "views_per_day": 3677872,
+        "likes": 406647,
+        "comments": 451,
         "channel": "FACT RADAR"
       },
       {
         "title": "बिना किसी Crane के २ लाख टन के विशाल Ship को पानी से बाहर कैसे निकालते हैं? 😱 #shorts #shortsfeed",
-        "views": 2419592,
-        "views_per_day": 1837586,
-        "likes": 72972,
-        "comments": 171,
+        "views": 2468106,
+        "views_per_day": 1611262,
+        "likes": 75221,
+        "comments": 172,
         "channel": "FACT RADAR"
       },
       {
         "title": "सिर्फ़ २० टन का छोटा Anchor २ लाख टन के विशाल Ship को कैसे रोकता है? 😱 #shorts #shortsfeed",
-        "views": 8771234,
-        "views_per_day": 1388640,
-        "likes": 250106,
+        "views": 8882168,
+        "views_per_day": 1359901,
+        "likes": 252721,
         "comments": 259,
         "channel": "FACT RADAR"
       },
       {
         "title": "विज्ञान के 15 हैरान कर देने वाले प्रयोग 😱 | Science Experiments You Must See! #shorts #sciencefacts",
-        "views": 6048486,
-        "views_per_day": 1030649,
+        "views": 6048597,
+        "views_per_day": 994233,
         "likes": 0,
         "comments": 152,
         "channel": "Science Lab Hindi"
       },
       {
+        "title": "Band Dabbe Ki Machhli Kaise Bani Zeher? #shorts #ytshorts #facts #science #documentary #factsinhindi",
+        "views": 1086985,
+        "views_per_day": 700778,
+        "likes": 0,
+        "comments": 211,
+        "channel": "Meanwhilefact"
+      },
+      {
         "title": "Can Concrete Really Hide a Body? #shorts",
-        "views": 1769010,
-        "views_per_day": 746863,
-        "likes": 12913,
+        "views": 1770326,
+        "views_per_day": 685204,
+        "likes": 12926,
         "comments": 11,
         "channel": "FACT REVERSE"
       },
       {
-        "title": "10 weird things you didn't know about Ariana Grande #shorts",
-        "views": 2202804,
-        "views_per_day": 418435,
-        "likes": 55704,
-        "comments": 134,
-        "channel": "PanelCast"
-      },
-      {
-        "title": "Is Drinking Water After Eating Bad? #shorts  #facts #viral #science #ytshorts #documentary",
-        "views": 1917095,
-        "views_per_day": 336946,
-        "likes": 59558,
-        "comments": 838,
-        "channel": "Meanwhile Mayank"
+        "title": "Don't Forget the Night of December 13! 😱 #meteorsshower #universefacts #facts",
+        "views": 639266,
+        "views_per_day": 426088,
+        "likes": 0,
+        "comments": 48,
+        "channel": "FactoCreate 7"
       }
     ],
     "tiktok": {
       "platform": "TikTok",
       "topics": [
         {
-          "topic": "The Secret History of Internet Domain Extensions",
-          "why": "Explains the technology and logic behind why we have different TLDs like .xyz and .xxx, fitting the technology and inventions niche.",
-          "evidence": ".xxx and .xyz appearing in Wikipedia most read yesterday"
+          "topic": "The Science of Meteor Showers",
+          "why": "Fits the space/science niche perfectly. Can explain the 'surprising fact' that we are essentially walking through the debris trail of a comet.",
+          "evidence": "meteor showers (AU, 2000+), google_trends_today"
         },
         {
-          "topic": "Primitive Accumulation: How the Modern Economy Started",
-          "why": "A deep dive into the history of money and economics, explaining the transition to capitalism in a surprising, educational way.",
-          "evidence": "Primitive accumulation in Wikipedia most read yesterday"
+          "topic": "Great White Shark Sensory Biology",
+          "why": "Fits the animals/science niche. Can provide original insight into electroreception—how sharks 'feel' the electricity of prey.",
+          "evidence": "great white sharks (AU, 2000+), google_trends_today"
         },
         {
-          "topic": "The Science of Landscape Photography (Ansel Adams)",
-          "why": "Combines art with the science of light, chemistry, and nature, fitting the science and inventions niche.",
-          "evidence": "Ansel Adams in Wikipedia most read yesterday"
+          "topic": "The Evolution of 3D Game Engines (Crystal Dynamics)",
+          "why": "Fits technology/history. Can explain how early 3D exploration games changed how we perceive digital space.",
+          "evidence": "crystal dynamics (GB, 200+), google_trends_today"
         },
         {
-          "topic": "The Architecture of Digital Libraries",
-          "why": "Explores the technology of information archiving and how the internet organizes the world's knowledge.",
-          "evidence": "Anna's Archive in Wikipedia most read yesterday"
+          "topic": "The Psychology of 'Vaporware' (Half Life 3)",
+          "why": "Fits psychology/technology. Can explain the Zeigarnik Effect—why the human brain obsessively remembers unfinished tasks or unreleased products.",
+          "evidence": "half life 3 (GB, 100+), google_trends_today"
         },
         {
-          "topic": "The Economics of Global Cinema",
-          "why": "Explains the 'history of money' through the lens of the film industry and how high-grossing films impact global economies.",
-          "evidence": "List of highest-grossing Indian films in Wikipedia most read yesterday"
+          "topic": "The History of Crossover Narratives (Kingdom Hearts)",
+          "why": "Fits technology/history. An exploration of how complex intellectual property blending works in digital storytelling.",
+          "evidence": "kingdom hearts 4 (GB, 200+), google_trends_today"
         },
         {
-          "topic": "The Evolution of the Social Graph",
-          "why": "Uses the history of Mark Zuckerberg's platforms to explain the psychology of human connection and network technology.",
-          "evidence": "mark zuckerberg in google_trends_today"
-        },
-        {
-          "topic": "The Logistics of Empire: Jeff Bezos and the Invention of Modern Shipping",
-          "why": "Focuses on the technology and inventions involved in global logistics and the history of e-commerce.",
-          "evidence": "Jeff Bezos in Wikipedia most read yesterday"
-        },
-        {
-          "topic": "The Art of Visual Storytelling in Comics",
-          "why": "Explores the history and psychological impact of noir-style visual storytelling and graphic novels.",
-          "evidence": "Frank Miller in Wikipedia most read yesterday"
+          "topic": "The Invention of Emergent Gameplay (Dead Rising)",
+          "why": "Fits technology/inventions. Explaining the shift from scripted events to 'sandbox' physics where players create their own stories.",
+          "evidence": "dead rising (GB, 500+), google_trends_today"
         }
       ],
       "formats": [
-        "Fast-paced 'Did You Know' style with stock footage and dynamic captions",
-        "Split-screen with satisfying ASMR/gameplay footage (Minecraft/Sand cutting) to maintain retention",
-        "The 'Storytime' format using AI-generated historical imagery",
-        "Comparison videos (Then vs. Now) regarding technology and money"
+        "Fast-cut B-roll with AI voiceover",
+        "Split-screen: Satisfying footage on bottom, educational storytelling on top",
+        "Green screen overlay explaining a complex diagram or image",
+        "Listicle: '3 things you didn't know about [Topic]'"
       ],
       "hooks": [
-        "You use this every single day, but you have no idea where it actually came from...",
-        "The weird reason why the internet is organized this way...",
-        "This is the hidden secret behind how the world's richest people actually made their money...",
-        "Most people think [Topic] is simple, but the true story is actually insane."
+        "You've been told [Common Myth], but the truth is actually way weirder...",
+        "This is the secret reason why [Topic] actually happens...",
+        "Most people think [Topic] is just [X], but it's actually a masterclass in [Y]...",
+        "Have you ever wondered why we are still waiting for [Topic]?"
       ],
       "hashtags": [
         "#learnontiktok",
-        "#surprisingfacts",
-        "#historytok",
-        "#techtok",
-        "#educational",
+        "#sciencefacts",
+        "#space",
+        "#animalfacts",
+        "#gaminghistory",
+        "#psychologyfacts",
         "#didyouknow"
       ],
-      "notes": "Current TikTok trends favor 'edutainment' that feels like a rabbit hole. Avoid long introductions; jump straight into the 'weird' part of the fact to stop the scroll.",
+      "notes": "Current TikTok trends favor 'edutainment' that bridges the gap between pop culture (like gaming) and hard science/psychology. Using a gaming trend to explain a psychological principle (like the Zeigarnik Effect) is a high-growth strategy.",
       "researched_with": "today's real trend data"
     }
   }
