@@ -325,8 +325,12 @@ def _laptop_voice(text: str, out: Path, cfg: dict) -> list[dict] | None:
     wav = laptop.voice_for(text, out.parent)
     if not wav:
         return None
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-af", "loudnorm=I=-16:TP=-1.5",
-                    "-c:a", "libmp3lame", "-b:a", "192k", str(out)], check=True)
+    try:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-af", "loudnorm=I=-16:TP=-1.5",
+                        "-c:a", "libmp3lame", "-b:a", "192k", str(out)], check=True)
+    except Exception as e:  # noqa: BLE001  a bad laptop file must never stop the video: use the cloud voice
+        log(f"Laptop voice unreadable ({str(e)[:120]}); not used")
+        return None
     try:
         from . import clip
         _, heard = clip.transcribe(out, dict(cfg, clips=dict(cfg.get("clips", {}), whisper_model="base")))

@@ -274,7 +274,7 @@ Script:
 
 
 def _words(p: dict) -> int:
-    return sum(len(str(x.get("text", "")).split()) for x in p.get("sentences", []))
+    return sum(len(str(x.get("text", "") if isinstance(x, dict) else x).split()) for x in p.get("sentences", []))
 
 
 def _checked_two_part(cfg: dict, state: State) -> dict | None:
@@ -293,13 +293,19 @@ def _checked_two_part(cfg: dict, state: State) -> dict | None:
             return None
         verdict = str(fc.get("verdict", "")).lower()
         log(f"Fact-check of '{raw['topic']}': {verdict} {fc.get('errors') or ''}")
-        if verdict == "fix" and (fc.get("part1") or {}).get("sentences") and (fc.get("part2") or {}).get("sentences"):
+        def _usable(x) -> bool:      # some models return a part as a string or its sentences as strings
+            return isinstance(x, dict) and isinstance(x.get("sentences"), list) and bool(x["sentences"]) \
+                and all(isinstance(t, dict) and t.get("text") for t in x["sentences"])
+        if verdict == "fix" and _usable(fc.get("part1")) and _usable(fc.get("part2")):
             for k, v in p1.items():
                 fc["part1"].setdefault(k, v)
             for k, v in p2.items():
                 fc["part2"].setdefault(k, v)
             raw["part1"], raw["part2"] = fc["part1"], fc["part2"]
             verdict = "ok"
+        elif verdict == "fix":
+            log("Fact-check fixes came back unusable; trying a different story")
+            verdict = "unusable"
         if verdict == "ok" and _words(raw["part1"]) >= 55 and _words(raw["part2"]) >= 55:
             return raw
         avoid_extra.append(str(raw.get("topic")))

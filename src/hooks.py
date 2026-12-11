@@ -80,3 +80,100 @@ ANGLES = [
     "Angle: a myth-buster that flips what the viewer believes in the first line.",
     "Angle: a ticking-clock story with real stakes and a surprising outcome.",
 ]
+
+
+# Openers that read as filler: the viewer has learned nothing in the first 2 seconds, so they swipe.
+# (TikTok numbers on this channel: ~5 s average watch on a 44 s video = the opener is losing people.)
+_WEAK_OPENERS = (
+    r"(do|did|have) you (ever )?(know|wonder|heard|think|thought|realise|realize)",
+    r"ever (wonder|wondered|thought|heard)", r"what if i told you", r"you won'?t believe",
+    r"here'?s", r"here is", r"today", r"in this video", r"let'?s", r"imagine", r"so,? ", r"ok(ay)?,? ",
+    r"hey", r"welcome", r"what'?s (really )?inside", r"is it true", r"fun fact", r"have you seen",
+)
+
+
+def weak_opener(text: str) -> str:
+    """Why sentence 1 is a weak hook ('' when it is fine): a generic filler opening or too long."""
+    import re
+    t = str(text or "").strip().lower().lstrip("\"'“‘")
+    for pat in _WEAK_OPENERS:
+        m = re.match(pat, t)
+        if m:
+            return f'it opens with the generic "{text.strip()[:m.end()].strip(" ,")}"'
+    if len(t.split()) > 12:
+        return f"it is {len(t.split())} words long (keep it under 10)"
+    return ""
+
+
+def first_sentences(d: dict) -> list | None:
+    """The draft's opening sentence list (a single video or Part 1 of a two-parter)."""
+    if isinstance(d.get("sentences"), list) and d["sentences"]:
+        return d["sentences"]
+    p1 = d.get("part1")
+    if isinstance(p1, dict) and isinstance(p1.get("sentences"), list) and p1["sentences"]:
+        return p1["sentences"]
+    return None
+
+
+def opening_problem(d: dict) -> str:
+    s = first_sentences(d) or []
+    if not s:
+        return ""
+    first = s[0].get("text", "") if isinstance(s[0], dict) else str(s[0])
+    return weak_opener(first)
+
+
+SHARPEN = """This short video's first sentence is a weak hook: {problem}. The first 2 seconds decide
+whether viewers swipe away. Rewrite ONLY sentence 1 so it opens on the single most surprising concrete
+detail of the video (a number, a name, an image or a claim that sounds impossible), under 10 words,
+true, and leading naturally into sentence 2. Never start with "Do you know", "Did you know", "Have
+you ever", "Here's", "Today", "Imagine" or a greeting.
+{formulas}
+Sentence 2 (keep it working): {second}
+Whole script, for context: {script}
+Current sentence 1, in its exact JSON format: {first}
+Return JSON only: the new sentence 1 in the same format (same keys; if it has "shots", their "words"
+must cover the new sentence in order, each shot's "scene" literally showing its words), plus
+"hook_text": max 6 punchy on-screen words matching the new opener. Example shape:
+{{"sentence": {{...}}, "hook_text": "..."}}"""
+
+
+def sharpen_opening(d: dict, cfg: dict) -> dict:
+    """If sentence 1 is filler, rewrite just that sentence (and the on-screen hook). Never raises."""
+    problem = opening_problem(d)
+    if not problem:
+        return d
+    import json
+    from . import llm
+    from .common import log
+    sents = first_sentences(d)
+    try:
+        first = sents[0] if isinstance(sents[0], dict) else {"text": str(sents[0])}
+        second = (sents[1].get("text", "") if isinstance(sents[1], dict) else str(sents[1])) if len(sents) > 1 else ""
+        script = " ".join(s.get("text", "") if isinstance(s, dict) else str(s) for s in sents)
+        j = llm.ask_json(SHARPEN.format(problem=problem, formulas=prompt_list(), second=second, script=script[:1500],
+                                        first=json.dumps(first, ensure_ascii=False)), cfg, temperature=0.7)
+        new = (j or {}).get("sentence") if isinstance(j, dict) else None
+        text = str((new or {}).get("text", "")).strip() if isinstance(new, dict) else ""
+        if not text or weak_opener(text):
+            log(f"Hook guard: rewrite unusable ({text[:80]!r}); keeping the original opener")
+            return d
+        if "shots" in first:
+            shots = new.get("shots")
+            if not (isinstance(shots, list) and shots and all(isinstance(s, dict) and s.get("words") and s.get("scene")
+                                                               for s in shots)):
+                shots = [dict((first.get("shots") or [{}])[0], words=text)]
+            new["shots"] = shots
+        for k, v in first.items():                 # keep any key the rewrite left out (visual, etc.)
+            new.setdefault(k, v)
+        new["text"] = text
+        log(f"Hook guard: sentence 1 was weak ({problem}); now: {text}")
+        sents[0] = new if isinstance(sents[0], dict) else text
+        ht = str(j.get("hook_text", "")).strip()
+        if ht and len(ht.split()) <= 7:
+            target = d if first_sentences({"sentences": d.get("sentences")}) else d.get("part1")
+            if isinstance(target, dict):
+                target["hook_text"] = ht
+    except Exception as e:  # noqa: BLE001
+        log(f"Hook guard skipped ({str(e)[:120]})")
+    return d

@@ -48,6 +48,15 @@ def lessons(cfg: dict, top: int = 3) -> str:
 
 
 def best_of(prompt: str, cfg: dict, valid, label: str = "script", temperature: float = 0.9) -> dict:
+    """The writers' room's pick, with a filler opening line rewritten (series episodes keep theirs:
+    they must open right after the last cliffhanger)."""
+    d = _best_of(prompt, cfg, valid, label, temperature)
+    if isinstance(d, dict) and label != "episode":
+        d = hooks.sharpen_opening(d, cfg)
+    return d
+
+
+def _best_of(prompt: str, cfg: dict, valid, label: str = "script", temperature: float = 0.9) -> dict:
     """Draft `prompt` with up to N different writers (each with a different angle), let the judge pick.
     `valid(draft) -> bool` rejects unusable drafts. Falls back to the normal single-writer chain."""
     wr = cfg.get("writers_room") or {}
@@ -71,7 +80,11 @@ def best_of(prompt: str, cfg: dict, valid, label: str = "script", temperature: f
     if len(drafts) == 1:
         log(f"Writers' room: only {drafts[0][0]} answered; using its {label}")
         return drafts[0][1]
-    shown = "\n\n".join(f"DRAFT {i + 1}:\n{json.dumps(_brief(d), ensure_ascii=False)}" for i, (_, d) in enumerate(drafts))
+    def _note(d: dict) -> str:
+        why = hooks.opening_problem(d) if label != "episode" else ""
+        return f"\n(Editor's note: sentence 1 is a weak hook, {why}: stop_power at most 3.)" if why else ""
+    shown = "\n\n".join(f"DRAFT {i + 1}:\n{json.dumps(_brief(d), ensure_ascii=False)}{_note(d)}"
+                         for i, (_, d) in enumerate(drafts))
     try:
         j = llm.ask_json(hooks.JUDGE.format(drafts=shown, lessons=lessons(cfg)), cfg, temperature=0.2, task="judge")
         if isinstance(j, list):
