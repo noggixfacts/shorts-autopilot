@@ -246,6 +246,20 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-12T02:37",
+      "kind": "scratch",
+      "title": "Leonid Meteor Storm: When the Sky Burned (Part 2)",
+      "topic": "Meteor Showers: Earth vs Comet Debris",
+      "file": "20261212-0230-meteor-showers-earth-vs-comet-debris.mp4",
+      "results": {
+        "tiktok": "ok:6b1cb358eb81417f37e6491e",
+        "youtube": "ok:6b1cb3626424bceeb2f24ac0",
+        "instagram": "ok:6b1cb3656424bceeb2f24ac5"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -262,23 +276,58 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-11T23:40",
-    "mode": "plan",
+    "time": "2026-12-12T02:37",
+    "mode": "story",
     "dry_run": false,
-    "errors": [],
+    "errors": [
+      "story: Only 6 of 20 story pictures could be drawn today"
+    ],
     "report": [
-      "standalone (part2): Leonid Meteor Storm: When the Sky Burned",
-      "tiktok: Ship Anchors Don't Work How You Think",
-      "laptop job: 41 shots"
+      "Shorts Autopilot run 2026-12-12 02:37 UTC",
+      "• Leonid Meteor Storm: When the Sky Burned (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261212-0230-meteor-showers-earth-vs-comet-debris.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.07",
+      "Problems: story: Only 6 of 20 story pictures could be drawn today"
+    ],
+    "insights": [
+      "instagram: 6 posts, reactions 10, comments 0, engagementRate 85.25, views 213, shares 2, saves 4, totalTimeWatched 32.03, averageTimeWatched 61.4, reach 174",
+      "tiktok: 9 posts, reactions 44, comments 0, engagementRate 88.48, views 1450, shares 0, reach 44, totalTimeWatched 240.09, averageTimeWatched 84.18",
+      "youtube: 7 posts, reactions 3, comments 0, engagementRate 38.09, views 48",
+      "top: tiktok 454 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
+      "top: tiktok 274 views - Shooting stars look peaceful, but physics calls them a 130,0",
+      "top: tiktok 273 views - In 1518 a whole city started dancing and couldn't stop. What",
+      "top: tiktok 213 views - Why the new NASA telescope changes everything we know about ",
+      "top: instagram 112 views - Shooting stars look peaceful, but physics calls them a 130,0"
     ],
     "log": [
-      "[23:36:46] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 228 column 20 (char 8052))",
-      "[23:39:17] Writers' room: 2 TikTok drafts (gemini, openrouter); judge picked gemini (scores {1: 62.0, 2: 38.0}): Draft 1 delivers an authentic, highly shareable physics breakdown with strong escalation, while Draft 2 is disqualified for major factual inaccuracies about anchor chain lengths and ship mechanics.",
-      "[23:40:59] TikTok fact-check: fix [\"A snagged anchor under ocean swell shock-loads snaps the anchor chain or tears out the deck windlass, it does not 'snap the vessel instantly'.\"]",
-      "[23:40:59] Planned: standalone (part2): Leonid Meteor Storm: When the Sky Burned; tiktok: Ship Anchors Don't Work How You Think; laptop job: 41 shots"
+      "[02:29:36] Writers' room: 3 episode drafts (gemini, groq, openrouter); judge picked gemini (scores {1: 55.0, 2: 37.0, 3: 50.0}): Draft 1 opens with an immediately arresting premise in the hook and maintains clear narrative stakes with vivid sensory details.",
+      "[02:29:36] Story: Stranded on Mars episode 2: The Pressure Breach",
+      "[02:29:49] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[02:29:55] Gemini voice read its cues aloud (alarm); using the standard voice",
+      "[02:29:55] Voice: standard voice en-US-AvaNeural",
+      "[02:29:59] Voice pauses tightened: 15 cut, 2.6s shorter",
+      "[02:30:00] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you ",
+      "[02:30:00] Cloudflare free daily allowance used up (resets 00:00 UTC)",
+      "[02:30:37] Story episode postponed: Only 6 of 20 story pictures could be drawn today",
+      "[02:30:37] Two-parter: making Part 2 of Cosmic Collision Course",
+      "[02:30:46] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[02:30:50] Gemini voice: word timings matched 95% of the script",
+      "[02:30:50] Voice pauses tightened: 3 cut, 0.7s shorter",
+      "[02:31:57] Depth model loaded",
+      "[02:33:35] Standalone pictures: 12 drawn for 12 shots, animated",
+      "[02:33:35] Music: tension (same as Part 1)",
+      "[02:35:46] Speech check: 2.2 words/s (end 2.4), 2 missing, 2 extra words",
+      "[02:37:01] AI review: {'hook': 7, 'visual_match': 8, 'polish': 8, 'accuracy': 9} verdict=post problems=['Final frame shows abstract colored blocks rather than illustrating a satellite blackout']",
+      "[02:37:01] Quality check passed: Leonid Meteor Storm: When the Sky Burned (Part 2)",
+      "[02:37:11] Posting: Leonid Meteor Storm: When the Sky Burned (Part 2)",
+      "[02:37:11] Buffer channels found: tiktok, instagram, youtube",
+      "[02:37:22]   tiktok: posted (6b1cb358eb81417f37e6491e)",
+      "[02:37:25]   youtube: posted (6b1cb3626424bceeb2f24ac0)",
+      "[02:37:35]   instagram: posted (6b1cb3656424bceeb2f24ac5)",
+      "[02:37:35] Shorts Autopilot run 2026-12-12 02:37 UTC\n• Leonid Meteor Storm: When the Sky Burned (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261212-0230-meteor-showers-earth-vs-comet-debris.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.07\nProblems: story: Only 6 of 20 story pictures could be drawn today",
+      "[02:37:36] Insights: 22 posts tracked; views by platform {'youtube': 48.0, 'tiktok': 1450.0, 'instagram': 213.0}; YouTube {'subscribers': 4, 'views': 48, 'videos': 5}"
     ]
   },
-  "standalone_count": 4,
+  "standalone_count": 5,
   "trends": {
     "date": "2026-12-11",
     "common": [
@@ -606,191 +655,9 @@
     }
   },
   "spend": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "cf_neurons": 0,
-    "poll_usd": 0.22
-  },
-  "part2_pending": {
-    "idea": {
-      "hook_text": "The night the sky burned",
-      "sentences": [
-        {
-          "text": "In 1833, the entire night sky caught fire.",
-          "shots": [
-            {
-              "words": "In 1833,",
-              "scene": "Vintage calendar flips backward rapidly past aged 1833 newspaper headlines",
-              "camera": "close-up",
-              "fx": [
-                "flicker"
-              ]
-            },
-            {
-              "words": "the entire night sky caught fire.",
-              "scene": "Atmosphere ablaze with thousands of crisscrossing glowing fireballs",
-              "camera": "wide",
-              "fx": [
-                "sparks",
-                "stars"
-              ]
-            }
-          ],
-          "visual": "Meteor storm sky"
-        },
-        {
-          "text": "Earth plowed directly through a dense filament shed by Comet Tempel-Tuttle.",
-          "shots": [
-            {
-              "words": "Earth plowed directly through",
-              "scene": "Globe hurtling through space into an illuminated dense wall of space debris",
-              "camera": "wide",
-              "fx": [
-                "dust",
-                "stars"
-              ]
-            },
-            {
-              "words": "a dense filament shed by Comet Tempel-Tuttle.",
-              "scene": "Glowing comet trailing a thick braided ribbon of cosmic gravel",
-              "camera": "medium",
-              "fx": [
-                "dust",
-                "stars"
-              ]
-            }
-          ],
-          "visual": "Comet dust trail"
-        },
-        {
-          "text": "Over seventy thousand meteors fell every hour, convincing panicked witnesses that judgment day had arrived.",
-          "shots": [
-            {
-              "words": "Over seventy thousand meteors fell every hour,",
-              "scene": "Continuous blinding rain of white-hot meteors streaking across the dark zenith",
-              "camera": "low angle",
-              "fx": [
-                "sparks",
-                "flicker"
-              ]
-            },
-            {
-              "words": "convincing panicked witnesses that judgment day had arrived.",
-              "scene": "Nineteenth-century townspeople kneeling on church steps praying toward the illuminated sky",
-              "camera": "medium",
-              "fx": [
-                "smoke",
-                "flicker"
-              ]
-            }
-          ],
-          "visual": "Leonid meteor storm"
-        },
-        {
-          "text": "Planetary gravity herds these tiny particles into concentrated streams that can sandblast spacecraft.",
-          "shots": [
-            {
-              "words": "Planetary gravity herds these tiny particles",
-              "scene": "Gas giant Jupiter pulling dispersed cometary particles into a narrow tight band",
-              "camera": "wide",
-              "fx": [
-                "stars",
-                "dust"
-              ]
-            },
-            {
-              "words": "into concentrated streams that can sandblast spacecraft.",
-              "scene": "High-speed space grit chipping away at reflective satellite hull in orbit",
-              "camera": "extreme close-up",
-              "fx": [
-                "sparks",
-                "dust"
-              ]
-            }
-          ],
-          "visual": "Satellite micro meteoroid"
-        },
-        {
-          "text": "Today, astronomers track these debris clouds to protect critical satellites from total destruction.",
-          "shots": [
-            {
-              "words": "Today, astronomers track these debris clouds",
-              "scene": "Scientist monitoring 3D orbital simulation screens showing cometary debris trajectories",
-              "camera": "medium",
-              "fx": [
-                "flicker"
-              ]
-            },
-            {
-              "words": "to protect critical satellites from total destruction.",
-              "scene": "Orbital communications satellite angling its solar arrays away from incoming debris path",
-              "camera": "wide",
-              "fx": [
-                "stars"
-              ]
-            }
-          ],
-          "visual": "Satellite orbit tracking"
-        },
-        {
-          "text": "Which would scare you more: a burning sky or a silent satellite blackout?",
-          "shots": [
-            {
-              "words": "Which would scare you more:",
-              "scene": "Human silhouette looking up in shock toward glowing night clouds",
-              "camera": "close-up",
-              "fx": [
-                "flicker"
-              ]
-            },
-            {
-              "words": "a burning sky or a silent satellite blackout?",
-              "scene": "Split screen displaying violent meteor shower beside modern city plunged into sudden darkness",
-              "camera": "wide",
-              "fx": [
-                "stars",
-                "flicker"
-              ]
-            }
-          ],
-          "visual": "City blackout night"
-        }
-      ],
-      "title": "Leonid Meteor Storm: When the Sky Burned",
-      "caption": "In 1833, seventy thousand meteors fell every hour. Today, those same comet trails threaten our satellite grid.",
-      "hashtags": [
-        "meteorshower",
-        "spacefacts",
-        "astronomy",
-        "historytok",
-        "leonids"
-      ],
-      "platform_hashtags": {
-        "tiktok": [
-          "space",
-          "meteorshower",
-          "historytok",
-          "learnontiktok"
-        ],
-        "youtube": [
-          "spacefacts",
-          "astronomy",
-          "meteors"
-        ],
-        "instagram": [
-          "spacefacts",
-          "historyfacts",
-          "didyouknow",
-          "astronomy"
-        ]
-      },
-      "topic": "Meteor Showers: Earth vs Comet Debris"
-    },
-    "ep": {
-      "name": "Cosmic Collision Course",
-      "part": 2,
-      "of": 2,
-      "music": "tension"
-    }
+    "poll_usd": 0.072
   },
   "planned": {
     "tiktok": {
