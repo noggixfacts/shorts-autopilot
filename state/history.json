@@ -272,392 +272,400 @@
           "Maya wakes up alone on Mars after a planet-wide dust storm, discovering Commander Ellis deliberately launched the crew's rocket without her. Looking outside Hab-1, she spots fresh bootprints in the red dust that do not belong to her."
         ]
       ]
+    },
+    "signal-from-tomorrow": {
+      "episode": 0,
+      "sol": 1,
+      "recaps": []
     }
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-12T02:37",
-    "mode": "story",
+    "time": "2026-12-12T10:47",
+    "mode": "plan",
     "dry_run": false,
-    "errors": [
-      "story: Only 6 of 20 story pictures could be drawn today"
-    ],
+    "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-12 02:37 UTC",
-      "• Leonid Meteor Storm: When the Sky Burned (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261212-0230-meteor-showers-earth-vs-comet-debris.mp4",
-      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.07",
-      "Problems: story: Only 6 of 20 story pictures could be drawn today"
-    ],
-    "insights": [
-      "instagram: 6 posts, reactions 10, comments 0, engagementRate 85.25, views 213, shares 2, saves 4, totalTimeWatched 32.03, averageTimeWatched 61.4, reach 174",
-      "tiktok: 9 posts, reactions 44, comments 0, engagementRate 88.48, views 1450, shares 0, reach 44, totalTimeWatched 240.09, averageTimeWatched 84.18",
-      "youtube: 7 posts, reactions 3, comments 0, engagementRate 38.09, views 48",
-      "top: tiktok 454 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
-      "top: tiktok 274 views - Shooting stars look peaceful, but physics calls them a 130,0",
-      "top: tiktok 273 views - In 1518 a whole city started dancing and couldn't stop. What",
-      "top: tiktok 213 views - Why the new NASA telescope changes everything we know about ",
-      "top: instagram 112 views - Shooting stars look peaceful, but physics calls them a 130,0"
+      "standalone (single): Heat Wave Physics: The Invisible Weight",
+      "tiktok: Ship Anchors Don't Work How You Think",
+      "episode 1: The Radio Spoke to Me",
+      "laptop job: 60 shots"
     ],
     "log": [
-      "[02:29:36] Writers' room: 3 episode drafts (gemini, groq, openrouter); judge picked gemini (scores {1: 55.0, 2: 37.0, 3: 50.0}): Draft 1 opens with an immediately arresting premise in the hook and maintains clear narrative stakes with vivid sensory details.",
-      "[02:29:36] Story: Stranded on Mars episode 2: The Pressure Breach",
-      "[02:29:49] Voice: Gemini gemini-3.8-flash-tts (Kore)",
-      "[02:29:55] Gemini voice read its cues aloud (alarm); using the standard voice",
-      "[02:29:55] Voice: standard voice en-US-AvaNeural",
-      "[02:29:59] Voice pauses tightened: 15 cut, 2.6s shorter",
-      "[02:30:00] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you ",
-      "[02:30:00] Cloudflare free daily allowance used up (resets 00:00 UTC)",
-      "[02:30:37] Story episode postponed: Only 6 of 20 story pictures could be drawn today",
-      "[02:30:37] Two-parter: making Part 2 of Cosmic Collision Course",
-      "[02:30:46] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[02:30:50] Gemini voice: word timings matched 95% of the script",
-      "[02:30:50] Voice pauses tightened: 3 cut, 0.7s shorter",
-      "[02:31:57] Depth model loaded",
-      "[02:33:35] Standalone pictures: 12 drawn for 12 shots, animated",
-      "[02:33:35] Music: tension (same as Part 1)",
-      "[02:35:46] Speech check: 2.2 words/s (end 2.4), 2 missing, 2 extra words",
-      "[02:37:01] AI review: {'hook': 7, 'visual_match': 8, 'polish': 8, 'accuracy': 9} verdict=post problems=['Final frame shows abstract colored blocks rather than illustrating a satellite blackout']",
-      "[02:37:01] Quality check passed: Leonid Meteor Storm: When the Sky Burned (Part 2)",
-      "[02:37:11] Posting: Leonid Meteor Storm: When the Sky Burned (Part 2)",
-      "[02:37:11] Buffer channels found: tiktok, instagram, youtube",
-      "[02:37:22]   tiktok: posted (6b1cb358eb81417f37e6491e)",
-      "[02:37:25]   youtube: posted (6b1cb3626424bceeb2f24ac0)",
-      "[02:37:35]   instagram: posted (6b1cb3656424bceeb2f24ac5)",
-      "[02:37:35] Shorts Autopilot run 2026-12-12 02:37 UTC\n• Leonid Meteor Storm: When the Sky Burned (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261212-0230-meteor-showers-earth-vs-comet-debris.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.07\nProblems: story: Only 6 of 20 story pictures could be drawn today",
-      "[02:37:36] Insights: 22 posts tracked; views by platform {'youtube': 48.0, 'tiktok': 1450.0, 'instagram': 213.0}; YouTube {'subscribers': 4, 'views': 48, 'videos': 5}"
+      "[10:22:07] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[10:22:07] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30",
+      "[10:23:20] Gemini daily quota used up; using the other AI providers for the rest of this run",
+      "[10:23:20] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
+      "[10:24:54] AI answer from gemma",
+      "[10:24:54] Trends on YouTube Shorts (today's real trend data): ['The Engineering of Underwater Train Tunnels', 'The Physics of Heavy Load Distribution (Trains on Stones)', 'Evolution of Military and Civil Aviation', 'The Microscopic World of Everyday Objects', 'The Science of Color Perception and Colorblindness', 'Celestial Events and Meteor Showers', 'Animal Oddities: The Punch Monkey', 'The Science of Extreme Weather (Heat Waves)']",
+      "[10:24:54] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[10:28:40] AI answer from groq",
+      "[10:28:40] Trends on TikTok (today's real trend data): ['Micron stock price', 'Dell stock', 'Australian heat wave', 'Powerball winner', 'Punch (monkey)', 'Grand Theft Auto VI', 'The Game Awards 2026', 'Christmas market near me']",
+      "[10:28:40] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[10:30:22] AI answer from gemma",
+      "[10:30:22] Trends on Instagram Reels (today's real trend data): ['The Psychology of Primate Social Structures', 'The Chemistry of Early Landscape Photography', 'The Evolution of Open-World Simulation', \"How the Internet's Address System Works (TLDs)\", \"The Physics of 'Heat Domes'\", 'The Invention of One-Click Commerce', 'The Architecture of Ancient Epics', 'The Economics of Global Cinema Scale']",
+      "[10:31:59] AI answer from groq",
+      "[10:31:59] Cross-platform picks: Australian Heat Wave Explained (YT 8/TT 9/IG 8); Punch the Monkey – Primate Problem Solver (YT 7/TT 9/IG 9); The Tech Behind Grand Theft Auto VI (YT 7/TT 9/IG 8); Microscopic World of Everyday Objects (YT 9/TT 8/IG 7); Why Colorblind People See the World Differently (YT 8/TT 8/IG 7); How Underwater Train Tunnels Are Built (YT 9/TT 7/IG 7)",
+      "[10:37:46] AI answer from gemma",
+      "[10:37:46] Writers' room: 3 standalone drafts (groq, openrouter, gemma); judge picked gemma (scores {1: 49.0, 2: 63.0, 3: 72.0}): Draft 3 uses a strong sensory hook and accurate physics to create a satisfying loop, whereas Draft 2 is disqualified for factual inaccuracy regarding the sun's role in heat waves.",
+      "[10:39:34] AI answer from gemma",
+      "[10:39:34] Editor pass applied (82 words). Hook: Ever feel like extreme heat is a physical weight?",
+      "[10:45:38] AI answer from gemma",
+      "[10:45:38] Writers' room: 3 episode drafts (groq, openrouter, gemma); judge picked groq (scores {1: 68.0, 2: 57.0, 3: 59.0}): Draft 1 has the strongest paradoxical hook ('from tomorrow') and avoids the slow character introductions that kill retention in Drafts 2 and 3.",
+      "[10:45:38] Story: Signal from Tomorrow episode 1: The Radio Spoke to Me",
+      "[10:45:46] Saved a new character reference picture for the series",
+      "[10:46:43] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: HTTP 400 {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (0097d5c8-ecc5-4d1b-a4d8-5739c52fe",
+      "[10:47:29] Planned episode 1: 14 first frames drawn for the laptop",
+      "[10:47:29] Planned: standalone (single): Heat Wave Physics: The Invisible Weight; tiktok: Ship Anchors Don't Work How You Think; episode 1: The Radio Spoke to Me; laptop job: 60 shots"
     ]
   },
   "standalone_count": 5,
   "trends": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "common": [
       {
-        "topic": "The Science of Meteor Showers",
-        "angle": "Shift the perspective from 'falling stars' to the reality that Earth is physically colliding with the ancient debris trail of a comet.",
-        "emotion": "awe",
-        "format": "Time-sensitive 'Look up tonight' alert with space B-roll",
-        "hook": "You've been told these are falling stars, but the truth is actually way weirder.",
-        "scores": {
-          "youtube": 9,
-          "tiktok": 10,
-          "instagram": 10
-        },
-        "why": "Trending across all three platforms and Google Trends; fits the space niche and provides a clear 'reveal' moment.",
-        "hashtags": {
-          "youtube": [
-            "#spacefacts",
-            "#astronomy",
-            "#shortsfeed"
-          ],
-          "tiktok": [
-            "#learnontiktok",
-            "#space",
-            "#meteorshower"
-          ],
-          "instagram": [
-            "#spacefacts",
-            "#didyouknow",
-            "#universe"
-          ]
-        }
-      },
-      {
-        "topic": "Great White Shark Electroreception",
-        "angle": "Explain the Ampullae of Lorenzini—the 'sixth sense' that allows sharks to detect the heartbeat of prey buried under sand.",
+        "topic": "Australian Heat Wave Explained",
+        "angle": "Break down the physics behind extreme heat, the role of atmospheric pressure, humidity, and climate feedback loops, using vivid graphics and real‑world footage.",
         "emotion": "surprise",
-        "format": "Split-screen: Satisfying shark footage on bottom, biological diagram on top",
-        "hook": "Great White Sharks have a secret sense that humans can't even imagine.",
+        "format": "How it Works",
+        "hook": "What makes a heat wave feel like the sun is sitting on your shoulders?",
         "scores": {
           "youtube": 8,
           "tiktok": 9,
-          "instagram": 9
-        },
-        "why": "Strong trending signal in AU/Global trends; fits the animal niche and offers a 'superpower' angle that drives retention.",
-        "hashtags": {
-          "youtube": [
-            "#animalfacts",
-            "#sciencefacts",
-            "#nature"
-          ],
-          "tiktok": [
-            "#sharkweek",
-            "#animalfacts",
-            "#biology"
-          ],
-          "instagram": [
-            "#animalplanet",
-            "#didyouknow",
-            "#oceanlife"
-          ]
-        }
-      },
-      {
-        "topic": "The Physics of Mega-Anchors",
-        "angle": "The 'Physics of Scale'—how a relatively small anchor uses friction and seabed geology to stop a 200,000-ton vessel.",
-        "emotion": "awe",
-        "format": "Comparison of scale (Small tool vs. Massive object)",
-        "hook": "How can something this small stop a ship that weighs 200,000 tons?",
-        "scores": {
-          "youtube": 10,
-          "tiktok": 8,
           "instagram": 8
         },
-        "why": "Massive view counts on YouTube for maritime engineering; translates well to other platforms as a 'how it works' curiosity.",
+        "why": "Trending on TikTok (5,000+ searches) and already a high‑performing YouTube Shorts theme (Science of Extreme Weather). Instagram users love striking heat‑map visuals, making it a cross‑platform winner.",
         "hashtags": {
           "youtube": [
-            "#engineering",
-            "#howitworks",
-            "#amazingfacts"
+            "#heatwave",
+            "#climate",
+            "#sciencefacts"
           ],
           "tiktok": [
-            "#physics",
-            "#learnontiktok",
-            "#maritime"
+            "#HeatWaveExplained",
+            "#ClimateScience",
+            "#DidYouKnow"
           ],
           "instagram": [
-            "#techfacts",
-            "#engineering",
-            "#didyouknow"
+            "#ExtremeWeather",
+            "#ScienceExplained",
+            "#HeatWave"
           ]
         }
       },
       {
-        "topic": "The Zeigarnik Effect (Psychology of Anticipation)",
-        "angle": "Use the 'Vaporware' phenomenon (like Half-Life 3) to explain why the human brain obsessively remembers unfinished tasks.",
-        "emotion": "surprise",
-        "format": "Fast-cut B-roll of gaming/tech with AI voiceover",
-        "hook": "There is a psychological reason why you can't stop waiting for things that never come out.",
+        "topic": "Punch the Monkey – Primate Problem Solver",
+        "angle": "Show how Punch, a capuchin monkey, uses tools and solves puzzles faster than most humans, linking it to primate social structures and brain evolution.",
+        "emotion": "awe",
+        "format": "Myth vs Reality",
+        "hook": "This monkey can out‑think most people – and you won’t believe how!",
         "scores": {
           "youtube": 7,
-          "tiktok": 10,
+          "tiktok": 9,
           "instagram": 9
         },
-        "why": "Bridges the gap between pop-culture trends (gaming) and hard psychology, which is a high-growth strategy on TikTok and Reels.",
+        "why": "Top Wikipedia read, featured in TikTok trend ideas, and perfect for Instagram carousel with cute animal footage. Engages curiosity across all three platforms.",
         "hashtags": {
           "youtube": [
-            "#psychologyfacts",
-            "#brainscience",
-            "#shorts"
+            "#MonkeyFacts",
+            "#AnimalIntelligence",
+            "#Science"
           ],
           "tiktok": [
-            "#psychology",
-            "#gaminghistory",
-            "#mindblown"
+            "#PunchTheMonkey",
+            "#PrimatePower",
+            "#AnimalFacts"
           ],
           "instagram": [
-            "#psychologyfacts",
-            "#humanbrain",
-            "#didyouknow"
+            "#SmartMonkey",
+            "#PrimateScience",
+            "#WildIntelligence"
           ]
         }
       },
       {
-        "topic": "Underwater Bridge Pillars (The Caisson Method)",
-        "angle": "The engineering 'magic' of creating a dry, pressurized chamber at the bottom of a river to build foundations.",
-        "emotion": "tension",
-        "format": "Step-by-step visual breakdown of the engineering process",
-        "hook": "How do you build a concrete pillar 50 feet underwater without the ocean getting in?",
-        "scores": {
-          "youtube": 10,
-          "tiktok": 7,
-          "instagram": 7
-        },
-        "why": "Dominating YouTube Shorts right now with 30M+ views; high 'satisfaction' factor in the visual process.",
-        "hashtags": {
-          "youtube": [
-            "#engineering",
-            "#megastructures",
-            "#shortsfeed"
-          ],
-          "tiktok": [
-            "#howitsmade",
-            "#construction",
-            "#science"
-          ],
-          "instagram": [
-            "#architecture",
-            "#engineering",
-            "#tech"
-          ]
-        }
-      },
-      {
-        "topic": "The Evolution of 3D Digital Space",
-        "angle": "How early game engines (like Crystal Dynamics) tricked the human eye into perceiving depth using polygons and perspective.",
-        "emotion": "surprise",
-        "format": "The 'Myth vs. Reality' comparison loop (Old graphics vs. New)",
-        "hook": "This is the hidden technology that changed how we perceive digital reality forever.",
+        "topic": "The Tech Behind Grand Theft Auto VI",
+        "angle": "Dive into the procedural generation, AI crowd simulation, and graphics pipeline that make GTA VI the most realistic open‑world game yet.",
+        "emotion": "awe",
+        "format": "Evolution/Timeline",
+        "hook": "Ever wonder what invisible tech makes GTA VI feel like a living city?",
         "scores": {
           "youtube": 7,
           "tiktok": 9,
           "instagram": 8
         },
-        "why": "Trending in UK/AU trends; fits the technology/invention niche and appeals to the nostalgia/tech-curious demographic.",
+        "why": "Huge Wikipedia interest, TikTok gaming‑tech trend, and Instagram’s carousel format can showcase before‑after screenshots. Appeals to gamers and tech fans alike.",
         "hashtags": {
           "youtube": [
-            "#techhistory",
-            "#gaming",
-            "#inventions"
+            "#GTAVI",
+            "#GameTech",
+            "#GamingFacts"
           ],
           "tiktok": [
-            "#gaminghistory",
-            "#techfacts",
-            "#evolution"
+            "#GamingTech",
+            "#GTAVISecrets",
+            "#TechExplained"
           ],
           "instagram": [
-            "#techhistory",
-            "#digitalart",
-            "#didyouknow"
+            "#OpenWorldTech",
+            "#GameDev",
+            "#GTAVI"
+          ]
+        }
+      },
+      {
+        "topic": "Microscopic World of Everyday Objects",
+        "angle": "Zoom into common items (nail dust, kitchen sponges, coins) to reveal hidden bacteria, crystals, and micro‑structures that surprise us.",
+        "emotion": "surprise",
+        "format": "Microscope Reveal",
+        "hook": "What’s really living on your nail dust? You’ll be shocked.",
+        "scores": {
+          "youtube": 9,
+          "tiktok": 8,
+          "instagram": 7
+        },
+        "why": "One of the highest‑viewed Shorts, works great with TikTok’s fast‑cut style and Instagram’s macro‑photo carousel. Universal curiosity factor.",
+        "hashtags": {
+          "youtube": [
+            "#Microscope",
+            "#ScienceShorts",
+            "#HiddenWorld"
+          ],
+          "tiktok": [
+            "#Microscopic",
+            "#ScienceTok",
+            "#DidYouKnow"
+          ],
+          "instagram": [
+            "#MacroPhotography",
+            "#MicroWorld",
+            "#ScienceInEveryday"
+          ]
+        }
+      },
+      {
+        "topic": "Why Colorblind People See the World Differently",
+        "angle": "Explain the biology of cones, the spectrum gaps, and everyday examples that illustrate how color perception varies.",
+        "emotion": "curiosity",
+        "format": "How it Works",
+        "hook": "Ever wondered why some people can’t see red? Here’s the science.",
+        "scores": {
+          "youtube": 8,
+          "tiktok": 8,
+          "instagram": 7
+        },
+        "why": "Strong performance on YouTube Shorts, high engagement on TikTok with visual comparisons, and Instagram’s swipe‑through color tests keep viewers hooked.",
+        "hashtags": {
+          "youtube": [
+            "#Colorblindness",
+            "#VisionScience",
+            "#Facts"
+          ],
+          "tiktok": [
+            "#ColorScience",
+            "#DidYouKnow",
+            "#VisionFacts"
+          ],
+          "instagram": [
+            "#ColorPerception",
+            "#ScienceVisuals",
+            "#EyeFacts"
+          ]
+        }
+      },
+      {
+        "topic": "How Underwater Train Tunnels Are Built",
+        "angle": "Unpack the engineering feats—pressurized TBMs, waterproof concrete, and real‑time monitoring—that let trains glide beneath raging rivers.",
+        "emotion": "awe",
+        "format": "How it Works",
+        "hook": "Building a train tunnel under 100 ft of rushing water? Here’s how engineers pull it off.",
+        "scores": {
+          "youtube": 9,
+          "tiktok": 7,
+          "instagram": 7
+        },
+        "why": "Top‑performing YouTube Shorts topic, adaptable to TikTok’s quick‑explain style and Instagram’s split‑screen diagrams. Captivates viewers who love massive infrastructure.",
+        "hashtags": {
+          "youtube": [
+            "#TrainTunnel",
+            "#Engineering",
+            "#Facts"
+          ],
+          "tiktok": [
+            "#Infrastructure",
+            "#EngineeringFacts",
+            "#HowItWorks"
+          ],
+          "instagram": [
+            "#TunnelTech",
+            "#CivilEngineering",
+            "#Underwater"
           ]
         }
       }
     ],
     "formats": [
-      "Split-screen: Satisfying visual/B-roll on bottom, educational explanation on top",
-      "Scale Comparison: Small component vs. Massive result",
-      "Step-by-step visual breakdown of a complex process",
-      "Fast-cut B-roll with dynamic captions and AI narration"
+      "Evolution/Timeline",
+      "How it Works",
+      "Microscope Reveal",
+      "Myth vs Reality"
     ],
     "hook_styles": [
-      "The 'Common Myth' Flip: 'You've been told X, but the truth is Y'",
-      "The 'Impossible' Question: 'How can [Small Thing] do [Massive Thing]?'",
-      "The 'Secret Sense' Reveal: 'There is a hidden reason/sense that...'",
-      "The 'Urgency' Alert: 'Don't forget to look at [X] on [Date]!'"
+      "Question hook (e.g., \"What makes…?\")",
+      "Shock statement (e.g., \"You won’t believe…\")",
+      "Curiosity gap (e.g., \"Here’s the secret behind…\")",
+      "Visual tease (e.g., \"Look at what happens when…\")"
     ],
     "platform_notes": {
-      "youtube": "Engineering and 'How it Works' content is currently viral; prioritize high-scale visuals and industrial processes.",
-      "tiktok": "Edutainment that bridges pop culture (gaming/movies) with science/psychology is the highest growth path.",
-      "instagram": "Focus on high-contrast captions and fast pacing (cuts every 2-3 seconds) to maintain retention."
+      "youtube": "Keep videos under 60 seconds, start with a bold visual or question, use fast cuts and on‑screen text. End with a quick recap to boost watch‑time.",
+      "tiktok": "Pair voice‑over with a trending sound, add large captions, and use rapid‑cut editing. Pin a Q&A comment to encourage interaction.",
+      "instagram": "Use carousel or reel format with eye‑catching thumbnails. Include a short caption that expands the hook and add 3‑5 relevant hashtags."
     },
     "youtube_top": [
       {
-        "title": "गहरी नदी के ५० फुट बहते पानी के बीच Bridge का पिलर कैसे बनाते हैं? 😱 #shorts #shortsfeed",
-        "views": 38430470,
-        "views_per_day": 6647178,
-        "likes": 1003878,
-        "comments": 1012,
-        "channel": "FACT RADAR"
-      },
-      {
-        "title": "गहरी नदी के १०० फुट बहते पानी के नीचे Train की सुरंग कैसे खोदते हैं? 😱 #shorts #shortsfeed",
-        "views": 13907770,
-        "views_per_day": 3677872,
-        "likes": 406647,
-        "comments": 451,
-        "channel": "FACT RADAR"
-      },
-      {
-        "title": "बिना किसी Crane के २ लाख टन के विशाल Ship को पानी से बाहर कैसे निकालते हैं? 😱 #shorts #shortsfeed",
-        "views": 2468106,
-        "views_per_day": 1611262,
-        "likes": 75221,
-        "comments": 172,
-        "channel": "FACT RADAR"
-      },
-      {
-        "title": "सिर्फ़ २० टन का छोटा Anchor २ लाख टन के विशाल Ship को कैसे रोकता है? 😱 #shorts #shortsfeed",
-        "views": 8882168,
-        "views_per_day": 1359901,
-        "likes": 252721,
-        "comments": 259,
-        "channel": "FACT RADAR"
-      },
-      {
-        "title": "विज्ञान के 15 हैरान कर देने वाले प्रयोग 😱 | Science Experiments You Must See! #shorts #sciencefacts",
-        "views": 6048597,
-        "views_per_day": 994233,
+        "title": "Daaru Nahi Peeta, Phir Bhi Fatty Liver? #shorts #ytshorts #facts #science #documentary #factsinhindi",
+        "views": 6288871,
+        "views_per_day": 3410396,
         "likes": 0,
-        "comments": 152,
-        "channel": "Science Lab Hindi"
-      },
-      {
-        "title": "Band Dabbe Ki Machhli Kaise Bani Zeher? #shorts #ytshorts #facts #science #documentary #factsinhindi",
-        "views": 1086985,
-        "views_per_day": 700778,
-        "likes": 0,
-        "comments": 211,
+        "comments": 1159,
         "channel": "Meanwhilefact"
       },
       {
+        "title": "गहरी नदी के १०० फुट बहते पानी के नीचे Train की सुरंग कैसे खोदते हैं? 😱 #shorts #shortsfeed",
+        "views": 15543911,
+        "views_per_day": 3042646,
+        "likes": 451257,
+        "comments": 488,
+        "channel": "FACT RADAR"
+      },
+      {
+        "title": "बिना सीमेंट के खुले पत्थरों पर ५००० टन की Train धँसती क्यों नहीं? 😱 #shorts #shortsfeed",
+        "views": 5783701,
+        "views_per_day": 987141,
+        "likes": 151116,
+        "comments": 296,
+        "channel": "FACT RADAR"
+      },
+      {
         "title": "Can Concrete Really Hide a Body? #shorts",
-        "views": 1770326,
-        "views_per_day": 685204,
-        "likes": 12926,
-        "comments": 11,
+        "views": 1840050,
+        "views_per_day": 470498,
+        "likes": 13588,
+        "comments": 13,
         "channel": "FACT REVERSE"
       },
       {
-        "title": "Don't Forget the Night of December 13! 😱 #meteorsshower #universefacts #facts",
-        "views": 639266,
-        "views_per_day": 426088,
+        "title": "Evolution of Tank #shorts",
+        "views": 2262585,
+        "views_per_day": 425371,
         "likes": 0,
-        "comments": 48,
-        "channel": "FactoCreate 7"
+        "comments": 32,
+        "channel": "Samrat YT"
+      },
+      {
+        "title": "Band Dabbe Ki Machhli Kaise Bani Zeher? #shorts #ytshorts #facts #science #documentary #factsinhindi",
+        "views": 1151525,
+        "views_per_day": 400068,
+        "likes": 0,
+        "comments": 229,
+        "channel": "Meanwhilefact"
+      },
+      {
+        "title": "10 weird things you didn't know about Ariana Grande #shorts",
+        "views": 2471146,
+        "views_per_day": 363048,
+        "likes": 61237,
+        "comments": 149,
+        "channel": "PanelCast"
+      },
+      {
+        "title": "He put nail dirt understand microscope 🔬😳…#NailDirt #Microscope #Bacteria#shorts",
+        "views": 2217309,
+        "views_per_day": 347089,
+        "likes": 46777,
+        "comments": 745,
+        "channel": "T Movies"
       }
     ],
     "tiktok": {
       "platform": "TikTok",
       "topics": [
         {
-          "topic": "The Science of Meteor Showers",
-          "why": "Fits the space/science niche perfectly. Can explain the 'surprising fact' that we are essentially walking through the debris trail of a comet.",
-          "evidence": "meteor showers (AU, 2000+), google_trends_today"
+          "topic": "Micron stock price",
+          "why": "Allows a quick dive into how memory chips work, the science of data storage, and why semiconductor prices swing – perfect for a faceless, fact‑focused video.",
+          "evidence": "Google Trends data shows \"micron stock price\" trending with 100+ searches (source: google_trends_today)"
         },
         {
-          "topic": "Great White Shark Sensory Biology",
-          "why": "Fits the animals/science niche. Can provide original insight into electroreception—how sharks 'feel' the electricity of prey.",
-          "evidence": "great white sharks (AU, 2000+), google_trends_today"
+          "topic": "Dell stock",
+          "why": "Provides a story about the evolution of personal computers, the rise of direct‑to‑consumer sales, and the technology behind modern laptops.",
+          "evidence": "Google Trends data shows \"dell stock\" trending with 100+ searches (source: google_trends_today)"
         },
         {
-          "topic": "The Evolution of 3D Game Engines (Crystal Dynamics)",
-          "why": "Fits technology/history. Can explain how early 3D exploration games changed how we perceive digital space.",
-          "evidence": "crystal dynamics (GB, 200+), google_trends_today"
+          "topic": "Australian heat wave",
+          "why": "A timely way to explain extreme‑weather science, heat‑index physics, and climate‑change feedback loops in a family‑friendly manner.",
+          "evidence": "Google Trends data shows \"australian heat wave\" trending with 5,000+ searches (source: google_trends_today)"
         },
         {
-          "topic": "The Psychology of 'Vaporware' (Half Life 3)",
-          "why": "Fits psychology/technology. Can explain the Zeigarnik Effect—why the human brain obsessively remembers unfinished tasks or unreleased products.",
-          "evidence": "half life 3 (GB, 100+), google_trends_today"
+          "topic": "Powerball winner",
+          "why": "Great for breaking down probability, odds, and the mathematics behind lotteries – surprising facts that hook viewers instantly.",
+          "evidence": "Google Trends data shows \"powerball winner\" trending with 100+ searches (source: google_trends_today)"
         },
         {
-          "topic": "The History of Crossover Narratives (Kingdom Hearts)",
-          "why": "Fits technology/history. An exploration of how complex intellectual property blending works in digital storytelling.",
-          "evidence": "kingdom hearts 4 (GB, 200+), google_trends_today"
+          "topic": "Punch (monkey)",
+          "why": "An animal‑behavior story that reveals how primates use tools and solve problems, fitting the science/animal niche without any gore.",
+          "evidence": "Wikipedia most‑read list includes \"Punch (monkey)\" with 164,041 reads (source: wikipedia_most_read_yesterday)"
         },
         {
-          "topic": "The Invention of Emergent Gameplay (Dead Rising)",
-          "why": "Fits technology/inventions. Explaining the shift from scripted events to 'sandbox' physics where players create their own stories.",
-          "evidence": "dead rising (GB, 500+), google_trends_today"
+          "topic": "Grand Theft Auto VI",
+          "why": "Offers a look at the technology behind massive open‑world games, AI crowd simulation, and the evolution of graphics pipelines.",
+          "evidence": "Wikipedia most‑read list includes \"Grand Theft Auto VI\" with 107,073 reads (source: wikipedia_most_read_yesterday)"
+        },
+        {
+          "topic": "The Game Awards 2026",
+          "why": "Can explore trends in gaming, the rise of cloud gaming, VR/AR integration, and how awards reflect tech innovation.",
+          "evidence": "Wikipedia most‑read list includes \"The Game Awards 2026\" with 403,393 reads (source: wikipedia_most_read_yesterday)"
+        },
+        {
+          "topic": "Christmas market near me",
+          "why": "A cultural‑history piece about the origins of European Christmas markets, the economics of holiday pop‑ups, and festive traditions worldwide.",
+          "evidence": "Google Trends data shows \"christmas market near me\" trending with 100+ searches (source: google_trends_today)"
         }
       ],
       "formats": [
-        "Fast-cut B-roll with AI voiceover",
-        "Split-screen: Satisfying footage on bottom, educational storytelling on top",
-        "Green screen overlay explaining a complex diagram or image",
-        "Listicle: '3 things you didn't know about [Topic]'"
+        "Text‑to‑speech voiceover with royalty‑free footage",
+        "Animated kinetic typography with quick fact pop‑ups",
+        "Split‑screen comparison (then vs now) using stock images",
+        "Fast‑cut montage synced to a trending sound",
+        "Mini‑whiteboard doodles timed to narration"
       ],
       "hooks": [
-        "You've been told [Common Myth], but the truth is actually way weirder...",
-        "This is the secret reason why [Topic] actually happens...",
-        "Most people think [Topic] is just [X], but it's actually a masterclass in [Y]...",
-        "Have you ever wondered why we are still waiting for [Topic]?"
+        "\"Did you know the odds of winning Powerball are…\"",
+        "\"What the price of a Micron chip really tells us about the future of tech…\"",
+        "\"Ever wondered why Australian heat waves are getting hotter?\"",
+        "\"This monkey can solve puzzles better than most humans – here’s how…\"",
+        "\"The secret tech behind Grand Theft Auto VI that will blow your mind…\"",
+        "\"Why Christmas markets have been around for centuries – the surprising history you never learned in school\""
       ],
       "hashtags": [
-        "#learnontiktok",
-        "#sciencefacts",
-        "#space",
-        "#animalfacts",
-        "#gaminghistory",
-        "#psychologyfacts",
-        "#didyouknow"
+        "#ScienceFacts",
+        "#DidYouKnow",
+        "#TikTokScience",
+        "#TechExplained",
+        "#HistoryNuggets",
+        "#AnimalFacts",
+        "#GamingTech",
+        "#ClimateScience",
+        "#FunFacts",
+        "#LearnOnTikTok"
       ],
-      "notes": "Current TikTok trends favor 'edutainment' that bridges the gap between pop culture (like gaming) and hard science/psychology. Using a gaming trend to explain a psychological principle (like the Zeigarnik Effect) is a high-growth strategy.",
+      "notes": "TikTok’s algorithm rewards high‑retention vertical videos under 60 seconds. Use a strong hook in the first 3 seconds, add on‑screen captions for the deaf community, and pair the voiceover with a trending background sound to boost discoverability. Posting 1‑2 times per day and engaging with comments (pinning a Q&A) helps the channel grow faster this week.",
       "researched_with": "today's real trend data"
     }
   },
   "spend": {
     "date": "2026-12-12",
-    "cf_neurons": 0,
-    "poll_usd": 0.072
+    "cf_neurons": 9600,
+    "poll_usd": 0.108
   },
   "planned": {
     "tiktok": {
@@ -973,10 +981,447 @@
         }
       },
       "date": "2026-12-11T23:35"
+    },
+    "standalone": {
+      "kind": "single",
+      "idea": {
+        "topic": "Heat Wave Physics",
+        "hook_text": "Why does heat feel heavy?",
+        "sentences": [
+          {
+            "text": "Ever feel like extreme heat is a physical weight?",
+            "shots": [
+              {
+                "words": "Ever feel like extreme heat",
+                "scene": "Person wiping sweat in shimmering air",
+                "camera": "medium",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "is a physical weight?",
+                "scene": "Person hunched over as if carrying a heavy load",
+                "camera": "low angle",
+                "fx": []
+              }
+            ],
+            "visual": "heat waves"
+          },
+          {
+            "text": "High humidity stops your sweat from evaporating, trapping heat against your skin.",
+            "shots": [
+              {
+                "words": "High humidity",
+                "scene": "Thick white mist in a jungle",
+                "camera": "wide",
+                "fx": [
+                  "dust"
+                ]
+              },
+              {
+                "words": "stops your sweat from evaporating,",
+                "scene": "Macro view of a still sweat bead on skin",
+                "camera": "macro",
+                "fx": []
+              },
+              {
+                "words": "trapping heat against your skin.",
+                "scene": "Red heat map of human skin",
+                "camera": "close-up",
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ],
+            "visual": "sweat macro"
+          },
+          {
+            "text": "But the real cause is the Heat Dome.",
+            "shots": [
+              {
+                "words": "But the real cause",
+                "scene": "Person looking up at a bright sky",
+                "camera": "close-up",
+                "fx": []
+              },
+              {
+                "words": "is the Heat Dome.",
+                "scene": "Glowing red hemisphere covering a city",
+                "camera": "extreme wide",
+                "fx": [
+                  "stars"
+                ]
+              }
+            ],
+            "visual": "red dome"
+          },
+          {
+            "text": "A massive lid of high pressure pushes air down and compresses it.",
+            "shots": [
+              {
+                "words": "A massive lid of high pressure",
+                "scene": "Translucent glass plate pressing down on clouds",
+                "camera": "wide",
+                "fx": []
+              },
+              {
+                "words": "pushes air down and compresses it.",
+                "scene": "Air molecules squeezing together tightly",
+                "camera": "macro",
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ],
+            "visual": "air compression"
+          },
+          {
+            "text": "This compression creates a natural pressure cooker that traps heat for weeks.",
+            "shots": [
+              {
+                "words": "This compression creates a natural pressure cooker",
+                "scene": "Metal pressure cooker steaming on a stove",
+                "camera": "close-up",
+                "fx": [
+                  "smoke"
+                ]
+              },
+              {
+                "words": "that traps heat for weeks.",
+                "scene": "Map of a region glowing neon orange",
+                "camera": "wide",
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ],
+            "visual": "pressure cooker"
+          },
+          {
+            "text": "It's a suffocating atmospheric oven you can't escape.",
+            "shots": [
+              {
+                "words": "It's a suffocating atmospheric oven",
+                "scene": "Person standing inside a glowing orange glass box",
+                "camera": "medium",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "you can't escape.",
+                "scene": "Person pushing against a shimmering heat wall",
+                "camera": "wide",
+                "fx": []
+              }
+            ],
+            "visual": "glowing oven"
+          },
+          {
+            "text": "Send this to someone who feels crushed by the summer heat.",
+            "shots": [
+              {
+                "words": "Send this to someone",
+                "scene": "Person fanning themselves with cardboard",
+                "camera": "medium",
+                "fx": []
+              },
+              {
+                "words": "who feels crushed by the summer heat.",
+                "scene": "Smartphone screen with a chat bubble",
+                "camera": "close-up",
+                "fx": []
+              }
+            ],
+            "visual": "fanning heat"
+          },
+          {
+            "text": "That's why you feel that invisible weight on your shoulders.",
+            "shots": [
+              {
+                "words": "That's why you feel that invisible weight",
+                "scene": "Person slumped under blinding golden light",
+                "camera": "low angle",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "on your shoulders.",
+                "scene": "Close-up of shoulders with heat distortion",
+                "camera": "close-up",
+                "fx": []
+              }
+            ],
+            "visual": "blinding sun"
+          }
+        ],
+        "title": "Heat Wave Physics: The Invisible Weight",
+        "caption": "Why do some heat waves feel heavier than others? Share this with someone feeling crushed by the heat.",
+        "hashtags": [
+          "heatwave",
+          "climatescience",
+          "physics",
+          "meteorology"
+        ],
+        "platform_hashtags": {
+          "tiktok": [
+            "HeatWaveExplained",
+            "ClimateScience",
+            "LearnOnTikTok",
+            "WeatherFacts"
+          ],
+          "youtube": [
+            "heatwave",
+            "sciencefacts"
+          ],
+          "instagram": [
+            "ExtremeWeather",
+            "ScienceExplained",
+            "HeatWave",
+            "ClimatePhysics"
+          ]
+        }
+      },
+      "ep": null,
+      "date": "2026-12-12T10:22"
+    },
+    "episode": {
+      "n": 1,
+      "ep": {
+        "episode_title": "The Radio Spoke to Me",
+        "sol": 0,
+        "hook_text": "My voice, from tomorrow",
+        "sentences": [
+          {
+            "text": "3:07 a.m. The radio just spoke in my own voice.",
+            "shots": [
+              {
+                "words": "3:07 a.m.",
+                "scene": "Extreme close-up of a vintage brass radio dial glowing red in a dark stone room, light pulsing rhythmically.",
+                "camera": "extreme close-up",
+                "characters": [],
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "The radio just spoke in my own voice.",
+                "scene": "Ivy’s green eyes widen in shock, reflection of the radio light dancing on her face, copper hair blowing slightly from the draft.",
+                "camera": "close-up",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "I’m on Gannet Rock, the last place my grandfather vanished, and this unplugged box is the only thing talking.",
+            "shots": [
+              {
+                "words": "I’m on Gannet Rock, the last place my grandfather vanished,",
+                "scene": "Wide shot of a lonely white-and-red lighthouse on a rocky island, waves crashing violently against the base, moonlight slick on wet stone.",
+                "camera": "wide",
+                "characters": [],
+                "fx": [
+                  "storm",
+                  "stars"
+                ]
+              },
+              {
+                "words": "and this unplugged box is the only thing talking.",
+                "scene": "Insert shot of the radio’s power cord dangling loose in the air, clearly not connected to the wall socket, static buzzing from the speaker.",
+                "camera": "insert",
+                "characters": [],
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "The voice is calm, terrifyingly familiar, and it says: “Don’t light the lamp tomorrow night.”",
+            "shots": [
+              {
+                "words": "The voice is calm, terrifyingly familiar,",
+                "scene": "Close-up of Ivy’s hand gripping the yellow oilskin raincoat, knuckles white, tension in her shoulders as she listens intently.",
+                "camera": "close-up",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": []
+              },
+              {
+                "words": "and it says: “Don’t light the lamp tomorrow night.”",
+                "scene": "Medium shot of the massive Fresnel lens in the dark tower, a single beam sweeping out into the black ocean below.",
+                "camera": "medium",
+                "characters": [],
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "The lens bends light into a beam visible for miles, a beacon that has never failed since 1890.",
+            "shots": [
+              {
+                "words": "The lens bends light into a beam visible for miles,",
+                "scene": "Top-down view of the concentric glass rings of the Fresnel lens, light refracting sharply through each ring, creating a powerful, focused beam.",
+                "camera": "top-down",
+                "characters": [],
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "a beacon that has never failed since 1890.",
+                "scene": "Extreme wide shot of the lighthouse beam cutting through heavy fog, illuminating a small fishing boat far out in the distance.",
+                "camera": "extreme wide",
+                "characters": [],
+                "fx": [
+                  "smoke",
+                  "stars"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Morse the cat kneels on the cold floor, ear twitching, sensing the danger before I even move.",
+            "shots": [
+              {
+                "words": "Morse the cat kneels on the cold floor,",
+                "scene": "Close-up of the black-and-white tuxedo cat sitting perfectly still on stone tiles, amber eyes wide, reflecting the radio’s red glow.",
+                "camera": "close-up",
+                "characters": [
+                  "morse"
+                ],
+                "fx": []
+              },
+              {
+                "words": "ear twitching, sensing the danger before I even move.",
+                "scene": "Insert shot of the cat’s ear jerking sharply, then pulling back to show Ivy’s eyes widening in realization.",
+                "camera": "insert",
+                "characters": [
+                  "morse",
+                  "ivy"
+                ],
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "Then the static snaps, and the voice whispers the nickname only my grandfather ever used.",
+            "shots": [
+              {
+                "words": "Then the static snaps,",
+                "scene": "Close-up of the radio speaker, a sudden burst of white noise visualized as a ripple in the air around it.",
+                "camera": "close-up",
+                "characters": [],
+                "fx": [
+                  "sparks"
+                ]
+              },
+              {
+                "words": "and the voice whispers the nickname only my grandfather ever used.",
+                "scene": "Ivy’s face drops in horror, tears welling in her green eyes, the yellow raincoat collar standing up as if she’s shivering.",
+                "camera": "extreme close-up",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Who knows that name besides the dead?",
+            "shots": [
+              {
+                "words": "Who knows that name besides the dead?",
+                "scene": "Low angle shot of the empty cellar door below, the handle turning slowly on its own, shadows lengthening across the stone floor.",
+                "camera": "low angle",
+                "characters": [],
+                "fx": [
+                  "smoke"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Follow for part 2.",
+            "shots": [
+              {
+                "words": "Follow for part 2.",
+                "scene": "Ivy’s hand reaching out to touch the cold radio, the screen fading to black just before her fingers make contact.",
+                "camera": "close-up",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ]
+          }
+        ],
+        "fact": "A Fresnel lens uses concentric rings of glass to bend light into a powerful, focused beam visible far out at sea.",
+        "recap": "Ivy receives a radio message in her own voice on her first night on Gannet Rock, warning her not to light the lamp. The voice knows a secret nickname only her missing grandfather used, revealing the signal is personal and dangerous.",
+        "title": "The Radio Knows My Secret",
+        "caption": "The radio spoke my name in my own voice. Would you answer the call?",
+        "hashtags": [
+          "lighthousekeeper",
+          "northatlantic",
+          "mysterystory",
+          "fresnellens",
+          "spookystory"
+        ],
+        "platform_hashtags": {
+          "tiktok": [
+            "storytime",
+            "mysterytok",
+            "scifi",
+            "lore"
+          ],
+          "youtube": [
+            "shorts",
+            "mystery"
+          ],
+          "instagram": [
+            "reels",
+            "mystery",
+            "ocean",
+            "vibes"
+          ]
+        }
+      },
+      "series": "signal-from-tomorrow",
+      "date": "2026-12-12T10:22",
+      "frames": {
+        "96549119a35629": "20261212-plan-96549119a35629.png",
+        "38ed4699eeab19": "20261212-plan-38ed4699eeab19.png",
+        "386fe12e5d3d7f": "20261212-plan-386fe12e5d3d7f.png",
+        "03b8fd1d77489c": "20261212-plan-03b8fd1d77489c.png",
+        "cc359cb168fb73": "20261212-plan-cc359cb168fb73.png",
+        "e068548e58c693": "20261212-plan-e068548e58c693.png",
+        "af7e1a5c5281cd": "20261212-plan-af7e1a5c5281cd.png",
+        "58e5a3d7eb02f0": "20261212-plan-58e5a3d7eb02f0.png",
+        "c1b4cb1259092e": "20261212-plan-c1b4cb1259092e.png",
+        "cc52df423437b1": "20261212-plan-cc52df423437b1.png",
+        "d237a0afc9d436": "20261212-plan-d237a0afc9d436.png",
+        "5891b38c56d11a": "20261212-plan-5891b38c56d11a.png",
+        "35eed55adb3e93": "20261212-plan-35eed55adb3e93.png",
+        "41e686e2d113ea": "20261212-plan-41e686e2d113ea.png"
+      }
     }
   },
   "laptop_job": {
-    "date": "2026-12-11T23:35",
+    "date": "2026-12-12T10:22",
     "width": 544,
     "height": 960,
     "videos": [
@@ -984,100 +1429,140 @@
         "name": "standalone",
         "shots": [
           {
-            "key": "1d58058d6eb1e5",
-            "words": "In 1833,",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Vintage a flurry of blank paper pages flips backward rapidly past aged 1833 a rolled-up blank paper a rolled-up blank paper The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Vintage calendar flips backward rapidly past aged 1833 newspaper headlines. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 37,
+            "key": "7938dad06dba74",
+            "words": "Ever feel like extreme heat",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: Person wiping sweat in shimmering air The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Person wiping sweat in shimmering air. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4100
           },
           {
-            "key": "c6515442ba5216",
-            "words": "the entire night sky caught fire.",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Atmosphere ablaze with thousands of crisscrossing glowing fireballs The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Atmosphere ablaze with thousands of crisscrossing glowing fireballs. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 57,
+            "key": "723705fd8be628",
+            "words": "is a physical weight?",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: low angle shot. Scene: Person hunched over as if carrying a heavy load The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Person hunched over as if carrying a heavy load. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4101
           },
           {
-            "key": "46fbccfaf6add9",
-            "words": "Earth plowed directly through",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Globe hurtling through space into an illuminated dense wall of space debris The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Globe hurtling through space into an illuminated dense wall of space debris. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 45,
+            "key": "b2d111aea0b0f1",
+            "words": "High humidity",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: wide shot. Scene: Thick white mist in a jungle The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Thick white mist in a jungle. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 37,
             "seed": 4102
           },
           {
-            "key": "8a5cf50d1bfbe8",
-            "words": "a dense filament shed by Comet Tempel-Tuttle.",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Glowing comet trailing a thick braided ribbon of cosmic gravel The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Glowing comet trailing a thick braided ribbon of cosmic gravel. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "9beaacfda316cd",
+            "words": "stops your sweat from evaporating,",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: Macro view of a still sweat bead on skin The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Macro view of a still sweat bead on skin. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4103
           },
           {
-            "key": "243a4a3226bdaf",
-            "words": "Over seventy thousand meteors fell every hour,",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: low angle shot. Scene: Continuous blinding rain of white-hot meteors streaking across the dark zenith The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Continuous blinding rain of white-hot meteors streaking across the dark zenith. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "0704ab48e73b20",
+            "words": "trapping heat against your skin.",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: Red heat map of human skin The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Red heat map of human skin. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4104
           },
           {
-            "key": "0818da333b1ef0",
-            "words": "convincing panicked witnesses that judgment day had arrived.",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Nineteenth-century townspeople kneeling on church steps praying toward the illuminated sky The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Nineteenth-century townspeople kneeling on church steps praying toward the illuminated sky. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 69,
+            "key": "74645c22c6d902",
+            "words": "But the real cause",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: Person looking up at a bright sky The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Person looking up at a bright sky. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4105
           },
           {
-            "key": "bb1c088ec0fd33",
-            "words": "Planetary gravity herds these tiny particles",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Gas giant Jupiter pulling dispersed cometary particles into a narrow tight band The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Gas giant Jupiter pulling dispersed cometary particles into a narrow tight band. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 57,
+            "key": "e78e84e2067d0c",
+            "words": "is the Heat Dome.",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: extreme wide shot. Scene: Glowing red hemisphere covering a city The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Glowing red hemisphere covering a city. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: sweeping aerial fly-through. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4106
           },
           {
-            "key": "0731dd836d1bbe",
-            "words": "into concentrated streams that can sandblast spacecraft.",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme close-up shot. Scene: High-speed space grit chipping away at reflective satellite hull in orbit The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. High-speed space grit chipping away at reflective satellite hull in orbit. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "29ce0132ebfa74",
+            "words": "A massive lid of high pressure",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: wide shot. Scene: Translucent glass plate pressing down on clouds The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Translucent glass plate pressing down on clouds. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4107
           },
           {
-            "key": "619ab69e08b6c1",
-            "words": "Today, astronomers track these debris clouds",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Scientist monitoring 3D orbital simulation screens glowing with simple coloured shapes The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Scientist monitoring 3D orbital simulation screens showing cometary debris trajectories. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "key": "fa4cef8cf53cc6",
+            "words": "pushes air down and compresses it.",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: Air molecules squeezing together tightly The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Air molecules squeezing together tightly. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
             "frames": 57,
             "seed": 4108
           },
           {
-            "key": "ffd80bfa652b41",
-            "words": "to protect critical satellites from total destruction.",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Orbital communications satellite angling its solar arrays away from incoming debris path The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Orbital communications satellite angling its solar arrays away from incoming debris path. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "key": "acdfd0b0ffc859",
+            "words": "This compression creates a natural pressure cooker",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: Metal pressure cooker steaming on a stove The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Metal pressure cooker steaming on a stove. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
             "frames": 65,
             "seed": 4109
           },
           {
-            "key": "a61753a3aa9d16",
-            "words": "Which would scare you more:",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Human silhouette looking up in shock toward glowing night clouds The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Human silhouette looking up in shock toward glowing night clouds. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "key": "b2b0f75076ffd0",
+            "words": "that traps heat for weeks.",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: wide shot. Scene: Map of a region glowing neon orange The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Map of a region glowing neon orange. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
             "frames": 49,
             "seed": 4110
           },
           {
-            "key": "c569a7bc5caa4f",
-            "words": "a burning sky or a silent satellite blackout?",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Split screen glowing with simple coloured shapes The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Split screen displaying violent meteor shower beside modern city plunged into sudden darkness. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 69,
+            "key": "ea9971ec23cee6",
+            "words": "It's a suffocating atmospheric oven",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: Person standing inside a glowing orange glass box The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Person standing inside a glowing orange glass box. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4111
+          },
+          {
+            "key": "36c07445bc2a43",
+            "words": "you can't escape.",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: wide shot. Scene: Person pushing against a shimmering heat wall The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Person pushing against a shimmering heat wall. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 37,
+            "seed": 4112
+          },
+          {
+            "key": "7dfcdae0476c52",
+            "words": "Send this to someone",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: Person fanning themselves with cardboard The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Person fanning themselves with cardboard. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
+            "seed": 4113
+          },
+          {
+            "key": "bc4ba2739db6dc",
+            "words": "who feels crushed by the summer heat.",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: Smartphone screen glowing with simple coloured shapes The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Smartphone screen with a chat bubble. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4114
+          },
+          {
+            "key": "50ae45513d6efc",
+            "words": "That's why you feel that invisible weight",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: low angle shot. Scene: Person slumped under blinding golden light The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Person slumped under blinding golden light. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4115
+          },
+          {
+            "key": "9f3961ba1aa75f",
+            "words": "on your shoulders.",
+            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: Close-up of shoulders with heat distortion The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs. No real famous people or brands.",
+            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Close-up of shoulders with heat distortion. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 37,
+            "seed": 4116
           }
         ]
       },
@@ -1317,6 +1802,123 @@
             "seed": 4128
           }
         ]
+      },
+      {
+        "name": "episode",
+        "shots": [
+          {
+            "key": "96549119a35629",
+            "words": "3:07 a.m.",
+            "image": "20261212-plan-96549119a35629.png",
+            "frames": 37,
+            "seed": 6100,
+            "motion": "3D animated film style. Extreme close-up of a vintage brass radio dial glowing red in a dark stone room, light pulsing rhythmically.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "38ed4699eeab19",
+            "words": "The radio just spoke in my own voice.",
+            "image": "20261212-plan-38ed4699eeab19.png",
+            "frames": 69,
+            "seed": 6101,
+            "motion": "3D animated film style. Ivy’s green eyes widen in shock, reflection of the radio light dancing on her face, copper hair blowing slightly from the draft.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "386fe12e5d3d7f",
+            "words": "I’m on Gannet Rock, the last place my grandfather vanished,",
+            "image": "20261212-plan-386fe12e5d3d7f.png",
+            "frames": 69,
+            "seed": 6102,
+            "motion": "3D animated film style. Wide shot of a lonely white-and-red lighthouse on a rocky island, waves crashing violently against the base, moonlight slick on wet stone.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: steady dolly forward. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "03b8fd1d77489c",
+            "words": "and this unplugged box is the only thing talking.",
+            "image": "20261212-plan-03b8fd1d77489c.png",
+            "frames": 69,
+            "seed": 6103,
+            "motion": "3D animated film style. Insert shot of the radio’s power cord dangling loose in the air, clearly not connected to the wall socket, static buzzing from the speaker.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "cc359cb168fb73",
+            "words": "The voice is calm, terrifyingly familiar,",
+            "image": "20261212-plan-cc359cb168fb73.png",
+            "frames": 57,
+            "seed": 6104,
+            "motion": "3D animated film style. Close-up of Ivy’s hand gripping the yellow oilskin raincoat, knuckles white, tension in her shoulders as she listens intently.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "e068548e58c693",
+            "words": "and it says: “Don’t light the lamp tomorrow night.”",
+            "image": "20261212-plan-e068548e58c693.png",
+            "frames": 69,
+            "seed": 6105,
+            "motion": "3D animated film style. Medium shot of the massive Fresnel lens in the dark tower, a single beam sweeping out into the black ocean below.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle handheld drift. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "af7e1a5c5281cd",
+            "words": "The lens bends light into a beam visible for miles,",
+            "image": "20261212-plan-af7e1a5c5281cd.png",
+            "frames": 69,
+            "seed": 6106,
+            "motion": "3D animated film style. Top-down view of the concentric glass rings of the Fresnel lens, light refracting sharply through each ring, creating a powerful, focused beam.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow overhead rotation. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "58e5a3d7eb02f0",
+            "words": "a beacon that has never failed since 1890.",
+            "image": "20261212-plan-58e5a3d7eb02f0.png",
+            "frames": 69,
+            "seed": 6107,
+            "motion": "3D animated film style. Extreme wide shot of the lighthouse beam cutting through heavy fog, illuminating a small fishing boat far out in the distance.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: sweeping aerial fly-through. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "c1b4cb1259092e",
+            "words": "Morse the cat kneels on the cold floor,",
+            "image": "20261212-plan-c1b4cb1259092e.png",
+            "frames": 69,
+            "seed": 6108,
+            "motion": "3D animated film style. Close-up of the black-and-white tuxedo cat sitting perfectly still on stone tiles, amber eyes wide, reflecting the radio’s red glow.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "cc52df423437b1",
+            "words": "ear twitching, sensing the danger before I even move.",
+            "image": "20261212-plan-cc52df423437b1.png",
+            "frames": 69,
+            "seed": 6109,
+            "motion": "3D animated film style. Insert shot of the cat’s ear jerking sharply, then pulling back to show Ivy’s eyes widening in realization.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "d237a0afc9d436",
+            "words": "Then the static snaps,",
+            "image": "20261212-plan-d237a0afc9d436.png",
+            "frames": 45,
+            "seed": 6110,
+            "motion": "3D animated film style. Close-up of the radio speaker, a sudden burst of white noise visualized as a ripple in the air around it.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "5891b38c56d11a",
+            "words": "and the voice whispers the nickname only my grandfather ever used.",
+            "image": "20261212-plan-5891b38c56d11a.png",
+            "frames": 69,
+            "seed": 6111,
+            "motion": "3D animated film style. Ivy’s face drops in horror, tears welling in her green eyes, the yellow raincoat collar standing up as if she’s shivering.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "35eed55adb3e93",
+            "words": "Who knows that name besides the dead?",
+            "image": "20261212-plan-35eed55adb3e93.png",
+            "frames": 65,
+            "seed": 6112,
+            "motion": "3D animated film style. Low angle shot of the empty cellar door below, the handle turning slowly on its own, shadows lengthening across the stone floor.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow upward tilt. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "41e686e2d113ea",
+            "words": "Follow for part 2.",
+            "image": "20261212-plan-41e686e2d113ea.png",
+            "frames": 45,
+            "seed": 6113,
+            "motion": "3D animated film style. Ivy’s hand reaching out to touch the cold radio, the screen fading to black just before her fingers make contact.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          }
+        ]
       }
     ],
     "voice": {
@@ -1326,8 +1928,8 @@
     "narration": [
       {
         "name": "standalone",
-        "key": "b46deea160dfaf",
-        "text": "In 1833, the entire night sky caught fire. Earth plowed directly through a dense filament shed by Comet Tempel-Tuttle. Over seventy thousand meteors fell every hour, convincing panicked witnesses that judgment day had arrived. Planetary gravity herds these tiny particles into concentrated streams that can sandblast spacecraft. Today, astronomers track these debris clouds to protect critical satellites from total destruction. Which would scare you more: a burning sky or a silent satellite blackout?"
+        "key": "729314a9ae15c7",
+        "text": "Ever feel like extreme heat is a physical weight? High humidity stops your sweat from evaporating, trapping heat against your skin. But the real cause is the Heat Dome. A massive lid of high pressure pushes air down and compresses it. This compression creates a natural pressure cooker that traps heat for weeks. It's a suffocating atmospheric oven you can't escape. Send this to someone who feels crushed by the summer heat. That's why you feel that invisible weight on your shoulders."
       },
       {
         "name": "tiktok",
