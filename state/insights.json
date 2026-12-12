@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-12T18:10Z",
+ "updated": "2026-12-12T21:42Z",
  "posts": [
+  {
+   "id": "6b1dbfc4466ad54a0790a792",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-12T21:42",
+   "title": "Why do some heat waves feel heavier than others? Share this with someone feeling crushed b",
+   "link": "https://www.youtube.com/watch?v=G-xZx804LTw",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-12T21:42"
+  },
   {
    "id": "6b1cb3656424bceeb2f24ac5",
    "platform": "instagram",
@@ -551,6 +566,13 @@
   {
    "date": "2026-12-12",
    "totals": {
+    "youtube": {
+     "posts": 8,
+     "reactions": 3.0,
+     "comments": 0.0,
+     "engagementRate": 38.09,
+     "views": 54.0
+    },
     "instagram": {
      "posts": 7,
      "reactions": 14.0,
@@ -573,13 +595,6 @@
      "reach": 44.0,
      "totalTimeWatched": 240.09,
      "averageTimeWatched": 84.18
-    },
-    "youtube": {
-     "posts": 7,
-     "reactions": 3.0,
-     "comments": 0.0,
-     "engagementRate": 38.09,
-     "views": 54.0
     }
    },
    "youtube_channel": {
