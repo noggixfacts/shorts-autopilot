@@ -12,7 +12,8 @@
     "Stranded on Mars ep 1",
     "Chocolate Microscopic Structure",
     "Meteor Showers: Earth vs Comet Debris",
-    "Great White Shark Electroreception"
+    "Great White Shark Electroreception",
+    "Heat Wave Physics"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -260,6 +261,22 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-12T18:10",
+      "kind": "scratch",
+      "title": "Heat Wave Physics: The Invisible Weight",
+      "topic": "Heat Wave Physics",
+      "file": "20261212-1800-heat-wave-physics-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b1d8e0df30f22d706df0d7b",
+        "youtube": "ok:6b1d8e0d6424bceeb22fd972",
+        "instagram": "ok:6b1d8e0df30f22d706df0d7e"
+      },
+      "voice": "laptop Qwen3-TTS (Aiden)",
+      "quality": [
+        "AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows A close-up smiling shot of the animated boy against a blue sky.; 'PUSHES AIR DOWN' shows Stylized red cartoon microscopic cells or bubbles with faces.; Prominent AI gibberish text 'FREET' rendered onto the map graphic in frame 5; Multiple mismatched and generic visuals (random smiling face in frame 3, cartoon red blood cells/bubbles for atmospheric pressure in frame 4, phone showing unrelated street scene in frame 7))"
+      ]
     }
   ],
   "story": {
@@ -279,47 +296,281 @@
       "recaps": []
     }
   },
-  "held": [],
+  "held": [
+    {
+      "title": "Heat Wave Physics: The Invisible Weight",
+      "tries": 0,
+      "recipe": {
+        "kind": "scratch",
+        "idea": {
+          "topic": "Heat Wave Physics",
+          "hook_text": "Why does heat feel heavy?",
+          "sentences": [
+            {
+              "text": "Ever feel like extreme heat is a physical weight?",
+              "shots": [
+                {
+                  "words": "Ever feel like extreme heat",
+                  "scene": "Person wiping sweat in shimmering air",
+                  "camera": "medium",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "is a physical weight?",
+                  "scene": "Person hunched over as if carrying a heavy load",
+                  "camera": "low angle",
+                  "fx": []
+                }
+              ],
+              "visual": "heat waves"
+            },
+            {
+              "text": "High humidity stops your sweat from evaporating, trapping heat against your skin.",
+              "shots": [
+                {
+                  "words": "High humidity",
+                  "scene": "Thick white mist in a jungle",
+                  "camera": "wide",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "stops your sweat from evaporating,",
+                  "scene": "Macro view of a still sweat bead on skin",
+                  "camera": "macro",
+                  "fx": []
+                },
+                {
+                  "words": "trapping heat against your skin.",
+                  "scene": "Red heat map of human skin",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "sweat macro"
+            },
+            {
+              "text": "But the real cause is the Heat Dome.",
+              "shots": [
+                {
+                  "words": "But the real cause",
+                  "scene": "Person looking up at a bright sky",
+                  "camera": "close-up",
+                  "fx": []
+                },
+                {
+                  "words": "is the Heat Dome.",
+                  "scene": "Glowing red hemisphere covering a city",
+                  "camera": "extreme wide",
+                  "fx": [
+                    "stars"
+                  ]
+                }
+              ],
+              "visual": "red dome"
+            },
+            {
+              "text": "A massive lid of high pressure pushes air down and compresses it.",
+              "shots": [
+                {
+                  "words": "A massive lid of high pressure",
+                  "scene": "Translucent glass plate pressing down on clouds",
+                  "camera": "wide",
+                  "fx": []
+                },
+                {
+                  "words": "pushes air down and compresses it.",
+                  "scene": "Air molecules squeezing together tightly",
+                  "camera": "macro",
+                  "fx": [
+                    "sparks"
+                  ]
+                }
+              ],
+              "visual": "air compression"
+            },
+            {
+              "text": "This compression creates a natural pressure cooker that traps heat for weeks.",
+              "shots": [
+                {
+                  "words": "This compression creates a natural pressure cooker",
+                  "scene": "Metal pressure cooker steaming on a stove",
+                  "camera": "close-up",
+                  "fx": [
+                    "smoke"
+                  ]
+                },
+                {
+                  "words": "that traps heat for weeks.",
+                  "scene": "Map of a region glowing neon orange",
+                  "camera": "wide",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "pressure cooker"
+            },
+            {
+              "text": "It's a suffocating atmospheric oven you can't escape.",
+              "shots": [
+                {
+                  "words": "It's a suffocating atmospheric oven",
+                  "scene": "Person standing inside a glowing orange glass box",
+                  "camera": "medium",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "you can't escape.",
+                  "scene": "Person pushing against a shimmering heat wall",
+                  "camera": "wide",
+                  "fx": []
+                }
+              ],
+              "visual": "glowing oven"
+            },
+            {
+              "text": "Send this to someone who feels crushed by the summer heat.",
+              "shots": [
+                {
+                  "words": "Send this to someone",
+                  "scene": "Person fanning themselves with cardboard",
+                  "camera": "medium",
+                  "fx": []
+                },
+                {
+                  "words": "who feels crushed by the summer heat.",
+                  "scene": "Smartphone screen with a chat bubble",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "fanning heat"
+            },
+            {
+              "text": "That's why you feel that invisible weight on your shoulders.",
+              "shots": [
+                {
+                  "words": "That's why you feel that invisible weight",
+                  "scene": "Person slumped under blinding golden light",
+                  "camera": "low angle",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "on your shoulders.",
+                  "scene": "Close-up of shoulders with heat distortion",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "blinding sun"
+            }
+          ],
+          "title": "Heat Wave Physics: The Invisible Weight",
+          "caption": "Why do some heat waves feel heavier than others? Share this with someone feeling crushed by the heat.",
+          "hashtags": [
+            "heatwave",
+            "climatescience",
+            "physics",
+            "meteorology"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "HeatWaveExplained",
+              "ClimateScience",
+              "LearnOnTikTok",
+              "WeatherFacts"
+            ],
+            "youtube": [
+              "heatwave",
+              "sciencefacts"
+            ],
+            "instagram": [
+              "ExtremeWeather",
+              "ScienceExplained",
+              "HeatWave",
+              "ClimatePhysics"
+            ]
+          },
+          "hook_checked": true
+        },
+        "ep": null,
+        "used": [],
+        "seed_shift": 3000
+      },
+      "problems": [
+        "AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows A close-up smiling shot of the animated boy against a blue sky.; 'PUSHES AIR DOWN' shows Stylized red cartoon microscopic cells or bubbles with faces.; Prominent AI gibberish text 'FREET' rendered onto the map graphic in frame 5; Multiple mismatched and generic visuals (random smiling face in frame 3, cartoon red blood cells/bubbles for atmospheric pressure in frame 4, phone showing unrelated street scene in frame 7))"
+      ],
+      "date": "2026-12-12T18:10"
+    }
+  ],
   "last_run": {
-    "time": "2026-12-12T10:47",
-    "mode": "plan",
+    "time": "2026-12-12T18:10",
+    "mode": "auto",
     "dry_run": false,
     "errors": [],
     "report": [
-      "standalone (single): Heat Wave Physics: The Invisible Weight",
-      "tiktok: Ship Anchors Don't Work How You Think",
-      "episode 1: The Radio Spoke to Me",
-      "laptop job: 60 shots"
+      "Shorts Autopilot run 2026-12-12 18:10 UTC",
+      "• Heat Wave Physics: The Invisible Weight (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  held as draft: AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows A close-up smiling shot of the animated boy against a blue sky.; 'PUSHES AIR DOWN' shows Stylized red cartoon microscopic cells or bubbles with faces.; Prominent AI gibberish text 'FREET' rendered onto the map graphic in frame 5; Multiple mismatched and generic visuals (random smiling face in frame 3, cartoon red blood cells/bubbles for atmospheric pressure in frame 4, phone showing unrelated street scene in frame 7))\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261212-1800-heat-wave-physics-r2.mp4",
+      "Paid pictures today: Cloudflare ~9,600 neurons (~$0.00), Pollinations ~$0.11"
+    ],
+    "insights": [
+      "instagram: 7 posts, reactions 14, comments 0, engagementRate 94.75, views 261, shares 2, saves 4, totalTimeWatched 38.15, averageTimeWatched 70.06, reach 210",
+      "tiktok: 10 posts, reactions 44, comments 0, engagementRate 88.48, views 1450, shares 0, reach 44, totalTimeWatched 240.09, averageTimeWatched 84.18",
+      "youtube: 7 posts, reactions 3, comments 0, engagementRate 38.09, views 54",
+      "top: tiktok 454 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
+      "top: tiktok 274 views - Shooting stars look peaceful, but physics calls them a 130,0",
+      "top: tiktok 273 views - In 1518 a whole city started dancing and couldn't stop. What",
+      "top: tiktok 213 views - Why the new NASA telescope changes everything we know about ",
+      "top: instagram 114 views - Shooting stars look peaceful, but physics calls them a 130,0"
     ],
     "log": [
-      "[10:22:07] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[10:22:07] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30",
-      "[10:23:20] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[10:23:20] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[10:24:54] AI answer from gemma",
-      "[10:24:54] Trends on YouTube Shorts (today's real trend data): ['The Engineering of Underwater Train Tunnels', 'The Physics of Heavy Load Distribution (Trains on Stones)', 'Evolution of Military and Civil Aviation', 'The Microscopic World of Everyday Objects', 'The Science of Color Perception and Colorblindness', 'Celestial Events and Meteor Showers', 'Animal Oddities: The Punch Monkey', 'The Science of Extreme Weather (Heat Waves)']",
-      "[10:24:54] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[10:28:40] AI answer from groq",
-      "[10:28:40] Trends on TikTok (today's real trend data): ['Micron stock price', 'Dell stock', 'Australian heat wave', 'Powerball winner', 'Punch (monkey)', 'Grand Theft Auto VI', 'The Game Awards 2026', 'Christmas market near me']",
-      "[10:28:40] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[10:30:22] AI answer from gemma",
-      "[10:30:22] Trends on Instagram Reels (today's real trend data): ['The Psychology of Primate Social Structures', 'The Chemistry of Early Landscape Photography', 'The Evolution of Open-World Simulation', \"How the Internet's Address System Works (TLDs)\", \"The Physics of 'Heat Domes'\", 'The Invention of One-Click Commerce', 'The Architecture of Ancient Epics', 'The Economics of Global Cinema Scale']",
-      "[10:31:59] AI answer from groq",
-      "[10:31:59] Cross-platform picks: Australian Heat Wave Explained (YT 8/TT 9/IG 8); Punch the Monkey – Primate Problem Solver (YT 7/TT 9/IG 9); The Tech Behind Grand Theft Auto VI (YT 7/TT 9/IG 8); Microscopic World of Everyday Objects (YT 9/TT 8/IG 7); Why Colorblind People See the World Differently (YT 8/TT 8/IG 7); How Underwater Train Tunnels Are Built (YT 9/TT 7/IG 7)",
-      "[10:37:46] AI answer from gemma",
-      "[10:37:46] Writers' room: 3 standalone drafts (groq, openrouter, gemma); judge picked gemma (scores {1: 49.0, 2: 63.0, 3: 72.0}): Draft 3 uses a strong sensory hook and accurate physics to create a satisfying loop, whereas Draft 2 is disqualified for factual inaccuracy regarding the sun's role in heat waves.",
-      "[10:39:34] AI answer from gemma",
-      "[10:39:34] Editor pass applied (82 words). Hook: Ever feel like extreme heat is a physical weight?",
-      "[10:45:38] AI answer from gemma",
-      "[10:45:38] Writers' room: 3 episode drafts (groq, openrouter, gemma); judge picked groq (scores {1: 68.0, 2: 57.0, 3: 59.0}): Draft 1 has the strongest paradoxical hook ('from tomorrow') and avoids the slow character introductions that kill retention in Drafts 2 and 3.",
-      "[10:45:38] Story: Signal from Tomorrow episode 1: The Radio Spoke to Me",
-      "[10:45:46] Saved a new character reference picture for the series",
-      "[10:46:43] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: HTTP 400 {\"errors\":[{\"message\":\"AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (0097d5c8-ecc5-4d1b-a4d8-5739c52fe",
-      "[10:47:29] Planned episode 1: 14 first frames drawn for the laptop",
-      "[10:47:29] Planned: standalone (single): Heat Wave Physics: The Invisible Weight; tiktok: Ship Anchors Don't Work How You Think; episode 1: The Radio Spoke to Me; laptop job: 60 shots"
+      "[17:42:36] Using the planned standalone script (single): Heat Wave Physics: The Invisible Weight",
+      "[17:42:54] Voice: laptop Qwen3-TTS (Aiden), word timings matched 100% of the script",
+      "[17:42:55] Voice pauses tightened: 5 cut, 0.6s shorter",
+      "[17:49:02] Laptop AI video clips used for 17 of 17 shots",
+      "[17:49:02] Standalone pictures: 17 drawn for 17 shots, animated",
+      "[17:49:22] Music: tension (The script describes a suffocating, inescapable heat dome that physically crushes you like a pressure cooker, matching the suspense and danger of extreme heat.)",
+      "[17:50:55] Speech check: 2.6 words/s (end 2.9), 0 missing, 0 extra words",
+      "[17:51:44] AI review: {'hook': 8, 'visual_match': 5, 'polish': 5, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'CAUSE IS THE' shows Close-up of the animated boy smiling into the camera; 'PUSHES AIR DOWN' shows Microscopic cartoon spherical red cells with cartoon eyes floating in space\", \"Prominent AI artifact text 'FREET' rendered on the map in frame 5\", 'Frame 4 uses cartoon blood cell creatures instead of showing atmospheric pressure or air movement', \"Frame 7 abruptly cuts to a smartphone mock-up showing a generic street scene that doesn't fit the narration\"]",
+      "[17:51:44] Quality check FAILED: Heat Wave Physics: The Invisible Weight -> [\"AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows Close-up of the animated boy smiling into the camera; 'PUSHES AIR DOWN' shows Microscopic cartoon spherical red cells with cartoon eyes floating in space; Prominent AI artifact text 'FREET' rendered on the map in frame 5; Frame 4 uses cartoon blood cell creatures instead of showing atmospheric pressure or air movement)\"]",
+      "[17:51:44] Repairing 'Heat Wave Physics: The Invisible Weight' (attempt 1): [\"AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows Close-up of the animated boy smiling into the camera; 'PUSHES AIR DOWN' shows Microscopic cartoon spherical red cells with cartoon eyes floating in space; Prominent AI artifact text 'FREET' rendered on the map in frame 5; Frame 4 uses cartoon blood cell creatures instead of showing atmospheric pressure or air movement)\"]",
+      "[17:51:48] Voice: laptop Qwen3-TTS (Aiden), word timings matched 100% of the script",
+      "[17:51:48] Voice pauses tightened: 5 cut, 0.6s shorter",
+      "[17:57:51] Laptop AI video clips used for 17 of 17 shots",
+      "[17:57:51] Standalone pictures: 17 drawn for 17 shots, animated",
+      "[17:58:23] Music: tension (The script emphasizes an oppressive, suffocating atmospheric trap that creates physical strain and dramatic suspense.)",
+      "[17:59:56] Speech check: 2.6 words/s (end 2.9), 0 missing, 0 extra words",
+      "[18:00:28] AI review: {'hook': 8, 'visual_match': 4, 'polish': 4, 'accuracy': 7} verdict=hold problems=[\"pictures don't match: 'CAUSE IS THE' shows An animated boy smiling and looking sideways against an outdoor sky background.; 'PUSHES AIR DOWN' shows A stylized smiling red cartoon droplet or molecule inside a transparent sphere.\", \"Prominent nonsensical AI text ('FREET') baked into the center of the map frame.\", 'Multiple visual disconnects where generated B-roll does not match the narration (a cute cartoon cell for air pressure, a random phone screen displaying pedestrians, and a generic sm",
+      "[18:00:28] Quality check FAILED: Heat Wave Physics: The Invisible Weight -> [\"AI review: visual_match 4/10, polish 4/10 (pictures don't match: 'CAUSE IS THE' shows An animated boy smiling and looking sideways against an outdoor sky background.; 'PUSHES AIR DOWN' shows A stylized smiling red cartoon droplet or molecule inside a transparent sphere.; Prominent nonsensical AI text ('FREET') baked into the center of the map frame.; Multiple visual disconnects where generated B-roll does not match the narration (a cute cartoon cell for air pressure, a random phone screen displaying pedestrians, and ",
+      "[18:00:28] Repairing 'Heat Wave Physics: The Invisible Weight' (attempt 2): [\"AI review: visual_match 4/10, polish 4/10 (pictures don't match: 'CAUSE IS THE' shows An animated boy smiling and looking sideways against an outdoor sky background.; 'PUSHES AIR DOWN' shows A stylized smiling red cartoon droplet or molecule inside a transparent sphere.; Prominent nonsensical AI text ('FREET') baked into the center of the map frame.; Multiple visual disconnects where generated B-roll does not match the narration (a cute cartoon cell for air pressure, a random phone screen displaying pedestrians, and ",
+      "[18:00:31] Voice: laptop Qwen3-TTS (Aiden), word timings matched 100% of the script",
+      "[18:00:32] Voice pauses tightened: 5 cut, 0.6s shorter",
+      "[18:06:34] Laptop AI video clips used for 17 of 17 shots",
+      "[18:06:34] Standalone pictures: 17 drawn for 17 shots, animated",
+      "[18:07:47] Music: tension (The script describes an oppressive, inescapable atmospheric pressure cooker, demanding an underlying sense of suspense and physical pressure.)",
+      "[18:09:20] Speech check: 2.6 words/s (end 2.8), 0 missing, 0 extra words",
+      "[18:10:12] AI review: {'hook': 7, 'visual_match': 4, 'polish': 5, 'accuracy': 7} verdict=hold problems=[\"pictures don't match: 'CAUSE IS THE' shows A close-up smiling shot of the animated boy against a blue sky.; 'PUSHES AIR DOWN' shows Stylized red cartoon microscopic cells or bubbles with faces.\", \"Prominent AI gibberish text 'FREET' rendered onto the map graphic in frame 5\", 'Multiple mismatched and generic visuals (random smiling face in frame 3, cartoon red blood cells/bubbles for atmospheric pressure in frame 4, phone showing unrelated street scene in frame 7)', 'Inconsistent visual styl",
+      "[18:10:12] Quality check FAILED: Heat Wave Physics: The Invisible Weight -> [\"AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows A close-up smiling shot of the animated boy against a blue sky.; 'PUSHES AIR DOWN' shows Stylized red cartoon microscopic cells or bubbles with faces.; Prominent AI gibberish text 'FREET' rendered onto the map graphic in frame 5; Multiple mismatched and generic visuals (random smiling face in frame 3, cartoon red blood cells/bubbles for atmospheric pressure in frame 4, phone showing unrelated street scene in frame 7))\"]",
+      "[18:10:20] Posting: Heat Wave Physics: The Invisible Weight",
+      "[18:10:20] Buffer channels found: tiktok, instagram, youtube",
+      "[18:10:21]   tiktok: drafted (6b1d8e0df30f22d706df0d7b)",
+      "[18:10:21]   youtube: drafted (6b1d8e0d6424bceeb22fd972)",
+      "[18:10:22]   instagram: drafted (6b1d8e0df30f22d706df0d7e)",
+      "[18:10:22] Shorts Autopilot run 2026-12-12 18:10 UTC\n• Heat Wave Physics: The Invisible Weight (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  held as draft: AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows A close-up smiling shot of the animated boy against a blue sky.; 'PUSHES AIR DOWN' shows Stylized red cartoon microscopic cells or bubbles with faces.; Prominent AI gibberish text 'FREET' rendered onto the map graphic in frame 5; Multiple mismatched and generic visuals (random smiling face in frame 3, cartoon red blood",
+      "[18:10:22] Insights: 24 posts tracked; views by platform {'instagram': 261.0, 'tiktok': 1450.0, 'youtube': 54.0}; YouTube {'subscribers': 4, 'views': 54, 'videos': 6}"
     ]
   },
-  "standalone_count": 5,
+  "standalone_count": 6,
   "trends": {
     "date": "2026-12-12",
     "common": [
@@ -981,211 +1232,6 @@
         }
       },
       "date": "2026-12-11T23:35"
-    },
-    "standalone": {
-      "kind": "single",
-      "idea": {
-        "topic": "Heat Wave Physics",
-        "hook_text": "Why does heat feel heavy?",
-        "sentences": [
-          {
-            "text": "Ever feel like extreme heat is a physical weight?",
-            "shots": [
-              {
-                "words": "Ever feel like extreme heat",
-                "scene": "Person wiping sweat in shimmering air",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "is a physical weight?",
-                "scene": "Person hunched over as if carrying a heavy load",
-                "camera": "low angle",
-                "fx": []
-              }
-            ],
-            "visual": "heat waves"
-          },
-          {
-            "text": "High humidity stops your sweat from evaporating, trapping heat against your skin.",
-            "shots": [
-              {
-                "words": "High humidity",
-                "scene": "Thick white mist in a jungle",
-                "camera": "wide",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "stops your sweat from evaporating,",
-                "scene": "Macro view of a still sweat bead on skin",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "trapping heat against your skin.",
-                "scene": "Red heat map of human skin",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "sweat macro"
-          },
-          {
-            "text": "But the real cause is the Heat Dome.",
-            "shots": [
-              {
-                "words": "But the real cause",
-                "scene": "Person looking up at a bright sky",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "is the Heat Dome.",
-                "scene": "Glowing red hemisphere covering a city",
-                "camera": "extreme wide",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "red dome"
-          },
-          {
-            "text": "A massive lid of high pressure pushes air down and compresses it.",
-            "shots": [
-              {
-                "words": "A massive lid of high pressure",
-                "scene": "Translucent glass plate pressing down on clouds",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "pushes air down and compresses it.",
-                "scene": "Air molecules squeezing together tightly",
-                "camera": "macro",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "air compression"
-          },
-          {
-            "text": "This compression creates a natural pressure cooker that traps heat for weeks.",
-            "shots": [
-              {
-                "words": "This compression creates a natural pressure cooker",
-                "scene": "Metal pressure cooker steaming on a stove",
-                "camera": "close-up",
-                "fx": [
-                  "smoke"
-                ]
-              },
-              {
-                "words": "that traps heat for weeks.",
-                "scene": "Map of a region glowing neon orange",
-                "camera": "wide",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "pressure cooker"
-          },
-          {
-            "text": "It's a suffocating atmospheric oven you can't escape.",
-            "shots": [
-              {
-                "words": "It's a suffocating atmospheric oven",
-                "scene": "Person standing inside a glowing orange glass box",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "you can't escape.",
-                "scene": "Person pushing against a shimmering heat wall",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "glowing oven"
-          },
-          {
-            "text": "Send this to someone who feels crushed by the summer heat.",
-            "shots": [
-              {
-                "words": "Send this to someone",
-                "scene": "Person fanning themselves with cardboard",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "who feels crushed by the summer heat.",
-                "scene": "Smartphone screen with a chat bubble",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "fanning heat"
-          },
-          {
-            "text": "That's why you feel that invisible weight on your shoulders.",
-            "shots": [
-              {
-                "words": "That's why you feel that invisible weight",
-                "scene": "Person slumped under blinding golden light",
-                "camera": "low angle",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "on your shoulders.",
-                "scene": "Close-up of shoulders with heat distortion",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "blinding sun"
-          }
-        ],
-        "title": "Heat Wave Physics: The Invisible Weight",
-        "caption": "Why do some heat waves feel heavier than others? Share this with someone feeling crushed by the heat.",
-        "hashtags": [
-          "heatwave",
-          "climatescience",
-          "physics",
-          "meteorology"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "HeatWaveExplained",
-            "ClimateScience",
-            "LearnOnTikTok",
-            "WeatherFacts"
-          ],
-          "youtube": [
-            "heatwave",
-            "sciencefacts"
-          ],
-          "instagram": [
-            "ExtremeWeather",
-            "ScienceExplained",
-            "HeatWave",
-            "ClimatePhysics"
-          ]
-        }
-      },
-      "ep": null,
-      "date": "2026-12-12T10:22"
     },
     "episode": {
       "n": 1,
