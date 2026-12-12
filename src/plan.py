@@ -9,8 +9,8 @@ If the laptop is off, the posting runs simply use the planned scripts with anima
 import datetime as dt
 import math
 
-from . import laptop, scratch, tiktok
-from .common import State, log
+from . import laptop, scratch, story, tiktok
+from .common import State, log, slug
 
 VOICE = {"speaker": "Aiden", "instruct": (
     "A warm, natural male storyteller narrating a true story short, like a great documentary narrator talking "
@@ -46,6 +46,55 @@ def shots_for(idea: dict, cfg: dict) -> list[dict]:
     return out
 
 
+def _plan_episode(cfg: dict, state: State, planned: dict, today: str, report: list) -> dict | None:
+    """Write the next series episode and draw each shot's first frame now (Cloudflare, from the character
+    reference, so the cast stays consistent); the laptop animates those frames overnight."""
+    import tempfile
+    from pathlib import Path
+    from . import host
+    b = story._bible(cfg)
+    key = slug(b["title"])
+    n = int(state.data.get("story", {}).get(key, {}).get("episode", 0)) + 1
+    pl = planned.get("episode")
+    if not (pl and pl.get("n") == n and pl.get("series") == key):
+        res = story.make(cfg, state, None)          # script only
+        pl = {"n": res["n"], "ep": res["ep"], "series": key, "date": today}
+        planned["episode"] = pl
+    report.append(f"episode {n}: {pl['ep'].get('episode_title', '')}")
+    if pl.get("frames"):
+        frames = pl["frames"]
+    else:
+        ref = story.character_reference(b, cfg)
+        tmp = Path(tempfile.mkdtemp())
+        files, frames = [], {}
+        day = dt.datetime.utcnow().strftime("%Y%m%d")
+        for i, (shot, line) in enumerate(story.shots_of(pl["ep"])):
+            k = laptop.key(shot["scene"])
+            pic = story.draw_shot(b, n, shot, line, cfg, ref, 7000 + n * 50 + i)
+            if pic:
+                f = tmp / f"{day}-plan-{k}.png"
+                f.write_bytes(pic)
+                files.append(f)
+                frames[k] = f.name
+        if files:
+            host.publish(files, cfg)
+        pl["frames"] = frames
+        log(f"Planned episode {n}: {len(frames)} first frames drawn for the laptop")
+    style = str(b.get("style", "")).split(",")[0].strip()
+    shots = []
+    for i, (shot, line) in enumerate(story.shots_of(pl["ep"])):
+        k = laptop.key(shot["scene"])
+        if k not in frames:
+            continue
+        cam = CAMERA_MOVES.get(str(shot.get("camera", "")), "gentle camera motion")
+        shots.append({"key": k, "words": line, "image": frames[k], "frames": _frames(line), "seed": 6100 + i,
+                      "motion": (f"{style}. {story.clean_scene(shot['scene'])}. The scene comes alive with natural, "
+                                 f"lively motion: characters move and react, hair, coats and water move, light "
+                                 f"flickers. The camera keeps moving the whole time: {cam}. Keep every character's "
+                                 f"look exactly the same. Never a still frame. Smooth and cinematic, no text.")})
+    return {"name": "episode", "shots": shots} if shots else None
+
+
 def plan(cfg: dict, state: State) -> list[str]:
     report = []
     planned = state.data.setdefault("planned", {})
@@ -67,6 +116,13 @@ def plan(cfg: dict, state: State) -> list[str]:
     videos = [{"name": "standalone", "shots": shots_for(std["idea"], cfg)}]
     if planned.get("tiktok"):
         videos.append({"name": "tiktok", "shots": shots_for(planned["tiktok"]["idea"], tiktok._cfg(cfg))})
+    try:
+        ep_video = _plan_episode(cfg, state, planned, today, report)
+    except Exception as e:  # noqa: BLE001
+        log(f"Episode planning failed ({e}); the episode run will write and draw it as before")
+        ep_video = None
+    if ep_video:
+        videos.append(ep_video)
     narration = []
     for name, idea in (("standalone", std["idea"]), ("tiktok", (planned.get("tiktok") or {}).get("idea"))):
         if idea:      # exactly the text scratch.build() speaks, so the laptop's recording matches it

@@ -203,7 +203,7 @@ compilation:
 # standalone video. Pictures come only from AI image services (no real footage); if too few can
 # be drawn, the episode waits until the next day and a standalone video is posted instead.
 story:
-  bible: "series/stranded_on_mars.yaml"
+  bible: "series/signal_from_tomorrow.yaml"   # Dec 2026 reboot: replaces Stranded on Mars, made as AI video on the laptop
   # Workers Paid (Dec 2026): FLUX.2 klein 9b keeps the characters closer to the reference than 4b
   # (~$0.015 a picture). It is used only for shots with the character reference; 4b is its backup.
   cf_models: ["@cf/black-forest-labs/flux-2-klein-9b", "@cf/black-forest-labs/flux-2-klein-4b", "@cf/black-forest-labs/flux-1-schnell"]
@@ -216,7 +216,7 @@ story:
     gemini:
       enabled: true
       models: ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
-      voice: "Kore"
+      voice: "Kore"                 # Ivy narrates her own night log
       speed: 1.0
       max_pause: 0.65
       emotion_tags: false

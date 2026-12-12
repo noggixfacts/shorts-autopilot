@@ -21,7 +21,7 @@ from pathlib import Path
 import requests
 import yaml
 
-from . import captions, hooks, llm, motion, music, render, tts, writers
+from . import captions, hooks, laptop, llm, motion, music, render, tts, writers
 from .common import ROOT, State, duration, log, run, slug
 
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -35,7 +35,7 @@ Write EPISODE {n} now.
 This episode's planned beat: {beat}
 Story so far (most recent last):
 {recaps}
-Last sol mentioned: {sol}
+Last time marker mentioned (sol or time): {sol}
 
 {viral}
 (For a series episode the "payoff" is a small reveal mid-episode and the ending is a cliffhanger that
@@ -45,13 +45,13 @@ Rules (these follow how the most-followed short-form series are written):
 - Follow the narration style, mysteries and rules in the bible exactly. Replace {{next}} with {next}.
 - 85 to 110 words in total, 8 to 11 short spoken sentences. Stick to this episode's planned beat;
   never use events, characters or answers planned for later episodes.
-- COLD OPEN, sentence 1 (first 2 seconds): starts with the sol number and drops the viewer straight
+- COLD OPEN, sentence 1 (first 2 seconds): starts with the time marker the bible's narration asks for and drops the viewer straight
   into the action or a shock line, under 12 words. {open_rule}
 - {recap_rule}
 - Escalate fast: every sentence raises the stakes or the mystery. Put ONE clear reversal (good news
   turns bad, or a discovery changes the picture) around the middle. No filler, no scenery chatter.
 - Exactly one real, well-established science fact, explained simply inside the story, never as a lecture.
-- Make viewers care: one honest feeling from Maya and one small warm or funny Bolt moment.
+- Make viewers care: one honest feeling from the hero and one small warm or funny companion moment.
 - CLIFFHANGER: the second-to-last sentence is the cliffhanger from the planned beat (reveal, threat,
   revelation or decision), cut ONE beat before the answer, short and punchy (under 10 words), and it
   must spell out what makes it shocking (e.g. "Fresh footprints outside. Not mine." rather than just
@@ -61,8 +61,8 @@ Rules (these follow how the most-followed short-form series are written):
   for a sentence under 6 words, 2 shots for 6 to 12 words and 3 shots for longer ones (a new
   picture about every 2 seconds, so the video never sits still).
   Each shot must show EXACTLY what is being said at that moment, literally: the event, object or
-  action in the words (a rocket lifting off, a wall of dust hitting the hab, a dead radio screen,
-  frost on a window), not a generic pose. Give each shot:
+  action in the words (a huge wave hitting rocks, a glowing radio dial, a ship in fog, frost on a
+  window), not a generic pose. Give each shot:
   "words": the exact words of the sentence this shot covers (the shots of a sentence together
            cover the whole sentence, in order),
   "scene": one concrete picture for an illustrator (where, what happens, mood, lighting),
@@ -72,23 +72,24 @@ Rules (these follow how the most-followed short-form series are written):
   "fx": moving effects that fit the shot, from: dust, storm, stars, flicker, alarm, smoke, sparks
         ([] if none fit; e.g. a dust storm = storm, a night sky = stars, failing power = flicker).
   Vary the camera and location from shot to shot; never repeat a composition. At least a third of
-  all shots must have no characters (objects, landscape, events, close-ups of equipment). Only show
-  the habitat, rover or solar panels when the words are about them. A flashback of Ellis shows only
-  Ellis. Characters are always DOING the action in the words (running, kneeling, fixing, shielding
-  their face), never just standing and posing. Outdoors, Maya always wears her clear bubble helmet.
+  all shots must have no characters (objects, landscape, events, close-ups of equipment).
+  Characters are always DOING the action in the words (running, kneeling, fixing, shielding
+  their face), never just standing and posing. {shot_rules}
+  Every shot will become a moving AI video clip: describe motion that can happen in about 3 seconds
+  (waves crashing, hair and coat blowing, a light sweeping, someone turning or reaching).
   No text or writing in any picture. Never show writing: no calendars, clocks with numbers, signs, letters, documents, newspapers, books with pages, labelled maps, charts or screens with words or numbers (picture models draw them as gibberish); show the idea with objects, faces, actions and places instead.
 
 Return JSON only:
 {{"episode_title": "3 to 6 words",
   "sol": 0,
   "hook_text": "on-screen hook, max 6 words",
-  "sentences": [{{"text": "...", "shots": [{{"words": "...", "scene": "...", "camera": "close-up", "characters": ["maya"], "fx": ["dust"]}}]}}],
+  "sentences": [{{"text": "...", "shots": [{{"words": "...", "scene": "...", "camera": "close-up", "characters": ["{first}"], "fx": ["storm"]}}]}}],
   "fact": "the real fact used, one sentence",
   "recap": "2 sentences: what happened in this episode, for continuity",
   "title": "max 50 characters: the episode's most intriguing question or shock line, no hashtags",
-  "caption": "1 line teasing the cliffhanger, then a short question viewers will want to answer in the comments (a guess or a choice, e.g. 'Would you trust Bolt?')",
+  "caption": "1 line teasing the cliffhanger, then a short question viewers will want to answer in the comments (a guess or a choice, e.g. 'Would you answer the radio?')",
   "hashtags": ["3 to 5 specific hashtags without #"],
-  "platform_hashtags": {{"tiktok": ["4 tags people search on TikTok, e.g. a story or space community tag like storytime, spacetok, sciencetok"],
+  "platform_hashtags": {{"tiktok": ["4 tags people search on TikTok, e.g. a story or science community tag like storytime, mysterytok, sciencetok"],
                          "youtube": ["2 specific tags people search on YouTube"],
                          "instagram": ["4 specific niche tags for Instagram Reels"]}}}}"""
 
@@ -145,14 +146,15 @@ def _image_prompt(b: dict, scene: str, chars: list[str], camera: str = "", line:
     The spoken line is deliberately NOT put in the prompt: quoted words get drawn as garbled text."""
     who = " ".join(f"Character: {b['characters'][c].strip()}." for c in chars if c in b["characters"])
     if who:
+        refs = " and ".join(str(b["characters"][c]).split(",")[0].split(" a ")[0] for c in _ref_chars(b)) or "the characters"
         cast = (f"{who} Only these characters appear, each exactly once; no other people. Use the reference picture only "
-                "for how Maya and Bolt look; compose a completely new shot with the camera angle, pose, "
+                f"for how {refs} look; compose a completely new shot with the camera angle, pose, "
                 "place and background described in the scene.")
     else:   # no reference is sent for these, so the model must not invent people
         cast = "Nobody is in this shot: no people, astronauts, children, robots or creatures."
     cam = f"Camera: {camera} shot. " if camera else ""
     said = ""
-    world = "World: the planet Mars, rust-red rocky desert, thin butterscotch sky. "
+    world = (str(b.get("world") or "World: the planet Mars, rust-red rocky desert, thin butterscotch sky.")).strip() + " "
     return (f"{b['style'].strip()}. {world}{cam}Scene: {clean_scene(scene)} {said}{cast} "
             "Keep each character's design exactly consistent. Clearly stylised 3D animation, never photorealistic. "
             "Absolutely no text, letters, numbers or words "
@@ -406,26 +408,35 @@ def _blank(data: bytes) -> bool:
         return False
 
 
-REF_PATH = "series/art/reference.png"
+REF_PATH = "series/art/reference.png"     # the Mars series; other series keep their own (ref_path)
+
+
+def _ref_chars(b: dict) -> list[str]:
+    return list(b.get("ref_characters") or ["maya", "bolt"])
+
+
+def ref_path(b: dict) -> str:
+    return b.get("reference_path") or (REF_PATH if slug(b["title"]) == "stranded-on-mars"
+                                       else f"series/art/{slug(b['title'])}-reference.png")
 
 
 def character_reference(b: dict, cfg: dict) -> bytes | None:
     """One saved picture of the main cast, reused for every scene of every episode so the
     characters keep the same look across the whole series."""
-    p = ROOT / REF_PATH
+    p = ROOT / ref_path(b)
     if p.exists() and _is_image(p.read_bytes()):
         return p.read_bytes()
-    prompt = _image_prompt(b, "Character line-up outdoors: the main characters stand side by side facing the camera, "
-                              "full body, clear view of faces and outfits; Maya wears her clear round bubble helmet "
-                              "with her face clearly visible; plain Mars plain behind them",
-                           list(b["characters"])[:2])
+    scene = b.get("reference_scene") or ("Character line-up outdoors: the main characters stand side by side facing the "
+                                         "camera, full body, clear view of faces and outfits; Maya wears her clear round "
+                                         "bubble helmet with her face clearly visible; plain Mars plain behind them")
+    prompt = _image_prompt(b, scene, _ref_chars(b))
     pic = make_picture(prompt, 4242, cfg, None)
     if pic:
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_bytes(pic)
         try:
             from . import host
-            host.save_file(p, REF_PATH, "Save series character reference [skip ci]")
+            host.save_file(p, ref_path(b), "Save series character reference [skip ci]")
             log("Saved a new character reference picture for the series")
         except Exception as e:
             log(f"Character reference not saved to the repo: {e}")
@@ -440,30 +451,76 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
     n = int(prog["episode"]) + 1
     beats = b.get("episodes", [])
     beat = beats[n - 1] if n <= len(beats) else ("Continue the story naturally into a new season: a new real "
-                                                 "Mars danger, a new real science fact, same characters.")
+                                                 "danger or wonder, a new real fact, same characters.")
     cast = _cast(b, n)
     bible_txt = yaml.safe_dump({k: (cast if k == "characters" else b[k]) for k in ("title", "logline", "mysteries", "narration", "characters",
                                                   "setting", "rules") if k in b}, allow_unicode=True, sort_keys=False)
     if n == 1:
         open_rule = "This is the pilot: the premise must be clear and gripping in that first line."
-        recap_rule = ("By sentence 3 a new viewer must know the stakes: who she is, that she is alone on Mars, "
-                      "and the clock (her air).")
+        recap_rule = (b.get("pilot_rule") or "By sentence 3 a new viewer must know the stakes: who the hero is, "
+                      "where they are and what is at stake.")
     else:
         open_rule = ("It picks up the INSTANT after the last cliffhanger: show what she saw or what happened "
                      "next, so returning viewers get their answer right away.")
-        recap_rule = ("Sentence 2 or 3 is a one-line recap woven into the story for new viewers (e.g. 'Left "
-                      "behind on Mars, I have nine sols of air.'), never 'previously on'.")
+        recap_rule = ("Sentence 2 or 3 is a one-line recap woven into the story for new viewers (e.g. "
+                      f"'{b.get('recap_example', 'Every night at 3:07, my radio warns me in my own voice.')}'), never 'previously on'.")
     prompt = PROMPT.format(channel=cfg["channel"].get("name", "our channel"), bible=bible_txt, n=n,
                            open_rule=open_rule, recap_rule=recap_rule,
                            next=n + 1, beat=beat, sol=prog.get("sol", 1), keys=", ".join(cast),
                            recaps="\n".join(f"- Ep {i}: {r}" for i, r in prog["recaps"][-5:]) or "- (first episode)",
-                           viral=hooks.VIRAL_RULES)
-    ep = writers.best_of(prompt, cfg, lambda d: len(d.get("sentences") or []) >= 6, label="episode")
+                           viral=hooks.VIRAL_RULES, first=next(iter(cast), "hero"),
+                           shot_rules=str(b.get("shot_rules") or "").strip())
+    pl = (state.data.get("planned") or {}).get("episode") if workdir is not None else None
+    if pl and pl.get("n") == n and pl.get("series") == key:
+        ep = state.data["planned"].pop("episode")["ep"]
+        log("Using the planned episode script (its shots were animated on the laptop)")
+    else:
+        ep = writers.best_of(prompt, cfg, lambda d: len(d.get("sentences") or []) >= 6, label="episode")
     ep.pop("_improve", None)
     log(f"Story: {b['title']} episode {n}: {ep.get('episode_title', '')}")
     if workdir is None:          # script only (practice "scripttest" mode)
         return {"n": n, "ep": ep}
     return build(b, n, ep, cfg, workdir)
+
+
+def draw_shot(b: dict, n: int, shot: dict, line: str, cfg: dict, ref: bytes | None, seed: int) -> bytes | None:
+    """Draw one episode shot; characters in the reference are drawn from it so they stay consistent."""
+    aliases = b.get("aliases") or {"maya": ("maya", "astronaut", " she ", " her "), "bolt": ("bolt", "robot"),
+                                   "ellis": ("ellis", "commander")}
+    cast = _cast(b, n)
+    chars = [c for c in shot.get("characters", []) if c in cast]
+    text = f" {shot.get('scene', '')} ".lower()
+    for key, names in aliases.items():      # a character named in the scene must be drawn from the reference
+        if key in cast and key not in chars and any(nm in text for nm in names):
+            chars.append(key)
+    use_ref = ref if any(c in _ref_chars(b) for c in chars) else None   # never for side-character-only shots
+    if use_ref:   # a described character who isn't in the reference blends into the lead
+        chars = [c for c in chars if c in _ref_chars(b)]
+    scene = str(shot.get("scene", ""))
+    empty = ""
+    if use_ref:   # backup picture for this shot: the place and objects only, nobody in it
+        bare = scene
+        for names in aliases.values():
+            for nm in names:
+                if nm.strip() and len(nm.strip()) > 3:
+                    bare = re.sub(rf"(?i)\b{re.escape(nm.strip())}('s)?\b", "", bare)
+        empty = _image_prompt(b, "Only the setting and objects, no figures: " + bare, [],
+                              str(shot.get("camera", "")), line)
+    return make_picture(_image_prompt(b, scene, chars, str(shot.get("camera", "")), line),
+                        seed, cfg, use_ref, empty_prompt=empty)
+
+
+def shots_of(ep: dict) -> list[tuple[dict, str]]:
+    """(shot, words) for every shot of an episode script, in order (as build() plans them)."""
+    out = []
+    for s in ep.get("sentences") or []:
+        if not str(s.get("text", "")).strip():
+            continue
+        shots = [x for x in (s.get("shots") or []) if isinstance(x, dict) and x.get("scene")][:3]
+        if not shots:
+            shots = [{"scene": s.get("scene", s["text"]), "characters": s.get("characters", [])}]
+        out += [(x, str(x.get("words") or s["text"])) for x in shots]
+    return out
 
 
 def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int = 0, suffix: str = "") -> dict:
@@ -501,30 +558,22 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
         for shot, c in zip(shots, counts):
             plan.append(((bnd - a) * c / total_w, shot, str(shot.get("words") or s["text"])))
     images: list[Path | None] = []
-    aliases = b.get("aliases") or {"maya": ("maya", "astronaut", " she ", " her "), "bolt": ("bolt", "robot"),
-                                   "ellis": ("ellis", "commander")}
-    cast = _cast(b, n)
+    clips: list[Path | None] = []
     for i, (_, shot, line) in enumerate(plan):
-        chars = [c for c in shot.get("characters", []) if c in cast]
-        text = f" {shot.get('scene', '')} ".lower()
-        for key, names in aliases.items():      # a character named in the scene must be drawn from the reference
-            if key in cast and key not in chars and any(nm in text for nm in names):
-                chars.append(key)
-        use_ref = ref if any(c in ("maya", "bolt") for c in chars) else None   # never for Ellis-only shots
-        if use_ref:   # a described character who isn't in the reference blends into Maya (grey-haired "Maya")
-            chars = [c for c in chars if c in ("maya", "bolt")]
-        scene = str(shot.get("scene", ""))
-        empty = ""
-        if use_ref:   # backup picture for this shot: the place and objects only, nobody in it
-            bare = scene
-            for names in aliases.values():
-                for nm in names:
-                    if nm.strip() and len(nm.strip()) > 3:
-                        bare = re.sub(rf"(?i)\b{re.escape(nm.strip())}('s)?\b", "", bare)
-            empty = _image_prompt(b, "Only the setting and objects, no figures: " + bare, [],
-                                  str(shot.get("camera", "")), line)
-        pic = make_picture(_image_prompt(b, scene, chars, str(shot.get("camera", "")), line),
-                           seed0 + i, cfg, use_ref, empty_prompt=empty)
+        clip = laptop.clip_for(str(shot.get("scene", "")), job)    # AI video made overnight on the laptop
+        if clip:
+            try:
+                img = laptop.first_frame(clip, job / f"scene_{i:02d}.png")
+                if laptop.too_still(clip):
+                    log(f"Laptop clip {i} is almost still; animating its first frame instead")
+                    clip = None
+                images.append(img)
+                clips.append(clip)
+                continue
+            except Exception as e:  # noqa: BLE001
+                log(f"Laptop clip {i} unreadable ({e}); drawing a picture")
+        clips.append(None)
+        pic = draw_shot(b, n, shot, line, cfg, ref, seed0 + i)
         if pic:
             img = job / f"scene_{i:02d}.png"
             img.write_bytes(pic)
@@ -546,6 +595,13 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
         frames = max(round((t0 + seconds) * fps) - round(t0 * fps), 2)
         t0 += seconds
         seg = job / f"seg_{i:02d}.mp4"
+        if i < len(clips) and clips[i]:
+            try:
+                parts.append(laptop.segment(clips[i], frames, seg, cfg, i, last=(i == len(plan) - 1)))
+                moving += 1
+                continue
+            except Exception as e:  # noqa: BLE001
+                log(f"Laptop clip {i} failed ({e}); animating its picture instead")
         try:     # depth parallax camera, punch-in cut and small effects (dust, stars, flicker...)
             fx = motion.pick_fx(shot, line)
             parts.append(motion.animate(img, frames, seg, cfg, i, fx, last=(i == len(plan) - 1)))
@@ -553,6 +609,8 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
         except Exception as e:  # noqa: BLE001
             log(f"Moving shot {i} failed ({e}); using a simple zoom")
             parts.append(image_segment(img, frames / fps, seg, cfg, i))
+    if any(clips):
+        log(f"Laptop AI video clips used for {sum(1 for c in clips if c)} of {len(plan)} episode shots")
     log(f"Story motion: {moving} of {len(plan)} shots with parallax and effects")
     log(f"Story pictures: {len(drawn)} drawn for {len(plan)} shots ({len(sents)} sentences)")
 
