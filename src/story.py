@@ -607,7 +607,9 @@ def test_image(cfg: dict, workdir: Path) -> Path | None:
     b = _bible(cfg)
     prompt = _image_prompt(b, "Maya and Bolt stand side by side outside the white dome habitat, looking "
                               "at a dust storm on the horizon, full body, medium-wide shot", ["maya", "bolt"])
-    pic = make_picture(prompt, 4242, cfg, None)
+    ref = (ROOT / "series/art/reference.png").read_bytes()
+    pic = _cloudflare(prompt, 4242, cfg, ref)       # practice branch only: ask Cloudflare directly
+    log(f"CF TEST: Cloudflare with reference -> {'picture' if pic else 'NO picture'}; spend {_spend_today()}")
     if not pic:
         log("Image test: no image service produced a picture")
         return None
