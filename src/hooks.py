@@ -56,11 +56,16 @@ VIRAL_RULES = """WHAT MAKES THIS GO VIRAL (follow all of it):
   and one detail worth SAVING or re-watching.
 - End so the last line loops back into the first or leaves one question that begs a comment, so viewers
   rewatch or reply; never end on a summary.
-- Talk to one person ("you"), short spoken sentences, no filler, no greeting, no "like and subscribe"."""
+- Talk to one person ("you"), short spoken sentences, no filler, no greeting, no "like and subscribe".
+- RETENTION (they must watch to the very last second): never let a sentence feel like an ending until the
+  real end. Stack open loops: each answer opens a new, bigger question ("...but that wasn't the strangest
+  part."). Put the most surprising image or reveal in the final 3 seconds, not the middle. No wind-down,
+  no recap, no moral at the end. Every 2-3 seconds something new must happen on screen."""
 
 JUDGE = """You are the head of a viral short-video writers' room. Several writers drafted the same video.
 Score each draft from 1 to 10 on: stop_power (would the first 2 seconds stop a scroll?), curiosity
-(an open question that holds until a real payoff), emotion (awe / surprise / tension felt, not told),
+(an open question that holds until a real payoff), retention (would people watch to the very last
+second, or does any line feel like an ending too early?), emotion (awe / surprise / tension felt, not told),
 escalation (each line adds something), payoff (surprising, concrete, satisfying), shareability (a line
 people would send to a friend), loop (ending that invites a rewatch or a comment) and accuracy
 (no doubtful or made-up claims; anything doubtful scores 1-3 here).
@@ -71,7 +76,7 @@ Drafts:
 {drafts}
 
 Return JSON: {{"scores": [{{"draft": 1, "stop_power": 0, "curiosity": 0, "emotion": 0, "escalation": 0,
-"payoff": 0, "shareability": 0, "loop": 0, "accuracy": 0}}], "winner": <draft number>,
+"payoff": 0, "shareability": 0, "loop": 0, "retention": 0, "accuracy": 0}}], "winner": <draft number>,
 "why": "<one sentence>", "improve": ["<up to 3 specific fixes for the winner>"]}}"""
 
 ANGLES = [

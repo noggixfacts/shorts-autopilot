@@ -52,6 +52,8 @@ def _plan_episode(cfg: dict, state: State, planned: dict, today: str, report: li
     import tempfile
     from pathlib import Path
     from . import host
+    from . import series
+    series.rotate_if_done(cfg, state)               # last week's series finished: write a new one
     b = story._bible(cfg)
     key = slug(b["title"])
     n = int(state.data.get("story", {}).get(key, {}).get("episode", 0)) + 1

@@ -55,7 +55,7 @@ Rules (these follow how the most-followed short-form series are written):
 - CLIFFHANGER: the second-to-last sentence is the cliffhanger from the planned beat (reveal, threat,
   revelation or decision), cut ONE beat before the answer, short and punchy (under 10 words), and it
   must spell out what makes it shocking (e.g. "Fresh footprints outside. Not mine." rather than just
-  "Footprints outside."). The last sentence is exactly "Follow for part {next}."
+  "Footprints outside."). {closing}
 - Never answer the cliffhanger or a main mystery early; open a bigger question than you close.
 - For EVERY sentence give "shots": the pictures shown while that sentence is spoken. Use 1 shot
   for a sentence under 6 words, 2 shots for 6 to 12 words and 3 shots for longer ones (a new
@@ -444,6 +444,8 @@ def character_reference(b: dict, cfg: dict) -> bytes | None:
 
 
 def make(cfg: dict, state: State, workdir: Path) -> dict:
+    from . import series
+    series.rotate_if_done(cfg, state)
     b = _bible(cfg)
     st = state.data.setdefault("story", {})
     key = slug(b["title"])
@@ -464,11 +466,15 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
                      "next, so returning viewers get their answer right away.")
         recap_rule = ("Sentence 2 or 3 is a one-line recap woven into the story for new viewers (e.g. "
                       f"'{b.get('recap_example', 'Every night at 3:07, my radio warns me in my own voice.')}'), never 'previously on'.")
+    final = bool(b.get("weekly")) and n >= len(beats)
+    closing = (f'The last sentence is exactly "Follow for part {n + 1}."' if not final else
+               'This is the FINALE: instead of a cliffhanger, the second-to-last sentence is the final twist from the '
+               'planned beat, and the last sentence is exactly "New story next week. Follow."')
     prompt = PROMPT.format(channel=cfg["channel"].get("name", "our channel"), bible=bible_txt, n=n,
                            open_rule=open_rule, recap_rule=recap_rule,
                            next=n + 1, beat=beat, sol=prog.get("sol", 1), keys=", ".join(cast),
                            recaps="\n".join(f"- Ep {i}: {r}" for i, r in prog["recaps"][-5:]) or "- (first episode)",
-                           viral=hooks.VIRAL_RULES, first=next(iter(cast), "hero"),
+                           viral=hooks.VIRAL_RULES, first=next(iter(cast), "hero"), closing=closing,
                            shot_rules=str(b.get("shot_rules") or "").strip())
     pl = (state.data.get("planned") or {}).get("episode") if workdir is not None else None
     if pl and pl.get("n") == n and pl.get("series") == key:
@@ -534,6 +540,9 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
     (job / "script.json").write_text(json.dumps(ep, indent=2, ensure_ascii=False), encoding="utf-8")
 
     vcfg = dict(cfg, voice=dict(cfg["voice"], **cfg.get("story", {}).get("voice", {})))
+    if str(b.get("voice", "")).lower().startswith("male"):        # a male narrator this week
+        vcfg["voice"] = dict(vcfg["voice"], name="en-US-AndrewNeural",
+                             gemini=dict(vcfg["voice"].get("gemini") or {}, voice="Charon"))
     voice = job / "voice.mp3"
     words = tts.speak(" ".join(str(s["text"]).strip() for s in sents), voice, vcfg)
     total = duration(voice) + 0.6
@@ -617,7 +626,8 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
     silent = render.concat(parts, job / "visuals.mp4")
     tag = f"{b.get('short_name', b['title'])} · PART {n}"
     ass = captions.build_ass(words, job / "captions.ass", cfg, hook=ep.get("hook_text", ""), tag=tag,
-                             total=total, outro=f"FOLLOW FOR PART {n + 1}")
+                             total=total, outro=("NEW STORY NEXT WEEK" if b.get("weekly") and n >= len(b.get("episodes") or [])
+                                                 else f"FOLLOW FOR PART {n + 1}"))
     bed = music.for_video(cfg, f"episode {n} of an animated survival-mystery series", ep.get("title", ""),
                           ep.get("sentences", []), total, job / "music.mp3", style=str(b.get("style", "")),
                           voice=str((vcfg["voice"].get("gemini") or {}).get("performance", "")), cliffhanger=True,

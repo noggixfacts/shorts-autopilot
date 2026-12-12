@@ -149,6 +149,8 @@ def main() -> int:
     cfg = load_config()
     state = State()
     story.SPEND = state.data.setdefault("spend", {})   # paid pictures today, shared by the day's runs
+    from . import series
+    series.use_current(cfg, state)                     # this week's series (a new one every 7 episodes)
     work = ROOT / "work"
     work.mkdir(exist_ok=True)
     OUT.mkdir(exist_ok=True)
