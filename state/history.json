@@ -13,7 +13,8 @@
     "Chocolate Microscopic Structure",
     "Meteor Showers: Earth vs Comet Debris",
     "Great White Shark Electroreception",
-    "Heat Wave Physics"
+    "Heat Wave Physics",
+    "The Physics of Ship Anchors"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -277,6 +278,32 @@
       "quality": [
         "AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows A close-up smiling shot of the animated boy against a blue sky.; 'PUSHES AIR DOWN' shows Stylized red cartoon microscopic cells or bubbles with faces.; Prominent AI gibberish text 'FREET' rendered onto the map graphic in frame 5; Multiple mismatched and generic visuals (random smiling face in frame 3, cartoon red blood cells/bubbles for atmospheric pressure in frame 4, phone showing unrelated street scene in frame 7))"
       ]
+    },
+    {
+      "date": "2026-12-12T21:42",
+      "kind": "tiktok",
+      "title": "Ship Anchors Don't Work How You Think",
+      "topic": "The Physics of Ship Anchors",
+      "file": "20261212-2108-the-physics-of-ship-anchors-tiktok.mp4",
+      "results": {
+        "tiktok": "ok:6b1dbfaf669944ad5ff99fc0"
+      },
+      "voice": "laptop Qwen3-TTS (Aiden)",
+      "quality": "passed"
+    },
+    {
+      "date": "2026-12-12T21:42",
+      "kind": "scratch",
+      "title": "Heat Wave Physics: The Invisible Weight",
+      "topic": "Heat Wave Physics",
+      "file": "20261212-2129-heat-wave-physics-r3.mp4",
+      "results": {
+        "tiktok": "ok:6b1dbfba466ad54a0790a00d",
+        "youtube": "ok:6b1dbfc4466ad54a0790a792",
+        "instagram": "ok:6b1dbfc7466ad54a0790a797"
+      },
+      "voice": "laptop Qwen3-TTS (Aiden)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -296,237 +323,22 @@
       "recaps": []
     }
   },
-  "held": [
-    {
-      "title": "Heat Wave Physics: The Invisible Weight",
-      "tries": 0,
-      "recipe": {
-        "kind": "scratch",
-        "idea": {
-          "topic": "Heat Wave Physics",
-          "hook_text": "Why does heat feel heavy?",
-          "sentences": [
-            {
-              "text": "Ever feel like extreme heat is a physical weight?",
-              "shots": [
-                {
-                  "words": "Ever feel like extreme heat",
-                  "scene": "Person wiping sweat in shimmering air",
-                  "camera": "medium",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "is a physical weight?",
-                  "scene": "Person hunched over as if carrying a heavy load",
-                  "camera": "low angle",
-                  "fx": []
-                }
-              ],
-              "visual": "heat waves"
-            },
-            {
-              "text": "High humidity stops your sweat from evaporating, trapping heat against your skin.",
-              "shots": [
-                {
-                  "words": "High humidity",
-                  "scene": "Thick white mist in a jungle",
-                  "camera": "wide",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "stops your sweat from evaporating,",
-                  "scene": "Macro view of a still sweat bead on skin",
-                  "camera": "macro",
-                  "fx": []
-                },
-                {
-                  "words": "trapping heat against your skin.",
-                  "scene": "Red heat map of human skin",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "sweat macro"
-            },
-            {
-              "text": "But the real cause is the Heat Dome.",
-              "shots": [
-                {
-                  "words": "But the real cause",
-                  "scene": "Person looking up at a bright sky",
-                  "camera": "close-up",
-                  "fx": []
-                },
-                {
-                  "words": "is the Heat Dome.",
-                  "scene": "Glowing red hemisphere covering a city",
-                  "camera": "extreme wide",
-                  "fx": [
-                    "stars"
-                  ]
-                }
-              ],
-              "visual": "red dome"
-            },
-            {
-              "text": "A massive lid of high pressure pushes air down and compresses it.",
-              "shots": [
-                {
-                  "words": "A massive lid of high pressure",
-                  "scene": "Translucent glass plate pressing down on clouds",
-                  "camera": "wide",
-                  "fx": []
-                },
-                {
-                  "words": "pushes air down and compresses it.",
-                  "scene": "Air molecules squeezing together tightly",
-                  "camera": "macro",
-                  "fx": [
-                    "sparks"
-                  ]
-                }
-              ],
-              "visual": "air compression"
-            },
-            {
-              "text": "This compression creates a natural pressure cooker that traps heat for weeks.",
-              "shots": [
-                {
-                  "words": "This compression creates a natural pressure cooker",
-                  "scene": "Metal pressure cooker steaming on a stove",
-                  "camera": "close-up",
-                  "fx": [
-                    "smoke"
-                  ]
-                },
-                {
-                  "words": "that traps heat for weeks.",
-                  "scene": "Map of a region glowing neon orange",
-                  "camera": "wide",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "pressure cooker"
-            },
-            {
-              "text": "It's a suffocating atmospheric oven you can't escape.",
-              "shots": [
-                {
-                  "words": "It's a suffocating atmospheric oven",
-                  "scene": "Person standing inside a glowing orange glass box",
-                  "camera": "medium",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "you can't escape.",
-                  "scene": "Person pushing against a shimmering heat wall",
-                  "camera": "wide",
-                  "fx": []
-                }
-              ],
-              "visual": "glowing oven"
-            },
-            {
-              "text": "Send this to someone who feels crushed by the summer heat.",
-              "shots": [
-                {
-                  "words": "Send this to someone",
-                  "scene": "Person fanning themselves with cardboard",
-                  "camera": "medium",
-                  "fx": []
-                },
-                {
-                  "words": "who feels crushed by the summer heat.",
-                  "scene": "Smartphone screen with a chat bubble",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "fanning heat"
-            },
-            {
-              "text": "That's why you feel that invisible weight on your shoulders.",
-              "shots": [
-                {
-                  "words": "That's why you feel that invisible weight",
-                  "scene": "Person slumped under blinding golden light",
-                  "camera": "low angle",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "on your shoulders.",
-                  "scene": "Close-up of shoulders with heat distortion",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "blinding sun"
-            }
-          ],
-          "title": "Heat Wave Physics: The Invisible Weight",
-          "caption": "Why do some heat waves feel heavier than others? Share this with someone feeling crushed by the heat.",
-          "hashtags": [
-            "heatwave",
-            "climatescience",
-            "physics",
-            "meteorology"
-          ],
-          "platform_hashtags": {
-            "tiktok": [
-              "HeatWaveExplained",
-              "ClimateScience",
-              "LearnOnTikTok",
-              "WeatherFacts"
-            ],
-            "youtube": [
-              "heatwave",
-              "sciencefacts"
-            ],
-            "instagram": [
-              "ExtremeWeather",
-              "ScienceExplained",
-              "HeatWave",
-              "ClimatePhysics"
-            ]
-          },
-          "hook_checked": true
-        },
-        "ep": null,
-        "used": [],
-        "seed_shift": 3000
-      },
-      "problems": [
-        "AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows A close-up smiling shot of the animated boy against a blue sky.; 'PUSHES AIR DOWN' shows Stylized red cartoon microscopic cells or bubbles with faces.; Prominent AI gibberish text 'FREET' rendered onto the map graphic in frame 5; Multiple mismatched and generic visuals (random smiling face in frame 3, cartoon red blood cells/bubbles for atmospheric pressure in frame 4, phone showing unrelated street scene in frame 7))"
-      ],
-      "date": "2026-12-12T18:10"
-    }
-  ],
+  "held": [],
   "last_run": {
-    "time": "2026-12-12T18:10",
-    "mode": "auto",
+    "time": "2026-12-12T21:42",
+    "mode": "tiktok",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-12 18:10 UTC",
-      "• Heat Wave Physics: The Invisible Weight (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  held as draft: AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows A close-up smiling shot of the animated boy against a blue sky.; 'PUSHES AIR DOWN' shows Stylized red cartoon microscopic cells or bubbles with faces.; Prominent AI gibberish text 'FREET' rendered onto the map graphic in frame 5; Multiple mismatched and generic visuals (random smiling face in frame 3, cartoon red blood cells/bubbles for atmospheric pressure in frame 4, phone showing unrelated street scene in frame 7))\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261212-1800-heat-wave-physics-r2.mp4",
-      "Paid pictures today: Cloudflare ~9,600 neurons (~$0.00), Pollinations ~$0.11"
+      "Shorts Autopilot run 2026-12-12 21:35 UTC",
+      "• Ship Anchors Don't Work How You Think (tiktok)\n  posted: tiktok\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261212-2108-the-physics-of-ship-anchors-tiktok.mp4",
+      "• Heat Wave Physics: The Invisible Weight (scratch)\n  posted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261212-2129-heat-wave-physics-r3.mp4",
+      "Paid pictures today: Cloudflare ~9,600 neurons (~$0.00), Pollinations ~$0.17"
     ],
     "insights": [
       "instagram: 7 posts, reactions 14, comments 0, engagementRate 94.75, views 261, shares 2, saves 4, totalTimeWatched 38.15, averageTimeWatched 70.06, reach 210",
       "tiktok: 10 posts, reactions 44, comments 0, engagementRate 88.48, views 1450, shares 0, reach 44, totalTimeWatched 240.09, averageTimeWatched 84.18",
-      "youtube: 7 posts, reactions 3, comments 0, engagementRate 38.09, views 54",
+      "youtube: 8 posts, reactions 3, comments 0, engagementRate 38.09, views 54",
       "top: tiktok 454 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
       "top: tiktok 274 views - Shooting stars look peaceful, but physics calls them a 130,0",
       "top: tiktok 273 views - In 1518 a whole city started dancing and couldn't stop. What",
@@ -534,40 +346,38 @@
       "top: instagram 114 views - Shooting stars look peaceful, but physics calls them a 130,0"
     ],
     "log": [
-      "[17:42:36] Using the planned standalone script (single): Heat Wave Physics: The Invisible Weight",
-      "[17:42:54] Voice: laptop Qwen3-TTS (Aiden), word timings matched 100% of the script",
-      "[17:42:55] Voice pauses tightened: 5 cut, 0.6s shorter",
-      "[17:49:02] Laptop AI video clips used for 17 of 17 shots",
-      "[17:49:02] Standalone pictures: 17 drawn for 17 shots, animated",
-      "[17:49:22] Music: tension (The script describes a suffocating, inescapable heat dome that physically crushes you like a pressure cooker, matching the suspense and danger of extreme heat.)",
-      "[17:50:55] Speech check: 2.6 words/s (end 2.9), 0 missing, 0 extra words",
-      "[17:51:44] AI review: {'hook': 8, 'visual_match': 5, 'polish': 5, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'CAUSE IS THE' shows Close-up of the animated boy smiling into the camera; 'PUSHES AIR DOWN' shows Microscopic cartoon spherical red cells with cartoon eyes floating in space\", \"Prominent AI artifact text 'FREET' rendered on the map in frame 5\", 'Frame 4 uses cartoon blood cell creatures instead of showing atmospheric pressure or air movement', \"Frame 7 abruptly cuts to a smartphone mock-up showing a generic street scene that doesn't fit the narration\"]",
-      "[17:51:44] Quality check FAILED: Heat Wave Physics: The Invisible Weight -> [\"AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows Close-up of the animated boy smiling into the camera; 'PUSHES AIR DOWN' shows Microscopic cartoon spherical red cells with cartoon eyes floating in space; Prominent AI artifact text 'FREET' rendered on the map in frame 5; Frame 4 uses cartoon blood cell creatures instead of showing atmospheric pressure or air movement)\"]",
-      "[17:51:44] Repairing 'Heat Wave Physics: The Invisible Weight' (attempt 1): [\"AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows Close-up of the animated boy smiling into the camera; 'PUSHES AIR DOWN' shows Microscopic cartoon spherical red cells with cartoon eyes floating in space; Prominent AI artifact text 'FREET' rendered on the map in frame 5; Frame 4 uses cartoon blood cell creatures instead of showing atmospheric pressure or air movement)\"]",
-      "[17:51:48] Voice: laptop Qwen3-TTS (Aiden), word timings matched 100% of the script",
-      "[17:51:48] Voice pauses tightened: 5 cut, 0.6s shorter",
-      "[17:57:51] Laptop AI video clips used for 17 of 17 shots",
-      "[17:57:51] Standalone pictures: 17 drawn for 17 shots, animated",
-      "[17:58:23] Music: tension (The script emphasizes an oppressive, suffocating atmospheric trap that creates physical strain and dramatic suspense.)",
-      "[17:59:56] Speech check: 2.6 words/s (end 2.9), 0 missing, 0 extra words",
-      "[18:00:28] AI review: {'hook': 8, 'visual_match': 4, 'polish': 4, 'accuracy': 7} verdict=hold problems=[\"pictures don't match: 'CAUSE IS THE' shows An animated boy smiling and looking sideways against an outdoor sky background.; 'PUSHES AIR DOWN' shows A stylized smiling red cartoon droplet or molecule inside a transparent sphere.\", \"Prominent nonsensical AI text ('FREET') baked into the center of the map frame.\", 'Multiple visual disconnects where generated B-roll does not match the narration (a cute cartoon cell for air pressure, a random phone screen displaying pedestrians, and a generic sm",
-      "[18:00:28] Quality check FAILED: Heat Wave Physics: The Invisible Weight -> [\"AI review: visual_match 4/10, polish 4/10 (pictures don't match: 'CAUSE IS THE' shows An animated boy smiling and looking sideways against an outdoor sky background.; 'PUSHES AIR DOWN' shows A stylized smiling red cartoon droplet or molecule inside a transparent sphere.; Prominent nonsensical AI text ('FREET') baked into the center of the map frame.; Multiple visual disconnects where generated B-roll does not match the narration (a cute cartoon cell for air pressure, a random phone screen displaying pedestrians, and ",
-      "[18:00:28] Repairing 'Heat Wave Physics: The Invisible Weight' (attempt 2): [\"AI review: visual_match 4/10, polish 4/10 (pictures don't match: 'CAUSE IS THE' shows An animated boy smiling and looking sideways against an outdoor sky background.; 'PUSHES AIR DOWN' shows A stylized smiling red cartoon droplet or molecule inside a transparent sphere.; Prominent nonsensical AI text ('FREET') baked into the center of the map frame.; Multiple visual disconnects where generated B-roll does not match the narration (a cute cartoon cell for air pressure, a random phone screen displaying pedestrians, and ",
-      "[18:00:31] Voice: laptop Qwen3-TTS (Aiden), word timings matched 100% of the script",
-      "[18:00:32] Voice pauses tightened: 5 cut, 0.6s shorter",
-      "[18:06:34] Laptop AI video clips used for 17 of 17 shots",
-      "[18:06:34] Standalone pictures: 17 drawn for 17 shots, animated",
-      "[18:07:47] Music: tension (The script describes an oppressive, inescapable atmospheric pressure cooker, demanding an underlying sense of suspense and physical pressure.)",
-      "[18:09:20] Speech check: 2.6 words/s (end 2.8), 0 missing, 0 extra words",
-      "[18:10:12] AI review: {'hook': 7, 'visual_match': 4, 'polish': 5, 'accuracy': 7} verdict=hold problems=[\"pictures don't match: 'CAUSE IS THE' shows A close-up smiling shot of the animated boy against a blue sky.; 'PUSHES AIR DOWN' shows Stylized red cartoon microscopic cells or bubbles with faces.\", \"Prominent AI gibberish text 'FREET' rendered onto the map graphic in frame 5\", 'Multiple mismatched and generic visuals (random smiling face in frame 3, cartoon red blood cells/bubbles for atmospheric pressure in frame 4, phone showing unrelated street scene in frame 7)', 'Inconsistent visual styl",
-      "[18:10:12] Quality check FAILED: Heat Wave Physics: The Invisible Weight -> [\"AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows A close-up smiling shot of the animated boy against a blue sky.; 'PUSHES AIR DOWN' shows Stylized red cartoon microscopic cells or bubbles with faces.; Prominent AI gibberish text 'FREET' rendered onto the map graphic in frame 5; Multiple mismatched and generic visuals (random smiling face in frame 3, cartoon red blood cells/bubbles for atmospheric pressure in frame 4, phone showing unrelated street scene in frame 7))\"]",
-      "[18:10:20] Posting: Heat Wave Physics: The Invisible Weight",
-      "[18:10:20] Buffer channels found: tiktok, instagram, youtube",
-      "[18:10:21]   tiktok: drafted (6b1d8e0df30f22d706df0d7b)",
-      "[18:10:21]   youtube: drafted (6b1d8e0d6424bceeb22fd972)",
-      "[18:10:22]   instagram: drafted (6b1d8e0df30f22d706df0d7e)",
-      "[18:10:22] Shorts Autopilot run 2026-12-12 18:10 UTC\n• Heat Wave Physics: The Invisible Weight (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  held as draft: AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows A close-up smiling shot of the animated boy against a blue sky.; 'PUSHES AIR DOWN' shows Stylized red cartoon microscopic cells or bubbles with faces.; Prominent AI gibberish text 'FREET' rendered onto the map graphic in frame 5; Multiple mismatched and generic visuals (random smiling face in frame 3, cartoon red blood",
-      "[18:10:22] Insights: 24 posts tracked; views by platform {'instagram': 261.0, 'tiktok': 1450.0, 'youtube': 54.0}; YouTube {'subscribers': 4, 'views': 54, 'videos': 6}"
+      "[21:08:32] Using the planned TikTok script",
+      "[21:08:32] TikTok video: Ship Anchors Don't Work How You Think (trend: The Physics of Mega-Anchors, 210 words)",
+      "[21:09:00] Voice: laptop Qwen3-TTS (Aiden), word timings matched 99% of the script",
+      "[21:09:00] Voice pauses tightened: 10 cut, 2.2s shorter",
+      "[21:23:58] Laptop AI video clips used for 29 of 29 shots",
+      "[21:23:58] Standalone pictures: 29 drawn for 29 shots, animated",
+      "[21:24:31] Music: wonder (The script reveals a surprising, counterintuitive physics principle that reframes how massive ships anchor, perfectly matching the narrator's awe and curiosity.)",
+      "[21:28:32] Retrying a held video: Heat Wave Physics: The Invisible Weight",
+      "[21:29:08] Shot scenes rewritten to match the words",
+      "[21:29:12] Voice: laptop Qwen3-TTS (Aiden), word timings matched 100% of the script",
+      "[21:29:12] Voice pauses tightened: 5 cut, 0.6s shorter",
+      "[21:30:18] Depth model loaded",
+      "[21:31:41] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[21:31:51] Music: tension (The script describes a suffocating, inescapable atmospheric heat dome, matching a music mood of heavy pressure and suspense.)",
+      "[21:33:55] Speech check: 2.5 words/s (end 2.5), 2 missing, 3 extra words",
+      "[21:34:22] AI review: {'hook': 9, 'visual_match': 8, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
+      "[21:34:22] Quality check passed: Ship Anchors Don't Work How You Think",
+      "[21:34:29] Speech check: 2.6 words/s (end 2.8), 0 missing, 0 extra words",
+      "[21:35:00] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
+      "[21:35:00] Quality check passed: Heat Wave Physics: The Invisible Weight",
+      "[21:38:10] 20261212-2108-the-physics-of-ship-anchors-tiktok.mp4: 64 MB is too big to host; re-encoded at 3921 kbps",
+      "[21:38:14] Hosting 20261212-2108-the-physics-of-ship-anchors-tiktok.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
+      "[21:41:54] 20261212-2108-the-physics-of-ship-anchors-tiktok.mp4: 42 MB is too big to host; re-encoded at 2560 kbps",
+      "[21:42:06] Posting: Ship Anchors Don't Work How You Think",
+      "[21:42:07] Buffer channels found: tiktok, instagram, youtube",
+      "[21:42:17]   tiktok: posted (6b1dbfaf669944ad5ff99fc0)",
+      "[21:42:17] Posting: Heat Wave Physics: The Invisible Weight",
+      "[21:42:28]   tiktok: posted (6b1dbfba466ad54a0790a00d)",
+      "[21:42:30]   youtube: posted (6b1dbfc4466ad54a0790a792)",
+      "[21:42:41]   instagram: posted (6b1dbfc7466ad54a0790a797)",
+      "[21:42:41] Shorts Autopilot run 2026-12-12 21:35 UTC\n• Ship Anchors Don't Work How You Think (tiktok)\n  posted: tiktok\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261212-2108-the-physics-of-ship-anchors-tiktok.mp4\n• Heat Wave Physics: The Invisible Weight (scratch)\n  posted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261212-2129-heat-wave-physics-r3.mp4\nPaid pictures today: Cloudflare ~9,600 neur",
+      "[21:42:41] Insights: 25 posts tracked; views by platform {'youtube': 54.0, 'instagram': 261.0, 'tiktok': 1450.0}; YouTube {'subscribers': 4, 'views': 54, 'videos': 6}"
     ]
   },
   "standalone_count": 6,
@@ -916,323 +726,9 @@
   "spend": {
     "date": "2026-12-12",
     "cf_neurons": 9600,
-    "poll_usd": 0.108
+    "poll_usd": 0.172
   },
   "planned": {
-    "tiktok": {
-      "idea": {
-        "topic": "The Physics of Ship Anchors",
-        "trend": "The Physics of Mega-Anchors",
-        "hook_text": "Ship anchors do NOT stop ships",
-        "sentences": [
-          {
-            "text": "Ship anchors do not stop the ship.",
-            "shots": [
-              {
-                "words": "Ship anchors do not stop the ship.",
-                "scene": "A massive dark iron ship anchor suspended over churning turquoise sea spray, dramatic natural lighting",
-                "camera": "low angle",
-                "fx": [
-                  "storm"
-                ]
-              }
-            ],
-            "visual": "ship anchor drop"
-          },
-          {
-            "text": "You will soon understand why that giant iron claw is useless without one invisible physics trick.",
-            "shots": [
-              {
-                "words": "You will soon understand why that giant iron claw",
-                "scene": "Close view of weathered black steel anchor flukes dripping seawater in harsh overcast daylight",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "is useless without one invisible physics trick.",
-                "scene": "Massive cargo ship hull towering over open ocean waves under heavy grey clouds",
-                "camera": "extreme wide",
-                "fx": []
-              }
-            ],
-            "visual": "cargo ship ocean"
-          },
-          {
-            "text": "When a massive cargo vessel parks in deep water, everyone pictures an anchor biting into ocean rock.",
-            "shots": [
-              {
-                "words": "When a massive cargo vessel parks in deep water,",
-                "scene": "Enormous container ship floating stationary on calm deep navy blue ocean water",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "everyone pictures an anchor biting into ocean rock.",
-                "scene": "Sunlight rays piercing underwater illuminating sharp underwater rocks on the sea bed",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "underwater ocean floor"
-          },
-          {
-            "text": "If steel actually snagged rock like that, violent ocean swells would snap the chain instantly.",
-            "shots": [
-              {
-                "words": "If steel actually snagged rock like that,",
-                "scene": "Tense thick steel chain links under immense pressure groaning against hawse pipe rim",
-                "camera": "close-up",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "violent ocean swells would snap the chain instantly.",
-                "scene": "Massive ocean swells crashing violently against the black bow of a giant vessel",
-                "camera": "wide",
-                "fx": [
-                  "storm"
-                ]
-              }
-            ],
-            "visual": "rough ocean storm"
-          },
-          {
-            "text": "The true stopping power is not the anchor, but the giant chain attached to it.",
-            "shots": [
-              {
-                "words": "The true stopping power is not the anchor,",
-                "scene": "Anchor submerged in murky seabed silt without tension, resting silently",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "but the giant chain attached to it.",
-                "scene": "Colossal forged iron chain links vanishing downward into deep dark water",
-                "camera": "top-down",
-                "fx": []
-              }
-            ],
-            "visual": "massive anchor chain"
-          },
-          {
-            "text": "Each single link of that forged metal can weigh over five hundred pounds.",
-            "shots": [
-              {
-                "words": "Each single link of that forged metal",
-                "scene": "Human worker standing beside a single gargantuan steel chain link showing massive size contrast",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "can weigh over five hundred pounds.",
-                "scene": "Heavy black cast steel chain link resting on industrial wooden dock planking",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "giant steel chain"
-          },
-          {
-            "text": "Sailors feed out three to five times more chain than the actual depth of the ocean floor.",
-            "shots": [
-              {
-                "words": "Sailors feed out three to five times more chain",
-                "scene": "Windlass winch spinning rapidly as heavy chain pours out into foaming ocean water",
-                "camera": "medium",
-                "fx": [
-                  "sparks",
-                  "smoke"
-                ]
-              },
-              {
-                "words": "than the actual depth of the ocean floor.",
-                "scene": "Underwater perspective looking down the dizzying abyss toward the distant seafloor",
-                "camera": "extreme wide",
-                "fx": []
-              }
-            ],
-            "visual": "anchor chain deploying"
-          },
-          {
-            "text": "This dead weight settles flat along the seafloor, forming a massive curve called a catenary line.",
-            "shots": [
-              {
-                "words": "This dead weight settles flat along the seafloor,",
-                "scene": "Endless heavy black chain resting horizontally in thick underwater silt and mud",
-                "camera": "low angle",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "forming a massive curve called a catenary line.",
-                "scene": "Underwater profile showing the sweeping graceful arc of heavy chain hanging in blue water",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "underwater catenary curve"
-          },
-          {
-            "text": "But that is not even the strangest part.",
-            "shots": [
-              {
-                "words": "But that is not",
-                "scene": "Silhouetted silhouette of ship bow cutting through mist at dusk",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "even the strangest part.",
-                "scene": "Deep sea darkness where gentle current sweeps sand across iron chain links",
-                "camera": "close-up",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "dark sea floor"
-          },
-          {
-            "text": "The anchor only acts as a temporary stopper so the chain stays stretched out flat.",
-            "shots": [
-              {
-                "words": "The anchor only acts as a temporary stopper",
-                "scene": "Anchor flukes resting horizontally buried halfway in seabed sand",
-                "camera": "close-up",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "so the chain stays stretched out flat.",
-                "scene": "Straight trail of enormous chain links disappearing into underwater gloom",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "seabed anchor chain"
-          },
-          {
-            "text": "Millions of pounds of wave energy get swallowed entirely by the friction of chain grinding into seabed mud.",
-            "shots": [
-              {
-                "words": "Millions of pounds of wave energy get swallowed entirely",
-                "scene": "Gigantic ship hull pitching gently in heavy ocean swells without drifting backward",
-                "camera": "wide",
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "by the friction of chain grinding into seabed mud.",
-                "scene": "Heavy iron link shifting slightly, displacing underwater sand plumes and silt",
-                "camera": "extreme close-up",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "underwater sand friction"
-          },
-          {
-            "text": "If you pull an anchor straight upward toward the surface, it slips out like a butter knife.",
-            "shots": [
-              {
-                "words": "If you pull an anchor straight upward toward the surface,",
-                "scene": "Anchor lifting vertically from the ocean floor, flukes collapsing backward naturally",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "it slips out like a butter knife.",
-                "scene": "Smooth seabed mud showing clean depression where anchor effortlessly lifted away",
-                "camera": "top-down",
-                "fx": []
-              }
-            ],
-            "visual": "retrieving ship anchor"
-          },
-          {
-            "text": "Ocean engineers solved an impossible problem by realizing you cannot fight violent momentum with rigid strength.",
-            "shots": [
-              {
-                "words": "Ocean engineers solved an impossible problem",
-                "scene": "Modern cargo mega-ship floating safely near rocky harbor mouth during sunset",
-                "camera": "extreme wide",
-                "fx": []
-              },
-              {
-                "words": "by realizing you cannot fight violent momentum with rigid strength.",
-                "scene": "Flexible heavy iron chain links flexing naturally across undulating underwater topography",
-                "camera": "low angle",
-                "fx": []
-              }
-            ],
-            "visual": "maritime engineering ship"
-          },
-          {
-            "text": "You survive by laying down sheer, resting gravity along the ocean floor.",
-            "shots": [
-              {
-                "words": "You survive by laying down sheer,",
-                "scene": "Massive pile of chain links resting inert on ocean sediment",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "resting gravity along the ocean floor.",
-                "scene": "Wide panoramic vista of tranquil deep ocean seabed bathed in ethereal god rays",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "deep ocean seabed"
-          },
-          {
-            "text": "Did you imagine anchors hooked into underwater rocks?",
-            "shots": [
-              {
-                "words": "Did you imagine anchors",
-                "scene": "Massive black anchor hanging quietly from the bow of a moving vessel",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "hooked into underwater rocks?",
-                "scene": "Dramatic silhouette of giant anchor flukes contrasting against shimmering water surface",
-                "camera": "low angle",
-                "fx": []
-              }
-            ],
-            "visual": "ship anchor hanging"
-          }
-        ],
-        "title": "Ship Anchors Don't Work How You Think",
-        "caption": "How a small anchor actually stops a 200,000-ton cargo ship. Did you think anchors hooked into rocks like in cartoons?",
-        "hashtags": [
-          "#physics",
-          "#learnontiktok",
-          "#engineering",
-          "#maritime"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "#physics",
-            "#learnontiktok",
-            "#maritime",
-            "#howitworks",
-            "#didyouknow"
-          ]
-        }
-      },
-      "date": "2026-12-11T23:35"
-    },
     "episode": {
       "n": 1,
       "ep": {
