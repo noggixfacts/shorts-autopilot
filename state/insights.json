@@ -1,20 +1,59 @@
 {
- "updated": "2026-12-12T02:37Z",
+ "updated": "2026-12-12T18:10Z",
  "posts": [
+  {
+   "id": "6b1cb3656424bceeb2f24ac5",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-12T02:38",
+   "title": "In 1833, seventy thousand meteors fell every hour. Today, those same comet trails threaten",
+   "link": "https://www.instagram.com/reel/Dg1P162hko_/",
+   "metrics": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 8.57,
+    "views": 46,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 4.86,
+    "averageTimeWatched": 8.1,
+    "reach": 35
+   },
+   "updated": "2026-12-12T05:00"
+  },
+  {
+   "id": "6b1cb358eb81417f37e6491e",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-12T02:38",
+   "title": "In 1833, seventy thousand meteors fell every hour. Today, those same comet trails threaten",
+   "link": "https://tiktok.com/@noggix.facts/video/7718241062849875208",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-12T02:37"
+  },
   {
    "id": "6b1cb3626424bceeb2f24ac0",
    "platform": "youtube",
    "channel": "Noggix Facts",
    "sent": "2026-12-12T02:37",
    "title": "In 1833, seventy thousand meteors fell every hour. Today, those same comet trails threaten",
-   "link": "https://www.youtube.com/watch?v=QLaiczMJv40",
+   "link": "https://www.youtube.com/shorts/QLaiczMJv40",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0
+    "views": 2
    },
-   "updated": "2026-12-12T02:37"
+   "updated": "2026-12-12T14:58"
   },
   {
    "id": "6b1c6d602db604a508a3dee8",
@@ -43,17 +82,17 @@
    "title": "Shooting stars look peaceful, but physics calls them a 130,000 mph atmospheric collision. ",
    "link": "https://www.instagram.com/reel/Dg0ZqLRoX5s/",
    "metrics": {
-    "reactions": 0,
+    "reactions": 1,
     "comments": 0,
-    "engagementRate": 0,
-    "views": 112,
+    "engagementRate": 0.93,
+    "views": 114,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 13.14,
-    "averageTimeWatched": 7.51,
-    "reach": 106
+    "totalTimeWatched": 14.4,
+    "averageTimeWatched": 8.07,
+    "reach": 107
    },
-   "updated": "2026-12-12T01:00"
+   "updated": "2026-12-12T05:00"
   },
   {
    "id": "6b1c443e8f298016c6581939",
@@ -104,9 +143,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0
+    "views": 3
    },
-   "updated": "2026-12-11T18:44"
+   "updated": "2026-12-12T14:58"
   },
   {
    "id": "6b1aee60469d3ea2d4f25223",
@@ -126,7 +165,7 @@
     "averageTimeWatched": 10.42,
     "reach": 15
    },
-   "updated": "2026-12-12T01:00"
+   "updated": "2026-12-12T05:00"
   },
   {
    "id": "6b1aee537ff66efb3694edb0",
@@ -160,7 +199,7 @@
     "engagementRate": 33.33,
     "views": 3
    },
-   "updated": "2026-12-11T12:45"
+   "updated": "2026-12-12T14:58"
   },
   {
    "id": "6b1a15931299f579c176757c",
@@ -199,7 +238,7 @@
     "averageTimeWatched": 11.7,
     "reach": 14
    },
-   "updated": "2026-12-12T01:00"
+   "updated": "2026-12-12T05:00"
   },
   {
    "id": "6b1a157b40c646cba9885942",
@@ -231,9 +270,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 1
+    "views": 2
    },
-   "updated": "2026-12-11T12:45"
+   "updated": "2026-12-12T14:58"
   },
   {
    "id": "6b19d3a903c5bc798ebd84b7",
@@ -272,7 +311,7 @@
     "averageTimeWatched": 20.52,
     "reach": 18
    },
-   "updated": "2026-12-12T01:00"
+   "updated": "2026-12-12T05:00"
   },
   {
    "id": "6b19d3b4658bb36a5f6a52a0",
@@ -287,7 +326,7 @@
     "engagementRate": 0,
     "views": 2
    },
-   "updated": "2026-12-11T12:45"
+   "updated": "2026-12-12T14:58"
   },
   {
    "id": "6b1999dd5232f4ddc2aeddd7",
@@ -370,7 +409,7 @@
     "averageTimeWatched": 11.25,
     "reach": 21
    },
-   "updated": "2026-12-12T01:00"
+   "updated": "2026-12-12T05:00"
   },
   {
    "id": "6b165a3d85735df213a1b1eb",
@@ -385,7 +424,7 @@
     "engagementRate": 4.76,
     "views": 42
    },
-   "updated": "2026-12-11T12:45"
+   "updated": "2026-12-12T14:58"
   }
  ],
  "history": [
@@ -512,15 +551,20 @@
   {
    "date": "2026-12-12",
    "totals": {
-    "youtube": {
+    "instagram": {
      "posts": 7,
-     "reactions": 3.0,
+     "reactions": 14.0,
      "comments": 0.0,
-     "engagementRate": 38.09,
-     "views": 48.0
+     "engagementRate": 94.75,
+     "views": 261.0,
+     "shares": 2.0,
+     "saves": 4.0,
+     "totalTimeWatched": 38.15,
+     "averageTimeWatched": 70.06,
+     "reach": 210.0
     },
     "tiktok": {
-     "posts": 9,
+     "posts": 10,
      "reactions": 44.0,
      "comments": 0.0,
      "engagementRate": 88.48,
@@ -530,30 +574,25 @@
      "totalTimeWatched": 240.09,
      "averageTimeWatched": 84.18
     },
-    "instagram": {
-     "posts": 6,
-     "reactions": 10.0,
+    "youtube": {
+     "posts": 7,
+     "reactions": 3.0,
      "comments": 0.0,
-     "engagementRate": 85.25,
-     "views": 213.0,
-     "shares": 2.0,
-     "saves": 4.0,
-     "totalTimeWatched": 32.03,
-     "averageTimeWatched": 61.4,
-     "reach": 174.0
+     "engagementRate": 38.09,
+     "views": 54.0
     }
    },
    "youtube_channel": {
     "subscribers": 4,
-    "views": 48,
-    "videos": 5
+    "views": 54,
+    "videos": 6
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
-  "views": 48,
-  "videos": 5
+  "views": 54,
+  "videos": 6
  },
  "notes": []
 }
