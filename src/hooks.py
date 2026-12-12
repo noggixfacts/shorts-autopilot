@@ -177,3 +177,89 @@ def sharpen_opening(d: dict, cfg: dict) -> dict:
     except Exception as e:  # noqa: BLE001
         log(f"Hook guard skipped ({str(e)[:120]})")
     return d
+
+
+# The on-screen hook text is what people scrolling with the sound off read in the first second.
+# Channel numbers (Dec 2026): standalone shorts keep viewers only 5-9 s of ~40 s, and hook texts like
+# "EARTH COLLIDING WITH COMET DEBRIS" or "CHOCOLATE'S SECRET MICROSCOPIC WORLD" just restate the topic.
+# A label gives no reason to stay; a claim, number, contradiction or question does.
+_HOOK_PULL = (r"\?|\d|n't\b|\b(not|never|no|nobody|nothing|none|only|first|last|why|how|who|what|when|where|"
+              r"you|your|stop|wrong|lie|lied|myth|actually|really|truth|real|impossible|illegal|banned|deadly|"
+              r"deadliest|biggest|fastest|oldest|strangest|largest|smallest|loudest|hottest|coldest|"
+              r"million|millions|billion|billions|thousand|thousands|hundred|hundreds|every|zero|half|twice)\b")
+_HOOK_LABEL = (r"\b(explained|science of|physics of|history of|story of|facts?|mystery|overview|world|"
+               r"phenomenon|secrets? of)\b|'s secret\b")
+_STOP = {"the", "a", "an", "of", "in", "on", "at", "to", "and", "or", "for", "with", "vs", "is", "are",
+         "was", "its", "it", "this", "that", "part", "1", "2", "one", "two", "s", "by", "from", "as"}
+
+
+def _content_words(text: str) -> list[str]:
+    import re
+    words = re.findall(r"[a-z0-9]+(?:'[a-z]+)?", str(text or "").lower())
+    out = []
+    for w in words:
+        w = re.sub(r"'s$", "", w)
+        if w and w not in _STOP:
+            out.append(w)
+    return out
+
+
+def weak_hook_text(ht: str, d: dict) -> str:
+    """Why the on-screen hook text is weak ('' when it is fine): missing, too long, or a topic label."""
+    import re
+    ht = str(ht or "").strip()
+    words = ht.split()
+    if not words:
+        return "it is missing"
+    if len(words) > 7:
+        return f"it is {len(words)} words long (max 6)"
+    if re.search(_HOOK_PULL, re.sub(r"\b(1[0-9]|20)[0-9]{2}\b", "", ht), re.I):   # a bare year is still a label
+        return ""
+    ref = set(_content_words(f"{d.get('topic', '')} {d.get('title', '')} {d.get('trend', '')}"))
+    content = _content_words(ht)
+    stems = {w[:5] for w in ref}
+    overlap = sum(1 for w in content if w in ref or w[:5] in stems) / max(len(content), 1)
+    if overlap >= 0.5 or re.search(_HOOK_LABEL, ht, re.I):
+        return "it only restates the topic like a label, with no claim, number, contradiction or question"
+    return ""
+
+
+HOOK_TEXT = """Write the on-screen hook text for a short facts video: the big words shown in the first
+second, read by people scrolling with the sound OFF. They decide in one second whether to stay.
+The current hook text, "{ht}", is weak: {problem}.
+Write a new one: at most 6 words, true to the script, built on its single most surprising concrete
+detail: a number, a contradiction of what people believe, an impossible-sounding claim, or the exact
+question the video answers. It must not repeat the title, must not give away the final payoff, and
+has no hashtags, emojis or quotation marks. Good shapes: "Sharks don't hunt with smell",
+"70,000 meteors fell in one hour", "Anchors don't actually hold ships", "Why did my commander leave me?"
+Title: {title}
+Script: {script}
+Return JSON only: {{"hook_text": "..."}}"""
+
+
+def fix_hook_text(d: dict, cfg: dict) -> dict:
+    """Rewrite a label-like on-screen hook text once per script (remakes keep the checked one).
+    Never raises; keeps the original whenever the rewrite is unusable."""
+    if not isinstance(d, dict) or d.get("hook_checked"):
+        return d
+    d["hook_checked"] = True
+    from .common import log
+    ht = str(d.get("hook_text", "")).strip()
+    problem = weak_hook_text(ht, d)
+    if not problem:
+        return d
+    try:
+        from . import llm
+        sents = d.get("sentences") or []
+        script = " ".join(s.get("text", "") if isinstance(s, dict) else str(s) for s in sents)
+        j = llm.ask_json(HOOK_TEXT.format(ht=ht, problem=problem, title=d.get("title", ""), script=script[:1500]),
+                         cfg, temperature=0.7)
+        new = str((j or {}).get("hook_text", "") if isinstance(j, dict) else "").strip().strip("\"'“”‘’ ")
+        if new and len(new.split()) <= 7 and not weak_hook_text(new, d):
+            log(f"Hook text: {ht!r} was weak ({problem}); now {new!r}")
+            d["hook_text"] = new
+        else:
+            log(f"Hook text: rewrite unusable ({new[:60]!r}); keeping {ht!r}")
+    except Exception as e:  # noqa: BLE001
+        log(f"Hook text check skipped ({str(e)[:120]})")
+    return d

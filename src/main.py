@@ -211,9 +211,15 @@ def main() -> int:
         import json as _json
         from .common import LOG_LINES, STATE_FILE
         report = []
+        from . import hooks as _hooks
+
+        def _hooked(d):              # the on-screen hook check build() runs, so it shows up in practice runs
+            if isinstance(d, dict):
+                _hooks.fix_hook_text(d.get("part1") if isinstance(d.get("part1"), dict) else d, cfg)
+            return d
         for label, fn in (("EPISODE", lambda: story.make(cfg, state, None)),
-                          ("TWO-PARTER", lambda: scratch._checked_two_part(cfg, state)),
-                          ("TIKTOK", lambda: tiktok.write(cfg, state))):
+                          ("TWO-PARTER", lambda: _hooked(scratch._checked_two_part(cfg, state))),
+                          ("TIKTOK", lambda: _hooked(tiktok.write(cfg, state)))):
             try:
                 report.append(f"{label}: " + _json.dumps(fn(), ensure_ascii=False)[:9000])
             except Exception as e:  # noqa: BLE001

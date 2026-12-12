@@ -415,8 +415,9 @@ def build(idea: dict, ep: dict | None, cfg: dict, workdir: Path, avoid=(), suffi
     """Render a finished video from a script. avoid = stock clip ids not to reuse (for remakes);
     seed_shift = draw different pictures (for remakes)."""
     ch = cfg["channel"]
+    hooks.fix_hook_text(idea, cfg)        # label-like on-screen hook -> a claim/number/question (once per script)
     sentences = [s["text"].strip() for s in idea["sentences"] if s.get("text", "").strip()]
-    visuals = [s.get("visual") or idea.get("topic") or ch["niche"]
+    visuals =[s.get("visual") or idea.get("topic") or ch["niche"]
                for s in idea["sentences"] if s.get("text", "").strip()]
 
     name = f"{dt.datetime.utcnow():%Y%m%d-%H%M}-{slug(idea['topic'])}{suffix}"

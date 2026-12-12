@@ -110,7 +110,8 @@ def _cast(b: dict, n: int) -> dict:
 
 
 _QUOTED = re.compile(r"[\"\u201c\u2018'][^\"\u201d\u2019']{2,80}[\"\u201d\u2019']")
-_PRE = r"(?:(?:his|her|their|wall|desk|paper|wooden|old|road|street|shop|warning|handwritten|crumpled|torn)\s+){0,3}"
+_PRE = (r"(?:(?:his|her|their|wall|desk|paper|wooden|old|road|street|shop|warning|handwritten|crumpled|torn|"
+        r"vintage|aged|antique|ancient|yellowed|faded|dusty|giant|huge|(?:1[0-9]|20)[0-9]{2})\s+){0,3}")
 _DET = r"(?:an?|the|his|her|their)\s+"
 _WRITING = [
     (re.compile(r"(?i)\b(screens?|displays?|monitors?|tablets?|phones?|boards?|panels?|readouts?|terminals?)\s+"
@@ -118,7 +119,8 @@ _WRITING = [
      r"\1 glowing with simple coloured shapes"),
     (re.compile(r"(?i),?\s*(?:with|bearing|showing) the (?:words?|text|date|number)\b[^.,;]*"), ""),
     (re.compile(r"(?i)\b(?:" + _DET + r")?" + _PRE + r"calendars?\b(?: pages?)?"), "a flurry of blank paper pages"),
-    (re.compile(r"(?i)\b(?:" + _DET + r")?" + _PRE + r"(?:newspapers?|headlines?)\b"), "a rolled-up blank paper"),
+    (re.compile(r"(?i)\b(?:" + _DET + r")?" + _PRE + r"(?:newspapers?(?:\s+(?:headlines?|pages?|clippings?|front pages?))?|headlines?)\b"),
+     "a rolled-up blank paper"),
     (re.compile(r"(?i)\b" + _DET + _PRE + r"signs?\b"), "a blank wooden signboard"),
     (re.compile(r"(?i)\b(?:" + _DET + r")?" + _PRE + r"(?:documents?|letters?|scrolls? with writing|book pages?)\b"),
      "a sealed envelope"),
