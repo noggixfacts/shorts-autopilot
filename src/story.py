@@ -114,6 +114,9 @@ _PRE = (r"(?:(?:his|her|their|wall|desk|paper|wooden|old|road|street|shop|warnin
         r"vintage|aged|antique|ancient|yellowed|faded|dusty|giant|huge|(?:1[0-9]|20)[0-9]{2})\s+){0,3}")
 _DET = r"(?:an?|the|his|her|their)\s+"
 _WRITING = [
+    # a "split screen showing A and B" is a layout, not a device: keep A and B (it used to become blank colour blocks)
+    (re.compile(r"(?i)\bsplit[- ]screens?\b\s*(?:(?:that\s+)?(?:shows?|showing|of|with|between|comparing)\s+)?"),
+     "side-by-side view of "),
     (re.compile(r"(?i)\b(screens?|displays?|monitors?|tablets?|phones?|boards?|panels?|readouts?|terminals?)\s+"
                 r"(?:that\s+)?(?:shows?|showing|displays?|displaying|reads|reading|says|saying|with)\b[^.,;]*"),
      r"\1 glowing with simple coloured shapes"),
