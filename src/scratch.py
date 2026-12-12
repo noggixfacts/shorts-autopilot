@@ -68,6 +68,11 @@ Write ONE new, original short. Rules:
   "fx": moving effects that fit, from: dust, storm, stars, flicker, alarm, smoke, sparks ([] if none).
   Vary camera and setting from shot to shot. No text, numbers, logos, brands or real famous people
   in any picture; family-friendly, no gore.
+  Abstract ideas (pressure, heat, time, energy, numbers, feelings) get ONE clear concrete visual
+  metaphor a child would instantly link to the words (e.g. "heat dome" = a giant glass dome trapping
+  shimmering heat over a city). When the words say "you" or talk about people in general, show the same
+  host every time, described identically: "Nori, a curious 11-year-old girl with a short black bob,
+  round glasses, a mustard-yellow hoodie and white sneakers". Never a random new face.
   Never show writing: no calendars, clocks with numbers, signs, letters, documents, newspapers, books with pages, labelled maps, charts or screens with words or numbers (picture models draw them as gibberish);
   show the idea with objects, faces, actions and places instead.
 - ALSO for every sentence give "visual" (a backup if pictures can't be drawn): a 1-3 word English stock-footage search query for
@@ -523,7 +528,7 @@ def _picture_prompt(cfg: dict, shot: dict, line: str, style: str = "") -> str:
             "add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, "
             "never photorealistic, never a photograph. Family-friendly, no gore. "
             "Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens "
-            "and signs. No real famous people or brands.")
+            "and signs; every object is plain and unbranded. No real famous people or brands.")
 
 
 def _ai_parts(idea: dict, spans: list[tuple[float, float]], cfg: dict, job: Path, seed_shift: int) -> list[Path] | None:
@@ -656,11 +661,40 @@ def fix_script(script: dict, problems: list[str], cfg: dict, keep: str = "", len
     return script
 
 
+FIX_SHOTS = """These shot descriptions failed a check because the pictures didn't match the words:
+{problems}
+Rewrite ONLY the "scene" of every shot so it literally shows what its "words" say: a concrete subject
+doing the action, or for an abstract idea one clear visual metaphor a child would instantly link to the
+words. When the words say "you" or mean people in general, show the same host every time: "Nori, a
+curious 11-year-old girl with a short black bob, round glasses, a mustard-yellow hoodie and white
+sneakers". No text, logos or writing in any scene. Keep "words", "camera" and "fx" unchanged.
+Return the same JSON with only the scenes changed.
+{script}"""
+
+
+def fix_shots(script: dict, problems: list[str], cfg: dict) -> dict:
+    try:
+        better = llm.ask_json(FIX_SHOTS.format(problems="\n".join(f"- {p}" for p in problems),
+                                               script=json.dumps({"sentences": script["sentences"]}, ensure_ascii=False)),
+                              cfg, temperature=0.5)
+        sents = better.get("sentences") or []
+        if len(sents) == len(script["sentences"]):
+            out = dict(script)
+            out["sentences"] = [dict(o, shots=n.get("shots") or o.get("shots")) for o, n in zip(script["sentences"], sents)]
+            log("Shot scenes rewritten to match the words")
+            return out
+    except Exception as e:  # noqa: BLE001
+        log(f"Shot rewrite skipped: {e}")
+    return script
+
+
 def remake(short: dict, problems: list[str], cfg: dict, workdir: Path, attempt: int) -> dict:
     """Refurbish a video that failed the quality check: fix the script if needed and use fresh footage."""
     r = short["recipe"]
     idea = r["idea"]
     if script_problem(problems):
         idea = fix_script(idea, problems, cfg)
+    if any("don't match" in str(p) or "visual_match" in str(p) for p in problems):
+        idea = fix_shots(idea, problems, cfg)       # new, literal scenes (also means fresh pictures, not the same clips)
     return build(idea, r.get("ep"), cfg, workdir, avoid=r.get("used", []), suffix=f"-r{attempt}",
                  seed_shift=int(r.get("seed_shift", 0)) + 1000 * attempt)
