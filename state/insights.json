@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-13T02:35Z",
+ "updated": "2026-12-13T17:47Z",
  "posts": [
+  {
+   "id": "6b1eda26bee0e9daaef58a11",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-13T17:47",
+   "title": "Instead of drilling underwater, engineers built entire tunnel segments on dry land. Would ",
+   "link": "https://www.youtube.com/watch?v=QLUpwIlrpm8",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-13T17:47"
+  },
+  {
+   "id": "6b1e04412efac0defcf00020",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-13T02:36",
+   "title": "The radio spoke my name in my own voice. Would you answer the call?",
+   "link": "https://tiktok.com/@noggix.facts/video/7718611501157862677",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-13T02:34"
+  },
+  {
+   "id": "6b1e044d74fb13340928ecdc",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-13T02:35",
+   "title": "The radio spoke my name in my own voice. Would you answer the call?",
+   "link": "https://www.instagram.com/reel/Dg30WQYtYIj/",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.99,
+    "views": 107,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 10.84,
+    "averageTimeWatched": 6.44,
+    "reach": 101
+   },
+   "updated": "2026-12-13T05:00"
+  },
   {
    "id": "6b1dbfc7466ad54a0790a797",
    "platform": "instagram",
@@ -9,17 +63,17 @@
    "title": "Why do some heat waves feel heavier than others? Share this with someone feeling crushed b",
    "link": "https://www.instagram.com/reel/Dg3S461C9oJ/",
    "metrics": {
-    "reactions": 1,
+    "reactions": 2,
     "comments": 0,
-    "engagementRate": 0.93,
-    "views": 114,
+    "engagementRate": 1.85,
+    "views": 116,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 9.55,
-    "averageTimeWatched": 5.3,
+    "totalTimeWatched": 10.13,
+    "averageTimeWatched": 5.57,
     "reach": 108
    },
-   "updated": "2026-12-13T00:00"
+   "updated": "2026-12-13T05:00"
   },
   {
    "id": "6b1dbfba466ad54a0790a00d",
@@ -70,9 +124,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0
+    "views": 1
    },
-   "updated": "2026-12-12T21:43"
+   "updated": "2026-12-13T17:17"
   },
   {
    "id": "6b1cb3656424bceeb2f24ac5",
@@ -92,7 +146,7 @@
     "averageTimeWatched": 9.13,
     "reach": 115
    },
-   "updated": "2026-12-13T00:00"
+   "updated": "2026-12-13T05:00"
   },
   {
    "id": "6b1cb358eb81417f37e6491e",
@@ -124,9 +178,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 2
+    "views": 6
    },
-   "updated": "2026-12-12T14:58"
+   "updated": "2026-12-13T17:17"
   },
   {
    "id": "6b1c6d602db604a508a3dee8",
@@ -165,7 +219,7 @@
     "averageTimeWatched": 7.96,
     "reach": 108
    },
-   "updated": "2026-12-13T00:00"
+   "updated": "2026-12-13T05:00"
   },
   {
    "id": "6b1c443e8f298016c6581939",
@@ -218,7 +272,7 @@
     "engagementRate": 0,
     "views": 3
    },
-   "updated": "2026-12-12T14:58"
+   "updated": "2026-12-13T17:17"
   },
   {
    "id": "6b1aee60469d3ea2d4f25223",
@@ -238,7 +292,7 @@
     "averageTimeWatched": 9.99,
     "reach": 16
    },
-   "updated": "2026-12-13T00:00"
+   "updated": "2026-12-13T05:00"
   },
   {
    "id": "6b1aee537ff66efb3694edb0",
@@ -272,7 +326,7 @@
     "engagementRate": 33.33,
     "views": 3
    },
-   "updated": "2026-12-12T14:58"
+   "updated": "2026-12-13T17:17"
   },
   {
    "id": "6b1a15931299f579c176757c",
@@ -311,7 +365,7 @@
     "averageTimeWatched": 11.15,
     "reach": 15
    },
-   "updated": "2026-12-13T00:00"
+   "updated": "2026-12-13T05:00"
   },
   {
    "id": "6b1a157b40c646cba9885942",
@@ -345,7 +399,7 @@
     "engagementRate": 0,
     "views": 2
    },
-   "updated": "2026-12-12T14:58"
+   "updated": "2026-12-13T17:17"
   },
   {
    "id": "6b19d3a903c5bc798ebd84b7",
@@ -384,7 +438,7 @@
     "averageTimeWatched": 19.71,
     "reach": 19
    },
-   "updated": "2026-12-13T00:00"
+   "updated": "2026-12-13T05:00"
   },
   {
    "id": "6b19d3b4658bb36a5f6a52a0",
@@ -399,7 +453,7 @@
     "engagementRate": 0,
     "views": 2
    },
-   "updated": "2026-12-12T14:58"
+   "updated": "2026-12-13T17:17"
   },
   {
    "id": "6b1999dd5232f4ddc2aeddd7",
@@ -482,7 +536,7 @@
     "averageTimeWatched": 11.09,
     "reach": 22
    },
-   "updated": "2026-12-13T00:00"
+   "updated": "2026-12-13T05:00"
   },
   {
    "id": "6b165a3d85735df213a1b1eb",
@@ -497,7 +551,7 @@
     "engagementRate": 4.76,
     "views": 42
    },
-   "updated": "2026-12-12T14:58"
+   "updated": "2026-12-13T17:17"
   }
  ],
  "history": [
@@ -664,20 +718,15 @@
   {
    "date": "2026-12-13",
    "totals": {
-    "instagram": {
-     "posts": 8,
-     "reactions": 16.0,
+    "youtube": {
+     "posts": 9,
+     "reactions": 3.0,
      "comments": 0.0,
-     "engagementRate": 86.16,
-     "views": 469.0,
-     "shares": 2.0,
-     "saves": 4.0,
-     "totalTimeWatched": 60.94,
-     "averageTimeWatched": 74.33,
-     "reach": 403.0
+     "engagementRate": 38.09,
+     "views": 59.0
     },
     "tiktok": {
-     "posts": 12,
+     "posts": 13,
      "reactions": 58.0,
      "comments": 0.0,
      "engagementRate": 89.6,
@@ -687,24 +736,29 @@
      "totalTimeWatched": 368.63,
      "averageTimeWatched": 92.51
     },
-    "youtube": {
-     "posts": 8,
-     "reactions": 3.0,
+    "instagram": {
+     "posts": 9,
+     "reactions": 18.0,
      "comments": 0.0,
-     "engagementRate": 38.09,
-     "views": 54.0
+     "engagementRate": 88.07,
+     "views": 578.0,
+     "shares": 2.0,
+     "saves": 4.0,
+     "totalTimeWatched": 72.36,
+     "averageTimeWatched": 81.04,
+     "reach": 504.0
     }
    },
    "youtube_channel": {
     "subscribers": 4,
-    "views": 54,
+    "views": 59,
     "videos": 7
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
-  "views": 54,
+  "views": 59,
   "videos": 7
  },
  "notes": []
