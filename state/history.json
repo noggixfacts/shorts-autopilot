@@ -16,7 +16,8 @@
     "Heat Wave Physics",
     "The Physics of Ship Anchors",
     "Signal from Tomorrow ep 1",
-    "Underwater Train Tunnels Engineering"
+    "Underwater Train Tunnels Engineering",
+    "Underwater train tunnel engineering"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -334,6 +335,18 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-13T21:16",
+      "kind": "tiktok",
+      "title": "Underwater Train Tunnels: How Freezing Riverbeds Saves Them",
+      "topic": "Underwater train tunnel engineering",
+      "file": "20261213-2101-underwater-train-tunnel-engineering-tiktok.mp4",
+      "results": {
+        "tiktok": "ok:6b1f0b085764005428a04a26"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -360,18 +373,18 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-13T17:47",
-    "mode": "auto",
+    "time": "2026-12-13T21:16",
+    "mode": "tiktok",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-13 17:46 UTC",
-      "• Underwater Tunnels Built Without Any Digging (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261213-1741-underwater-train-tunnels-engineering.mp4",
-      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.05"
+      "Shorts Autopilot run 2026-12-13 21:12 UTC",
+      "• Underwater Train Tunnels: How Freezing Riverbeds Saves Them (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261213-2101-underwater-train-tunnel-engineering-tiktok.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.14"
     ],
     "insights": [
-      "instagram: 9 posts, reactions 18, comments 0, engagementRate 88.07, views 578, shares 2, saves 4, totalTimeWatched 72.36, averageTimeWatched 81.04, reach 504",
-      "tiktok: 13 posts, reactions 58, comments 0, engagementRate 89.6, views 2670, shares 0, reach 584, totalTimeWatched 368.63, averageTimeWatched 92.51",
+      "instagram: 10 posts, reactions 18, comments 0, engagementRate 88.07, views 578, shares 2, saves 4, totalTimeWatched 72.36, averageTimeWatched 81.04, reach 504",
+      "tiktok: 14 posts, reactions 58, comments 0, engagementRate 89.6, views 2670, shares 0, reach 584, totalTimeWatched 368.63, averageTimeWatched 92.51",
       "youtube: 9 posts, reactions 3, comments 0, engagementRate 38.09, views 59",
       "top: tiktok 531 views - Shooting stars look peaceful, but physics calls them a 130,0",
       "top: tiktok 507 views - In 1833, seventy thousand meteors fell every hour. Today, th",
@@ -380,23 +393,24 @@
       "top: tiktok 273 views - In 1518 a whole city started dancing and couldn't stop. What"
     ],
     "log": [
-      "[17:41:55] Using the planned standalone script (two): Underwater Tunnels Built Without Any Digging",
-      "[17:42:18] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[17:42:21] Gemini voice: word timings matched 97% of the script",
-      "[17:42:21] Voice pauses tightened: 3 cut, 0.3s shorter",
-      "[17:43:13] Depth model loaded",
-      "[17:44:05] Standalone pictures: 13 drawn for 13 shots, animated",
-      "[17:44:59] Music: tension (The script focuses on catastrophic flooding dangers and high-stakes engineering risks, ending on an unresolved cliffhanger.)",
-      "[17:46:07] Speech check: 2.3 words/s (end 2.3), 1 missing, 1 extra words",
-      "[17:46:58] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
-      "[17:46:58] Quality check passed: Underwater Tunnels Built Without Any Digging (Part 1)",
-      "[17:47:07] Posting: Underwater Tunnels Built Without Any Digging (Part 1)",
-      "[17:47:07] Buffer channels found: tiktok, instagram, youtube",
-      "[17:47:17]   tiktok: posted (6b1eda1ba50980c69c64de8a)",
-      "[17:47:20]   youtube: posted (6b1eda26bee0e9daaef58a11)",
-      "[17:47:31]   instagram: posted (6b1eda284e5641fbccd854f0)",
-      "[17:47:31] Shorts Autopilot run 2026-12-13 17:46 UTC\n• Underwater Tunnels Built Without Any Digging (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261213-1741-underwater-train-tunnels-engineering.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.05",
-      "[17:47:31] Insights: 31 posts tracked; views by platform {'youtube': 59.0, 'tiktok': 2670.0, 'instagram': 578.0}; YouTube {'subscribers': 4, 'views': 59, 'videos': 7}"
+      "[21:01:03] Using the planned TikTok script",
+      "[21:01:03] TikTok video: Underwater Train Tunnels: How Freezing Riverbeds Saves Them (trend: How Underwater Train Tunnels Are Built, 212 words)",
+      "[21:01:11] Hook text: 'Freezing Riverbeds For Train Tunnels' was weak (it only restates the topic like a label, with no claim, number, contradiction or question); now 'Ice holds back an entire river'",
+      "[21:01:47] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[21:01:56] Gemini voice: word timings matched 97% of the script",
+      "[21:01:56] Voice pauses tightened: 14 cut, 3.2s shorter",
+      "[21:03:45] Depth model loaded",
+      "[21:06:52] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[21:07:03] Music: epic (The video highlights a grand, high-stakes engineering feat where massive subterranean forces are conquered on a monumental scale.)",
+      "[21:11:57] Speech check: 2.5 words/s (end 2.9), 7 missing, 2 extra words",
+      "[21:12:21] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
+      "[21:12:21] Quality check passed: Underwater Train Tunnels: How Freezing Riverbeds Saves Them",
+      "[21:15:40] 20261213-2101-underwater-train-tunnel-engineering-tiktok.mp4: 66 MB is too big to host; re-encoded at 3878 kbps",
+      "[21:15:51] Posting: Underwater Train Tunnels: How Freezing Riverbeds Saves Them",
+      "[21:15:51] Buffer channels found: tiktok, instagram, youtube",
+      "[21:16:03]   tiktok: posted (6b1f0b085764005428a04a26)",
+      "[21:16:03] Shorts Autopilot run 2026-12-13 21:12 UTC\n• Underwater Train Tunnels: How Freezing Riverbeds Saves Them (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261213-2101-underwater-train-tunnel-engineering-tiktok.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.14",
+      "[21:16:03] Insights: 33 posts tracked; views by platform {'instagram': 578.0, 'youtube': 59.0, 'tiktok': 2670.0}; YouTube {'subscribers': 4, 'views': 59, 'videos': 8}"
     ]
   },
   "standalone_count": 7,
@@ -745,353 +759,9 @@
   "spend": {
     "date": "2026-12-13",
     "cf_neurons": 0,
-    "poll_usd": 0.052
+    "poll_usd": 0.14
   },
-  "planned": {
-    "tiktok": {
-      "idea": {
-        "topic": "Underwater train tunnel engineering",
-        "trend": "How Underwater Train Tunnels Are Built",
-        "hook_text": "Freezing Riverbeds For Train Tunnels",
-        "sentences": [
-          {
-            "text": "Engineers freeze the ground beneath rushing rivers just to dig train tunnels.",
-            "shots": [
-              {
-                "words": "Engineers freeze the ground beneath rushing rivers",
-                "scene": "A massive wide river with deep blue swirling currents cutting through a city landscape under a stormy sky.",
-                "camera": "wide",
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "just to dig train tunnels.",
-                "scene": "A circular underground cavern being carved deep inside subterranean bedrock with harsh work lamps illuminating rock.",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "underwater tunnel construction"
-          },
-          {
-            "text": "By the end, you will see how ice holds back millions of tons of water.",
-            "shots": [
-              {
-                "words": "By the end, you will see",
-                "scene": "A hardhat worker looking up at an immense dark subterranean wall with moisture dripping from above.",
-                "camera": "low angle",
-                "fx": []
-              },
-              {
-                "words": "how ice holds back millions of tons of water.",
-                "scene": "A cutaway cross section of a deep river pressing down onto dark muddy earth above a circular tube.",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "river water pressure"
-          },
-          {
-            "text": "Trains cannot cross over water everywhere, forcing crews to dig directly under major riverbeds.",
-            "shots": [
-              {
-                "words": "Trains cannot cross over water everywhere,",
-                "scene": "A sleek modern train speeding along outdoor tracks toward a dark concrete tunnel entrance.",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "forcing crews to dig directly under major riverbeds.",
-                "scene": "Massive river currents churning white foam against dark riverbanks beneath dark rain clouds.",
-                "camera": "wide",
-                "fx": [
-                  "storm"
-                ]
-              }
-            ],
-            "visual": "rushing river water"
-          },
-          {
-            "text": "Saturated mud is deadly because water pressure causes loose silt to collapse inward instantly.",
-            "shots": [
-              {
-                "words": "Saturated mud is deadly",
-                "scene": "Thick black mud and wet gravel sliding down a steep slope in a wet dark cavern.",
-                "camera": "close-up",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "because water pressure causes loose silt to collapse inward instantly.",
-                "scene": "Water bursting through loose riverbed sediment in a dark underground chamber.",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "mud collapse underground"
-          },
-          {
-            "text": "Traditional excavation faces quickly collapse when pressurized water bursts through porous river sediments.",
-            "shots": [
-              {
-                "words": "Traditional excavation faces quickly collapse",
-                "scene": "A massive steel circular cutting wheel of a tunnel machine submerged in murky muddy water.",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "when pressurized water bursts through porous river sediments.",
-                "scene": "Industrial steel cutter teeth jammed with wet river stones and churning muddy slurry.",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "tunnel boring machine"
-          },
-          {
-            "text": "So engineers rely on a radical method called artificial ground freezing.",
-            "shots": [
-              {
-                "words": "So engineers rely on a radical method",
-                "scene": "Industrial engineers in reflective vests examining a network of chilled metal pipes in a dark shaft.",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "called artificial ground freezing.",
-                "scene": "Thick white crystalline frost rapidly creeping across dark wet clay and rock surfaces.",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "frost spreading ice"
-          },
-          {
-            "text": "Crews drive sealed steel pipes deep into the waterlogged soil along the tunnel route.",
-            "shots": [
-              {
-                "words": "Crews drive sealed steel pipes",
-                "scene": "Heavy steel drill rigs slamming long dark metal tubes vertically into soft earth.",
-                "camera": "low angle",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "deep into the waterlogged soil along the tunnel route.",
-                "scene": "A dense grid of vertical steel pipes piercing down into wet black river silt.",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "drilling steel pipes"
-          },
-          {
-            "text": "Then they circulate chilled brine at minus twenty degrees Celsius through the closed network.",
-            "shots": [
-              {
-                "words": "Then they circulate chilled brine",
-                "scene": "High-pressure refrigeration pumps glowing under industrial yellow lights with cold vapor leaking.",
-                "camera": "medium",
-                "fx": [
-                  "smoke"
-                ]
-              },
-              {
-                "words": "at minus twenty degrees Celsius through the closed network.",
-                "scene": "Heavy steel tubes coated in thick white rime frost with icy vapor drifting downward.",
-                "camera": "close-up",
-                "fx": [
-                  "smoke"
-                ]
-              }
-            ],
-            "visual": "freezing pipe frost"
-          },
-          {
-            "text": "Within weeks, the cold turns soupy silt into a massive wall of frozen earth.",
-            "shots": [
-              {
-                "words": "Within weeks, the cold turns soupy silt",
-                "scene": "Wet mud gradually turning pale and stiff as freezing crystals expand outward from chilled steel.",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "into a massive wall of frozen earth.",
-                "scene": "A massive solid wall of frozen black soil glistening like dark polished granite under spotlights.",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "frozen solid earth"
-          },
-          {
-            "text": "Inside this frozen arch, workers carve out the tunnel without a drop of water leaking.",
-            "shots": [
-              {
-                "words": "Inside this frozen arch,",
-                "scene": "A towering semicircular dome of solid ice and frozen gravel looming over empty space.",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "workers carve out the tunnel without a drop of water leaking.",
-                "scene": "A heavy excavator bucket scooping frozen soil chunks under harsh white work lights.",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "excavating tunnel underground"
-          },
-          {
-            "text": "Hydraulic arms bolt watertight precast concrete rings permanently into place.",
-            "shots": [
-              {
-                "words": "Hydraulic arms bolt",
-                "scene": "An enormous cylindrical steel shield advancing slowly into the excavated frozen cavern.",
-                "camera": "low angle",
-                "fx": []
-              },
-              {
-                "words": "watertight precast concrete rings permanently into place.",
-                "scene": "Hydraulic erector arms lifting a curved heavy precast concrete wall segment into the ring.",
-                "camera": "close-up",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "concrete tunnel lining"
-          },
-          {
-            "text": "Every day is critical because refrigeration systems must maintain this subterranean frost.",
-            "shots": [
-              {
-                "words": "Every day is critical",
-                "scene": "A red warning light rotating on an industrial metal wall casting scarlet shadows across steel beams.",
-                "camera": "close-up",
-                "fx": [
-                  "alarm"
-                ]
-              },
-              {
-                "words": "because refrigeration systems must maintain this subterranean frost.",
-                "scene": "Massive industrial chillers vibrating with heavy electrical cables routed across the wet floor.",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "industrial chiller plant"
-          },
-          {
-            "text": "If the ground thaws, the ice softens and rushing water can breach the chamber.",
-            "shots": [
-              {
-                "words": "If the ground thaws, the ice softens",
-                "scene": "Water droplets forming and dripping rapidly from the melting edge of a dark icy ceiling.",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "and rushing water can breach the chamber.",
-                "scene": "A powerful jet of muddy river water blasting through a widening crack in an earth wall.",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "water breach tunnel"
-          },
-          {
-            "text": "Backup generators and thermal sensors monitor the frozen barrier around the clock.",
-            "shots": [
-              {
-                "words": "Backup generators and thermal sensors",
-                "scene": "Rows of massive diesel generators humming in a concrete bunker with exhaust heat shimmering.",
-                "camera": "wide",
-                "fx": [
-                  "smoke"
-                ]
-              },
-              {
-                "words": "monitor the frozen barrier around the clock.",
-                "scene": "A technician pressing a metal thermal probe against a frosted steel pipe buried in soil.",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "backup diesel generator"
-          },
-          {
-            "text": "Once the concrete rings are fully sealed, the chilling stops, letting the riverbed thaw safely.",
-            "shots": [
-              {
-                "words": "Once the concrete rings are fully sealed,",
-                "scene": "A finished circular tunnel lined with gleaming white curved concrete rings locked together.",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "the chilling stops, letting the riverbed thaw safely.",
-                "scene": "Subterranean silt and water surrounding the outside of a watertight reinforced concrete tube.",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "completed train tunnel"
-          },
-          {
-            "text": "Next time you ride beneath a river, would you trust an ice wall?",
-            "shots": [
-              {
-                "words": "Next time you ride beneath a river,",
-                "scene": "A passenger train rushing through a brightly lit underground concrete tunnel at high speed.",
-                "camera": "low angle",
-                "fx": []
-              },
-              {
-                "words": "would you trust an ice wall?",
-                "scene": "A commuter looking out a train window into the dark tunnel blur beneath a massive body of water.",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "train inside tunnel"
-          }
-        ],
-        "title": "Underwater Train Tunnels: How Freezing Riverbeds Saves Them",
-        "caption": "How engineers dig train tunnels under rushing rivers using artificial ground freezing. Would you trust an ice wall holding back an entire river?",
-        "hashtags": [
-          "#Engineering",
-          "#Infrastructure",
-          "#ScienceFacts",
-          "#HowItWorks"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "#Infrastructure",
-            "#EngineeringFacts",
-            "#HowItWorks",
-            "#LearnOnTikTok",
-            "#ScienceTok"
-          ]
-        }
-      },
-      "date": "2026-12-12T23:29"
-    }
-  },
+  "planned": {},
   "laptop_job": {
     "date": "2026-12-12T23:29",
     "width": 544,
