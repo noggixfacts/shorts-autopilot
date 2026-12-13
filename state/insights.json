@@ -1,18 +1,47 @@
 {
- "updated": "2026-12-13T17:47Z",
+ "updated": "2026-12-13T21:16Z",
  "posts": [
+  {
+   "id": "6b1eda284e5641fbccd854f0",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-13T17:48",
+   "title": "Instead of drilling underwater, engineers built entire tunnel segments on dry land. Would ",
+   "link": "https://www.instagram.com/reel/Dg5cxVJKjGD/",
+   "metrics": {},
+   "updated": "2026-12-13T17:47"
+  },
   {
    "id": "6b1eda26bee0e9daaef58a11",
    "platform": "youtube",
    "channel": "Noggix Facts",
    "sent": "2026-12-13T17:47",
    "title": "Instead of drilling underwater, engineers built entire tunnel segments on dry land. Would ",
-   "link": "https://www.youtube.com/watch?v=QLUpwIlrpm8",
+   "link": "https://www.youtube.com/shorts/QLUpwIlrpm8",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
     "views": 0
+   },
+   "updated": "2026-12-13T17:48"
+  },
+  {
+   "id": "6b1eda1ba50980c69c64de8a",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-13T17:47",
+   "title": "Instead of drilling underwater, engineers built entire tunnel segments on dry land. Would ",
+   "link": "https://tiktok.com/@noggix.facts/video/7718846600818265350",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
    },
    "updated": "2026-12-13T17:47"
   },
@@ -718,26 +747,8 @@
   {
    "date": "2026-12-13",
    "totals": {
-    "youtube": {
-     "posts": 9,
-     "reactions": 3.0,
-     "comments": 0.0,
-     "engagementRate": 38.09,
-     "views": 59.0
-    },
-    "tiktok": {
-     "posts": 13,
-     "reactions": 58.0,
-     "comments": 0.0,
-     "engagementRate": 89.6,
-     "views": 2670.0,
-     "shares": 0.0,
-     "reach": 584.0,
-     "totalTimeWatched": 368.63,
-     "averageTimeWatched": 92.51
-    },
     "instagram": {
-     "posts": 9,
+     "posts": 10,
      "reactions": 18.0,
      "comments": 0.0,
      "engagementRate": 88.07,
@@ -747,19 +758,37 @@
      "totalTimeWatched": 72.36,
      "averageTimeWatched": 81.04,
      "reach": 504.0
+    },
+    "youtube": {
+     "posts": 9,
+     "reactions": 3.0,
+     "comments": 0.0,
+     "engagementRate": 38.09,
+     "views": 59.0
+    },
+    "tiktok": {
+     "posts": 14,
+     "reactions": 58.0,
+     "comments": 0.0,
+     "engagementRate": 89.6,
+     "views": 2670.0,
+     "shares": 0.0,
+     "reach": 584.0,
+     "totalTimeWatched": 368.63,
+     "averageTimeWatched": 92.51
     }
    },
    "youtube_channel": {
     "subscribers": 4,
     "views": 59,
-    "videos": 7
+    "videos": 8
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
   "views": 59,
-  "videos": 7
+  "videos": 8
  },
  "notes": []
 }
