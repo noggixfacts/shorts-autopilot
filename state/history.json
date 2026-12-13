@@ -14,7 +14,8 @@
     "Meteor Showers: Earth vs Comet Debris",
     "Great White Shark Electroreception",
     "Heat Wave Physics",
-    "The Physics of Ship Anchors"
+    "The Physics of Ship Anchors",
+    "Signal from Tomorrow ep 1"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -304,6 +305,20 @@
       },
       "voice": "laptop Qwen3-TTS (Aiden)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-13T02:35",
+      "kind": "story",
+      "title": "Signal from Tomorrow Part 1: The Radio Knows My Secret",
+      "topic": "Signal from Tomorrow ep 1",
+      "file": "20261213-0224-signal-from-tomorrow-ep001.mp4",
+      "results": {
+        "tiktok": "ok:6b1e04412efac0defcf00020",
+        "youtube": "ok:6b1e044c2efac0defcf00044",
+        "instagram": "ok:6b1e044d74fb13340928ecdc"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Kore)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -318,33 +333,58 @@
       ]
     },
     "signal-from-tomorrow": {
-      "episode": 0,
+      "episode": 1,
       "sol": 1,
-      "recaps": []
+      "recaps": [
+        [
+          1,
+          "Ivy receives a radio message in her own voice on her first night on Gannet Rock, warning her not to light the lamp. The voice knows a secret nickname only her missing grandfather used, revealing the signal is personal and dangerous."
+        ]
+      ]
     }
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-12T23:43",
-    "mode": "plan",
+    "time": "2026-12-13T02:35",
+    "mode": "story",
     "dry_run": false,
     "errors": [],
     "report": [
-      "standalone (two): Underwater Tunnels Built Without Any Digging",
-      "tiktok: Underwater Train Tunnels: How Freezing Riverbeds Saves Them",
-      "episode 1: The Radio Spoke to Me",
-      "laptop job: 59 shots"
+      "Shorts Autopilot run 2026-12-13 02:34 UTC",
+      "• Signal from Tomorrow Part 1: The Radio Knows My Secret (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261213-0224-signal-from-tomorrow-ep001.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.00"
+    ],
+    "insights": [
+      "instagram: 8 posts, reactions 16, comments 0, engagementRate 86.16, views 469, shares 2, saves 4, totalTimeWatched 60.94, averageTimeWatched 74.33, reach 403",
+      "tiktok: 12 posts, reactions 58, comments 0, engagementRate 89.6, views 2670, shares 0, reach 584, totalTimeWatched 368.63, averageTimeWatched 92.51",
+      "youtube: 8 posts, reactions 3, comments 0, engagementRate 38.09, views 54",
+      "top: tiktok 531 views - Shooting stars look peaceful, but physics calls them a 130,0",
+      "top: tiktok 507 views - In 1833, seventy thousand meteors fell every hour. Today, th",
+      "top: tiktok 454 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
+      "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic",
+      "top: tiktok 273 views - In 1518 a whole city started dancing and couldn't stop. What"
     ],
     "log": [
-      "[23:30:42] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Expecting ',' delimiter: line 44 column 18 (char 1489))",
-      "[23:34:31] Writers' room: 2 two-part drafts (gemini, openrouter); judge picked gemini (scores {1: 68.0, 2: 49.0}): Draft 1 delivers an accurate, mind-bending explanation of immersed-tube engineering, whereas Draft 2 makes doubtful historical claims about Channel Tunnel workers living in saturation chambers on heliox.",
-      "[23:35:41] Fact-check of 'Underwater Train Tunnels Engineering': fix [\"Claiming 'Underwater tunnels were never dug' and 'Underwater train tunnels are almost never dug' is false; many famous underwater tunnels (such as the Channel Tunnel and Seikan Tunnel) were bored deep beneath the seabed using tunnel boring machines.\", 'Claiming drilling beneath a river instantly crushes workers and obliterates machinery is an exaggeration; subaqueous bored tunneling using shields and pressurized TBMs has been executed safely for well over a century.', \"Part 2 incorrectly refers to 'fifty-ton concrete tubes'",
-      "[23:36:27] Editor pass applied (74 words). Hook: These massive underwater tunnels were never dug.",
-      "[23:37:15] Editor pass applied (83 words). Hook: Your underwater tunnel actually floated before it sank.",
-      "[23:38:50] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 264 column 17 (char 7675))",
-      "[23:42:15] Writers' room: 2 TikTok drafts (gemini, openrouter); judge picked gemini (scores {1: 66.0, 2: 48.0}): Draft 1 delivers authentic, high-stakes engineering tension, whereas Draft 2 relies on fabricated primate experiments and biologically implausible brain-scan claims that fail the accuracy threshold.",
-      "[23:43:23] TikTok fact-check: fix [\"Factually inaccurate claim that engineers 'freeze entire rivers'; artificial ground freezing (AGF) freezes the waterlogged soil and silt beneath the riverbed, not the river itself.\", \"Factually inaccurate claim that 'standard boring machines would drown before cutting even ten feet'; modern pressurized slurry and Earth Pressure Balance TBMs routinely tunnel under rivers. Ground freezing is applied to stabilize saturated ground for mined headings, cross-passages, or shaft entries.\"]",
-      "[23:43:23] Planned: standalone (two): Underwater Tunnels Built Without Any Digging; tiktok: Underwater Train Tunnels: How Freezing Riverbeds Saves Them; episode 1: The Radio Spoke to Me; laptop job: 59 shots"
+      "[02:24:06] Using the planned episode script (its shots were animated on the laptop)",
+      "[02:24:06] Story: Signal from Tomorrow episode 1: The Radio Spoke to Me",
+      "[02:24:33] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[02:24:37] Gemini voice: word timings matched 98% of the script",
+      "[02:24:37] Voice pauses tightened: 9 cut, 2.9s shorter",
+      "[02:30:22] Laptop AI video clips used for 14 of 14 episode shots",
+      "[02:30:22] Story motion: 14 of 14 shots with parallax and effects",
+      "[02:30:22] Story pictures: 14 drawn for 14 shots (8 sentences)",
+      "[02:30:58] Music: eerie (An unplugged radio speaking in the narrator's own voice about a dead relative creates an intensely unsettling, supernatural atmosphere.)",
+      "[02:32:28] Weekly compilation skipped: only 1 new episodes",
+      "[02:32:33] Speech check: 2.4 words/s (end 2.6), 2 missing, 0 extra words",
+      "[02:34:32] AI review: {'hook': 6, 'visual_match': 7, 'polish': 6, 'accuracy': 7} verdict=post problems=[\"Duplicate 'Follow for Part' text overlay on final frame.\"]",
+      "[02:34:32] Quality check passed: Signal from Tomorrow Part 1: The Radio Knows My Secret",
+      "[02:34:41] Posting: Signal from Tomorrow Part 1: The Radio Knows My Secret",
+      "[02:34:41] Buffer channels found: tiktok, instagram, youtube",
+      "[02:34:51]   tiktok: posted (6b1e04412efac0defcf00020)",
+      "[02:34:53]   youtube: posted (6b1e044c2efac0defcf00044)",
+      "[02:35:04]   instagram: posted (6b1e044d74fb13340928ecdc)",
+      "[02:35:04] Shorts Autopilot run 2026-12-13 02:34 UTC\n• Signal from Tomorrow Part 1: The Radio Knows My Secret (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261213-0224-signal-from-tomorrow-ep001.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.00",
+      "[02:35:05] Insights: 28 posts tracked; views by platform {'instagram': 469.0, 'tiktok': 2670.0, 'youtube': 54.0}; YouTube {'subscribers': 4, 'views': 54, 'videos': 7}"
     ]
   },
   "standalone_count": 6,
@@ -691,243 +731,11 @@
     }
   },
   "spend": {
-    "date": "2026-12-12",
-    "cf_neurons": 9600,
-    "poll_usd": 0.172
+    "date": "2026-12-13",
+    "cf_neurons": 0,
+    "poll_usd": 0.0
   },
   "planned": {
-    "episode": {
-      "n": 1,
-      "ep": {
-        "episode_title": "The Radio Spoke to Me",
-        "sol": 0,
-        "hook_text": "My voice, from tomorrow",
-        "sentences": [
-          {
-            "text": "3:07 a.m. The radio just spoke in my own voice.",
-            "shots": [
-              {
-                "words": "3:07 a.m.",
-                "scene": "Extreme close-up of a vintage brass radio dial glowing red in a dark stone room, light pulsing rhythmically.",
-                "camera": "extreme close-up",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "The radio just spoke in my own voice.",
-                "scene": "Ivy’s green eyes widen in shock, reflection of the radio light dancing on her face, copper hair blowing slightly from the draft.",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "I’m on Gannet Rock, the last place my grandfather vanished, and this unplugged box is the only thing talking.",
-            "shots": [
-              {
-                "words": "I’m on Gannet Rock, the last place my grandfather vanished,",
-                "scene": "Wide shot of a lonely white-and-red lighthouse on a rocky island, waves crashing violently against the base, moonlight slick on wet stone.",
-                "camera": "wide",
-                "characters": [],
-                "fx": [
-                  "storm",
-                  "stars"
-                ]
-              },
-              {
-                "words": "and this unplugged box is the only thing talking.",
-                "scene": "Insert shot of the radio’s power cord dangling loose in the air, clearly not connected to the wall socket, static buzzing from the speaker.",
-                "camera": "insert",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "The voice is calm, terrifyingly familiar, and it says: “Don’t light the lamp tomorrow night.”",
-            "shots": [
-              {
-                "words": "The voice is calm, terrifyingly familiar,",
-                "scene": "Close-up of Ivy’s hand gripping the yellow oilskin raincoat, knuckles white, tension in her shoulders as she listens intently.",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              },
-              {
-                "words": "and it says: “Don’t light the lamp tomorrow night.”",
-                "scene": "Medium shot of the massive Fresnel lens in the dark tower, a single beam sweeping out into the black ocean below.",
-                "camera": "medium",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "The lens bends light into a beam visible for miles, a beacon that has never failed since 1890.",
-            "shots": [
-              {
-                "words": "The lens bends light into a beam visible for miles,",
-                "scene": "Top-down view of the concentric glass rings of the Fresnel lens, light refracting sharply through each ring, creating a powerful, focused beam.",
-                "camera": "top-down",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "a beacon that has never failed since 1890.",
-                "scene": "Extreme wide shot of the lighthouse beam cutting through heavy fog, illuminating a small fishing boat far out in the distance.",
-                "camera": "extreme wide",
-                "characters": [],
-                "fx": [
-                  "smoke",
-                  "stars"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Morse the cat kneels on the cold floor, ear twitching, sensing the danger before I even move.",
-            "shots": [
-              {
-                "words": "Morse the cat kneels on the cold floor,",
-                "scene": "Close-up of the black-and-white tuxedo cat sitting perfectly still on stone tiles, amber eyes wide, reflecting the radio’s red glow.",
-                "camera": "close-up",
-                "characters": [
-                  "morse"
-                ],
-                "fx": []
-              },
-              {
-                "words": "ear twitching, sensing the danger before I even move.",
-                "scene": "Insert shot of the cat’s ear jerking sharply, then pulling back to show Ivy’s eyes widening in realization.",
-                "camera": "insert",
-                "characters": [
-                  "morse",
-                  "ivy"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Then the static snaps, and the voice whispers the nickname only my grandfather ever used.",
-            "shots": [
-              {
-                "words": "Then the static snaps,",
-                "scene": "Close-up of the radio speaker, a sudden burst of white noise visualized as a ripple in the air around it.",
-                "camera": "close-up",
-                "characters": [],
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "and the voice whispers the nickname only my grandfather ever used.",
-                "scene": "Ivy’s face drops in horror, tears welling in her green eyes, the yellow raincoat collar standing up as if she’s shivering.",
-                "camera": "extreme close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Who knows that name besides the dead?",
-            "shots": [
-              {
-                "words": "Who knows that name besides the dead?",
-                "scene": "Low angle shot of the empty cellar door below, the handle turning slowly on its own, shadows lengthening across the stone floor.",
-                "camera": "low angle",
-                "characters": [],
-                "fx": [
-                  "smoke"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Follow for part 2.",
-            "shots": [
-              {
-                "words": "Follow for part 2.",
-                "scene": "Ivy’s hand reaching out to touch the cold radio, the screen fading to black just before her fingers make contact.",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          }
-        ],
-        "fact": "A Fresnel lens uses concentric rings of glass to bend light into a powerful, focused beam visible far out at sea.",
-        "recap": "Ivy receives a radio message in her own voice on her first night on Gannet Rock, warning her not to light the lamp. The voice knows a secret nickname only her missing grandfather used, revealing the signal is personal and dangerous.",
-        "title": "The Radio Knows My Secret",
-        "caption": "The radio spoke my name in my own voice. Would you answer the call?",
-        "hashtags": [
-          "lighthousekeeper",
-          "northatlantic",
-          "mysterystory",
-          "fresnellens",
-          "spookystory"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "storytime",
-            "mysterytok",
-            "scifi",
-            "lore"
-          ],
-          "youtube": [
-            "shorts",
-            "mystery"
-          ],
-          "instagram": [
-            "reels",
-            "mystery",
-            "ocean",
-            "vibes"
-          ]
-        }
-      },
-      "series": "signal-from-tomorrow",
-      "date": "2026-12-12T10:22",
-      "frames": {
-        "96549119a35629": "20261212-plan-96549119a35629.png",
-        "38ed4699eeab19": "20261212-plan-38ed4699eeab19.png",
-        "386fe12e5d3d7f": "20261212-plan-386fe12e5d3d7f.png",
-        "03b8fd1d77489c": "20261212-plan-03b8fd1d77489c.png",
-        "cc359cb168fb73": "20261212-plan-cc359cb168fb73.png",
-        "e068548e58c693": "20261212-plan-e068548e58c693.png",
-        "af7e1a5c5281cd": "20261212-plan-af7e1a5c5281cd.png",
-        "58e5a3d7eb02f0": "20261212-plan-58e5a3d7eb02f0.png",
-        "c1b4cb1259092e": "20261212-plan-c1b4cb1259092e.png",
-        "cc52df423437b1": "20261212-plan-cc52df423437b1.png",
-        "d237a0afc9d436": "20261212-plan-d237a0afc9d436.png",
-        "5891b38c56d11a": "20261212-plan-5891b38c56d11a.png",
-        "35eed55adb3e93": "20261212-plan-35eed55adb3e93.png",
-        "41e686e2d113ea": "20261212-plan-41e686e2d113ea.png"
-      }
-    },
     "standalone": {
       "kind": "two",
       "idea": {
