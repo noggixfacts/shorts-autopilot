@@ -1,20 +1,78 @@
 {
- "updated": "2026-12-12T21:42Z",
+ "updated": "2026-12-13T02:35Z",
  "posts": [
+  {
+   "id": "6b1dbfc7466ad54a0790a797",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-12T21:43",
+   "title": "Why do some heat waves feel heavier than others? Share this with someone feeling crushed b",
+   "link": "https://www.instagram.com/reel/Dg3S461C9oJ/",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.93,
+    "views": 114,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 9.55,
+    "averageTimeWatched": 5.3,
+    "reach": 108
+   },
+   "updated": "2026-12-13T00:00"
+  },
+  {
+   "id": "6b1dbfba466ad54a0790a00d",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-12T21:43",
+   "title": "Why do some heat waves feel heavier than others? Share this with someone feeling crushed b",
+   "link": "https://tiktok.com/@noggix.facts/video/7718536130810907924",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 28,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-13T00:17"
+  },
+  {
+   "id": "6b1dbfaf669944ad5ff99fc0",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-12T21:43",
+   "title": "How a small anchor actually stops a 200,000-ton cargo ship. Did you think anchors hooked i",
+   "link": "https://tiktok.com/@noggix.facts/video/7718536089601871111",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 3.23,
+    "views": 31,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-13T00:17"
+  },
   {
    "id": "6b1dbfc4466ad54a0790a792",
    "platform": "youtube",
    "channel": "Noggix Facts",
    "sent": "2026-12-12T21:42",
    "title": "Why do some heat waves feel heavier than others? Share this with someone feeling crushed b",
-   "link": "https://www.youtube.com/watch?v=G-xZx804LTw",
+   "link": "https://www.youtube.com/shorts/G-xZx804LTw",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-12T21:42"
+   "updated": "2026-12-12T21:43"
   },
   {
    "id": "6b1cb3656424bceeb2f24ac5",
@@ -24,17 +82,17 @@
    "title": "In 1833, seventy thousand meteors fell every hour. Today, those same comet trails threaten",
    "link": "https://www.instagram.com/reel/Dg1P162hko_/",
    "metrics": {
-    "reactions": 3,
+    "reactions": 4,
     "comments": 0,
-    "engagementRate": 8.57,
-    "views": 46,
+    "engagementRate": 3.48,
+    "views": 134,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 4.86,
-    "averageTimeWatched": 8.1,
-    "reach": 35
+    "totalTimeWatched": 17.81,
+    "averageTimeWatched": 9.13,
+    "reach": 115
    },
-   "updated": "2026-12-12T05:00"
+   "updated": "2026-12-13T00:00"
   },
   {
    "id": "6b1cb358eb81417f37e6491e",
@@ -44,16 +102,16 @@
    "title": "In 1833, seventy thousand meteors fell every hour. Today, those same comet trails threaten",
    "link": "https://tiktok.com/@noggix.facts/video/7718241062849875208",
    "metrics": {
-    "reactions": 0,
+    "reactions": 6,
     "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
+    "engagementRate": 1.18,
+    "views": 507,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
+    "totalTimeWatched": 61.4,
+    "averageTimeWatched": 11.44
    },
-   "updated": "2026-12-12T02:37"
+   "updated": "2026-12-13T00:17"
   },
   {
    "id": "6b1cb3626424bceeb2f24ac0",
@@ -78,16 +136,16 @@
    "title": "How great white sharks hunt without sight or smell explained. Which ocean predator has the",
    "link": "https://tiktok.com/@noggix.facts/video/7718164106854911238",
    "metrics": {
-    "reactions": 3,
+    "reactions": 5,
     "comments": 0,
-    "engagementRate": 4.62,
-    "views": 65,
+    "engagementRate": 2.87,
+    "views": 174,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 8.42,
-    "averageTimeWatched": 9.36
+    "totalTimeWatched": 18.7,
+    "averageTimeWatched": 7.74
    },
-   "updated": "2026-12-12T01:16"
+   "updated": "2026-12-13T00:17"
   },
   {
    "id": "6b1c4433b64bd9c0f1de3a42",
@@ -100,14 +158,14 @@
     "reactions": 1,
     "comments": 0,
     "engagementRate": 0.93,
-    "views": 114,
+    "views": 116,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 14.4,
-    "averageTimeWatched": 8.07,
-    "reach": 107
+    "totalTimeWatched": 14.46,
+    "averageTimeWatched": 7.96,
+    "reach": 108
    },
-   "updated": "2026-12-12T05:00"
+   "updated": "2026-12-13T00:00"
   },
   {
    "id": "6b1c443e8f298016c6581939",
@@ -117,16 +175,16 @@
    "title": "Why does real chocolate snap? It's all about the microscopic crystals. Here is the science",
    "link": "https://tiktok.com/@noggix.facts/video/7718118899023121716",
    "metrics": {
-    "reactions": 1,
+    "reactions": 2,
     "comments": 0,
-    "engagementRate": 1.25,
-    "views": 80,
+    "engagementRate": 0.54,
+    "views": 368,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 7.78,
-    "averageTimeWatched": 6.77
+    "totalTimeWatched": 25.65,
+    "averageTimeWatched": 5
    },
-   "updated": "2026-12-12T01:16"
+   "updated": "2026-12-13T00:17"
   },
   {
    "id": "6b1c4426493a6639d48cbd89",
@@ -136,16 +194,16 @@
    "title": "Shooting stars look peaceful, but physics calls them a 130,000 mph atmospheric collision. ",
    "link": "https://tiktok.com/@noggix.facts/video/7718118792127155476",
    "metrics": {
-    "reactions": 9,
+    "reactions": 13,
     "comments": 0,
-    "engagementRate": 3.28,
-    "views": 274,
+    "engagementRate": 2.45,
+    "views": 531,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 32.25,
-    "averageTimeWatched": 8.6
+    "totalTimeWatched": 71.1,
+    "averageTimeWatched": 9.2
    },
-   "updated": "2026-12-12T01:16"
+   "updated": "2026-12-13T00:17"
   },
   {
    "id": "6b1c44302db604a5089793cd",
@@ -172,15 +230,15 @@
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 6.67,
-    "views": 20,
+    "engagementRate": 6.25,
+    "views": 21,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 3.3,
-    "averageTimeWatched": 10.42,
-    "reach": 15
+    "totalTimeWatched": 3.33,
+    "averageTimeWatched": 9.99,
+    "reach": 16
    },
-   "updated": "2026-12-12T05:00"
+   "updated": "2026-12-13T00:00"
   },
   {
    "id": "6b1aee537ff66efb3694edb0",
@@ -195,11 +253,11 @@
     "engagementRate": 2.2,
     "views": 454,
     "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 65.05,
-    "averageTimeWatched": 7.6
+    "reach": 64,
+    "totalTimeWatched": 65.1,
+    "averageTimeWatched": 7.56
    },
-   "updated": "2026-12-12T01:16"
+   "updated": "2026-12-13T00:17"
   },
   {
    "id": "6b1aee5e3fbcff3fb6ce823b",
@@ -229,11 +287,11 @@
     "engagementRate": 1.88,
     "views": 213,
     "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 86.3,
-    "averageTimeWatched": 20.31
+    "reach": 161,
+    "totalTimeWatched": 86.33,
+    "averageTimeWatched": 20.16
    },
-   "updated": "2026-12-12T01:16"
+   "updated": "2026-12-13T00:17"
   },
   {
    "id": "6b1a1588bb66ce25c467265a",
@@ -245,15 +303,15 @@
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 14.29,
-    "views": 17,
+    "engagementRate": 13.33,
+    "views": 18,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 3.12,
-    "averageTimeWatched": 11.7,
-    "reach": 14
+    "totalTimeWatched": 3.16,
+    "averageTimeWatched": 11.15,
+    "reach": 15
    },
-   "updated": "2026-12-12T05:00"
+   "updated": "2026-12-13T00:00"
   },
   {
    "id": "6b1a157b40c646cba9885942",
@@ -268,11 +326,11 @@
     "engagementRate": 4.55,
     "views": 88,
     "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 12.72,
-    "averageTimeWatched": 6.37
+    "reach": 85,
+    "totalTimeWatched": 12.78,
+    "averageTimeWatched": 6.24
    },
-   "updated": "2026-12-12T01:16"
+   "updated": "2026-12-13T00:17"
   },
   {
    "id": "6b1a1586033b52d9fd760631",
@@ -302,11 +360,11 @@
     "engagementRate": 4.03,
     "views": 273,
     "shares": 0,
-    "reach": 43,
+    "reach": 272,
     "totalTimeWatched": 25.9,
     "averageTimeWatched": 5.17
    },
-   "updated": "2026-12-12T01:16"
+   "updated": "2026-12-13T00:17"
   },
   {
    "id": "6b19d3b661ea0ae765d0aee1",
@@ -318,15 +376,15 @@
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 16.67,
-    "views": 34,
+    "engagementRate": 15.79,
+    "views": 35,
     "shares": 1,
     "saves": 0,
-    "totalTimeWatched": 6.84,
-    "averageTimeWatched": 20.52,
-    "reach": 18
+    "totalTimeWatched": 6.9,
+    "averageTimeWatched": 19.71,
+    "reach": 19
    },
-   "updated": "2026-12-12T05:00"
+   "updated": "2026-12-13T00:00"
   },
   {
    "id": "6b19d3b4658bb36a5f6a52a0",
@@ -400,11 +458,11 @@
     "engagementRate": 66.67,
     "views": 3,
     "shares": 0,
-    "reach": 1,
+    "reach": 2,
     "totalTimeWatched": 1.67,
     "averageTimeWatched": 20
    },
-   "updated": "2026-12-12T01:16"
+   "updated": "2026-12-13T00:17"
   },
   {
    "id": "6b165a3ed51de05ba65fc544",
@@ -416,15 +474,15 @@
    "metrics": {
     "reactions": 5,
     "comments": 0,
-    "engagementRate": 47.62,
-    "views": 30,
+    "engagementRate": 45.45,
+    "views": 31,
     "shares": 1,
     "saves": 4,
-    "totalTimeWatched": 5.63,
-    "averageTimeWatched": 11.25,
-    "reach": 21
+    "totalTimeWatched": 5.73,
+    "averageTimeWatched": 11.09,
+    "reach": 22
    },
-   "updated": "2026-12-12T05:00"
+   "updated": "2026-12-13T00:00"
   },
   {
    "id": "6b165a3d85735df213a1b1eb",
@@ -602,12 +660,52 @@
     "views": 54,
     "videos": 6
    }
+  },
+  {
+   "date": "2026-12-13",
+   "totals": {
+    "instagram": {
+     "posts": 8,
+     "reactions": 16.0,
+     "comments": 0.0,
+     "engagementRate": 86.16,
+     "views": 469.0,
+     "shares": 2.0,
+     "saves": 4.0,
+     "totalTimeWatched": 60.94,
+     "averageTimeWatched": 74.33,
+     "reach": 403.0
+    },
+    "tiktok": {
+     "posts": 12,
+     "reactions": 58.0,
+     "comments": 0.0,
+     "engagementRate": 89.6,
+     "views": 2670.0,
+     "shares": 0.0,
+     "reach": 584.0,
+     "totalTimeWatched": 368.63,
+     "averageTimeWatched": 92.51
+    },
+    "youtube": {
+     "posts": 8,
+     "reactions": 3.0,
+     "comments": 0.0,
+     "engagementRate": 38.09,
+     "views": 54.0
+    }
+   },
+   "youtube_channel": {
+    "subscribers": 4,
+    "views": 54,
+    "videos": 7
+   }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
   "views": 54,
-  "videos": 6
+  "videos": 7
  },
  "notes": []
 }
