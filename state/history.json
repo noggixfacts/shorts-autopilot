@@ -373,397 +373,899 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-13T21:16",
-    "mode": "tiktok",
+    "time": "2026-12-14T00:04",
+    "mode": "plan",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-13 21:12 UTC",
-      "• Underwater Train Tunnels: How Freezing Riverbeds Saves Them (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261213-2101-underwater-train-tunnel-engineering-tiktok.mp4",
-      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.14"
-    ],
-    "insights": [
-      "instagram: 10 posts, reactions 18, comments 0, engagementRate 88.07, views 578, shares 2, saves 4, totalTimeWatched 72.36, averageTimeWatched 81.04, reach 504",
-      "tiktok: 14 posts, reactions 58, comments 0, engagementRate 89.6, views 2670, shares 0, reach 584, totalTimeWatched 368.63, averageTimeWatched 92.51",
-      "youtube: 9 posts, reactions 3, comments 0, engagementRate 38.09, views 59",
-      "top: tiktok 531 views - Shooting stars look peaceful, but physics calls them a 130,0",
-      "top: tiktok 507 views - In 1833, seventy thousand meteors fell every hour. Today, th",
-      "top: tiktok 454 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
-      "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic",
-      "top: tiktok 273 views - In 1518 a whole city started dancing and couldn't stop. What"
+      "standalone (part2): Underwater Tunnels: How Floating Concrete Sinks",
+      "tiktok: Procedural Generation: How Algorithms Build Infinite Worlds",
+      "episode 2: The Floating Ghost Ship",
+      "laptop job: 59 shots"
     ],
     "log": [
-      "[21:01:03] Using the planned TikTok script",
-      "[21:01:03] TikTok video: Underwater Train Tunnels: How Freezing Riverbeds Saves Them (trend: How Underwater Train Tunnels Are Built, 212 words)",
-      "[21:01:11] Hook text: 'Freezing Riverbeds For Train Tunnels' was weak (it only restates the topic like a label, with no claim, number, contradiction or question); now 'Ice holds back an entire river'",
-      "[21:01:47] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[21:01:56] Gemini voice: word timings matched 97% of the script",
-      "[21:01:56] Voice pauses tightened: 14 cut, 3.2s shorter",
-      "[21:03:45] Depth model loaded",
-      "[21:06:52] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[21:07:03] Music: epic (The video highlights a grand, high-stakes engineering feat where massive subterranean forces are conquered on a monumental scale.)",
-      "[21:11:57] Speech check: 2.5 words/s (end 2.9), 7 missing, 2 extra words",
-      "[21:12:21] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
-      "[21:12:21] Quality check passed: Underwater Train Tunnels: How Freezing Riverbeds Saves Them",
-      "[21:15:40] 20261213-2101-underwater-train-tunnel-engineering-tiktok.mp4: 66 MB is too big to host; re-encoded at 3878 kbps",
-      "[21:15:51] Posting: Underwater Train Tunnels: How Freezing Riverbeds Saves Them",
-      "[21:15:51] Buffer channels found: tiktok, instagram, youtube",
-      "[21:16:03]   tiktok: posted (6b1f0b085764005428a04a26)",
-      "[21:16:03] Shorts Autopilot run 2026-12-13 21:12 UTC\n• Underwater Train Tunnels: How Freezing Riverbeds Saves Them (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261213-2101-underwater-train-tunnel-engineering-tiktok.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.14",
-      "[21:16:03] Insights: 33 posts tracked; views by platform {'instagram': 578.0, 'youtube': 59.0, 'tiktok': 2670.0}; YouTube {'subscribers': 4, 'views': 59, 'videos': 8}"
+      "[23:29:12] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[23:29:12] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30",
+      "[23:30:26] Gemini daily quota used up; using the other AI providers for the rest of this run",
+      "[23:30:26] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
+      "[23:31:30] AI answer from gemma",
+      "[23:31:30] Trends on YouTube Shorts (today's real trend data): ['The Engineering of Undersea Tunnels and Cables', 'Space Hypotheticals (e.g., Driving to the Moon)', 'Common Misconceptions about the Solar System', 'The Evolution of Heavy Machinery/Military Tech', 'The Science of Everyday Safety Inventions', 'Surprising Psychology Facts about Human Behavior', 'The History and Technique of Nature Photography', 'The Scale of Massive Ship Salvage/Movement']",
+      "[23:31:30] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[23:34:33] AI answer from gemma",
+      "[23:34:33] Trends on TikTok (today's real trend data): ['...']",
+      "[23:34:33] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[23:37:00] AI answer from gemma",
+      "[23:37:00] Trends on Instagram Reels (today's real trend data): ['The Science of Light and Early Photography', 'The Evolution of Global Logistics', 'The Tech Leap of Open World AI', 'The Legacy of Ancient Epics', 'The Economics of Global Cinema', 'From Arcades to Stadiums: The Gaming Industry', 'The Psychology of Visual Perception', \"The Invention of the 'One-Click' Economy\"]",
+      "[23:38:43] AI answer from gemma",
+      "[23:38:43] Cross-platform picks: Driving a Car to the Moon (YT 9/TT 8/IG 7); The Psychology of Frictionless Spending (YT 7/TT 9/IG 9); Procedural Generation: How AI Builds Worlds (YT 8/TT 9/IG 9); The Physics of Mega-Scale Movement (YT 10/TT 8/IG 8); Human Eye vs. Camera Sensor (YT 7/TT 8/IG 10); The Engineering of Hidden Safety (YT 9/TT 8/IG 7)",
+      "[23:38:56] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 195 column 20 (char 7987))",
+      "[23:44:20] AI answer from gemma",
+      "[23:44:20] Writers' room: 2 TikTok drafts (openrouter, gemma); judge picked openrouter (scores {1: 72.0, 2: 55.0}): Draft 1 leverages a high-hype topic (GTA VI) and escalates from gaming to NASA and the Oscars, mirroring the 'mind-blowing scale' pattern of the channel's best-performing videos.",
+      "[23:56:28] AI answer from openrouter",
+      "[23:56:28] TikTok fact-check: fix [\"GTA VI is unreleased; claims about its development (no human placed trees, Rockstar artists didn't hand-place assets) are unverified and likely inaccurate.\", \"Rockstar did not 'write' Perlin noise; Ken Perlin invented it in 1983.\", 'Perlin noise was not invented for the original movie Tron (1982); it was developed in 1983 and later used in films.', 'Offline phone maps do not use procedural generation to create terrain; they use pre-rendered vector tiles.', \"NASA's use of procedural generation for Mars landing simulations is unconfirmed; better to attribute t",
+      "[00:03:03] AI answer from groq",
+      "[00:03:03] Writers' room judge unavailable (int() argument must be a string, a bytes-like object or a real number, not 'NoneType'); using the first draft",
+      "[00:03:03] Story: Signal from Tomorrow episode 2: The Floating Ghost Ship",
+      "[00:04:16] Planned episode 2: 11 first frames drawn for the laptop",
+      "[00:04:16] Planned: standalone (part2): Underwater Tunnels: How Floating Concrete Sinks; tiktok: Procedural Generation: How Algorithms Build Infinite Worlds; episode 2: The Floating Ghost Ship; laptop job: 59 shots"
     ]
   },
   "standalone_count": 7,
   "trends": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "common": [
       {
-        "topic": "Australian Heat Wave Explained",
-        "angle": "Break down the physics behind extreme heat, the role of atmospheric pressure, humidity, and climate feedback loops, using vivid graphics and real‑world footage.",
-        "emotion": "surprise",
-        "format": "How it Works",
-        "hook": "What makes a heat wave feel like the sun is sitting on your shoulders?",
+        "topic": "Driving a Car to the Moon",
+        "angle": "A mathematical and physical breakdown of the 'impossible road trip,' calculating the time, fuel, and sheer scale of the journey to make the abstract distance feel real.",
+        "emotion": "awe",
+        "format": "The 'What If' Hypothetical",
+        "hook": "What if you actually tried to drive a car to the Moon?",
         "scores": {
-          "youtube": 8,
-          "tiktok": 9,
-          "instagram": 8
+          "youtube": 9,
+          "tiktok": 8,
+          "instagram": 7
         },
-        "why": "Trending on TikTok (5,000+ searches) and already a high‑performing YouTube Shorts theme (Science of Extreme Weather). Instagram users love striking heat‑map visuals, making it a cross‑platform winner.",
+        "why": "High performance on YouTube Shorts for space hypotheticals; TikTok and Reels love 'absurd but scientific' scenarios that challenge perception of scale.",
         "hashtags": {
           "youtube": [
-            "#heatwave",
-            "#climate",
-            "#sciencefacts"
+            "#spacefacts",
+            "#whatif",
+            "#astronomy"
           ],
           "tiktok": [
-            "#HeatWaveExplained",
-            "#ClimateScience",
-            "#DidYouKnow"
+            "#spacetok",
+            "#scienceexperiment",
+            "#moon"
           ],
           "instagram": [
-            "#ExtremeWeather",
-            "#ScienceExplained",
-            "#HeatWave"
+            "#spaceexploration",
+            "#sciencefacts",
+            "#universe"
           ]
         }
       },
       {
-        "topic": "Punch the Monkey – Primate Problem Solver",
-        "angle": "Show how Punch, a capuchin monkey, uses tools and solves puzzles faster than most humans, linking it to primate social structures and brain evolution.",
-        "emotion": "awe",
-        "format": "Myth vs Reality",
-        "hook": "This monkey can out‑think most people – and you won’t believe how!",
+        "topic": "The Psychology of Frictionless Spending",
+        "angle": "Exploring the 'One-Click' economy: how removing a single second of friction in the buying process rewired the human brain's impulse control.",
+        "emotion": "surprise",
+        "format": "The 'How it Works' Breakdown",
+        "hook": "The secret reason why you spend more money online than you intended...",
         "scores": {
           "youtube": 7,
           "tiktok": 9,
           "instagram": 9
         },
-        "why": "Top Wikipedia read, featured in TikTok trend ideas, and perfect for Instagram carousel with cute animal footage. Engages curiosity across all three platforms.",
+        "why": "Leverages the Jeff Bezos trend on Instagram/Wikipedia and pivots it into a psychology/history of money lesson, which is highly shareable on TikTok.",
         "hashtags": {
           "youtube": [
-            "#MonkeyFacts",
-            "#AnimalIntelligence",
-            "#Science"
+            "#psychologyfacts",
+            "#moneyhistory",
+            "#behavioraleconomics"
           ],
           "tiktok": [
-            "#PunchTheMonkey",
-            "#PrimatePower",
-            "#AnimalFacts"
+            "#psychology",
+            "#shoppinghaul",
+            "#brainhacks"
           ],
           "instagram": [
-            "#SmartMonkey",
-            "#PrimateScience",
-            "#WildIntelligence"
+            "#consumerpsychology",
+            "#didyouknow",
+            "#economics"
           ]
         }
       },
       {
-        "topic": "The Tech Behind Grand Theft Auto VI",
-        "angle": "Dive into the procedural generation, AI crowd simulation, and graphics pipeline that make GTA VI the most realistic open‑world game yet.",
+        "topic": "Procedural Generation: How AI Builds Worlds",
+        "angle": "Using the hype of GTA VI to explain the science of procedural generation—how algorithms 'imagine' infinite landscapes without a human designer.",
         "emotion": "awe",
-        "format": "Evolution/Timeline",
-        "hook": "Ever wonder what invisible tech makes GTA VI feel like a living city?",
-        "scores": {
-          "youtube": 7,
-          "tiktok": 9,
-          "instagram": 8
-        },
-        "why": "Huge Wikipedia interest, TikTok gaming‑tech trend, and Instagram’s carousel format can showcase before‑after screenshots. Appeals to gamers and tech fans alike.",
-        "hashtags": {
-          "youtube": [
-            "#GTAVI",
-            "#GameTech",
-            "#GamingFacts"
-          ],
-          "tiktok": [
-            "#GamingTech",
-            "#GTAVISecrets",
-            "#TechExplained"
-          ],
-          "instagram": [
-            "#OpenWorldTech",
-            "#GameDev",
-            "#GTAVI"
-          ]
-        }
-      },
-      {
-        "topic": "Microscopic World of Everyday Objects",
-        "angle": "Zoom into common items (nail dust, kitchen sponges, coins) to reveal hidden bacteria, crystals, and micro‑structures that surprise us.",
-        "emotion": "surprise",
-        "format": "Microscope Reveal",
-        "hook": "What’s really living on your nail dust? You’ll be shocked.",
-        "scores": {
-          "youtube": 9,
-          "tiktok": 8,
-          "instagram": 7
-        },
-        "why": "One of the highest‑viewed Shorts, works great with TikTok’s fast‑cut style and Instagram’s macro‑photo carousel. Universal curiosity factor.",
-        "hashtags": {
-          "youtube": [
-            "#Microscope",
-            "#ScienceShorts",
-            "#HiddenWorld"
-          ],
-          "tiktok": [
-            "#Microscopic",
-            "#ScienceTok",
-            "#DidYouKnow"
-          ],
-          "instagram": [
-            "#MacroPhotography",
-            "#MicroWorld",
-            "#ScienceInEveryday"
-          ]
-        }
-      },
-      {
-        "topic": "Why Colorblind People See the World Differently",
-        "angle": "Explain the biology of cones, the spectrum gaps, and everyday examples that illustrate how color perception varies.",
-        "emotion": "curiosity",
-        "format": "How it Works",
-        "hook": "Ever wondered why some people can’t see red? Here’s the science.",
+        "format": "The 'Evolution/Timeline' Montage",
+        "hook": "GTA VI isn't just a game; it's a masterclass in procedural generation.",
         "scores": {
           "youtube": 8,
-          "tiktok": 8,
-          "instagram": 7
+          "tiktok": 9,
+          "instagram": 9
         },
-        "why": "Strong performance on YouTube Shorts, high engagement on TikTok with visual comparisons, and Instagram’s swipe‑through color tests keep viewers hooked.",
+        "why": "GTA VI is a massive current trend; pivoting from gaming to the actual computer science behind it provides the 'original insight' Noggix Facts is known for.",
         "hashtags": {
           "youtube": [
-            "#Colorblindness",
-            "#VisionScience",
-            "#Facts"
+            "#technology",
+            "#gtavi",
+            "#computerscience"
           ],
           "tiktok": [
-            "#ColorScience",
-            "#DidYouKnow",
-            "#VisionFacts"
+            "#gamingtech",
+            "#ai",
+            "#gtav"
           ],
           "instagram": [
-            "#ColorPerception",
-            "#ScienceVisuals",
-            "#EyeFacts"
+            "#techevolution",
+            "#gamingcommunity",
+            "#innovation"
           ]
         }
       },
       {
-        "topic": "How Underwater Train Tunnels Are Built",
-        "angle": "Unpack the engineering feats—pressurized TBMs, waterproof concrete, and real‑time monitoring—that let trains glide beneath raging rivers.",
+        "topic": "The Physics of Mega-Scale Movement",
+        "angle": "Explaining the physics of buoyancy and displacement used to move 200,000-ton ships without cranes, focusing on the 'invisible' forces of water.",
         "emotion": "awe",
-        "format": "How it Works",
-        "hook": "Building a train tunnel under 100 ft of rushing water? Here’s how engineers pull it off.",
+        "format": "The 'How it Works' Breakdown",
+        "hook": "How do you move a 200,000-ton ship without using a single crane?",
         "scores": {
-          "youtube": 9,
-          "tiktok": 7,
-          "instagram": 7
+          "youtube": 10,
+          "tiktok": 8,
+          "instagram": 8
         },
-        "why": "Top‑performing YouTube Shorts topic, adaptable to TikTok’s quick‑explain style and Instagram’s split‑screen diagrams. Captivates viewers who love massive infrastructure.",
+        "why": "Engineering and 'mega-structure' content is currently dominating YouTube Shorts with millions of views; visually satisfying for all three platforms.",
         "hashtags": {
           "youtube": [
-            "#TrainTunnel",
-            "#Engineering",
-            "#Facts"
+            "#engineering",
+            "#physics",
+            "#megastructures"
           ],
           "tiktok": [
-            "#Infrastructure",
-            "#EngineeringFacts",
-            "#HowItWorks"
+            "#satisfying",
+            "#sciencefacts",
+            "#bigships"
           ],
           "instagram": [
-            "#TunnelTech",
-            "#CivilEngineering",
-            "#Underwater"
+            "#engineeringmarvels",
+            "#howitworks",
+            "#science"
+          ]
+        }
+      },
+      {
+        "topic": "Human Eye vs. Camera Sensor",
+        "angle": "Connecting the work of Ansel Adams to the biology of the human eye, explaining why our brains 'edit' contrast and light differently than a lens.",
+        "emotion": "surprise",
+        "format": "The 'Myth vs. Reality' Debunk",
+        "hook": "Your eyes are lying to you about what you're actually seeing.",
+        "scores": {
+          "youtube": 7,
+          "tiktok": 8,
+          "instagram": 10
+        },
+        "why": "Ansel Adams is trending on Wikipedia; Instagram's visual-centric audience loves content about perception, light, and the human body.",
+        "hashtags": {
+          "youtube": [
+            "#humanbody",
+            "#sciencefacts",
+            "#perception"
+          ],
+          "tiktok": [
+            "#opticalillusion",
+            "#biology",
+            "#photography"
+          ],
+          "instagram": [
+            "#visualarts",
+            "#scienceexplained",
+            "#humaneye"
+          ]
+        }
+      },
+      {
+        "topic": "The Engineering of Hidden Safety",
+        "angle": "The 'Why is that there?' approach: explaining the specific physics of grounding chains on petrol tankers to prevent static explosions.",
+        "emotion": "surprise",
+        "format": "The 'How it Works' Breakdown",
+        "hook": "Ever wonder why petrol tankers have a mysterious chain dragging on the road?",
+        "scores": {
+          "youtube": 9,
+          "tiktok": 8,
+          "instagram": 7
+        },
+        "why": "Directly mirrors a high-performing YouTube trend; triggers immediate curiosity (the 'curiosity gap') which is the primary driver for TikTok/Reels discovery.",
+        "hashtags": {
+          "youtube": [
+            "#inventions",
+            "#safetyfirst",
+            "#sciencefacts"
+          ],
+          "tiktok": [
+            "#curiosity",
+            "#engineering",
+            "#didyouknow"
+          ],
+          "instagram": [
+            "#hiddenfacts",
+            "#physics",
+            "#educational"
           ]
         }
       }
     ],
     "formats": [
-      "Evolution/Timeline",
-      "How it Works",
-      "Microscope Reveal",
-      "Myth vs Reality"
+      "The 'How it Works' Breakdown (Visual explanation of a mechanism)",
+      "The 'What If' Hypothetical (Scientific exploration of an absurd premise)",
+      "The 'Evolution/Timeline' Montage (Rapid progression of a technology)",
+      "The 'Myth vs. Reality' Debunk (Correcting a common misconception)"
     ],
     "hook_styles": [
-      "Question hook (e.g., \"What makes…?\")",
-      "Shock statement (e.g., \"You won’t believe…\")",
-      "Curiosity gap (e.g., \"Here’s the secret behind…\")",
-      "Visual tease (e.g., \"Look at what happens when…\")"
+      "The Curiosity Gap: 'Ever wonder why [strange object] exists?'",
+      "The Challenging Statement: 'Your [body part/brain] is lying to you about...'",
+      "The Absurd Question: 'What if you [impossible action]?'",
+      "The Secret Reveal: 'The secret reason why [common thing] actually works...'"
     ],
     "platform_notes": {
-      "youtube": "Keep videos under 60 seconds, start with a bold visual or question, use fast cuts and on‑screen text. End with a quick recap to boost watch‑time.",
-      "tiktok": "Pair voice‑over with a trending sound, add large captions, and use rapid‑cut editing. Pin a Q&A comment to encourage interaction.",
-      "instagram": "Use carousel or reel format with eye‑catching thumbnails. Include a short caption that expands the hook and add 3‑5 relevant hashtags."
+      "youtube": "Prioritize 'Mega-engineering' and 'Space' topics; use high-contrast thumbnails showing scale.",
+      "tiktok": "Focus on the 'Psychology' and 'AI/Gaming' angles; keep pacing extremely fast with dynamic captions.",
+      "instagram": "Lean into 'Visual Perception' and 'Aesthetic Science'; ensure B-roll is high-quality and cinematic."
     },
     "youtube_top": [
       {
-        "title": "Daaru Nahi Peeta, Phir Bhi Fatty Liver? #shorts #ytshorts #facts #science #documentary #factsinhindi",
-        "views": 6288871,
-        "views_per_day": 3410396,
-        "likes": 0,
-        "comments": 1159,
-        "channel": "Meanwhilefact"
-      },
-      {
         "title": "गहरी नदी के १०० फुट बहते पानी के नीचे Train की सुरंग कैसे खोदते हैं? 😱 #shorts #shortsfeed",
-        "views": 15543911,
-        "views_per_day": 3042646,
-        "likes": 451257,
-        "comments": 488,
+        "views": 17079937,
+        "views_per_day": 2566374,
+        "likes": 491571,
+        "comments": 517,
         "channel": "FACT RADAR"
       },
       {
-        "title": "बिना सीमेंट के खुले पत्थरों पर ५००० टन की Train धँसती क्यों नहीं? 😱 #shorts #shortsfeed",
-        "views": 5783701,
-        "views_per_day": 987141,
-        "likes": 151116,
-        "comments": 296,
-        "channel": "FACT RADAR"
-      },
-      {
-        "title": "Can Concrete Really Hide a Body? #shorts",
-        "views": 1840050,
-        "views_per_day": 470498,
-        "likes": 13588,
-        "comments": 13,
-        "channel": "FACT REVERSE"
-      },
-      {
-        "title": "Evolution of Tank #shorts",
-        "views": 2262585,
-        "views_per_day": 425371,
+        "title": "Daaru Nahi Peeta, Phir Bhi Fatty Liver? #shorts #ytshorts #facts #science #documentary #factsinhindi",
+        "views": 8105000,
+        "views_per_day": 2390414,
         "likes": 0,
-        "comments": 32,
-        "channel": "Samrat YT"
-      },
-      {
-        "title": "Band Dabbe Ki Machhli Kaise Bani Zeher? #shorts #ytshorts #facts #science #documentary #factsinhindi",
-        "views": 1151525,
-        "views_per_day": 400068,
-        "likes": 0,
-        "comments": 229,
+        "comments": 1464,
         "channel": "Meanwhilefact"
       },
       {
-        "title": "10 weird things you didn't know about Ariana Grande #shorts",
-        "views": 2471146,
-        "views_per_day": 363048,
-        "likes": 61237,
-        "comments": 149,
+        "title": "99% लोग नहीं जानते विज्ञान के ये Amazing Experiments! 😱#shorts  #sciencefacts",
+        "views": 2112188,
+        "views_per_day": 2205804,
+        "likes": 0,
+        "comments": 41,
+        "channel": "Science Lab Hindi"
+      },
+      {
+        "title": "How doesn't a 500,000-volt undersea cable electrocute the ocean? 😱 #shorts #shortsfeed",
+        "views": 2874327,
+        "views_per_day": 828016,
+        "likes": 70965,
+        "comments": 69,
+        "channel": "Jevix Fact"
+      },
+      {
+        "title": "बिना किसी Crane के २ लाख टन के विशाल Ship को पानी से बाहर कैसे निकालते हैं? 😱 #shorts #shortsfeed",
+        "views": 3369474,
+        "views_per_day": 764818,
+        "likes": 100544,
+        "comments": 200,
+        "channel": "FACT RADAR"
+      },
+      {
+        "title": "Solar System's Biggest Lie!💀☝",
+        "views": 865207,
+        "views_per_day": 593539,
+        "likes": 0,
+        "comments": 1616,
+        "channel": "Astrryy"
+      },
+      {
+        "title": "10 weird things you didn't know about Alexandra Trusova #shorts",
+        "views": 1873547,
+        "views_per_day": 561240,
+        "likes": 48832,
+        "comments": 322,
         "channel": "PanelCast"
       },
       {
-        "title": "He put nail dirt understand microscope 🔬😳…#NailDirt #Microscope #Bacteria#shorts",
-        "views": 2217309,
-        "views_per_day": 347089,
-        "likes": 46777,
-        "comments": 745,
-        "channel": "T Movies"
+        "title": "Shocking Psychology Facts You Didn't Know! 🧠🔥 #psychology #mindfacts #shorts",
+        "views": 727159,
+        "views_per_day": 387440,
+        "likes": 3294,
+        "comments": 46,
+        "channel": "The content creation"
       }
     ],
     "tiktok": {
       "platform": "TikTok",
       "topics": [
         {
-          "topic": "Micron stock price",
-          "why": "Allows a quick dive into how memory chips work, the science of data storage, and why semiconductor prices swing – perfect for a faceless, fact‑focused video.",
-          "evidence": "Google Trends data shows \"micron stock price\" trending with 100+ searches (source: google_trends_today)"
-        },
-        {
-          "topic": "Dell stock",
-          "why": "Provides a story about the evolution of personal computers, the rise of direct‑to‑consumer sales, and the technology behind modern laptops.",
-          "evidence": "Google Trends data shows \"dell stock\" trending with 100+ searches (source: google_trends_today)"
-        },
-        {
-          "topic": "Australian heat wave",
-          "why": "A timely way to explain extreme‑weather science, heat‑index physics, and climate‑change feedback loops in a family‑friendly manner.",
-          "evidence": "Google Trends data shows \"australian heat wave\" trending with 5,000+ searches (source: google_trends_today)"
-        },
-        {
-          "topic": "Powerball winner",
-          "why": "Great for breaking down probability, odds, and the mathematics behind lotteries – surprising facts that hook viewers instantly.",
-          "evidence": "Google Trends data shows \"powerball winner\" trending with 100+ searches (source: google_trends_today)"
-        },
-        {
-          "topic": "Punch (monkey)",
-          "why": "An animal‑behavior story that reveals how primates use tools and solve problems, fitting the science/animal niche without any gore.",
-          "evidence": "Wikipedia most‑read list includes \"Punch (monkey)\" with 164,041 reads (source: wikipedia_most_read_yesterday)"
-        },
-        {
-          "topic": "Grand Theft Auto VI",
-          "why": "Offers a look at the technology behind massive open‑world games, AI crowd simulation, and the evolution of graphics pipelines.",
-          "evidence": "Wikipedia most‑read list includes \"Grand Theft Auto VI\" with 107,073 reads (source: wikipedia_most_read_yesterday)"
-        },
-        {
-          "topic": "The Game Awards 2026",
-          "why": "Can explore trends in gaming, the rise of cloud gaming, VR/AR integration, and how awards reflect tech innovation.",
-          "evidence": "Wikipedia most‑read list includes \"The Game Awards 2026\" with 403,393 reads (source: wikipedia_most_read_yesterday)"
-        },
-        {
-          "topic": "Christmas market near me",
-          "why": "A cultural‑history piece about the origins of European Christmas markets, the economics of holiday pop‑ups, and festive traditions worldwide.",
-          "evidence": "Google Trends data shows \"christmas market near me\" trending with 100+ searches (source: google_trends_today)"
+          "topic": "...",
+          "why": "...",
+          "evidence": "..."
         }
       ],
       "formats": [
-        "Text‑to‑speech voiceover with royalty‑free footage",
-        "Animated kinetic typography with quick fact pop‑ups",
-        "Split‑screen comparison (then vs now) using stock images",
-        "Fast‑cut montage synced to a trending sound",
-        "Mini‑whiteboard doodles timed to narration"
+        "..."
       ],
       "hooks": [
-        "\"Did you know the odds of winning Powerball are…\"",
-        "\"What the price of a Micron chip really tells us about the future of tech…\"",
-        "\"Ever wondered why Australian heat waves are getting hotter?\"",
-        "\"This monkey can solve puzzles better than most humans – here’s how…\"",
-        "\"The secret tech behind Grand Theft Auto VI that will blow your mind…\"",
-        "\"Why Christmas markets have been around for centuries – the surprising history you never learned in school\""
+        "..."
       ],
       "hashtags": [
-        "#ScienceFacts",
-        "#DidYouKnow",
-        "#TikTokScience",
-        "#TechExplained",
-        "#HistoryNuggets",
-        "#AnimalFacts",
-        "#GamingTech",
-        "#ClimateScience",
-        "#FunFacts",
-        "#LearnOnTikTok"
+        "..."
       ],
-      "notes": "TikTok’s algorithm rewards high‑retention vertical videos under 60 seconds. Use a strong hook in the first 3 seconds, add on‑screen captions for the deaf community, and pair the voiceover with a trending background sound to boost discoverability. Posting 1‑2 times per day and engaging with comments (pinning a Q&A) helps the channel grow faster this week.",
+      "notes": "...",
       "researched_with": "today's real trend data"
     }
   },
   "spend": {
-    "date": "2026-12-13",
-    "cf_neurons": 0,
-    "poll_usd": 0.14
+    "date": "2026-12-14",
+    "cf_neurons": 9600,
+    "poll_usd": 0.02
   },
-  "planned": {},
+  "planned": {
+    "tiktok": {
+      "idea": {
+        "topic": "Procedural Generation / Infinite Game Worlds",
+        "trend": "Procedural Generation: How AI Builds Worlds",
+        "hook_text": "No human placed these trees",
+        "sentences": [
+          {
+            "text": "No human placed a single tree in this game world.",
+            "shots": [
+              {
+                "words": "No human placed a single tree",
+                "scene": "A gloved hand reaches into a dense digital forest but passes through a pine trunk like a ghost",
+                "camera": "close-up",
+                "fx": []
+              },
+              {
+                "words": "in this game world",
+                "scene": "Massive open world map stretching to horizon with zero repeated assets visible",
+                "camera": "extreme wide",
+                "fx": [
+                  "stars"
+                ]
+              }
+            ],
+            "visual": "hand passing through tree"
+          },
+          {
+            "text": "By the end of this video you will know how pure math builds infinite worlds.",
+            "shots": [
+              {
+                "words": "By the end of this video you will know",
+                "scene": "A single eye opens wide reflecting geometric patterns shifting into landscapes",
+                "camera": "extreme close-up",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "how pure math builds infinite worlds",
+                "scene": "Wireframe mountains rise from flat grid then texture themselves in seconds",
+                "camera": "wide",
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ],
+            "visual": "eye reflecting math landscapes"
+          },
+          {
+            "text": "Artists don't hand-place millions of rocks, bushes, or power lines.",
+            "shots": [
+              {
+                "words": "Artists don't hand-place millions of rocks",
+                "scene": "Empty artist desk with stylus lying still while boulders float weightless above surface",
+                "camera": "top-down",
+                "fx": [
+                  "dust"
+                ]
+              },
+              {
+                "words": "bushes or power lines",
+                "scene": "Endless rows of unique shrubs and poles assembling themselves like living Lego",
+                "camera": "low angle",
+                "fx": [
+                  "smoke"
+                ]
+              }
+            ],
+            "visual": "empty desk floating assets"
+          },
+          {
+            "text": "Instead they use a tool called Perlin noise that grows nature on command.",
+            "shots": [
+              {
+                "words": "Instead they use a tool called Perlin noise",
+                "scene": "Glowing lines of code typing themselves across dark void forming organic curves",
+                "camera": "macro",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "that grows nature on command",
+                "scene": "Barren terrain instantly sprouts forests rivers and ridges as code executes",
+                "camera": "wide",
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ],
+            "visual": "code growing forest"
+          },
+          {
+            "text": "Feed that algorithm one single number, a seed, and an entire continent appears.",
+            "shots": [
+              {
+                "words": "Feed that algorithm one single number a seed",
+                "scene": "A glowing digit drops into a dark ocean triggering ripples of light",
+                "camera": "extreme close-up",
+                "fx": [
+                  "stars"
+                ]
+              },
+              {
+                "words": "and an entire continent appears",
+                "scene": "Massive landmass erupts from water with mountains valleys and coastlines in one motion",
+                "camera": "extreme wide",
+                "fx": [
+                  "storm"
+                ]
+              }
+            ],
+            "visual": "seed number creating continent"
+          },
+          {
+            "text": "Change that seed by just one digit and the mountains completely transform.",
+            "shots": [
+              {
+                "words": "Change that seed by just one digit",
+                "scene": "The glowing digit flickers shifts upward by one notch",
+                "camera": "close-up",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "and the mountains completely transform",
+                "scene": "Jagged peaks crumble into silent dust clouds revealing flat plains beneath",
+                "camera": "wide",
+                "fx": [
+                  "dust"
+                ]
+              }
+            ],
+            "visual": "digit change destroying mountains"
+          },
+          {
+            "text": "The wild part: the world only generates exactly where your camera points.",
+            "shots": [
+              {
+                "words": "The wild part the world only generates",
+                "scene": "A rectangular viewport frame floats in void showing lush jungle inside",
+                "camera": "medium",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "exactly where your camera points",
+                "scene": "Outside the frame reality dissolves into raw geometric noise and emptiness",
+                "camera": "wide",
+                "fx": [
+                  "alarm"
+                ]
+              }
+            ],
+            "visual": "viewport rendering only visible area"
+          },
+          {
+            "text": "Walk east for an hour and the western coast unloads to save memory.",
+            "shots": [
+              {
+                "words": "Walk east for an hour and the western coast",
+                "scene": "Vehicle speeds along shoreline leaving tire tracks on wet sand",
+                "camera": "low angle",
+                "fx": []
+              },
+              {
+                "words": "unloads to save memory",
+                "scene": "Palm trees and cliffs behind the car pixelate and vanish into binary stream",
+                "camera": "top-down",
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ],
+            "visual": "coast deleting behind car"
+          },
+          {
+            "text": "This tech isn't just for gaming; scientists use it to simulate planetary landings.",
+            "shots": [
+              {
+                "words": "This tech isn't just for gaming scientists use it",
+                "scene": "Rover wheels touch red dust under pink sky with wireframe overlay pulsing",
+                "camera": "wide",
+                "fx": [
+                  "dust"
+                ]
+              },
+              {
+                "words": "to simulate planetary landings",
+                "scene": "Infinite crater fields generate ahead of rover path in real time",
+                "camera": "medium",
+                "fx": [
+                  "stars"
+                ]
+              }
+            ],
+            "visual": "rover on mars simulation"
+          },
+          {
+            "text": "Your phone uses similar math to render terrain in offline maps.",
+            "shots": [
+              {
+                "words": "Your phone uses similar math",
+                "scene": "Hand holds glowing rectangle displaying rising 3D topography without signal bars",
+                "camera": "close-up",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "to render terrain in offline maps",
+                "scene": "Hiker on ridge checks device seeing peaks match horizon perfectly",
+                "camera": "medium",
+                "fx": []
+              }
+            ],
+            "visual": "phone showing offline terrain"
+          },
+          {
+            "text": "Ken Perlin invented this noise in 1983, later used in films like Tron.",
+            "shots": [
+              {
+                "words": "Ken Perlin invented this noise in 1983",
+                "scene": "Scientist stares at CRT monitor where static organizes into flowing clouds",
+                "camera": "close-up",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "later used in films like Tron",
+                "scene": "Neon light cycles race across grid lines born from his equation",
+                "camera": "wide",
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ],
+            "visual": "scientist watching noise on screen"
+          },
+          {
+            "text": "He won an Academy Award for an equation that basically looks like static.",
+            "shots": [
+              {
+                "words": "He won an Academy Award for an equation",
+                "scene": "Golden statue reflects in glasses as TV snow swirls behind",
+                "camera": "close-up",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "that basically looks like static",
+                "scene": "Black and white noise slowly resolves into photorealistic cloud formations",
+                "camera": "extreme close-up",
+                "fx": [
+                  "storm"
+                ]
+              }
+            ],
+            "visual": "oscar statue and static clouds"
+          },
+          {
+            "text": "Without procedural generation every open world would be the size of a parking lot.",
+            "shots": [
+              {
+                "words": "Without procedural generation every open world",
+                "scene": "Tiny detailed city block sits alone in infinite white void",
+                "camera": "top-down",
+                "fx": []
+              },
+              {
+                "words": "would be the size of a parking lot",
+                "scene": "Camera pulls back revealing painted yellow lines boxing in the miniature world",
+                "camera": "extreme wide",
+                "fx": []
+              }
+            ],
+            "visual": "tiny world in parking lot"
+          },
+          {
+            "text": "So the next forest you chop down was born the millisecond you arrived.",
+            "shots": [
+              {
+                "words": "So the next forest you chop down",
+                "scene": "Axe blade splits timber sending chips flying in slow motion",
+                "camera": "close-up",
+                "fx": [
+                  "sparks"
+                ]
+              },
+              {
+                "words": "was born the millisecond you arrived",
+                "scene": "Identical trees pop into existence behind player fading in from wireframe",
+                "camera": "wide",
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ],
+            "visual": "axe chopping tree popping in"
+          },
+          {
+            "text": "What happens if two players start with the exact same seed number?",
+            "shots": [
+              {
+                "words": "What happens if two players start",
+                "scene": "Split screen shows identical avatars standing on identical cliffs at dawn",
+                "camera": "medium",
+                "fx": [
+                  "stars"
+                ]
+              },
+              {
+                "words": "with the exact same seed number",
+                "scene": "One turns left the other right and the worlds diverge forever",
+                "camera": "extreme wide",
+                "fx": [
+                  "storm"
+                ]
+              }
+            ],
+            "visual": "split screen identical worlds diverging"
+          }
+        ],
+        "title": "Procedural Generation: How Algorithms Build Infinite Worlds",
+        "caption": "How do games create infinite maps without designers placing every tree? The math is wilder than you think. What seed number would you pick?",
+        "hashtags": [
+          "#noggixfacts",
+          "#proceduralgeneration",
+          "#gamingtech",
+          "#learnontiktok"
+        ],
+        "platform_hashtags": {
+          "tiktok": [
+            "#gamingtech",
+            "#ai",
+            "#proceduralgeneration",
+            "#sciencetok"
+          ]
+        }
+      },
+      "date": "2026-12-13T23:29"
+    },
+    "episode": {
+      "n": 2,
+      "ep": {
+        "episode_title": "The Floating Ghost Ship",
+        "sol": 2,
+        "hook_text": "Radio unplugged. Still talking.",
+        "sentences": [
+          {
+            "text": "3:07 a.m. The radio hums, unplugged.",
+            "shots": [
+              {
+                "words": "3:07 a.m.",
+                "scene": "Ivy's face illuminated by the red glow of the radio dial, eyes wide with shock, dark stone cottage background.",
+                "camera": "extreme close-up",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "The radio hums, unplugged.",
+                "scene": "Close-up of the brass radio's power cord dangling loose from the wall socket, static sparks jumping from the speaker grille.",
+                "camera": "insert",
+                "characters": [],
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Every night, my own voice warns me.",
+            "shots": [
+              {
+                "words": "Every night, my own voice warns me.",
+                "scene": "Ivy clutching her yellow oilskin collar, looking terrified as the radio light pulses rhythmically in the dark room.",
+                "camera": "medium",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Morse hisses at the empty air.",
+            "shots": [
+              {
+                "words": "Morse hisses at the empty air.",
+                "scene": "The tuxedo cat arching his back, fur bristling, staring intensely at the foggy window, amber eyes reflecting the radio light.",
+                "camera": "close-up",
+                "characters": [
+                  "morse"
+                ],
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "Outside, a ship floats above the waves.",
+            "shots": [
+              {
+                "words": "Outside, a ship floats above the waves.",
+                "scene": "A ghostly silhouette of a large ship hovering impossibly high above the churning North Atlantic water, separated by a gap of empty air.",
+                "camera": "wide",
+                "characters": [],
+                "fx": [
+                  "storm"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "It’s a Fata Morgana, a trapped light mirage.",
+            "shots": [
+              {
+                "words": "It’s a Fata Morgana, a trapped light mirage.",
+                "scene": "Visual effect of light rays bending sharply through layers of cold fog, distorting the horizon line into a shimmering, broken reflection.",
+                "camera": "extreme wide",
+                "characters": [],
+                "fx": [
+                  "smoke"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "The ship vanishes into the grey mist.",
+            "shots": [
+              {
+                "words": "The ship vanishes into the grey mist.",
+                "scene": "The floating ship silhouette dissolving rapidly into thick, swirling fog, leaving only the dark, empty ocean surface behind.",
+                "camera": "long shot",
+                "characters": [],
+                "fx": [
+                  "smoke"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "My heart hammers against my ribs.",
+            "shots": [
+              {
+                "words": "My heart hammers against my ribs.",
+                "scene": "Ivy pressing a hand to her chest, breath visible in the cold air, eyes darting between the window and the radio.",
+                "camera": "over-the-shoulder",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "Then the speaker crackles again.",
+            "shots": [
+              {
+                "words": "Then the speaker crackles again.",
+                "scene": "The radio dial spinning wildly, static electricity making Ivy's copper hair stand on end, the room lighting up with sudden white light.",
+                "camera": "close-up",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Tomorrow, the wave comes at 4:12.",
+            "shots": [
+              {
+                "words": "Tomorrow, the wave comes at 4:12.",
+                "scene": "Ivy's face frozen in horror as the radio light turns a deep, warning red, the sound of a massive wave crashing in the background.",
+                "camera": "extreme close-up",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": [
+                  "storm"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "Follow for part 3.",
+            "shots": [
+              {
+                "words": "Follow for part 3.",
+                "scene": "Black screen with a single, pulsing red light in the center, mimicking the radio's indicator, fading to black.",
+                "camera": "insert",
+                "characters": [],
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ]
+          }
+        ],
+        "fact": "A Fata Morgana is a complex mirage caused by temperature inversion that can make distant objects appear to float above the horizon.",
+        "recap": "Ivy discovers the radio is unplugged but still broadcasting her own voice. She witnesses a ghost ship floating in the fog, identified as a Fata Morgana, before the radio warns of a specific wave at 4:12 tomorrow.",
+        "title": "Why is the unplugged radio talking?",
+        "caption": "The wave is coming at 4:12. Do you trust a warning from tomorrow? Tell me in the comments.",
+        "hashtags": [
+          "GannetRock",
+          "LighthouseMystery",
+          "FataMorgana",
+          "IvyMarsh",
+          "NorthAtlantic"
+        ],
+        "platform_hashtags": {
+          "tiktok": [
+            "storytime",
+            "mysterytok",
+            "sciencetok",
+            "creepyfacts"
+          ],
+          "youtube": [
+            "shorts",
+            "mysterystory"
+          ],
+          "instagram": [
+            "reels",
+            "mystery",
+            "oceanfacts",
+            "storytelling"
+          ]
+        }
+      },
+      "series": "signal-from-tomorrow",
+      "date": "2026-12-13T23:29",
+      "frames": {
+        "00216ce6bb64e0": "20261214-plan-00216ce6bb64e0.png",
+        "35fced2fe0d3bd": "20261214-plan-35fced2fe0d3bd.png",
+        "9d1742dff43e17": "20261214-plan-9d1742dff43e17.png",
+        "b7f5d352f1b21e": "20261214-plan-b7f5d352f1b21e.png",
+        "85a9dcb86654f1": "20261214-plan-85a9dcb86654f1.png",
+        "75e684a25638d9": "20261214-plan-75e684a25638d9.png",
+        "98cbcc4db6475f": "20261214-plan-98cbcc4db6475f.png",
+        "19dfdf071241e3": "20261214-plan-19dfdf071241e3.png",
+        "89aaadb3ca700a": "20261214-plan-89aaadb3ca700a.png",
+        "6146fb3b2dac50": "20261214-plan-6146fb3b2dac50.png",
+        "92920cb3addd8d": "20261214-plan-92920cb3addd8d.png"
+      }
+    }
+  },
   "laptop_job": {
-    "date": "2026-12-12T23:29",
+    "date": "2026-12-13T23:29",
     "width": 544,
     "height": 960,
     "videos": [
@@ -771,108 +1273,148 @@
         "name": "standalone",
         "shots": [
           {
-            "key": "92d8f52c70a20d",
-            "words": "These massive underwater tunnels",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: A high-speed train speeding through an illuminated concrete underwater tube beneath blue water The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. A high-speed train speeding through an illuminated concrete underwater tube beneath blue water. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 45,
+            "key": "da4d86db951556",
+            "words": "Your underwater tunnel",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Commuter train speeding through an illuminated underwater concrete tunnel The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Commuter train speeding through an illuminated underwater concrete tunnel. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 37,
             "seed": 4100
           },
           {
-            "key": "78e0f3a1abf4cb",
-            "words": "were never dug.",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: An undisturbed rocky seabed underwater with sunlight filtering down through clear ocean waves The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. An undisturbed rocky seabed underwater with sunlight filtering down through clear ocean waves. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "key": "8860d0f59578c0",
+            "words": "actually floated",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme wide shot. Scene: Massive hollow concrete tunnel box floating buoyantly across calm coastal water The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Massive hollow concrete tunnel box floating buoyantly across calm coastal water. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: sweeping aerial fly-through. Never a still frame. Smooth and cinematic, no text.",
             "frames": 37,
             "seed": 4101
           },
           {
-            "key": "dc2d53d4e23a51",
-            "words": "In soft seabed mud,",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: A large mechanical drill boring into wet sandy silt beneath dark river water The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. A large mechanical drill boring into wet sandy silt beneath dark river water. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 45,
+            "key": "ab7a3ed3d1a6ef",
+            "words": "before it sank.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Top concrete edge of the submerged tube disappearing under dark ocean water The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Top concrete edge of the submerged tube disappearing under dark ocean water. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 37,
             "seed": 4102
           },
           {
-            "key": "9192ce9c829e37",
-            "words": "traditional drilling can trigger catastrophic cave-ins and uncontrollable flooding.",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: low angle shot. Scene: Gushing torrents of dark water violently bursting through cracks in an underground excavation wall The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Gushing torrents of dark water violently bursting through cracks in an underground excavation wall. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 69,
+            "key": "27ed2fbe8c1080",
+            "words": "Tugboats tow each sealed concrete segment",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Two industrial tugboats churning white foam while towing a massive concrete monolith The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Two industrial tugboats churning white foam while towing a massive concrete monolith. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4103
           },
           {
-            "key": "e15d34dd208bf2",
-            "words": "Early underwater excavations collapsed repeatedly,",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: A vintage nineteenth-century iron mine shaft shaking as timber supports fracture inward The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. A vintage nineteenth-century iron mine shaft shaking as timber supports fracture inward. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 49,
+            "key": "b19e63df47c0ef",
+            "words": "across open water,",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: aerial shot. Scene: High aerial view of tugboats pulling the floating concrete block across harbor waves The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. High aerial view of tugboats pulling the floating concrete block across harbor waves. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 37,
             "seed": 4104
           },
           {
-            "key": "b2591bc5dea907",
-            "words": "flooding active shafts in seconds.",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Dark murky floodwater rushing up over abandoned iron mining carts and vintage lantern gear The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Dark murky floodwater rushing up over abandoned iron mining carts and vintage lantern gear. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 49,
+            "key": "881c6500d58b89",
+            "words": "aligning it over a dredged seabed trench.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: low angle shot. Scene: Deep dredged channel carved into the sandy ocean floor awaiting the tunnel The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Deep dredged channel carved into the sandy ocean floor awaiting the tunnel. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
             "seed": 4105
           },
           {
-            "key": "585add0e691825",
-            "words": "So instead of boring underground,",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: A giant tunnel boring machine sitting stationary inside a dry concrete launch pit The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. A giant tunnel boring machine sitting stationary inside a dry concrete launch pit. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "key": "d25ea0459e415b",
+            "words": "Crews flood internal ballast tanks,",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Heavy steel valves opening, blasting seawater into an internal concrete ballast tank The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Heavy steel valves opening, blasting seawater into an internal concrete ballast tank. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
             "frames": 49,
             "seed": 4106
           },
           {
-            "key": "572b0b7286066e",
-            "words": "engineers built complete tunnel segments on dry land.",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme wide shot. Scene: Towering shipyard cranes lifting precast concrete tunnel segments inside an expansive dry dock basin The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Towering shipyard cranes lifting precast concrete tunnel segments inside an expansive dry dock basin. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: sweeping aerial fly-through. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 69,
+            "key": "014675ad5597a2",
+            "words": "sinking the massive hollow chamber",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: The giant concrete tunnel tube descending slowly beneath the choppy water surface The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. The giant concrete tunnel tube descending slowly beneath the choppy water surface. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4107
           },
           {
-            "key": "3ea4528fb8c219",
-            "words": "They cast colossal fifty-thousand-ton concrete tubes",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: low angle shot. Scene: A massive rectangular reinforced-concrete tube resting on wooden blocks inside a vast dry basin The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. A massive rectangular reinforced-concrete tube resting on wooden blocks inside a vast dry basin. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 57,
+            "key": "24cf0e124ad7ea",
+            "words": "down to the seafloor.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: low angle shot. Scene: Submerged concrete segment resting precisely onto the excavated gravel seabed The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Submerged concrete segment resting precisely onto the excavated gravel seabed. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4108
           },
           {
-            "key": "0eb8ffd5ff98dd",
-            "words": "with sealed ends like giant hollow submarines.",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Airtight steel bulkheads welded across the open end of a hollow concrete tunnel segment The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Airtight steel bulkheads welded across the open end of a hollow concrete tunnel segment. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "d524be1d699e01",
+            "words": "Deep below, hydraulic jacks pull the sections together,",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Heavy mechanical hydraulic jacks clamping two underwater concrete tunnel ends together The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Heavy mechanical hydraulic jacks clamping two underwater concrete tunnel ends together. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
             "seed": 4109
           },
           {
-            "key": "3f8384a21ab17a",
-            "words": "Towing and submerging these mammoth concrete structures",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Two industrial tugboats pulling a buoyant concrete tunnel segment across turbulent coastal waters The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Two industrial tugboats pulling a buoyant concrete tunnel segment across turbulent coastal waters. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "4f66d1c3cdeb54",
+            "words": "letting immense hydrostatic water pressure",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Deep ocean water churning heavily against the outer reinforced concrete wall The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Deep ocean water churning heavily against the outer reinforced concrete wall. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4110
           },
           {
-            "key": "0037bdc0736106",
-            "words": "into rough open ocean carried immense danger.",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: low angle shot. Scene: Large ocean waves smashing against the gray concrete sides of a half-submerged floating monolith The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Large ocean waves smashing against the gray concrete sides of a half-submerged floating monolith. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "8371dc06cbd989",
+            "words": "compress rubber gaskets watertight.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: macro shot. Scene: A thick rubber gasket flattening tightly under pressure between the concrete joints The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. A thick rubber gasket flattening tightly under pressure between the concrete joints. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4111
           },
           {
-            "key": "dc0c5a1e1f1332",
-            "words": "Follow for part two.",
-            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme wide shot. Scene: A deep ocean trench plunging downward into murky pitch-black seabed water The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. A deep ocean trench plunging downward into murky pitch-black seabed water. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: sweeping aerial fly-through. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 45,
+            "key": "1ab6c6b70d0ef0",
+            "words": "Instead of fighting the ocean,",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Ocean currents sweeping over the rocky protective layer burying the sunken tunnel The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Ocean currents sweeping over the rocky protective layer burying the sunken tunnel. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4112
+          },
+          {
+            "key": "0dfaaf732e662c",
+            "words": "builders use the water's crushing weight",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: aerial shot. Scene: Exterior seabed showing tons of heavy protective gravel blanketed over the tunnel The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Exterior seabed showing tons of heavy protective gravel blanketed over the tunnel. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
+            "seed": 4113
+          },
+          {
+            "key": "3df09c9d90cce9",
+            "words": "to lock your transit route together.",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Interior dry view of modern subway tracks with passenger train headlights approaching The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Interior dry view of modern subway tracks with passenger train headlights approaching. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
+            "seed": 4114
+          },
+          {
+            "key": "444a26f914e60a",
+            "words": "Would you trust",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Commuter inside a moving train car looking out the window into the dark tunnel The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Commuter inside a moving train car looking out the window into the dark tunnel. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 37,
+            "seed": 4115
+          },
+          {
+            "key": "354250f89dd8b9",
+            "words": "a sunken concrete tube",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Exterior view of the train roaring through the solid reinforced concrete tube The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Exterior view of the train roaring through the solid reinforced concrete tube. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
+            "seed": 4116
+          },
+          {
+            "key": "1b379b1b573dbb",
+            "words": "deep beneath the waves?",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme wide shot. Scene: Split view showing marine fish swimming above while a train passes below inside the seabed The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Split view showing marine fish swimming above while a train passes below inside the seabed. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: sweeping aerial fly-through. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
+            "seed": 4117
           }
         ]
       },
@@ -880,260 +1422,244 @@
         "name": "tiktok",
         "shots": [
           {
-            "key": "68156542c57b76",
-            "words": "Engineers freeze the ground beneath rushing rivers",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: wide shot. Scene: A massive wide river with deep blue swirling currents cutting through a city landscape under a stormy sky. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A massive wide river with deep blue swirling currents cutting through a city landscape under a stormy sky.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "eac12c42007ba6",
+            "words": "No human placed a single tree",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: A gloved hand reaches into a dense digital forest but passes through a pine trunk like a ghost The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. A gloved hand reaches into a dense digital forest but passes through a pine trunk like a ghost. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4100
           },
           {
-            "key": "71e668f32b21a0",
-            "words": "just to dig train tunnels.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: A circular underground cavern being carved deep inside subterranean bedrock with harsh work lamps illuminating rock. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A circular underground cavern being carved deep inside subterranean bedrock with harsh work lamps illuminating rock.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 49,
+            "key": "3fa9bdc547e67c",
+            "words": "in this game world",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme wide shot. Scene: Massive open world map stretching to horizon with zero repeated assets visible The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Massive open world map stretching to horizon with zero repeated assets visible. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: sweeping aerial fly-through. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4101
           },
           {
-            "key": "77e780124f55fe",
-            "words": "By the end, you will see",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: low angle shot. Scene: A hardhat worker looking up at an immense dark subterranean wall with moisture dripping from above. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A hardhat worker looking up at an immense dark subterranean wall with moisture dripping from above.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 57,
+            "key": "7cc6c3378f5a28",
+            "words": "By the end of this video you will know",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme close-up shot. Scene: A single eye opens wide reflecting geometric patterns shifting into landscapes The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. A single eye opens wide reflecting geometric patterns shifting into landscapes. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
             "seed": 4102
           },
           {
-            "key": "af523c3731d6ed",
-            "words": "how ice holds back millions of tons of water.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: wide shot. Scene: A cutaway cross section of a deep river pressing down onto dark muddy earth above a circular tube. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A cutaway cross section of a deep river pressing down onto dark muddy earth above a circular tube.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 69,
+            "key": "cbba9e8263d8c1",
+            "words": "how pure math builds infinite worlds",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Wireframe mountains rise from flat grid then texture themselves in seconds The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Wireframe mountains rise from flat grid then texture themselves in seconds. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4103
           },
           {
-            "key": "386a4b839c3232",
-            "words": "Trains cannot cross over water everywhere,",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: A sleek modern train speeding along outdoor tracks toward a dark concrete tunnel entrance. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A sleek modern train speeding along outdoor tracks toward a dark concrete tunnel entrance.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "key": "c3dc00bb080177",
+            "words": "Artists don't hand-place millions of rocks",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: top-down shot. Scene: Empty artist desk with stylus lying still while boulders float weightless above surface The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Empty artist desk with stylus lying still while boulders float weightless above surface. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow overhead rotation. Never a still frame. Smooth and cinematic, no text.",
             "frames": 57,
             "seed": 4104
           },
           {
-            "key": "61b748e299ea9d",
-            "words": "forcing crews to dig directly under major riverbeds.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: wide shot. Scene: Massive river currents churning white foam against dark riverbanks beneath dark rain clouds. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Massive river currents churning white foam against dark riverbanks beneath dark rain clouds.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 69,
+            "key": "303310c776290c",
+            "words": "bushes or power lines",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: low angle shot. Scene: Endless rows of unique shrubs and poles assembling themselves like living Lego The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Endless rows of unique shrubs and poles assembling themselves like living Lego. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4105
           },
           {
-            "key": "40d88878adf382",
-            "words": "Saturated mud is deadly",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: Thick black mud and wet gravel sliding down a steep slope in a wet dark cavern. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Thick black mud and wet gravel sliding down a steep slope in a wet dark cavern.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 45,
+            "key": "cbb610e4717c2c",
+            "words": "Instead they use a tool called Perlin noise",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: macro shot. Scene: Glowing lines of code typing themselves across dark void forming organic curves The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Glowing lines of code typing themselves across dark void forming organic curves. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
             "seed": 4106
           },
           {
-            "key": "f2b50f88ccb24a",
-            "words": "because water pressure causes loose silt to collapse inward instantly.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: Water bursting through loose riverbed sediment in a dark underground chamber. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Water bursting through loose riverbed sediment in a dark underground chamber.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 69,
+            "key": "f950cf27e82a76",
+            "words": "that grows nature on command",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Barren terrain instantly sprouts forests rivers and ridges as code executes The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Barren terrain instantly sprouts forests rivers and ridges as code executes. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4107
           },
           {
-            "key": "b1b70a93be3000",
-            "words": "Traditional excavation faces quickly collapse",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: A massive steel circular cutting wheel of a tunnel machine submerged in murky muddy water. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A massive steel circular cutting wheel of a tunnel machine submerged in murky muddy water.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 49,
+            "key": "24dafc3de8e1ed",
+            "words": "Feed that algorithm one single number a seed",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme close-up shot. Scene: A glowing digit drops into a dark ocean triggering ripples of light The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. A glowing digit drops into a dark ocean triggering ripples of light. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
             "seed": 4108
           },
           {
-            "key": "0223e7ed803094",
-            "words": "when pressurized water bursts through porous river sediments.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: Industrial steel cutter teeth jammed with wet river stones and churning muddy slurry. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Industrial steel cutter teeth jammed with wet river stones and churning muddy slurry.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 69,
+            "key": "8f521713388c79",
+            "words": "and an entire continent appears",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme wide shot. Scene: Massive landmass erupts from water with mountains valleys and coastlines in one motion The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Massive landmass erupts from water with mountains valleys and coastlines in one motion. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: sweeping aerial fly-through. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4109
           },
           {
-            "key": "b551473991fb20",
-            "words": "So engineers rely on a radical method",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: Industrial engineers in reflective vests examining a network of chilled metal pipes in a dark shaft. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Industrial engineers in reflective vests examining a network of chilled metal pipes in a dark shaft.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "key": "a2e40cafc5d81a",
+            "words": "Change that seed by just one digit",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: The glowing digit flickers shifts upward by one notch The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. The glowing digit flickers shifts upward by one notch. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
             "frames": 65,
             "seed": 4110
           },
           {
-            "key": "52e4e191a3cd6d",
-            "words": "called artificial ground freezing.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: Thick white crystalline frost rapidly creeping across dark wet clay and rock surfaces. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Thick white crystalline frost rapidly creeping across dark wet clay and rock surfaces.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 45,
+            "key": "e43a549dbf71ba",
+            "words": "and the mountains completely transform",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Jagged peaks crumble into silent dust clouds revealing flat plains beneath The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Jagged peaks crumble into silent dust clouds revealing flat plains beneath. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4111
           },
           {
-            "key": "1ea341d53206ef",
-            "words": "Crews drive sealed steel pipes",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: low angle shot. Scene: Heavy steel drill rigs slamming long dark metal tubes vertically into soft earth. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Heavy steel drill rigs slamming long dark metal tubes vertically into soft earth.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 49,
+            "key": "ecaca4decff36d",
+            "words": "The wild part the world only generates",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: A rectangular viewport frame floats in void showing lush jungle inside The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. A rectangular viewport frame floats in void showing lush jungle inside. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
             "seed": 4112
           },
           {
-            "key": "dabcb4eb111d0c",
-            "words": "deep into the waterlogged soil along the tunnel route.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: A dense grid of vertical steel pipes piercing down into wet black river silt. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A dense grid of vertical steel pipes piercing down into wet black river silt.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 69,
+            "key": "23e26fa4849781",
+            "words": "exactly where your camera points",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Outside the frame reality dissolves into raw geometric noise and emptiness The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Outside the frame reality dissolves into raw geometric noise and emptiness. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4113
           },
           {
-            "key": "c462c7be95d462",
-            "words": "Then they circulate chilled brine",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: High-pressure refrigeration pumps glowing under industrial yellow lights with cold vapor leaking. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. High-pressure refrigeration pumps glowing under industrial yellow lights with cold vapor leaking.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 49,
+            "key": "dc3e0075c0f53b",
+            "words": "Walk east for an hour and the western coast",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: low angle shot. Scene: Vehicle speeds along shoreline leaving tire tracks on wet sand The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Vehicle speeds along shoreline leaving tire tracks on wet sand. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
             "seed": 4114
           },
           {
-            "key": "a9553a94cd09fd",
-            "words": "at minus twenty degrees Celsius through the closed network.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: Heavy steel tubes coated in thick white rime frost with icy vapor drifting downward. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Heavy steel tubes coated in thick white rime frost with icy vapor drifting downward.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 69,
+            "key": "e81858b2208841",
+            "words": "unloads to save memory",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: top-down shot. Scene: Palm trees and cliffs behind the car pixelate and vanish into binary stream The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Palm trees and cliffs behind the car pixelate and vanish into binary stream. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow overhead rotation. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4115
           },
           {
-            "key": "38e4d62a7cdb7f",
-            "words": "Within weeks, the cold turns soupy silt",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: Wet mud gradually turning pale and stiff as freezing crystals expand outward from chilled steel. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Wet mud gradually turning pale and stiff as freezing crystals expand outward from chilled steel.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "a4bc41c63d8596",
+            "words": "This tech isn't just for gaming scientists use it",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Rover wheels touch red dust under pink sky with wireframe overlay pulsing The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Rover wheels touch red dust under pink sky with wireframe overlay pulsing. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
             "seed": 4116
           },
           {
-            "key": "fd32b651d00022",
-            "words": "into a massive wall of frozen earth.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: wide shot. Scene: A massive solid wall of frozen black soil glistening like dark polished granite under spotlights. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A massive solid wall of frozen black soil glistening like dark polished granite under spotlights.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "bc4bee7f9f1ffe",
+            "words": "to simulate planetary landings",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Infinite crater fields generate ahead of rover path in real time The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Infinite crater fields generate ahead of rover path in real time. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4117
           },
           {
-            "key": "a3e55060b80375",
-            "words": "Inside this frozen arch,",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: wide shot. Scene: A towering semicircular dome of solid ice and frozen gravel looming over empty space. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A towering semicircular dome of solid ice and frozen gravel looming over empty space.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 45,
+            "key": "22246ae4f24222",
+            "words": "Your phone uses similar math",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Hand holds glowing rectangle displaying rising 3D topography without signal bars The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Hand holds glowing rectangle displaying rising 3D topography without signal bars. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4118
           },
           {
-            "key": "50cc03cb262b5e",
-            "words": "workers carve out the tunnel without a drop of water leaking.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: A heavy excavator bucket scooping frozen soil chunks under harsh white work lights. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A heavy excavator bucket scooping frozen soil chunks under harsh white work lights.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 69,
+            "key": "d47631e242ff06",
+            "words": "to render terrain in offline maps",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: Hiker on ridge checks device seeing peaks match horizon perfectly The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Hiker on ridge checks device seeing peaks match horizon perfectly. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4119
           },
           {
-            "key": "5f9da8701d39e3",
-            "words": "Hydraulic arms bolt",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: low angle shot. Scene: An enormous cylindrical steel shield advancing slowly into the excavated frozen cavern. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. An enormous cylindrical steel shield advancing slowly into the excavated frozen cavern.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 37,
+            "key": "ade045a8c956c8",
+            "words": "Ken Perlin invented this noise in 1983",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Scientist stares at CRT monitor where static organizes into flowing clouds The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Scientist stares at CRT monitor where static organizes into flowing clouds. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
             "seed": 4120
           },
           {
-            "key": "c3fe7e300c6bc0",
-            "words": "watertight precast concrete rings permanently into place.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: Hydraulic erector arms lifting a curved heavy precast concrete wall segment into the ring. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Hydraulic erector arms lifting a curved heavy precast concrete wall segment into the ring.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "1d1422caa99371",
+            "words": "later used in films like Tron",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Neon light cycles race across grid lines born from his equation The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Neon light cycles race across grid lines born from his equation. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4121
           },
           {
-            "key": "d2c648261d9d65",
-            "words": "Every day is critical",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: A red warning light rotating on an industrial metal wall casting scarlet shadows across steel beams. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A red warning light rotating on an industrial metal wall casting scarlet shadows across steel beams.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 45,
+            "key": "669d5a74e7829f",
+            "words": "He won an Academy Award for an equation",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Golden statue reflects in glasses as TV snow swirls behind The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Golden statue reflects in glasses as TV snow swirls behind. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
             "seed": 4122
           },
           {
-            "key": "9a676f34923d10",
-            "words": "because refrigeration systems must maintain this subterranean frost.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: Massive industrial chillers vibrating with heavy electrical cables routed across the wet floor. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Massive industrial chillers vibrating with heavy electrical cables routed across the wet floor.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 69,
+            "key": "47b61b59b938d7",
+            "words": "that basically looks like static",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme close-up shot. Scene: Black and white noise slowly resolves into photorealistic cloud formations The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Black and white noise slowly resolves into photorealistic cloud formations. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4123
           },
           {
-            "key": "8e5559e78d2c0b",
-            "words": "If the ground thaws, the ice softens",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: Water droplets forming and dripping rapidly from the melting edge of a dark icy ceiling. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Water droplets forming and dripping rapidly from the melting edge of a dark icy ceiling.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "fffddad97c7971",
+            "words": "Without procedural generation every open world",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: top-down shot. Scene: Tiny detailed city block sits alone in infinite white void The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Tiny detailed city block sits alone in infinite white void. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow overhead rotation. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4124
           },
           {
-            "key": "434334d51c6d45",
-            "words": "and rushing water can breach the chamber.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: A powerful jet of muddy river water blasting through a widening crack in an earth wall. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A powerful jet of muddy river water blasting through a widening crack in an earth wall.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "8210a3986296d8",
+            "words": "would be the size of a parking lot",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme wide shot. Scene: Camera pulls back revealing painted yellow lines boxing in the miniature world The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera pulls back revealing painted yellow lines boxing in the miniature world. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: sweeping aerial fly-through. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 69,
             "seed": 4125
           },
           {
-            "key": "533802df8178a5",
-            "words": "Backup generators and thermal sensors",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: wide shot. Scene: Rows of massive diesel generators humming in a concrete bunker with exhaust heat shimmering. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Rows of massive diesel generators humming in a concrete bunker with exhaust heat shimmering.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 49,
+            "key": "e63fd20f3245ab",
+            "words": "So the next forest you chop down",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: close-up shot. Scene: Axe blade splits timber sending chips flying in slow motion The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Axe blade splits timber sending chips flying in slow motion. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 65,
             "seed": 4126
           },
           {
-            "key": "466fab95f7a41e",
-            "words": "monitor the frozen barrier around the clock.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: A technician pressing a metal thermal probe against a frosted steel pipe buried in soil. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A technician pressing a metal thermal probe against a frosted steel pipe buried in soil.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "163a55bd4cf4c0",
+            "words": "was born the millisecond you arrived",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: wide shot. Scene: Identical trees pop into existence behind player fading in from wireframe The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Identical trees pop into existence behind player fading in from wireframe. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4127
           },
           {
-            "key": "11103218230eec",
-            "words": "Once the concrete rings are fully sealed,",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: wide shot. Scene: A finished circular tunnel lined with gleaming white curved concrete rings locked together. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A finished circular tunnel lined with gleaming white curved concrete rings locked together.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "7083848c435c7e",
+            "words": "What happens if two players start",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: medium shot. Scene: side-by-side view of identical avatars standing on identical cliffs at dawn The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Split screen shows identical avatars standing on identical cliffs at dawn. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4128
           },
           {
-            "key": "4c67616ece047e",
-            "words": "the chilling stops, letting the riverbed thaw safely.",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: Subterranean silt and water surrounding the outside of a watertight reinforced concrete tube. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Subterranean silt and water surrounding the outside of a watertight reinforced concrete tube.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 69,
-            "seed": 4129
-          },
-          {
-            "key": "1ab3f73701bcc8",
-            "words": "Next time you ride beneath a river,",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: low angle shot. Scene: A passenger train rushing through a brightly lit underground concrete tunnel at high speed. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A passenger train rushing through a brightly lit underground concrete tunnel at high speed.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
-            "seed": 4130
-          },
-          {
-            "key": "a1e8b4dc3f4228",
-            "words": "would you trust an ice wall?",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: A commuter looking out a train window into the dark tunnel blur beneath a massive body of water. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A commuter looking out a train window into the dark tunnel blur beneath a massive body of water.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "key": "a38af8091f74aa",
+            "words": "with the exact same seed number",
+            "picture": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. Camera: extreme wide shot. Scene: One turns left the other right and the worlds diverge forever The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
+            "motion": "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed. One turns left the other right and the worlds diverge forever. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: sweeping aerial fly-through. Never a still frame. Smooth and cinematic, no text.",
             "frames": 57,
-            "seed": 4131
+            "seed": 4129
           }
         ]
       },
@@ -1141,116 +1667,92 @@
         "name": "episode",
         "shots": [
           {
-            "key": "96549119a35629",
+            "key": "00216ce6bb64e0",
             "words": "3:07 a.m.",
-            "image": "20261212-plan-96549119a35629.png",
+            "image": "20261214-plan-00216ce6bb64e0.png",
             "frames": 37,
             "seed": 6100,
-            "motion": "3D animated film style. Extreme close-up of a vintage brass radio dial glowing red in a dark stone room, light pulsing rhythmically.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Ivy's face illuminated by the red glow of the radio dial, eyes wide with shock, dark stone cottage background.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
           },
           {
-            "key": "38ed4699eeab19",
-            "words": "The radio just spoke in my own voice.",
-            "image": "20261212-plan-38ed4699eeab19.png",
-            "frames": 69,
+            "key": "35fced2fe0d3bd",
+            "words": "The radio hums, unplugged.",
+            "image": "20261214-plan-35fced2fe0d3bd.png",
+            "frames": 45,
             "seed": 6101,
-            "motion": "3D animated film style. Ivy’s green eyes widen in shock, reflection of the radio light dancing on her face, copper hair blowing slightly from the draft.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Close-up of the brass radio's power cord dangling loose from the wall socket, static sparks jumping from the speaker grille.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
           },
           {
-            "key": "386fe12e5d3d7f",
-            "words": "I’m on Gannet Rock, the last place my grandfather vanished,",
-            "image": "20261212-plan-386fe12e5d3d7f.png",
-            "frames": 69,
+            "key": "9d1742dff43e17",
+            "words": "Every night, my own voice warns me.",
+            "image": "20261214-plan-9d1742dff43e17.png",
+            "frames": 65,
             "seed": 6102,
-            "motion": "3D animated film style. Wide shot of a lonely white-and-red lighthouse on a rocky island, waves crashing violently against the base, moonlight slick on wet stone.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: steady dolly forward. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Ivy clutching her yellow oilskin collar, looking terrified as the radio light pulses rhythmically in the dark room.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle handheld drift. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
           },
           {
-            "key": "03b8fd1d77489c",
-            "words": "and this unplugged box is the only thing talking.",
-            "image": "20261212-plan-03b8fd1d77489c.png",
-            "frames": 69,
-            "seed": 6103,
-            "motion": "3D animated film style. Insert shot of the radio’s power cord dangling loose in the air, clearly not connected to the wall socket, static buzzing from the speaker.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
-          },
-          {
-            "key": "cc359cb168fb73",
-            "words": "The voice is calm, terrifyingly familiar,",
-            "image": "20261212-plan-cc359cb168fb73.png",
+            "key": "b7f5d352f1b21e",
+            "words": "Morse hisses at the empty air.",
+            "image": "20261214-plan-b7f5d352f1b21e.png",
             "frames": 57,
-            "seed": 6104,
-            "motion": "3D animated film style. Close-up of Ivy’s hand gripping the yellow oilskin raincoat, knuckles white, tension in her shoulders as she listens intently.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "seed": 6103,
+            "motion": "3D animated film style. The tuxedo cat arching his back, fur bristling, staring intensely at the foggy window, amber eyes reflecting the radio light.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
           },
           {
-            "key": "e068548e58c693",
-            "words": "and it says: “Don’t light the lamp tomorrow night.”",
-            "image": "20261212-plan-e068548e58c693.png",
+            "key": "85a9dcb86654f1",
+            "words": "Outside, a ship floats above the waves.",
+            "image": "20261214-plan-85a9dcb86654f1.png",
+            "frames": 65,
+            "seed": 6104,
+            "motion": "3D animated film style. A ghostly silhouette of a large ship hovering impossibly high above the churning North Atlantic water, separated by a gap of empty air.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: steady dolly forward. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+          },
+          {
+            "key": "75e684a25638d9",
+            "words": "It’s a Fata Morgana, a trapped light mirage.",
+            "image": "20261214-plan-75e684a25638d9.png",
             "frames": 69,
             "seed": 6105,
-            "motion": "3D animated film style. Medium shot of the massive Fresnel lens in the dark tower, a single beam sweeping out into the black ocean below.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle handheld drift. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Visual effect of light rays bending sharply through layers of cold fog, distorting the horizon line into a shimmering, broken reflection.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: sweeping aerial fly-through. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
           },
           {
-            "key": "af7e1a5c5281cd",
-            "words": "The lens bends light into a beam visible for miles,",
-            "image": "20261212-plan-af7e1a5c5281cd.png",
-            "frames": 69,
+            "key": "98cbcc4db6475f",
+            "words": "The ship vanishes into the grey mist.",
+            "image": "20261214-plan-98cbcc4db6475f.png",
+            "frames": 65,
             "seed": 6106,
-            "motion": "3D animated film style. Top-down view of the concentric glass rings of the Fresnel lens, light refracting sharply through each ring, creating a powerful, focused beam.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow overhead rotation. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. The floating ship silhouette dissolving rapidly into thick, swirling fog, leaving only the dark, empty ocean surface behind.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
           },
           {
-            "key": "58e5a3d7eb02f0",
-            "words": "a beacon that has never failed since 1890.",
-            "image": "20261212-plan-58e5a3d7eb02f0.png",
-            "frames": 69,
+            "key": "19dfdf071241e3",
+            "words": "My heart hammers against my ribs.",
+            "image": "20261214-plan-19dfdf071241e3.png",
+            "frames": 57,
             "seed": 6107,
-            "motion": "3D animated film style. Extreme wide shot of the lighthouse beam cutting through heavy fog, illuminating a small fishing boat far out in the distance.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: sweeping aerial fly-through. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Ivy pressing a hand to her chest, breath visible in the cold air, eyes darting between the window and the radio.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
           },
           {
-            "key": "c1b4cb1259092e",
-            "words": "Morse the cat kneels on the cold floor,",
-            "image": "20261212-plan-c1b4cb1259092e.png",
-            "frames": 69,
+            "key": "89aaadb3ca700a",
+            "words": "Then the speaker crackles again.",
+            "image": "20261214-plan-89aaadb3ca700a.png",
+            "frames": 49,
             "seed": 6108,
-            "motion": "3D animated film style. Close-up of the black-and-white tuxedo cat sitting perfectly still on stone tiles, amber eyes wide, reflecting the radio’s red glow.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. The radio dial spinning wildly, static electricity making Ivy's copper hair stand on end, the room lighting up with sudden white light.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
           },
           {
-            "key": "cc52df423437b1",
-            "words": "ear twitching, sensing the danger before I even move.",
-            "image": "20261212-plan-cc52df423437b1.png",
-            "frames": 69,
+            "key": "6146fb3b2dac50",
+            "words": "Tomorrow, the wave comes at 4:12.",
+            "image": "20261214-plan-6146fb3b2dac50.png",
+            "frames": 57,
             "seed": 6109,
-            "motion": "3D animated film style. Insert shot of the cat’s ear jerking sharply, then pulling back to show Ivy’s eyes widening in realization.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Ivy's face frozen in horror as the radio light turns a deep, warning red, the sound of a massive wave crashing in the background.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
           },
           {
-            "key": "d237a0afc9d436",
-            "words": "Then the static snaps,",
-            "image": "20261212-plan-d237a0afc9d436.png",
+            "key": "92920cb3addd8d",
+            "words": "Follow for part 3.",
+            "image": "20261214-plan-92920cb3addd8d.png",
             "frames": 45,
             "seed": 6110,
-            "motion": "3D animated film style. Close-up of the radio speaker, a sudden burst of white noise visualized as a ripple in the air around it.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
-          },
-          {
-            "key": "5891b38c56d11a",
-            "words": "and the voice whispers the nickname only my grandfather ever used.",
-            "image": "20261212-plan-5891b38c56d11a.png",
-            "frames": 69,
-            "seed": 6111,
-            "motion": "3D animated film style. Ivy’s face drops in horror, tears welling in her green eyes, the yellow raincoat collar standing up as if she’s shivering.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
-          },
-          {
-            "key": "35eed55adb3e93",
-            "words": "Who knows that name besides the dead?",
-            "image": "20261212-plan-35eed55adb3e93.png",
-            "frames": 65,
-            "seed": 6112,
-            "motion": "3D animated film style. Low angle shot of the empty cellar door below, the handle turning slowly on its own, shadows lengthening across the stone floor.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow upward tilt. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
-          },
-          {
-            "key": "41e686e2d113ea",
-            "words": "Follow for part 2.",
-            "image": "20261212-plan-41e686e2d113ea.png",
-            "frames": 45,
-            "seed": 6113,
-            "motion": "3D animated film style. Ivy’s hand reaching out to touch the cold radio, the screen fading to black just before her fingers make contact.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Black screen glowing with simple coloured shapes, pulsing red light in the center, mimicking the radio's indicator, fading to black.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
           }
         ]
       }
@@ -1262,13 +1764,13 @@
     "narration": [
       {
         "name": "standalone",
-        "key": "8adbde1f1c1deb",
-        "text": "These massive underwater tunnels were never dug. In soft seabed mud, traditional drilling can trigger catastrophic cave-ins and uncontrollable flooding. Early underwater excavations collapsed repeatedly, flooding active shafts in seconds. So instead of boring underground, engineers built complete tunnel segments on dry land. They cast colossal fifty-thousand-ton concrete tubes with sealed ends like giant hollow submarines. Towing and submerging these mammoth concrete structures into rough open ocean carried immense danger. Follow for part two."
+        "key": "8de0583298b7ea",
+        "text": "Your underwater tunnel actually floated before it sank. Tugboats tow each sealed concrete segment across open water, aligning it over a dredged seabed trench. Crews flood internal ballast tanks, sinking the massive hollow chamber down to the seafloor. Deep below, hydraulic jacks pull the sections together, letting immense hydrostatic water pressure compress rubber gaskets watertight. Instead of fighting the ocean, builders use the water's crushing weight to lock your transit route together. Would you trust a sunken concrete tube deep beneath the waves?"
       },
       {
         "name": "tiktok",
-        "key": "727de03070eff2",
-        "text": "Engineers freeze the ground beneath rushing rivers just to dig train tunnels. By the end, you will see how ice holds back millions of tons of water. Trains cannot cross over water everywhere, forcing crews to dig directly under major riverbeds. Saturated mud is deadly because water pressure causes loose silt to collapse inward instantly. Traditional excavation faces quickly collapse when pressurized water bursts through porous river sediments. So engineers rely on a radical method called artificial ground freezing. Crews drive sealed steel pipes deep into the waterlogged soil along the tunnel route. Then they circulate chilled brine at minus twenty degrees Celsius through the closed network. Within weeks, the cold turns soupy silt into a massive wall of frozen earth. Inside this frozen arch, workers carve out the tunnel without a drop of water leaking. Hydraulic arms bolt watertight precast concrete rings permanently into place. Every day is critical because refrigeration systems must maintain this subterranean frost. If the ground thaws, the ice softens and rushing water can breach the chamber. Backup generators and thermal sensors monitor the frozen barrier around the clock. Once the concrete rings are fully sealed, the chilling stops, letting the riverbed thaw safely. Next time you ride beneath a river, would you trust an ice wall?"
+        "key": "a19f74e7d273ba",
+        "text": "No human placed a single tree in this game world. By the end of this video you will know how pure math builds infinite worlds. Artists don't hand-place millions of rocks, bushes, or power lines. Instead they use a tool called Perlin noise that grows nature on command. Feed that algorithm one single number, a seed, and an entire continent appears. Change that seed by just one digit and the mountains completely transform. The wild part: the world only generates exactly where your camera points. Walk east for an hour and the western coast unloads to save memory. This tech isn't just for gaming; scientists use it to simulate planetary landings. Your phone uses similar math to render terrain in offline maps. Ken Perlin invented this noise in 1983, later used in films like Tron. He won an Academy Award for an equation that basically looks like static. Without procedural generation every open world would be the size of a parking lot. So the next forest you chop down was born the millisecond you arrived. What happens if two players start with the exact same seed number?"
       }
     ]
   },
