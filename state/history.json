@@ -17,7 +17,8 @@
     "The Physics of Ship Anchors",
     "Signal from Tomorrow ep 1",
     "Underwater Train Tunnels Engineering",
-    "Underwater train tunnel engineering"
+    "Underwater train tunnel engineering",
+    "Procedural Generation / Infinite Game Worlds"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -377,6 +378,18 @@
       },
       "voice": "laptop Qwen3-TTS (Aiden)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-14T21:36",
+      "kind": "tiktok",
+      "title": "Procedural Generation: How Algorithms Build Infinite Worlds",
+      "topic": "Procedural Generation / Infinite Game Worlds",
+      "file": "20261214-2118-procedural-generation-infinite-game-worl-tiktok.mp4",
+      "results": {
+        "tiktok": "ok:6b20614295f1294aacdd3efb"
+      },
+      "voice": "laptop Qwen3-TTS (Aiden)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -403,42 +416,44 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-14T18:30",
-    "mode": "auto",
+    "time": "2026-12-14T21:36",
+    "mode": "tiktok",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-14 18:30 UTC",
-      "• Underwater Tunnels: How Floating Concrete Sinks (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261214-1822-underwater-train-tunnels-engineering.mp4",
-      "Paid pictures today: Cloudflare ~19,200 neurons (~$0.10), Pollinations ~$0.12"
+      "Shorts Autopilot run 2026-12-14 21:30 UTC",
+      "• Procedural Generation: How Algorithms Build Infinite Worlds (tiktok)\n  posted: tiktok\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261214-2118-procedural-generation-infinite-game-worl-tiktok.mp4",
+      "Paid pictures today: Cloudflare ~19,200 neurons (~$0.10), Pollinations ~$0.20"
     ],
     "insights": [
-      "instagram: 10 posts, reactions 18, comments 0, engagementRate 87.87, views 713, shares 2, saves 4, totalTimeWatched 85.28, averageTimeWatched 87.59, reach 621",
-      "tiktok: 15 posts, reactions 66, comments 0, engagementRate 94.22, views 3468, shares 0, reach 1251, totalTimeWatched 506.15, averageTimeWatched 138.22",
-      "youtube: 10 posts, reactions 3, comments 0, engagementRate 38.09, views 59",
-      "top: tiktok 553 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
-      "top: tiktok 532 views - Shooting stars look peaceful, but physics calls them a 130,0",
-      "top: tiktok 511 views - In 1833, seventy thousand meteors fell every hour. Today, th",
+      "instagram: 11 posts, reactions 18, comments 0, engagementRate 87.87, views 713, shares 2, saves 4, totalTimeWatched 85.28, averageTimeWatched 87.59, reach 621",
+      "tiktok: 16 posts, reactions 70, comments 0, engagementRate 99.05, views 3748, shares 0, reach 2660, totalTimeWatched 532.85, averageTimeWatched 138.69",
+      "youtube: 10 posts, reactions 3, comments 0, engagementRate 38.09, views 64",
+      "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
+      "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
+      "top: tiktok 516 views - In 1833, seventy thousand meteors fell every hour. Today, th",
       "top: tiktok 454 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
       "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
     ],
     "log": [
-      "[18:22:11] Two-parter: making Part 2 of Sunken Giants",
-      "[18:22:15] Voice: laptop Qwen3-TTS (Aiden), word timings matched 99% of the script",
-      "[18:22:15] Voice pauses tightened: 3 cut, 0.3s shorter",
-      "[18:24:06] Depth model loaded",
-      "[18:24:57] Standalone pictures: 16 drawn for 16 shots, animated",
-      "[18:24:57] Music: tension (same as Part 1)",
-      "[18:26:09] Speech check: 2.4 words/s (end 2.8), 1 missing, 1 extra words",
-      "[18:30:02] AI review: {'hook': 9, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
-      "[18:30:02] Quality check passed: Underwater Tunnels: How Floating Concrete Sinks (Part 2)",
-      "[18:30:15] Posting: Underwater Tunnels: How Floating Concrete Sinks (Part 2)",
-      "[18:30:17] Buffer channels found: tiktok, instagram, youtube",
-      "[18:30:29]   tiktok: posted (6b2035baa2b5b15bb00630c9)",
-      "[18:30:32]   youtube: posted (6b2035c5877a81e6f1192baf)",
-      "[18:30:44]   instagram: posted (6b2035c95c4880fc6d76c97b)",
-      "[18:30:44] Shorts Autopilot run 2026-12-14 18:30 UTC\n• Underwater Tunnels: How Floating Concrete Sinks (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261214-1822-underwater-train-tunnels-engineering.mp4\nPaid pictures today: Cloudflare ~19,200 neurons (~$0.10), Pollinations ~$0.12",
-      "[18:30:44] Insights: 35 posts tracked; views by platform {'youtube': 59.0, 'tiktok': 3468.0, 'instagram': 713.0}; YouTube {'subscribers': 4, 'views': 66, 'videos': 8}"
+      "[21:18:49] Using the planned TikTok script",
+      "[21:18:49] TikTok video: Procedural Generation: How Algorithms Build Infinite Worlds (trend: Procedural Generation: How AI Builds Worlds, 187 words)",
+      "[21:18:56] Voice: laptop Qwen3-TTS (Aiden), word timings matched 100% of the script",
+      "[21:18:57] Voice pauses tightened: 6 cut, 1.2s shorter",
+      "[21:21:11] Depth model loaded",
+      "[21:23:26] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[21:25:54] Music: wonder (The script inspires awe and curiosity about the magic of science and math building infinite digital universes, matching the narrator's wonder-filled tone.)",
+      "[21:29:22] Speech check: 2.5 words/s (end 2.5), 1 missing, 1 extra words",
+      "[21:30:01] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
+      "[21:30:01] Quality check passed: Procedural Generation: How Algorithms Build Infinite Worlds",
+      "[21:32:35] 20261214-2118-procedural-generation-infinite-game-worl-tiktok.mp4: 59 MB is too big to host; re-encoded at 4321 kbps",
+      "[21:32:39] Hosting 20261214-2118-procedural-generation-infinite-game-worl-tiktok.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
+      "[21:35:45] 20261214-2118-procedural-generation-infinite-game-worl-tiktok.mp4: 42 MB is too big to host; re-encoded at 2827 kbps",
+      "[21:36:01] Posting: Procedural Generation: How Algorithms Build Infinite Worlds",
+      "[21:36:01] Buffer channels found: tiktok, instagram, youtube",
+      "[21:36:13]   tiktok: posted (6b20614295f1294aacdd3efb)",
+      "[21:36:13] Shorts Autopilot run 2026-12-14 21:30 UTC\n• Procedural Generation: How Algorithms Build Infinite Worlds (tiktok)\n  posted: tiktok\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261214-2118-procedural-generation-infinite-game-worl-tiktok.mp4\nPaid pictures today: Cloudflare ~19,200 neurons (~$0.10), Pollinations ~$0.20",
+      "[21:36:13] Insights: 37 posts tracked; views by platform {'tiktok': 3748.0, 'instagram': 713.0, 'youtube': 64.0}; YouTube {'subscribers': 4, 'views': 66, 'videos': 8}"
     ]
   },
   "standalone_count": 8,
@@ -734,356 +749,9 @@
   "spend": {
     "date": "2026-12-14",
     "cf_neurons": 19200,
-    "poll_usd": 0.116
+    "poll_usd": 0.204
   },
-  "planned": {
-    "tiktok": {
-      "idea": {
-        "topic": "Procedural Generation / Infinite Game Worlds",
-        "trend": "Procedural Generation: How AI Builds Worlds",
-        "hook_text": "No human placed these trees",
-        "sentences": [
-          {
-            "text": "No human placed a single tree in this game world.",
-            "shots": [
-              {
-                "words": "No human placed a single tree",
-                "scene": "A gloved hand reaches into a dense digital forest but passes through a pine trunk like a ghost",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "in this game world",
-                "scene": "Massive open world map stretching to horizon with zero repeated assets visible",
-                "camera": "extreme wide",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "hand passing through tree"
-          },
-          {
-            "text": "By the end of this video you will know how pure math builds infinite worlds.",
-            "shots": [
-              {
-                "words": "By the end of this video you will know",
-                "scene": "A single eye opens wide reflecting geometric patterns shifting into landscapes",
-                "camera": "extreme close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "how pure math builds infinite worlds",
-                "scene": "Wireframe mountains rise from flat grid then texture themselves in seconds",
-                "camera": "wide",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "eye reflecting math landscapes"
-          },
-          {
-            "text": "Artists don't hand-place millions of rocks, bushes, or power lines.",
-            "shots": [
-              {
-                "words": "Artists don't hand-place millions of rocks",
-                "scene": "Empty artist desk with stylus lying still while boulders float weightless above surface",
-                "camera": "top-down",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "bushes or power lines",
-                "scene": "Endless rows of unique shrubs and poles assembling themselves like living Lego",
-                "camera": "low angle",
-                "fx": [
-                  "smoke"
-                ]
-              }
-            ],
-            "visual": "empty desk floating assets"
-          },
-          {
-            "text": "Instead they use a tool called Perlin noise that grows nature on command.",
-            "shots": [
-              {
-                "words": "Instead they use a tool called Perlin noise",
-                "scene": "Glowing lines of code typing themselves across dark void forming organic curves",
-                "camera": "macro",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "that grows nature on command",
-                "scene": "Barren terrain instantly sprouts forests rivers and ridges as code executes",
-                "camera": "wide",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "code growing forest"
-          },
-          {
-            "text": "Feed that algorithm one single number, a seed, and an entire continent appears.",
-            "shots": [
-              {
-                "words": "Feed that algorithm one single number a seed",
-                "scene": "A glowing digit drops into a dark ocean triggering ripples of light",
-                "camera": "extreme close-up",
-                "fx": [
-                  "stars"
-                ]
-              },
-              {
-                "words": "and an entire continent appears",
-                "scene": "Massive landmass erupts from water with mountains valleys and coastlines in one motion",
-                "camera": "extreme wide",
-                "fx": [
-                  "storm"
-                ]
-              }
-            ],
-            "visual": "seed number creating continent"
-          },
-          {
-            "text": "Change that seed by just one digit and the mountains completely transform.",
-            "shots": [
-              {
-                "words": "Change that seed by just one digit",
-                "scene": "The glowing digit flickers shifts upward by one notch",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "and the mountains completely transform",
-                "scene": "Jagged peaks crumble into silent dust clouds revealing flat plains beneath",
-                "camera": "wide",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "digit change destroying mountains"
-          },
-          {
-            "text": "The wild part: the world only generates exactly where your camera points.",
-            "shots": [
-              {
-                "words": "The wild part the world only generates",
-                "scene": "A rectangular viewport frame floats in void showing lush jungle inside",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "exactly where your camera points",
-                "scene": "Outside the frame reality dissolves into raw geometric noise and emptiness",
-                "camera": "wide",
-                "fx": [
-                  "alarm"
-                ]
-              }
-            ],
-            "visual": "viewport rendering only visible area"
-          },
-          {
-            "text": "Walk east for an hour and the western coast unloads to save memory.",
-            "shots": [
-              {
-                "words": "Walk east for an hour and the western coast",
-                "scene": "Vehicle speeds along shoreline leaving tire tracks on wet sand",
-                "camera": "low angle",
-                "fx": []
-              },
-              {
-                "words": "unloads to save memory",
-                "scene": "Palm trees and cliffs behind the car pixelate and vanish into binary stream",
-                "camera": "top-down",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "coast deleting behind car"
-          },
-          {
-            "text": "This tech isn't just for gaming; scientists use it to simulate planetary landings.",
-            "shots": [
-              {
-                "words": "This tech isn't just for gaming scientists use it",
-                "scene": "Rover wheels touch red dust under pink sky with wireframe overlay pulsing",
-                "camera": "wide",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "to simulate planetary landings",
-                "scene": "Infinite crater fields generate ahead of rover path in real time",
-                "camera": "medium",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "rover on mars simulation"
-          },
-          {
-            "text": "Your phone uses similar math to render terrain in offline maps.",
-            "shots": [
-              {
-                "words": "Your phone uses similar math",
-                "scene": "Hand holds glowing rectangle displaying rising 3D topography without signal bars",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "to render terrain in offline maps",
-                "scene": "Hiker on ridge checks device seeing peaks match horizon perfectly",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "phone showing offline terrain"
-          },
-          {
-            "text": "Ken Perlin invented this noise in 1983, later used in films like Tron.",
-            "shots": [
-              {
-                "words": "Ken Perlin invented this noise in 1983",
-                "scene": "Scientist stares at CRT monitor where static organizes into flowing clouds",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "later used in films like Tron",
-                "scene": "Neon light cycles race across grid lines born from his equation",
-                "camera": "wide",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "scientist watching noise on screen"
-          },
-          {
-            "text": "He won an Academy Award for an equation that basically looks like static.",
-            "shots": [
-              {
-                "words": "He won an Academy Award for an equation",
-                "scene": "Golden statue reflects in glasses as TV snow swirls behind",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "that basically looks like static",
-                "scene": "Black and white noise slowly resolves into photorealistic cloud formations",
-                "camera": "extreme close-up",
-                "fx": [
-                  "storm"
-                ]
-              }
-            ],
-            "visual": "oscar statue and static clouds"
-          },
-          {
-            "text": "Without procedural generation every open world would be the size of a parking lot.",
-            "shots": [
-              {
-                "words": "Without procedural generation every open world",
-                "scene": "Tiny detailed city block sits alone in infinite white void",
-                "camera": "top-down",
-                "fx": []
-              },
-              {
-                "words": "would be the size of a parking lot",
-                "scene": "Camera pulls back revealing painted yellow lines boxing in the miniature world",
-                "camera": "extreme wide",
-                "fx": []
-              }
-            ],
-            "visual": "tiny world in parking lot"
-          },
-          {
-            "text": "So the next forest you chop down was born the millisecond you arrived.",
-            "shots": [
-              {
-                "words": "So the next forest you chop down",
-                "scene": "Axe blade splits timber sending chips flying in slow motion",
-                "camera": "close-up",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "was born the millisecond you arrived",
-                "scene": "Identical trees pop into existence behind player fading in from wireframe",
-                "camera": "wide",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "axe chopping tree popping in"
-          },
-          {
-            "text": "What happens if two players start with the exact same seed number?",
-            "shots": [
-              {
-                "words": "What happens if two players start",
-                "scene": "Split screen shows identical avatars standing on identical cliffs at dawn",
-                "camera": "medium",
-                "fx": [
-                  "stars"
-                ]
-              },
-              {
-                "words": "with the exact same seed number",
-                "scene": "One turns left the other right and the worlds diverge forever",
-                "camera": "extreme wide",
-                "fx": [
-                  "storm"
-                ]
-              }
-            ],
-            "visual": "split screen identical worlds diverging"
-          }
-        ],
-        "title": "Procedural Generation: How Algorithms Build Infinite Worlds",
-        "caption": "How do games create infinite maps without designers placing every tree? The math is wilder than you think. What seed number would you pick?",
-        "hashtags": [
-          "#noggixfacts",
-          "#proceduralgeneration",
-          "#gamingtech",
-          "#learnontiktok"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "#gamingtech",
-            "#ai",
-            "#proceduralgeneration",
-            "#sciencetok"
-          ]
-        }
-      },
-      "date": "2026-12-13T23:29"
-    }
-  },
+  "planned": {},
   "laptop_job": {
     "date": "2026-12-13T23:29",
     "width": 544,
