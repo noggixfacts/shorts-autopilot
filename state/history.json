@@ -363,6 +363,20 @@
       "quality": [
         "AI review: verdict hold (Frame 2 introduces an unknown extra male character not defined in the series cast guidelines.; Frame 8 has duplicate call-to-action text overlapping ('FOLLOW FOR PART 3' banner over 'FOLLOW FOR PART' subtitle).)"
       ]
+    },
+    {
+      "date": "2026-12-14T18:30",
+      "kind": "scratch",
+      "title": "Underwater Tunnels: How Floating Concrete Sinks (Part 2)",
+      "topic": "Underwater Train Tunnels Engineering",
+      "file": "20261214-1822-underwater-train-tunnels-engineering.mp4",
+      "results": {
+        "tiktok": "ok:6b2035baa2b5b15bb00630c9",
+        "youtube": "ok:6b2035c5877a81e6f1192baf",
+        "instagram": "ok:6b2035c95c4880fc6d76c97b"
+      },
+      "voice": "laptop Qwen3-TTS (Aiden)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -389,19 +403,19 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-14T02:41",
-    "mode": "story",
+    "time": "2026-12-14T18:30",
+    "mode": "auto",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-14 02:40 UTC",
-      "• Signal from Tomorrow Part 2: Why is the unplugged radio talking? (story)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  held as draft: AI review: verdict hold (Frame 2 introduces an unknown extra male character not defined in the series cast guidelines.; Frame 8 has duplicate call-to-action text overlapping ('FOLLOW FOR PART 3' banner over 'FOLLOW FOR PART' subtitle).)\n  this episode will be remade next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261214-0233-signal-from-tomorrow-ep002.mp4",
-      "Paid pictures today: Cloudflare ~19,200 neurons (~$0.10), Pollinations ~$0.05"
+      "Shorts Autopilot run 2026-12-14 18:30 UTC",
+      "• Underwater Tunnels: How Floating Concrete Sinks (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261214-1822-underwater-train-tunnels-engineering.mp4",
+      "Paid pictures today: Cloudflare ~19,200 neurons (~$0.10), Pollinations ~$0.12"
     ],
     "insights": [
       "instagram: 10 posts, reactions 18, comments 0, engagementRate 87.87, views 713, shares 2, saves 4, totalTimeWatched 85.28, averageTimeWatched 87.59, reach 621",
       "tiktok: 15 posts, reactions 66, comments 0, engagementRate 94.22, views 3468, shares 0, reach 1251, totalTimeWatched 506.15, averageTimeWatched 138.22",
-      "youtube: 9 posts, reactions 3, comments 0, engagementRate 38.09, views 59",
+      "youtube: 10 posts, reactions 3, comments 0, engagementRate 38.09, views 59",
       "top: tiktok 553 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
       "top: tiktok 532 views - Shooting stars look peaceful, but physics calls them a 130,0",
       "top: tiktok 511 views - In 1833, seventy thousand meteors fell every hour. Today, th",
@@ -409,38 +423,25 @@
       "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
     ],
     "log": [
-      "[02:33:19] Using the planned episode script (its shots were animated on the laptop)",
-      "[02:33:19] Story: Signal from Tomorrow episode 2: The Floating Ghost Ship",
-      "[02:33:46] Voice: Gemini gemini-3.8-flash-tts (Kore)",
-      "[02:33:49] Gemini voice: trimmed extra speech ('3 .07' at the start, 0 words at the end)",
-      "[02:33:49] Gemini voice: word timings matched 95% of the script",
-      "[02:33:49] Voice pauses tightened: 3 cut, 0.8s shorter",
-      "[02:34:36] Depth model loaded",
-      "[02:35:44] Story motion: 11 of 11 shots with parallax and effects",
-      "[02:35:44] Story pictures: 11 drawn for 11 shots (10 sentences)",
-      "[02:36:33] Music: tension (The narrative centers on an impending survival threat with a literal ticking clock, heightened pulse, and an unresolved cliffhanger.)",
-      "[02:38:00] Speech check: 1.8 words/s (end 1.2), 0 missing, 0 extra words",
-      "[02:38:28] AI review: {'hook': 8, 'visual_match': 8, 'polish': 6, 'accuracy': 10} verdict=hold problems=['Frame 2 introduces an unknown extra male character not defined in the series cast guidelines.', \"Frame 8 has duplicate call-to-action text overlapping ('FOLLOW FOR PART 3' banner over 'FOLLOW FOR PART' subtitle).\"]",
-      "[02:38:28] Quality check FAILED: Signal from Tomorrow Part 2: Why is the unplugged radio talking? -> [\"AI review: verdict hold (Frame 2 introduces an unknown extra male character not defined in the series cast guidelines.; Frame 8 has duplicate call-to-action text overlapping ('FOLLOW FOR PART 3' banner over 'FOLLOW FOR PART' subtitle).)\"]",
-      "[02:38:28] Repairing 'Signal from Tomorrow Part 2: Why is the unplugged radio talking?' (attempt 1): [\"AI review: verdict hold (Frame 2 introduces an unknown extra male character not defined in the series cast guidelines.; Frame 8 has duplicate call-to-action text overlapping ('FOLLOW FOR PART 3' banner over 'FOLLOW FOR PART' subtitle).)\"]",
-      "[02:40:21] Script repaired (102 words). Hook: Why is my unplugged lighthouse radio broadcasting my voice?",
-      "[02:40:34] Voice: Gemini gemini-3.8-flash-tts (Kore)",
-      "[02:40:38] Gemini voice: trimmed extra speech ('' at the start, 1 words at the end)",
-      "[02:40:38] Gemini voice: word timings matched 94% of the script",
-      "[02:40:38] Voice pauses tightened: 5 cut, 0.8s shorter",
-      "[02:40:38] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you ",
-      "[02:40:38] Cloudflare free daily allowance used up (resets 00:00 UTC)",
-      "[02:40:55] Repair attempt failed: Only 3 of 8 story pictures could be drawn today",
-      "[02:41:05] Posting: Signal from Tomorrow Part 2: Why is the unplugged radio talking?",
-      "[02:41:05] Buffer channels found: tiktok, instagram, youtube",
-      "[02:41:06]   tiktok: drafted (6b1f57425764005428b5afdb)",
-      "[02:41:06]   youtube: drafted (6b1f57425f81751efe43faa3)",
-      "[02:41:07]   instagram: drafted (6b1f5743cc218f1d97e17d85)",
-      "[02:41:07] Shorts Autopilot run 2026-12-14 02:40 UTC\n• Signal from Tomorrow Part 2: Why is the unplugged radio talking? (story)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  held as draft: AI review: verdict hold (Frame 2 introduces an unknown extra male character not defined in the series cast guidelines.; Frame 8 has duplicate call-to-action text overlapping ('FOLLOW FOR PART 3' banner over 'FOLLOW FOR PART' subtitle).)\n  this episode will be remade next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261214-0233-signal-from-",
-      "[02:41:08] Insights: 34 posts tracked; views by platform {'tiktok': 3468.0, 'instagram': 713.0, 'youtube': 59.0}; YouTube {'subscribers': 4, 'views': 60, 'videos': 8}"
+      "[18:22:11] Two-parter: making Part 2 of Sunken Giants",
+      "[18:22:15] Voice: laptop Qwen3-TTS (Aiden), word timings matched 99% of the script",
+      "[18:22:15] Voice pauses tightened: 3 cut, 0.3s shorter",
+      "[18:24:06] Depth model loaded",
+      "[18:24:57] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[18:24:57] Music: tension (same as Part 1)",
+      "[18:26:09] Speech check: 2.4 words/s (end 2.8), 1 missing, 1 extra words",
+      "[18:30:02] AI review: {'hook': 9, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
+      "[18:30:02] Quality check passed: Underwater Tunnels: How Floating Concrete Sinks (Part 2)",
+      "[18:30:15] Posting: Underwater Tunnels: How Floating Concrete Sinks (Part 2)",
+      "[18:30:17] Buffer channels found: tiktok, instagram, youtube",
+      "[18:30:29]   tiktok: posted (6b2035baa2b5b15bb00630c9)",
+      "[18:30:32]   youtube: posted (6b2035c5877a81e6f1192baf)",
+      "[18:30:44]   instagram: posted (6b2035c95c4880fc6d76c97b)",
+      "[18:30:44] Shorts Autopilot run 2026-12-14 18:30 UTC\n• Underwater Tunnels: How Floating Concrete Sinks (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261214-1822-underwater-train-tunnels-engineering.mp4\nPaid pictures today: Cloudflare ~19,200 neurons (~$0.10), Pollinations ~$0.12",
+      "[18:30:44] Insights: 35 posts tracked; views by platform {'youtube': 59.0, 'tiktok': 3468.0, 'instagram': 713.0}; YouTube {'subscribers': 4, 'views': 66, 'videos': 8}"
     ]
   },
-  "standalone_count": 7,
+  "standalone_count": 8,
   "trends": {
     "date": "2026-12-13",
     "common": [
@@ -733,7 +734,7 @@
   "spend": {
     "date": "2026-12-14",
     "cf_neurons": 19200,
-    "poll_usd": 0.052
+    "poll_usd": 0.116
   },
   "planned": {
     "tiktok": {
@@ -1592,192 +1593,5 @@
         "text": "No human placed a single tree in this game world. By the end of this video you will know how pure math builds infinite worlds. Artists don't hand-place millions of rocks, bushes, or power lines. Instead they use a tool called Perlin noise that grows nature on command. Feed that algorithm one single number, a seed, and an entire continent appears. Change that seed by just one digit and the mountains completely transform. The wild part: the world only generates exactly where your camera points. Walk east for an hour and the western coast unloads to save memory. This tech isn't just for gaming; scientists use it to simulate planetary landings. Your phone uses similar math to render terrain in offline maps. Ken Perlin invented this noise in 1983, later used in films like Tron. He won an Academy Award for an equation that basically looks like static. Without procedural generation every open world would be the size of a parking lot. So the next forest you chop down was born the millisecond you arrived. What happens if two players start with the exact same seed number?"
       }
     ]
-  },
-  "part2_pending": {
-    "idea": {
-      "hook_text": "Tunnels Float Before They Sink",
-      "sentences": [
-        {
-          "text": "Your underwater tunnel actually floated before it sank.",
-          "shots": [
-            {
-              "words": "Your underwater tunnel",
-              "scene": "Commuter train speeding through an illuminated underwater concrete tunnel",
-              "camera": "wide",
-              "fx": []
-            },
-            {
-              "words": "actually floated",
-              "scene": "Massive hollow concrete tunnel box floating buoyantly across calm coastal water",
-              "camera": "extreme wide",
-              "fx": []
-            },
-            {
-              "words": "before it sank.",
-              "scene": "Top concrete edge of the submerged tube disappearing under dark ocean water",
-              "camera": "medium",
-              "fx": []
-            }
-          ],
-          "visual": "floating concrete tunnel"
-        },
-        {
-          "text": "Tugboats tow each sealed concrete segment across open water, aligning it over a dredged seabed trench.",
-          "shots": [
-            {
-              "words": "Tugboats tow each sealed concrete segment",
-              "scene": "Two industrial tugboats churning white foam while towing a massive concrete monolith",
-              "camera": "medium",
-              "fx": [
-                "smoke"
-              ]
-            },
-            {
-              "words": "across open water,",
-              "scene": "High aerial view of tugboats pulling the floating concrete block across harbor waves",
-              "camera": "aerial",
-              "fx": []
-            },
-            {
-              "words": "aligning it over a dredged seabed trench.",
-              "scene": "Deep dredged channel carved into the sandy ocean floor awaiting the tunnel",
-              "camera": "low angle",
-              "fx": [
-                "dust"
-              ]
-            }
-          ],
-          "visual": "tugboats towing barge"
-        },
-        {
-          "text": "Crews flood internal ballast tanks, sinking the massive hollow chamber down to the seafloor.",
-          "shots": [
-            {
-              "words": "Crews flood internal ballast tanks,",
-              "scene": "Heavy steel valves opening, blasting seawater into an internal concrete ballast tank",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "sinking the massive hollow chamber",
-              "scene": "The giant concrete tunnel tube descending slowly beneath the choppy water surface",
-              "camera": "wide",
-              "fx": []
-            },
-            {
-              "words": "down to the seafloor.",
-              "scene": "Submerged concrete segment resting precisely onto the excavated gravel seabed",
-              "camera": "low angle",
-              "fx": []
-            }
-          ],
-          "visual": "flooding ballast tanks"
-        },
-        {
-          "text": "Deep below, hydraulic jacks pull the sections together, letting immense hydrostatic water pressure compress rubber gaskets watertight.",
-          "shots": [
-            {
-              "words": "Deep below, hydraulic jacks pull the sections together,",
-              "scene": "Heavy mechanical hydraulic jacks clamping two underwater concrete tunnel ends together",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "letting immense hydrostatic water pressure",
-              "scene": "Deep ocean water churning heavily against the outer reinforced concrete wall",
-              "camera": "medium",
-              "fx": []
-            },
-            {
-              "words": "compress rubber gaskets watertight.",
-              "scene": "A thick rubber gasket flattening tightly under pressure between the concrete joints",
-              "camera": "macro",
-              "fx": []
-            }
-          ],
-          "visual": "underwater hydraulic jack"
-        },
-        {
-          "text": "Instead of fighting the ocean, builders use the water's crushing weight to lock your transit route together.",
-          "shots": [
-            {
-              "words": "Instead of fighting the ocean,",
-              "scene": "Ocean currents sweeping over the rocky protective layer burying the sunken tunnel",
-              "camera": "wide",
-              "fx": []
-            },
-            {
-              "words": "builders use the water's crushing weight",
-              "scene": "Exterior seabed showing tons of heavy protective gravel blanketed over the tunnel",
-              "camera": "aerial",
-              "fx": []
-            },
-            {
-              "words": "to lock your transit route together.",
-              "scene": "Interior dry view of modern subway tracks with passenger train headlights approaching",
-              "camera": "medium",
-              "fx": []
-            }
-          ],
-          "visual": "underwater train tunnel"
-        },
-        {
-          "text": "Would you trust a sunken concrete tube deep beneath the waves?",
-          "shots": [
-            {
-              "words": "Would you trust",
-              "scene": "Commuter inside a moving train car looking out the window into the dark tunnel",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "a sunken concrete tube",
-              "scene": "Exterior view of the train roaring through the solid reinforced concrete tube",
-              "camera": "wide",
-              "fx": []
-            },
-            {
-              "words": "deep beneath the waves?",
-              "scene": "Split view showing marine fish swimming above while a train passes below inside the seabed",
-              "camera": "extreme wide",
-              "fx": []
-            }
-          ],
-          "visual": "subway train underwater"
-        }
-      ],
-      "title": "Underwater Tunnels: How Floating Concrete Sinks",
-      "caption": "Water pressure actually seals your underwater train tunnel together. Would you ride a train through this?",
-      "hashtags": [
-        "underwatertunnel",
-        "howthingswork",
-        "engineeringfacts"
-      ],
-      "platform_hashtags": {
-        "tiktok": [
-          "#Infrastructure",
-          "#EngineeringFacts",
-          "#HowItWorks",
-          "#sciencetok"
-        ],
-        "youtube": [
-          "#TrainTunnel",
-          "#Engineering"
-        ],
-        "instagram": [
-          "#TunnelTech",
-          "#CivilEngineering",
-          "#Underwater",
-          "#EngineeringMarvel"
-        ]
-      },
-      "topic": "Underwater Train Tunnels Engineering"
-    },
-    "ep": {
-      "name": "Sunken Giants",
-      "part": 2,
-      "of": 2,
-      "music": "tension"
-    }
   }
 }
