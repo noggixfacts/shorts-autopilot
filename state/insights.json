@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-14T02:41Z",
+ "updated": "2026-12-14T18:30Z",
  "posts": [
+  {
+   "id": "6b2035c5877a81e6f1192baf",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-14T18:30",
+   "title": "Water pressure actually seals your underwater train tunnel together. Would you ride a trai",
+   "link": "https://www.youtube.com/watch?v=UD1SS86exhs",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-14T18:30"
+  },
   {
    "id": "6b1f0b085764005428a04a26",
    "platform": "tiktok",
@@ -38,7 +53,7 @@
     "averageTimeWatched": 6.47,
     "reach": 102
    },
-   "updated": "2026-12-13T23:00"
+   "updated": "2026-12-14T06:39"
   },
   {
    "id": "6b1eda26bee0e9daaef58a11",
@@ -111,7 +126,7 @@
     "averageTimeWatched": 6.63,
     "reach": 107
    },
-   "updated": "2026-12-13T23:00"
+   "updated": "2026-12-14T06:39"
   },
   {
    "id": "6b1dbfc7466ad54a0790a797",
@@ -131,7 +146,7 @@
     "averageTimeWatched": 5.61,
     "reach": 116
    },
-   "updated": "2026-12-13T23:00"
+   "updated": "2026-12-14T06:39"
   },
   {
    "id": "6b1dbfba466ad54a0790a00d",
@@ -204,7 +219,7 @@
     "averageTimeWatched": 9.05,
     "reach": 115
    },
-   "updated": "2026-12-13T23:00"
+   "updated": "2026-12-14T06:39"
   },
   {
    "id": "6b1cb358eb81417f37e6491e",
@@ -277,7 +292,7 @@
     "averageTimeWatched": 7.89,
     "reach": 109
    },
-   "updated": "2026-12-13T23:00"
+   "updated": "2026-12-14T06:39"
   },
   {
    "id": "6b1c443e8f298016c6581939",
@@ -350,7 +365,7 @@
     "averageTimeWatched": 9.99,
     "reach": 16
    },
-   "updated": "2026-12-13T23:00"
+   "updated": "2026-12-14T06:39"
   },
   {
    "id": "6b1aee537ff66efb3694edb0",
@@ -423,7 +438,7 @@
     "averageTimeWatched": 11.15,
     "reach": 15
    },
-   "updated": "2026-12-13T23:00"
+   "updated": "2026-12-14T06:39"
   },
   {
    "id": "6b1a157b40c646cba9885942",
@@ -496,7 +511,7 @@
     "averageTimeWatched": 19.71,
     "reach": 19
    },
-   "updated": "2026-12-13T23:00"
+   "updated": "2026-12-14T06:39"
   },
   {
    "id": "6b19d3b4658bb36a5f6a52a0",
@@ -594,7 +609,7 @@
     "averageTimeWatched": 11.09,
     "reach": 22
    },
-   "updated": "2026-12-13T23:00"
+   "updated": "2026-12-14T06:39"
   },
   {
    "id": "6b165a3d85735df213a1b1eb",
@@ -816,6 +831,13 @@
   {
    "date": "2026-12-14",
    "totals": {
+    "youtube": {
+     "posts": 10,
+     "reactions": 3.0,
+     "comments": 0.0,
+     "engagementRate": 38.09,
+     "views": 59.0
+    },
     "tiktok": {
      "posts": 15,
      "reactions": 66.0,
@@ -838,25 +860,18 @@
      "totalTimeWatched": 85.28,
      "averageTimeWatched": 87.59,
      "reach": 621.0
-    },
-    "youtube": {
-     "posts": 9,
-     "reactions": 3.0,
-     "comments": 0.0,
-     "engagementRate": 38.09,
-     "views": 59.0
     }
    },
    "youtube_channel": {
     "subscribers": 4,
-    "views": 60,
+    "views": 66,
     "videos": 8
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
-  "views": 60,
+  "views": 66,
   "videos": 8
  },
  "notes": []
