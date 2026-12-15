@@ -19,7 +19,8 @@
     "Underwater Train Tunnels Engineering",
     "Underwater train tunnel engineering",
     "Procedural Generation / Infinite Game Worlds",
-    "Signal from Tomorrow ep 2"
+    "Signal from Tomorrow ep 2",
+    "Predictive Car Safety Systems"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -405,6 +406,20 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Kore)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-15T18:12",
+      "kind": "scratch",
+      "title": "Car Safety Tech: 3 Millisecond Miracles",
+      "topic": "Predictive Car Safety Systems",
+      "file": "20261215-1801-predictive-car-safety-systems.mp4",
+      "results": {
+        "tiktok": "ok:6b2182ec775bf43bef006e29",
+        "youtube": "ok:6b2182f8701e6e971eb9b2bf",
+        "instagram": "ok:6b2182ff775bf43bef007956"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -435,18 +450,18 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-15T02:29",
-    "mode": "story",
+    "time": "2026-12-15T18:12",
+    "mode": "auto",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-15 02:28 UTC",
-      "• Signal from Tomorrow Part 2: The unplugged radio speaks (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261215-0224-signal-from-tomorrow-ep002-r1.mp4",
-      "Paid pictures today: Cloudflare ~4,800 neurons (~$0.00), Pollinations ~$0.08"
+      "Shorts Autopilot run 2026-12-15 18:11 UTC",
+      "• Car Safety Tech: 3 Millisecond Miracles (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261215-1801-predictive-car-safety-systems.mp4",
+      "Paid pictures today: Cloudflare ~4,800 neurons (~$0.00), Pollinations ~$0.15"
     ],
     "insights": [
-      "instagram: 11 posts, reactions 19, comments 0, engagementRate 88.7, views 840, shares 2, saves 4, totalTimeWatched 96.02, averageTimeWatched 93.04, reach 743",
-      "tiktok: 17 posts, reactions 71, comments 0, engagementRate 96.64, views 3794, shares 0, reach 2660, totalTimeWatched 534.72, averageTimeWatched 139.98",
+      "instagram: 12 posts, reactions 19, comments 0, engagementRate 88.69, views 845, shares 2, saves 4, totalTimeWatched 97.26, averageTimeWatched 112.69, reach 747",
+      "tiktok: 18 posts, reactions 71, comments 0, engagementRate 96.64, views 3794, shares 0, reach 2660, totalTimeWatched 534.72, averageTimeWatched 139.98",
       "youtube: 11 posts, reactions 3, comments 0, engagementRate 38.09, views 64",
       "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
       "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
@@ -455,40 +470,26 @@
       "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
     ],
     "log": [
-      "[02:19:47] Using the planned episode script (its shots were animated on the laptop)",
-      "[02:19:47] Story: Signal from Tomorrow episode 2: The Floating Ship",
-      "[02:19:57] Voice: Gemini gemini-3.8-flash-tts (Kore)",
-      "[02:20:01] Gemini voice: word timings matched 92% of the script",
-      "[02:20:01] Voice pauses tightened: 7 cut, 2.9s shorter",
-      "[02:20:02] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you ",
-      "[02:20:02] Cloudflare free daily allowance used up (resets 00:00 UTC)",
-      "[02:20:04] Depth model loaded",
-      "[02:21:19] Story motion: 10 of 10 shots with parallax and effects",
-      "[02:21:19] Story pictures: 7 drawn for 10 shots (9 sentences)",
-      "[02:21:44] Music: tension (It perfectly complements the survival stakes, the ticking clock warning of the incoming wave, and the unresolved cliffhanger ending.)",
-      "[02:23:26] Speech check: 2.1 words/s (end 2.3), 3 missing, 0 extra words",
-      "[02:24:20] AI review: {'hook': 7, 'visual_match': 6, 'polish': 5, 'accuracy': 9} verdict=hold problems=[\"Glitch in the final frame with duplicate call-to-action captions overlapping ('FOLLOW FOR PART 3' and 'FOLLOW FOR PART')\", 'Repeated static shots with minimal visual progression between frames 3-4 and frames 5-6']",
-      "[02:24:20] Quality check FAILED: Signal from Tomorrow Part 2: The unplugged radio speaks -> [\"AI review: polish 5/10 (Glitch in the final frame with duplicate call-to-action captions overlapping ('FOLLOW FOR PART 3' and 'FOLLOW FOR PART'); Repeated static shots with minimal visual progression between frames 3-4 and frames 5-6)\"]",
-      "[02:24:20] Repairing 'Signal from Tomorrow Part 2: The unplugged radio speaks' (attempt 1): [\"AI review: polish 5/10 (Glitch in the final frame with duplicate call-to-action captions overlapping ('FOLLOW FOR PART 3' and 'FOLLOW FOR PART'); Repeated static shots with minimal visual progression between frames 3-4 and frames 5-6)\"]",
-      "[02:24:28] Voice: Gemini gemini-3.8-flash-tts (Kore)",
-      "[02:24:31] Gemini voice: word timings matched 97% of the script",
-      "[02:24:32] Voice pauses tightened: 4 cut, 0.9s shorter",
-      "[02:26:20] Story motion: 10 of 10 shots with parallax and effects",
-      "[02:26:20] Story pictures: 7 drawn for 10 shots (9 sentences)",
-      "[02:26:45] Music: tension (The imminent threat of the incoming wave and unresolved cliffhanger create urgent survival suspense.)",
-      "[02:28:25] Speech check: 2.1 words/s (end 2.1), 4 missing, 0 extra words",
-      "[02:28:59] AI review: {'hook': 8, 'visual_match': 8, 'polish': 7, 'accuracy': 10} verdict=post problems=[\"Frame 8 has slightly redundant overlapping CTA text ('FOLLOW FOR PART 3' banner and 'FOLLOW FOR PART' subtitle)\"]",
-      "[02:28:59] Quality check passed: Signal from Tomorrow Part 2: The unplugged radio speaks",
-      "[02:29:10] Posting: Signal from Tomorrow Part 2: The unplugged radio speaks",
-      "[02:29:10] Buffer channels found: tiktok, instagram, youtube",
-      "[02:29:21]   tiktok: posted (6b20a5f78f61f5c2da48cf61)",
-      "[02:29:24]   youtube: posted (6b20a602ac21d036a8d14273)",
-      "[02:29:34]   instagram: posted (6b20a604cc96372284443133)",
-      "[02:29:34] Shorts Autopilot run 2026-12-15 02:28 UTC\n• Signal from Tomorrow Part 2: The unplugged radio speaks (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261215-0224-signal-from-tomorrow-ep002-r1.mp4\nPaid pictures today: Cloudflare ~4,800 neurons (~$0.00), Pollinations ~$0.08",
-      "[02:29:35] Insights: 39 posts tracked; views by platform {'youtube': 64.0, 'tiktok': 3794.0, 'instagram': 840.0}; YouTube {'subscribers': 4, 'views': 66, 'videos': 9}"
+      "[18:01:17] Using the planned standalone script (single): Car Safety Tech: 3 Millisecond Miracles",
+      "[18:01:27] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[18:01:30] Gemini voice: word timings matched 92% of the script",
+      "[18:01:30] Voice pauses tightened: 3 cut, 0.7s shorter",
+      "[18:02:58] Depth model loaded",
+      "[18:04:13] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[18:05:33] Music: wonder (The script focuses on the miraculous 'magic' of life-saving technology and the narrator's tone of awe, which aligns with the warm, painterly art style.)",
+      "[18:07:02] Speech check: 2.3 words/s (end 2.5), 3 missing, 2 extra words",
+      "[18:11:43] AI review: {'hook': 8, 'visual_match': 9, 'polish': 8, 'accuracy': 9} verdict=post problems=[]",
+      "[18:11:43] Quality check passed: Car Safety Tech: 3 Millisecond Miracles",
+      "[18:11:55] Posting: Car Safety Tech: 3 Millisecond Miracles",
+      "[18:11:55] Buffer channels found: tiktok, instagram, youtube",
+      "[18:12:07]   tiktok: posted (6b2182ec775bf43bef006e29)",
+      "[18:12:13]   youtube: posted (6b2182f8701e6e971eb9b2bf)",
+      "[18:12:25]   instagram: posted (6b2182ff775bf43bef007956)",
+      "[18:12:25] Shorts Autopilot run 2026-12-15 18:11 UTC\n• Car Safety Tech: 3 Millisecond Miracles (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261215-1801-predictive-car-safety-systems.mp4\nPaid pictures today: Cloudflare ~4,800 neurons (~$0.00), Pollinations ~$0.15",
+      "[18:12:25] Insights: 41 posts tracked; views by platform {'instagram': 845.0, 'tiktok': 3794.0, 'youtube': 64.0}; YouTube {'subscribers': 4, 'views': 82, 'videos': 10}"
     ]
   },
-  "standalone_count": 8,
+  "standalone_count": 9,
   "trends": {
     "date": "2026-12-15",
     "common": [
@@ -830,196 +831,9 @@
   "spend": {
     "date": "2026-12-15",
     "cf_neurons": 4800,
-    "poll_usd": 0.084
+    "poll_usd": 0.148
   },
   "planned": {
-    "standalone": {
-      "kind": "single",
-      "idea": {
-        "topic": "Predictive Car Safety Systems",
-        "hook_text": "Your car knows you'll crash",
-        "sentences": [
-          {
-            "text": "Your car knows you're crashing before you do.",
-            "shots": [
-              {
-                "words": "Your car knows",
-                "scene": "Nori, an 11-year-old girl with round glasses and a mustard-yellow hoodie, sits in a driver's seat, dashboard sensors pulsing amber",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "you're crashing before you do",
-                "scene": "Nori looking straight ahead, unaware, while a truck's grill looms in the reflection of the windshield",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "car sensor light"
-          },
-          {
-            "text": "First, airbags deploy at two hundred miles per hour—faster than a Formula 1 car.",
-            "shots": [
-              {
-                "words": "First, airbags deploy",
-                "scene": "A white airbag blooming from a steering wheel, filling the cabin in a silent explosion",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "at two hundred miles per hour",
-                "scene": "Motion blur of white nylon fabric stretching violently across the frame",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "faster than a Formula 1 car",
-                "scene": "A Formula 1 race car screaming past a camera at top speed, blurring into a streak of red",
-                "camera": "low angle",
-                "fx": []
-              }
-            ],
-            "visual": "airbag deployment"
-          },
-          {
-            "text": "Next, pre-tensioners fire a tiny charge to yank you tight instantly.",
-            "shots": [
-              {
-                "words": "Next, pre-tensioners fire",
-                "scene": "The seatbelt retractor mechanism spinning with violent speed, gears blurring into a silver ring",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "a tiny charge",
-                "scene": "A pin striking a primer cap inside the buckle stalk, a microscopic flash of white fire",
-                "camera": "macro",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "to yank you tight instantly",
-                "scene": "Nori snapped backward into the seat, the yellow hoodie fabric pulling taut across her chest",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "seatbelt retractor"
-          },
-          {
-            "text": "But the real magic happens before the impact.",
-            "shots": [
-              {
-                "words": "But the real magic happens",
-                "scene": "Nori staring calm through the windshield, her expression neutral",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "before the impact",
-                "scene": "Invisible radar waves visualized as expanding golden ripples flowing from the car grille to a truck",
-                "camera": "top-down",
-                "fx": []
-              }
-            ],
-            "visual": "car radar sensor"
-          },
-          {
-            "text": "Radar and cameras trigger an algorithm that brakes for you automatically.",
-            "shots": [
-              {
-                "words": "Radar and cameras trigger",
-                "scene": "A camera lens iris snapping shut and a radar dish spinning behind a pristine windshield",
-                "camera": "extreme close-up",
-                "fx": []
-              },
-              {
-                "words": "an algorithm",
-                "scene": "Pulsing geometric nodes connecting in a dark digital void, lighting up a single path",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "that brakes for you automatically",
-                "scene": "Brake calipers clamping a glowing orange rotor, metal screaming, dust billowing",
-                "camera": "extreme close-up",
-                "fx": [
-                  "dust",
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "brake caliper"
-          },
-          {
-            "text": "It reacts faster than your brain can even process fear.",
-            "shots": [
-              {
-                "words": "It reacts faster than",
-                "scene": "Split frame: left side car nose diving to a stop, right side Nori blinking once, slow and human",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "your brain can even process fear",
-                "scene": "Extreme close-up of Nori's pupil dilating wide, a single neural spark jumping across the iris",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "eye pupil"
-          },
-          {
-            "text": "Next time you buckle up, ask yourself: who's really in control?",
-            "shots": [
-              {
-                "words": "Next time you buckle up",
-                "scene": "Nori's hand clicking the metal tongue into the buckle, the sound sharp and final",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "ask yourself: who's really in control?",
-                "scene": "Rearview mirror reflection showing an empty driver's seat, only a faint blue sensor glow pulsing",
-                "camera": "low angle",
-                "fx": []
-              }
-            ],
-            "visual": "seatbelt buckle"
-          }
-        ],
-        "title": "Car Safety Tech: 3 Millisecond Miracles",
-        "caption": "Why your car brakes before you blink. Share with someone who trusts their reflexes too much.",
-        "hashtags": [
-          "car safety",
-          "automotive engineering",
-          "predictive technology",
-          "airbag physics",
-          "driving tech"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "TechTok",
-            "CarScience",
-            "LifeSaving",
-            "LearnOnTikTok"
-          ],
-          "youtube": [
-            "CarSafety",
-            "EngineeringExplained"
-          ],
-          "instagram": [
-            "CarTech",
-            "SafetyFirst",
-            "AutoEngineering",
-            "TechInnovation"
-          ]
-        }
-      },
-      "ep": null,
-      "date": "2026-12-14T23:45"
-    },
     "tiktok": {
       "idea": {
         "topic": "Giant Squid: The Real Kraken",
