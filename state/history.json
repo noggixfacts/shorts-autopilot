@@ -20,7 +20,8 @@
     "Underwater train tunnel engineering",
     "Procedural Generation / Infinite Game Worlds",
     "Signal from Tomorrow ep 2",
-    "Predictive Car Safety Systems"
+    "Predictive Car Safety Systems",
+    "Giant Squid: The Real Kraken"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -420,6 +421,18 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-15T21:37",
+      "kind": "tiktok",
+      "title": "Giant Squid: The Real Kraken Exists",
+      "topic": "Giant Squid: The Real Kraken",
+      "file": "20261215-2115-giant-squid-the-real-kraken-tiktok.mp4",
+      "results": {
+        "tiktok": "ok:6b21b30a14db818070104702"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -450,43 +463,45 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-15T18:12",
-    "mode": "auto",
+    "time": "2026-12-15T21:37",
+    "mode": "tiktok",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-15 18:11 UTC",
-      "• Car Safety Tech: 3 Millisecond Miracles (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261215-1801-predictive-car-safety-systems.mp4",
-      "Paid pictures today: Cloudflare ~4,800 neurons (~$0.00), Pollinations ~$0.15"
+      "Shorts Autopilot run 2026-12-15 21:29 UTC",
+      "• Giant Squid: The Real Kraken Exists (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261215-2115-giant-squid-the-real-kraken-tiktok.mp4",
+      "Paid pictures today: Cloudflare ~4,800 neurons (~$0.00), Pollinations ~$0.24"
     ],
     "insights": [
-      "instagram: 12 posts, reactions 19, comments 0, engagementRate 88.69, views 845, shares 2, saves 4, totalTimeWatched 97.26, averageTimeWatched 112.69, reach 747",
-      "tiktok: 18 posts, reactions 71, comments 0, engagementRate 96.64, views 3794, shares 0, reach 2660, totalTimeWatched 534.72, averageTimeWatched 139.98",
+      "instagram: 13 posts, reactions 20, comments 0, engagementRate 90.59, views 968, shares 2, saves 5, totalTimeWatched 111.13, averageTimeWatched 109.88, reach 854",
+      "tiktok: 19 posts, reactions 81, comments 0, engagementRate 106.83, views 4180, shares 0, reach 3513, totalTimeWatched 583.91, averageTimeWatched 153.44",
       "youtube: 11 posts, reactions 3, comments 0, engagementRate 38.09, views 64",
       "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
       "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
-      "top: tiktok 516 views - In 1833, seventy thousand meteors fell every hour. Today, th",
+      "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
       "top: tiktok 454 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
       "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
     ],
     "log": [
-      "[18:01:17] Using the planned standalone script (single): Car Safety Tech: 3 Millisecond Miracles",
-      "[18:01:27] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[18:01:30] Gemini voice: word timings matched 92% of the script",
-      "[18:01:30] Voice pauses tightened: 3 cut, 0.7s shorter",
-      "[18:02:58] Depth model loaded",
-      "[18:04:13] Standalone pictures: 16 drawn for 16 shots, animated",
-      "[18:05:33] Music: wonder (The script focuses on the miraculous 'magic' of life-saving technology and the narrator's tone of awe, which aligns with the warm, painterly art style.)",
-      "[18:07:02] Speech check: 2.3 words/s (end 2.5), 3 missing, 2 extra words",
-      "[18:11:43] AI review: {'hook': 8, 'visual_match': 9, 'polish': 8, 'accuracy': 9} verdict=post problems=[]",
-      "[18:11:43] Quality check passed: Car Safety Tech: 3 Millisecond Miracles",
-      "[18:11:55] Posting: Car Safety Tech: 3 Millisecond Miracles",
-      "[18:11:55] Buffer channels found: tiktok, instagram, youtube",
-      "[18:12:07]   tiktok: posted (6b2182ec775bf43bef006e29)",
-      "[18:12:13]   youtube: posted (6b2182f8701e6e971eb9b2bf)",
-      "[18:12:25]   instagram: posted (6b2182ff775bf43bef007956)",
-      "[18:12:25] Shorts Autopilot run 2026-12-15 18:11 UTC\n• Car Safety Tech: 3 Millisecond Miracles (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261215-1801-predictive-car-safety-systems.mp4\nPaid pictures today: Cloudflare ~4,800 neurons (~$0.00), Pollinations ~$0.15",
-      "[18:12:25] Insights: 41 posts tracked; views by platform {'instagram': 845.0, 'tiktok': 3794.0, 'youtube': 64.0}; YouTube {'subscribers': 4, 'views': 82, 'videos': 10}"
+      "[21:15:55] Using the planned TikTok script",
+      "[21:15:55] TikTok video: Giant Squid: The Real Kraken Exists (trend: The Science of the Giant Squid (The Kraken) - Mystery-to-Explanation arc with awe emotion, trending on TikTok (9/10) and Instagram (9/10), 199 words)",
+      "[21:16:15] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[21:16:24] Gemini voice: word timings matched 97% of the script",
+      "[21:16:25] Voice pauses tightened: 14 cut, 3.2s shorter",
+      "[21:18:21] Depth model loaded",
+      "[21:21:32] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[21:24:27] Music: wonder (The script reveals astounding scientific facts about the giant squid, inspiring awe and fascination with deep-sea nature.)",
+      "[21:29:12] Speech check: 2.6 words/s (end 2.6), 5 missing, 4 extra words",
+      "[21:29:45] AI review: {'hook': 8, 'visual_match': 6, 'polish': 8, 'accuracy': 8} verdict=post problems=['Frame 5 depicts a regular reef fish swimming horizontally rather than a squid floating vertically.', 'Frame 6 displays a generic predatory fish biting meat cubes instead of a giant squid and its beak.']",
+      "[21:29:45] Quality check passed: Giant Squid: The Real Kraken Exists",
+      "[21:33:09] 20261215-2115-giant-squid-the-real-kraken-tiktok.mp4: 60 MB is too big to host; re-encoded at 4263 kbps",
+      "[21:33:13] Hosting 20261215-2115-giant-squid-the-real-kraken-tiktok.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
+      "[21:37:03] 20261215-2115-giant-squid-the-real-kraken-tiktok.mp4: 42 MB is too big to host; re-encoded at 2789 kbps",
+      "[21:37:13] Posting: Giant Squid: The Real Kraken Exists",
+      "[21:37:13] Buffer channels found: tiktok, instagram, youtube",
+      "[21:37:24]   tiktok: posted (6b21b30a14db818070104702)",
+      "[21:37:24] Shorts Autopilot run 2026-12-15 21:29 UTC\n• Giant Squid: The Real Kraken Exists (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261215-2115-giant-squid-the-real-kraken-tiktok.mp4\nPaid pictures today: Cloudflare ~4,800 neurons (~$0.00), Pollinations ~$0.24",
+      "[21:37:25] Insights: 43 posts tracked; views by platform {'instagram': 968.0, 'tiktok': 4180.0, 'youtube': 64.0}; YouTube {'subscribers': 4, 'views': 89, 'videos': 10}"
     ]
   },
   "standalone_count": 9,
@@ -831,357 +846,9 @@
   "spend": {
     "date": "2026-12-15",
     "cf_neurons": 4800,
-    "poll_usd": 0.148
+    "poll_usd": 0.236
   },
-  "planned": {
-    "tiktok": {
-      "idea": {
-        "topic": "Giant Squid: The Real Kraken",
-        "trend": "The Science of the Giant Squid (The Kraken) - Mystery-to-Explanation arc with awe emotion, trending on TikTok (9/10) and Instagram (9/10)",
-        "hook_text": "The Kraken is real",
-        "sentences": [
-          {
-            "text": "The Kraken exists, but it's not what you imagine.",
-            "shots": [
-              {
-                "words": "The Kraken exists",
-                "scene": "Dark ocean depths, a massive shadowy silhouette with long arms drifting silently, bioluminescent particles floating around it, eerie blue-green light filtering from above",
-                "camera": "wide",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "but it's not what you imagine",
-                "scene": "The silhouette resolves into a detailed giant squid, mantle pulsing, arms extending gracefully, no ship in sight, peaceful deep-sea environment",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "giant squid deep ocean"
-          },
-          {
-            "text": "By the end you'll know why the real monster terrifies scientists more than sailors.",
-            "shots": [
-              {
-                "words": "By the end you'll know why",
-                "scene": "A researcher in a submersible watching a monitor showing live squid footage, face illuminated by screen glow, expression of intense focus",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "the real monster terrifies scientists more than sailors",
-                "scene": "Split view: old sailor sketch of ship attack on left, modern DNA sequencing readout on right, the data more complex and unsettling",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "scientist research submersible"
-          },
-          {
-            "text": "Ancient maps marked the edges of the ocean with drawings of a ship-sinking beast.",
-            "shots": [
-              {
-                "words": "Ancient maps marked the edges",
-                "scene": "Weathered parchment map unfurling, ink illustrations of sea serpents coiling at map borders, compass rose spinning slowly",
-                "camera": "top-down",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "of the ocean with drawings of a ship-sinking beast",
-                "scene": "Detailed woodcut engraving: massive tentacles wrapping a three-masted vessel, waves crashing, crew clinging to rigging",
-                "camera": "close-up",
-                "fx": [
-                  "storm"
-                ]
-              }
-            ],
-            "visual": "ancient sea map monster"
-          },
-          {
-            "text": "Sailors swore they watched massive tentacles drag entire crews into the crushing dark.",
-            "shots": [
-              {
-                "words": "Sailors swore they watched massive tentacles",
-                "scene": "Night sea, lantern light on wet deck, thick rope-like arms rising from black water, suction cups glistening",
-                "camera": "low angle",
-                "fx": [
-                  "storm",
-                  "flicker"
-                ]
-              },
-              {
-                "words": "drag entire crews into the crushing dark",
-                "scene": "Silhouettes of men pulled upward into the arms, disappearing into the deep, lantern falling and extinguishing underwater",
-                "camera": "wide",
-                "fx": [
-                  "storm"
-                ]
-              }
-            ],
-            "visual": "sailor giant squid attack"
-          },
-          {
-            "text": "The first live footage didn't arrive until 2012, filmed two thousand feet down.",
-            "shots": [
-              {
-                "words": "The first live footage didn't arrive until 2012",
-                "scene": "Control room with multiple monitors, grainy deep-sea camera feed appearing, technicians leaning forward in excitement",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "filmed two thousand feet down",
-                "scene": "Camera descends through darkening water columns, pressure gauge rising, finally reaching the squid hovering in the abyss",
-                "camera": "extreme wide",
-                "fx": []
-              }
-            ],
-            "visual": "deep sea submersible footage"
-          },
-          {
-            "text": "The animal they found doesn't hunt ships—it hunts in absolute silence.",
-            "shots": [
-              {
-                "words": "The animal they found doesn't hunt ships",
-                "scene": "Giant squid passing a sunken wreck without interest, investigating a glowing jellyfish instead, ship debris ignored",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "it hunts in absolute silence",
-                "scene": "Squid strikes with lightning speed, tentacles snapping prey, no bubbles, no sound waves visible, perfect stealth",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "giant squid hunting deep sea"
-          },
-          {
-            "text": "Its eyes are the size of dinner plates, the largest on the planet.",
-            "shots": [
-              {
-                "words": "Its eyes are the size of dinner plates",
-                "scene": "Extreme close-up of a single enormous eye, iris contracting, reflection of bioluminescent prey visible in the pupil",
-                "camera": "macro",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "the largest on the planet",
-                "scene": "Comparison: human eye beside the squid eye, then blue whale eye, the squid eye dwarfing both, scale emphasized",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "giant squid eye close up"
-          },
-          {
-            "text": "Each sucker rings with serrated chitin that rotates like a circular saw.",
-            "shots": [
-              {
-                "words": "Each sucker rings with serrated chitin",
-                "scene": "Microscopic view of sucker rim, tiny jagged teeth interlocking, material glowing with iridescent strength",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "that rotates like a circular saw",
-                "scene": "Sucker ring spinning independently, cutting through gelatinous prey simulation, each tooth engaging sequentially",
-                "camera": "close-up",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "giant squid sucker detail"
-          },
-          {
-            "text": "Here's the twist: this giant is actually a gentle drifter, not a killer.",
-            "shots": [
-              {
-                "words": "Here's the twist this giant is actually",
-                "scene": "Squid floating motionless in current, arms relaxed, mantle pulsing slowly, peaceful suspension in blue-black void",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "a gentle drifter not a killer",
-                "scene": "Small fish swimming through its arms unharmed, squid ignoring them, conserving energy in the food-scarce deep",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "giant squid floating peaceful"
-          },
-          {
-            "text": "It floats vertically, arms spread wide, waiting for bioluminescent prey to blink.",
-            "shots": [
-              {
-                "words": "It floats vertically arms spread wide",
-                "scene": "Squid in vertical posture, arms forming a living net, silhouette against faint surface light far above",
-                "camera": "low angle",
-                "fx": []
-              },
-              {
-                "words": "waiting for bioluminescent prey to blink",
-                "scene": "Tiny flashes of light in the darkness—copepods, jellyfish—the squid's massive eyes tracking each pulse",
-                "camera": "close-up",
-                "fx": [
-                  "flicker",
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "deep sea bioluminescence hunting"
-          },
-          {
-            "text": "And its brain wraps around its throat, so swallowing large food risks brain damage.",
-            "shots": [
-              {
-                "words": "And its brain wraps around its throat",
-                "scene": "Anatomical animation: donut-shaped brain encircling the esophagus, nerves branching outward, delicate structure",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "so swallowing large food risks brain damage",
-                "scene": "Large prey passing through esophagus compresses the brain ring, neural pathways stretching dangerously",
-                "camera": "macro",
-                "fx": [
-                  "alarm"
-                ]
-              }
-            ],
-            "visual": "giant squid anatomy brain"
-          },
-          {
-            "text": "That's why it bites prey into tiny pieces with a parrot-like beak.",
-            "shots": [
-              {
-                "words": "That's why it bites prey into tiny pieces",
-                "scene": "Beak snapping rhythmically, reducing a lanternfish to marble-sized chunks, precise and mechanical",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "with a parrot-like beak",
-                "scene": "Beak close-up: upper and lower mandibles crossing like scissors, dark chitin gleaming, no teeth needed",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "giant squid beak feeding"
-          },
-          {
-            "text": "The deepest secret? It edits its own RNA to survive freezing pressure.",
-            "shots": [
-              {
-                "words": "The deepest secret It edits its own RNA",
-                "scene": "Molecular visualization: RNA strands lighting up, specific nucleotides changing color as enzymes rewrite the code in real time",
-                "camera": "macro",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "to survive freezing pressure",
-                "scene": "Protein structures stabilizing, ion channels adapting, the squid's cells functioning perfectly at crushing depths",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "RNA editing deep sea adaptation"
-          },
-          {
-            "text": "No other animal rewrites its genetic code in real time like this.",
-            "shots": [
-              {
-                "words": "No other animal rewrites its genetic code",
-                "scene": "Tree of life branching: humans, whales, octopus—all static DNA, only the giant squid branch pulsing with active editing",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "in real time like this",
-                "scene": "Time-lapse: squid descending, RNA adapting at each depth layer, a living software update for survival",
-                "camera": "medium",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "genetic adaptation deep sea"
-          },
-          {
-            "text": "The myth got the tentacles right—but missed the alien intelligence living in the abyss.",
-            "shots": [
-              {
-                "words": "The myth got the tentacles right",
-                "scene": "Old woodcut tentacles morphing into real squid arms, matching perfectly, then the image shifts",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "but missed the alien intelligence living in the abyss",
-                "scene": "Squid solving a puzzle box for food, changing color patterns to communicate, large brain processing complex data in the dark",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "giant squid intelligence behavior"
-          },
-          {
-            "text": "What would you ask a creature that edits its own DNA?",
-            "shots": [
-              {
-                "words": "What would you ask a creature",
-                "scene": "Squid eye level with camera, one massive eye studying the lens, ancient and curious, light reflecting",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "that edits its own DNA",
-                "scene": "Pull back to extreme wide: tiny submersible beside the giant, both suspended in infinite dark, question hanging in the water",
-                "camera": "extreme wide",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "giant squid eye contact submersible"
-          }
-        ],
-        "title": "Giant Squid: The Real Kraken Exists",
-        "caption": "The Kraken is real but weirder than myths. Scientists found it edits its own RNA to survive crushing depths. What would you ask a creature that rewrites its genetic code in real time?",
-        "hashtags": [
-          "#ScienceTok",
-          "#AnimalFacts",
-          "#Kraken",
-          "#DeepSea"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "#ScienceTok",
-            "#AnimalFacts",
-            "#Kraken",
-            "#DeepSea",
-            "#LearnOnTikTok"
-          ]
-        }
-      },
-      "date": "2026-12-14T23:45"
-    }
-  },
+  "planned": {},
   "laptop_job": {
     "date": "2026-12-14T23:45",
     "width": 544,
