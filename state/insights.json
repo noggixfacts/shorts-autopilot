@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-15T18:12Z",
+ "updated": "2026-12-15T21:37Z",
  "posts": [
+  {
+   "id": "6b2182ff775bf43bef007956",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-15T18:19",
+   "title": "Why your car brakes before you blink. Share with someone who trusts their reflexes too muc",
+   "link": "https://www.instagram.com/reel/Dg-pxlHqxzq/",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.9,
+    "views": 121,
+    "shares": 0,
+    "saves": 1,
+    "totalTimeWatched": 13.45,
+    "averageTimeWatched": 7.76,
+    "reach": 105
+   },
+   "updated": "2026-12-15T21:00"
+  },
+  {
+   "id": "6b2182ec775bf43bef006e29",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-15T18:13",
+   "title": "Why your car brakes before you blink. Share with someone who trusts their reflexes too muc",
+   "link": "https://tiktok.com/@noggix.facts/video/7719595191643983124",
+   "metrics": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 7.69,
+    "views": 39,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 7.15,
+    "averageTimeWatched": 13.87
+   },
+   "updated": "2026-12-15T21:20"
+  },
   {
    "id": "6b20a604cc96372284443133",
    "platform": "instagram",
@@ -12,14 +51,14 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 5,
+    "views": 7,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 0.65,
-    "averageTimeWatched": 19.43,
-    "reach": 2
+    "totalTimeWatched": 0.89,
+    "averageTimeWatched": 8.88,
+    "reach": 4
    },
-   "updated": "2026-12-15T05:40"
+   "updated": "2026-12-15T21:00"
   },
   {
    "id": "6b20a5f78f61f5c2da48cf61",
@@ -29,16 +68,16 @@
    "title": "The ship was fake, but the warning isn't. What time does your worst fear strike?",
    "link": "https://tiktok.com/@noggix.facts/video/7719352230142332180",
    "metrics": {
-    "reactions": 0,
+    "reactions": 1,
     "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
+    "engagementRate": 1.08,
+    "views": 93,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
+    "totalTimeWatched": 5.23,
+    "averageTimeWatched": 2.81
    },
-   "updated": "2026-12-15T02:29"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b20a602ac21d036a8d14273",
@@ -63,16 +102,16 @@
    "title": "How do games create infinite maps without designers placing every tree? The math is wilder",
    "link": "https://tiktok.com/@noggix.facts/video/7719276728215932178",
    "metrics": {
-    "reactions": 0,
+    "reactions": 5,
     "comments": 0,
-    "engagementRate": 0,
-    "views": 14,
+    "engagementRate": 4.13,
+    "views": 121,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
+    "totalTimeWatched": 12.97,
+    "averageTimeWatched": 6.13
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b2035baa2b5b15bb00630c9",
@@ -82,16 +121,16 @@
    "title": "Water pressure actually seals your underwater train tunnel together. Would you ride a trai",
    "link": "https://www.tiktok.com/@noggix.facts/video/7719234692217687316?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
    "metrics": {
-    "reactions": 2,
+    "reactions": 3,
     "comments": 0,
-    "engagementRate": 4.26,
-    "views": 47,
+    "engagementRate": 1.55,
+    "views": 193,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 3.22,
-    "averageTimeWatched": 7.15
+    "totalTimeWatched": 26.32,
+    "averageTimeWatched": 7.71
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b2035c95c4880fc6d76c97b",
@@ -107,11 +146,11 @@
     "views": 122,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 10.53,
-    "averageTimeWatched": 5.4,
+    "totalTimeWatched": 10.61,
+    "averageTimeWatched": 5.39,
     "reach": 120
    },
-   "updated": "2026-12-15T05:40"
+   "updated": "2026-12-15T21:00"
   },
   {
    "id": "6b2035c5877a81e6f1192baf",
@@ -141,11 +180,11 @@
     "engagementRate": 2.5,
     "views": 160,
     "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 26,
-    "averageTimeWatched": 10.83
+    "reach": 32,
+    "totalTimeWatched": 26.13,
+    "averageTimeWatched": 10.82
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b1eda284e5641fbccd854f0",
@@ -165,7 +204,7 @@
     "averageTimeWatched": 6.74,
     "reach": 105
    },
-   "updated": "2026-12-15T05:40"
+   "updated": "2026-12-15T21:00"
   },
   {
    "id": "6b1eda26bee0e9daaef58a11",
@@ -195,11 +234,11 @@
     "engagementRate": 0,
     "views": 175,
     "shares": 0,
-    "reach": 0,
+    "reach": 102,
     "totalTimeWatched": 11.87,
     "averageTimeWatched": 8.38
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b1e04412efac0defcf00020",
@@ -214,11 +253,11 @@
     "engagementRate": 1.65,
     "views": 121,
     "shares": 0,
-    "reach": 0,
+    "reach": 113,
     "totalTimeWatched": 6.13,
     "averageTimeWatched": 4.28
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b1e044d74fb13340928ecdc",
@@ -234,11 +273,11 @@
     "views": 115,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 11.93,
-    "averageTimeWatched": 6.63,
+    "totalTimeWatched": 12.03,
+    "averageTimeWatched": 6.62,
     "reach": 107
    },
-   "updated": "2026-12-15T05:40"
+   "updated": "2026-12-15T21:00"
   },
   {
    "id": "6b1dbfc7466ad54a0790a797",
@@ -258,7 +297,7 @@
     "averageTimeWatched": 5.61,
     "reach": 117
    },
-   "updated": "2026-12-15T05:40"
+   "updated": "2026-12-15T21:00"
   },
   {
    "id": "6b1dbfba466ad54a0790a00d",
@@ -273,11 +312,11 @@
     "engagementRate": 1,
     "views": 100,
     "shares": 0,
-    "reach": 24,
+    "reach": 99,
     "totalTimeWatched": 6.45,
     "averageTimeWatched": 4.79
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b1dbfaf669944ad5ff99fc0",
@@ -292,11 +331,11 @@
     "engagementRate": 0.9,
     "views": 554,
     "shares": 0,
-    "reach": 27,
-    "totalTimeWatched": 83.55,
-    "averageTimeWatched": 14.04
+    "reach": 552,
+    "totalTimeWatched": 84.9,
+    "averageTimeWatched": 14.23
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b1dbfc4466ad54a0790a792",
@@ -331,7 +370,7 @@
     "averageTimeWatched": 9.05,
     "reach": 115
    },
-   "updated": "2026-12-15T05:40"
+   "updated": "2026-12-15T21:00"
   },
   {
    "id": "6b1cb358eb81417f37e6491e",
@@ -344,13 +383,13 @@
     "reactions": 6,
     "comments": 0,
     "engagementRate": 1.16,
-    "views": 516,
+    "views": 517,
     "shares": 0,
-    "reach": 506,
-    "totalTimeWatched": 87.52,
-    "averageTimeWatched": 9.82
+    "reach": 511,
+    "totalTimeWatched": 87.6,
+    "averageTimeWatched": 9.81
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b1cb3626424bceeb2f24ac0",
@@ -384,7 +423,7 @@
     "totalTimeWatched": 20.48,
     "averageTimeWatched": 7.36
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b1c4433b64bd9c0f1de3a42",
@@ -404,7 +443,7 @@
     "averageTimeWatched": 7.89,
     "reach": 109
    },
-   "updated": "2026-12-15T05:40"
+   "updated": "2026-12-15T21:00"
   },
   {
    "id": "6b1c443e8f298016c6581939",
@@ -423,7 +462,7 @@
     "totalTimeWatched": 26.55,
     "averageTimeWatched": 5.13
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b1c4426493a6639d48cbd89",
@@ -438,11 +477,11 @@
     "engagementRate": 2.44,
     "views": 533,
     "shares": 0,
-    "reach": 531,
+    "reach": 532,
     "totalTimeWatched": 71.13,
     "averageTimeWatched": 9.14
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b1c44302db604a5089793cd",
@@ -477,7 +516,7 @@
     "averageTimeWatched": 9.99,
     "reach": 16
    },
-   "updated": "2026-12-15T05:40"
+   "updated": "2026-12-15T21:00"
   },
   {
    "id": "6b1aee537ff66efb3694edb0",
@@ -496,7 +535,7 @@
     "totalTimeWatched": 65.1,
     "averageTimeWatched": 7.56
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b1aee5e3fbcff3fb6ce823b",
@@ -530,7 +569,7 @@
     "totalTimeWatched": 86.33,
     "averageTimeWatched": 20.16
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b1a1588bb66ce25c467265a",
@@ -550,7 +589,7 @@
     "averageTimeWatched": 11.15,
     "reach": 15
    },
-   "updated": "2026-12-15T05:40"
+   "updated": "2026-12-15T21:00"
   },
   {
    "id": "6b1a157b40c646cba9885942",
@@ -566,10 +605,10 @@
     "views": 88,
     "shares": 0,
     "reach": 88,
-    "totalTimeWatched": 12.8,
-    "averageTimeWatched": 6.19
+    "totalTimeWatched": 12.82,
+    "averageTimeWatched": 6.11
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b1a1586033b52d9fd760631",
@@ -603,7 +642,7 @@
     "totalTimeWatched": 25.92,
     "averageTimeWatched": 5.15
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b19d3b661ea0ae765d0aee1",
@@ -623,7 +662,7 @@
     "averageTimeWatched": 19.71,
     "reach": 19
    },
-   "updated": "2026-12-15T05:40"
+   "updated": "2026-12-15T21:00"
   },
   {
    "id": "6b19d3b4658bb36a5f6a52a0",
@@ -698,10 +737,10 @@
     "views": 3,
     "shares": 0,
     "reach": 2,
-    "totalTimeWatched": 1.67,
-    "averageTimeWatched": 20
+    "totalTimeWatched": 0.83,
+    "averageTimeWatched": 10
    },
-   "updated": "2026-12-14T22:19"
+   "updated": "2026-12-15T21:20"
   },
   {
    "id": "6b165a3ed51de05ba65fc544",
@@ -721,7 +760,7 @@
     "averageTimeWatched": 11.09,
     "reach": 22
    },
-   "updated": "2026-12-15T05:40"
+   "updated": "2026-12-15T21:00"
   },
   {
    "id": "6b165a3d85735df213a1b1eb",
@@ -984,27 +1023,27 @@
    "date": "2026-12-15",
    "totals": {
     "instagram": {
-     "posts": 12,
-     "reactions": 19.0,
+     "posts": 13,
+     "reactions": 20.0,
      "comments": 0.0,
-     "engagementRate": 88.69,
-     "views": 845.0,
+     "engagementRate": 90.59,
+     "views": 968.0,
      "shares": 2.0,
-     "saves": 4.0,
-     "totalTimeWatched": 97.26,
-     "averageTimeWatched": 112.69,
-     "reach": 747.0
+     "saves": 5.0,
+     "totalTimeWatched": 111.13,
+     "averageTimeWatched": 109.88,
+     "reach": 854.0
     },
     "tiktok": {
-     "posts": 18,
-     "reactions": 71.0,
+     "posts": 19,
+     "reactions": 81.0,
      "comments": 0.0,
-     "engagementRate": 96.64,
-     "views": 3794.0,
+     "engagementRate": 106.83,
+     "views": 4180.0,
      "shares": 0.0,
-     "reach": 2660.0,
-     "totalTimeWatched": 534.72,
-     "averageTimeWatched": 139.98
+     "reach": 3513.0,
+     "totalTimeWatched": 583.91,
+     "averageTimeWatched": 153.44
     },
     "youtube": {
      "posts": 11,
@@ -1016,14 +1055,14 @@
    },
    "youtube_channel": {
     "subscribers": 4,
-    "views": 82,
+    "views": 89,
     "videos": 10
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
-  "views": 82,
+  "views": 89,
   "videos": 10
  },
  "notes": []
