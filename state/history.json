@@ -18,7 +18,8 @@
     "Signal from Tomorrow ep 1",
     "Underwater Train Tunnels Engineering",
     "Underwater train tunnel engineering",
-    "Procedural Generation / Infinite Game Worlds"
+    "Procedural Generation / Infinite Game Worlds",
+    "Signal from Tomorrow ep 2"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -390,6 +391,20 @@
       },
       "voice": "laptop Qwen3-TTS (Aiden)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-15T02:29",
+      "kind": "story",
+      "title": "Signal from Tomorrow Part 2: The unplugged radio speaks",
+      "topic": "Signal from Tomorrow ep 2",
+      "file": "20261215-0224-signal-from-tomorrow-ep002-r1.mp4",
+      "results": {
+        "tiktok": "ok:6b20a5f78f61f5c2da48cf61",
+        "youtube": "ok:6b20a602ac21d036a8d14273",
+        "instagram": "ok:6b20a604cc96372284443133"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Kore)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -404,72 +419,73 @@
       ]
     },
     "signal-from-tomorrow": {
-      "episode": 1,
-      "sol": 1,
+      "episode": 2,
+      "sol": 2,
       "recaps": [
         [
           1,
           "Ivy receives a radio message in her own voice on her first night on Gannet Rock, warning her not to light the lamp. The voice knows a secret nickname only her missing grandfather used, revealing the signal is personal and dangerous."
+        ],
+        [
+          2,
+          "Ivy discovers the radio is unplugged yet broadcasting her own voice. She witnesses a ghost ship floating due to a mirage, then hears a new warning about a specific time tomorrow."
         ]
       ]
     }
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-15T00:32",
-    "mode": "plan",
+    "time": "2026-12-15T02:29",
+    "mode": "story",
     "dry_run": false,
     "errors": [],
     "report": [
-      "standalone (single): Car Safety Tech: 3 Millisecond Miracles",
-      "tiktok: Giant Squid: The Real Kraken Exists",
-      "episode 2: The Floating Ship",
-      "laptop job: 59 shots"
+      "Shorts Autopilot run 2026-12-15 02:28 UTC",
+      "• Signal from Tomorrow Part 2: The unplugged radio speaks (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261215-0224-signal-from-tomorrow-ep002-r1.mp4",
+      "Paid pictures today: Cloudflare ~4,800 neurons (~$0.00), Pollinations ~$0.08"
+    ],
+    "insights": [
+      "instagram: 11 posts, reactions 19, comments 0, engagementRate 88.7, views 840, shares 2, saves 4, totalTimeWatched 96.02, averageTimeWatched 93.04, reach 743",
+      "tiktok: 17 posts, reactions 71, comments 0, engagementRate 96.64, views 3794, shares 0, reach 2660, totalTimeWatched 534.72, averageTimeWatched 139.98",
+      "youtube: 11 posts, reactions 3, comments 0, engagementRate 38.09, views 64",
+      "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
+      "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
+      "top: tiktok 516 views - In 1833, seventy thousand meteors fell every hour. Today, th",
+      "top: tiktok 454 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
+      "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
     ],
     "log": [
-      "[23:45:16] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[23:45:16] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30",
-      "[23:46:30] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[23:46:30] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[23:48:54] AI answer from gemma",
-      "[23:48:54] Trends on YouTube Shorts (today's real trend data): ['Extreme Material Physics', 'Underwater Engineering & Construction', 'Future Space Phenomena', 'The Science of Safety Inventions', 'Maritime Engineering Mysteries', 'The Physics of Human Feats', 'Extreme Gravity & Aerodynamics', 'History of Visual Science & Optics']",
-      "[23:48:54] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[23:49:51] AI answer from groq",
-      "[23:49:51] Trends on TikTok (today's real trend data): ['Kraken – the real giant squid behind the myth', 'The physics of skydiving – why you don’t fall forever', 'ChatGPT ‘skydive’ experiment – using AI to simulate free‑fall physics', 'How Volvo’s new safety tech predicts crashes before they happen', 'Oscar Piastri’s Formula\\u202f1 car: the science of downforce and tire grip', 'The art of movie predictions – how data analytics guessed the Avengers: Doomsday ending', 'Kickboxing physics – the science behind a perfect roundhouse kick']",
-      "[23:49:51] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[23:53:10] AI answer from gemma",
-      "[23:53:10] Trends on Instagram Reels (today's real trend data): ['The Real Science of the Kraken', 'How AI is Changing Extreme Sports', 'The History of Landscape Photography', 'Ancient Epics: The Origins of the Ramayana', 'The Evolution of Global Cinema', 'The Physics of Freefall', 'Inventions that Saved Lives: The Volvo Story']",
-      "[23:55:04] AI answer from gemma",
-      "[23:55:04] Cross-platform picks: The Biological Reality of the Kraken (YT 7/TT 9/IG 9); The Physics of Terminal Velocity (YT 8/TT 9/IG 8); Underwater Engineering: Building the Impossible (YT 10/TT 7/IG 7); The Millisecond Science of Safety (YT 9/TT 8/IG 8); Fluid Dynamics of Molten Metal (YT 10/TT 7/IG 7); The Science of F1 Downforce (YT 7/TT 9/IG 8)",
-      "[23:59:49] AI answer from gemma",
-      "[23:59:49] Writers' room: 3 standalone drafts (groq, openrouter, gemma); judge picked openrouter (scores {1: 42.0, 2: 68.0, 3: 66.0}): It mirrors the successful 'concrete numbers + surprising physics' formula of the top-performing videos and uses a countdown structure to maximize retention.",
-      "[00:02:00] AI answer from gemma",
-      "[00:02:00] Editor pass applied (73 words). Hook: Your car knows you're crashing before you do.",
-      "[00:02:02] Wikipedia top articles unavailable: 'items'",
-      "[00:02:02] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[00:02:02] Free trend signals: google_trends_today 30",
-      "[00:02:02] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[00:03:51] AI answer from gemma",
-      "[00:03:51] Trends on YouTube Shorts (today's real trend data): ['The Physics of Undersea Power Cables', 'Underwater City Construction Techniques', 'Industrial Pipeline Fluid Dynamics', 'The Mechanics of Massive Ship Dry Docks', 'Upcoming Space Events of 2027', 'The Science of Airbag Deployment', 'AI Integration in Extreme Sports', \"The Physics Behind 'Impossible' Human Feats\"]",
-      "[00:03:51] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[00:07:02] AI answer from groq",
-      "[00:07:02] Trends on TikTok (today's real trend data): ['Jaguars (US, 20000+)', 'Kraken (AU, 100+)', 'Skydive (AU, 100+)', 'ChatGPT Skydive (AU, 500+)', 'Avengers Doomsday Reviews (GB, 200+)', 'The Rookie (US, 1000+)', 'Space‑related physics in skydiving (derived from skydive & chatgpt skydive)']",
-      "[00:07:02] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[00:08:35] AI answer from gemma",
-      "[00:08:35] Trends on Instagram Reels (today's real trend data): ['The Science of the Giant Squid (The Kraken)', 'How AI Simulates Extreme Environments', 'The Physics of Terminal Velocity', 'Jaguar Biology: The Strongest Bite in the Americas', 'The Science of the Multiverse', 'The Evolution of Currency: From Barter to Digital', \"The Psychology of the 'Beginner's Mind'\", 'The Adrenaline Response: What Happens to the Brain']",
-      "[00:11:43] AI answer from gemma",
-      "[00:11:43] Cross-platform picks: The Science of the Giant Squid (The Kraken) (YT 8/TT 9/IG 9); The Physics of Terminal Velocity (YT 7/TT 9/IG 8); Undersea Power Cable Insulation (YT 10/TT 7/IG 7); Jaguar Biology: The Skull-Crushing Bite (YT 7/TT 10/IG 9); The Theoretical Physics of the Multiverse (YT 8/TT 8/IG 8); The Psychology of the 'Beginner's Mind' (YT 7/TT 8/IG 8)",
-      "[00:11:55] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Expecting property name enclosed in double quotes: line 221 column 93 (char 7393))",
-      "[00:18:23] AI answer from gemma",
-      "[00:18:23] Writers' room: 2 TikTok drafts (openrouter, gemma); judge picked openrouter (scores {1: 73.0, 2: 63.0}): Draft 1 aligns with the channel's successful 'science/physics' pattern by escalating from a myth to a mind-blowing biological fact (RNA editing), whereas Draft 2 is a more generic nature documentary narrative.",
-      "[00:25:07] AI answer from groq",
-      "[00:25:07] TikTok fact-check: fix ['The claim that the first live footage of a giant squid was filmed in 2012 is incorrect. The first live footage of a giant squid in its natural habitat was filmed in 2004 by the Japanese research vessel Kairei.', \"The claim that giant squids 'edit their own RNA to survive freezing pressure' and that 'no other animal rewrites its genetic code in real time like this' is scientifically inaccurate. While giant squids do use RNA editing (specifically in their nervous system) to adapt to cold temperatures, this is not unique to them (it is found in other cephalopod",
-      "[00:25:07] TikTok fact-check unavailable ('str' object has no attribute 'get')",
-      "[00:31:29] AI answer from groq",
-      "[00:31:29] Writers' room judge unavailable (int() argument must be a string, a bytes-like object or a real number, not 'NoneType'); using the first draft",
-      "[00:31:29] Story: Signal from Tomorrow episode 2: The Floating Ship",
-      "[00:32:31] Planned episode 2: 10 first frames drawn for the laptop",
-      "[00:32:31] Planned: standalone (single): Car Safety Tech: 3 Millisecond Miracles; tiktok: Giant Squid: The Real Kraken Exists; episode 2: The Floating Ship; laptop job: 59 shots"
+      "[02:19:47] Using the planned episode script (its shots were animated on the laptop)",
+      "[02:19:47] Story: Signal from Tomorrow episode 2: The Floating Ship",
+      "[02:19:57] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[02:20:01] Gemini voice: word timings matched 92% of the script",
+      "[02:20:01] Voice pauses tightened: 7 cut, 2.9s shorter",
+      "[02:20:02] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you ",
+      "[02:20:02] Cloudflare free daily allowance used up (resets 00:00 UTC)",
+      "[02:20:04] Depth model loaded",
+      "[02:21:19] Story motion: 10 of 10 shots with parallax and effects",
+      "[02:21:19] Story pictures: 7 drawn for 10 shots (9 sentences)",
+      "[02:21:44] Music: tension (It perfectly complements the survival stakes, the ticking clock warning of the incoming wave, and the unresolved cliffhanger ending.)",
+      "[02:23:26] Speech check: 2.1 words/s (end 2.3), 3 missing, 0 extra words",
+      "[02:24:20] AI review: {'hook': 7, 'visual_match': 6, 'polish': 5, 'accuracy': 9} verdict=hold problems=[\"Glitch in the final frame with duplicate call-to-action captions overlapping ('FOLLOW FOR PART 3' and 'FOLLOW FOR PART')\", 'Repeated static shots with minimal visual progression between frames 3-4 and frames 5-6']",
+      "[02:24:20] Quality check FAILED: Signal from Tomorrow Part 2: The unplugged radio speaks -> [\"AI review: polish 5/10 (Glitch in the final frame with duplicate call-to-action captions overlapping ('FOLLOW FOR PART 3' and 'FOLLOW FOR PART'); Repeated static shots with minimal visual progression between frames 3-4 and frames 5-6)\"]",
+      "[02:24:20] Repairing 'Signal from Tomorrow Part 2: The unplugged radio speaks' (attempt 1): [\"AI review: polish 5/10 (Glitch in the final frame with duplicate call-to-action captions overlapping ('FOLLOW FOR PART 3' and 'FOLLOW FOR PART'); Repeated static shots with minimal visual progression between frames 3-4 and frames 5-6)\"]",
+      "[02:24:28] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[02:24:31] Gemini voice: word timings matched 97% of the script",
+      "[02:24:32] Voice pauses tightened: 4 cut, 0.9s shorter",
+      "[02:26:20] Story motion: 10 of 10 shots with parallax and effects",
+      "[02:26:20] Story pictures: 7 drawn for 10 shots (9 sentences)",
+      "[02:26:45] Music: tension (The imminent threat of the incoming wave and unresolved cliffhanger create urgent survival suspense.)",
+      "[02:28:25] Speech check: 2.1 words/s (end 2.1), 4 missing, 0 extra words",
+      "[02:28:59] AI review: {'hook': 8, 'visual_match': 8, 'polish': 7, 'accuracy': 10} verdict=post problems=[\"Frame 8 has slightly redundant overlapping CTA text ('FOLLOW FOR PART 3' banner and 'FOLLOW FOR PART' subtitle)\"]",
+      "[02:28:59] Quality check passed: Signal from Tomorrow Part 2: The unplugged radio speaks",
+      "[02:29:10] Posting: Signal from Tomorrow Part 2: The unplugged radio speaks",
+      "[02:29:10] Buffer channels found: tiktok, instagram, youtube",
+      "[02:29:21]   tiktok: posted (6b20a5f78f61f5c2da48cf61)",
+      "[02:29:24]   youtube: posted (6b20a602ac21d036a8d14273)",
+      "[02:29:34]   instagram: posted (6b20a604cc96372284443133)",
+      "[02:29:34] Shorts Autopilot run 2026-12-15 02:28 UTC\n• Signal from Tomorrow Part 2: The unplugged radio speaks (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261215-0224-signal-from-tomorrow-ep002-r1.mp4\nPaid pictures today: Cloudflare ~4,800 neurons (~$0.00), Pollinations ~$0.08",
+      "[02:29:35] Insights: 39 posts tracked; views by platform {'youtube': 64.0, 'tiktok': 3794.0, 'instagram': 840.0}; YouTube {'subscribers': 4, 'views': 66, 'videos': 9}"
     ]
   },
   "standalone_count": 8,
@@ -814,7 +830,7 @@
   "spend": {
     "date": "2026-12-15",
     "cf_neurons": 4800,
-    "poll_usd": 0.028
+    "poll_usd": 0.084
   },
   "planned": {
     "standalone": {
@@ -1350,193 +1366,6 @@
         }
       },
       "date": "2026-12-14T23:45"
-    },
-    "episode": {
-      "n": 2,
-      "ep": {
-        "episode_title": "The Floating Ship",
-        "sol": 2,
-        "hook_text": "Radio unoccupied, static loud",
-        "sentences": [
-          {
-            "text": "3:07 a.m. The radio is unplugged, yet screaming.",
-            "shots": [
-              {
-                "words": "3:07 a.m. The radio is unplugged,",
-                "scene": "Extreme close-up of a brass shortwave radio with its cord dangling loose; static dust particles vibrate in the air.",
-                "camera": "extreme close-up",
-                "characters": [],
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "yet screaming.",
-                "scene": "Close-up of the radio speaker cone pulsing violently as if shouting; flickering embers of sound.",
-                "camera": "close-up",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Every night, my own voice warns me.",
-            "shots": [
-              {
-                "words": "Every night, my own voice warns me.",
-                "scene": "Medium shot of Ivy in a yellow raincoat, pressing a hand to her ear, eyes wide with confusion; rain streaks the window.",
-                "camera": "medium",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "storm"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Outside, a ghost ship floats above the water.",
-            "shots": [
-              {
-                "words": "Outside, a ghost ship floats above the water.",
-                "scene": "Extreme wide shot of a dark fog bank where a silhouette of a ship hovers visibly ten feet above the churning waves.",
-                "camera": "extreme wide",
-                "characters": [],
-                "fx": [
-                  "smoke"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Morse hisses at the impossible sight.",
-            "shots": [
-              {
-                "words": "Morse hisses at the impossible sight.",
-                "scene": "Close-up of Morse, a black-and-white tuxedo cat, fur bristling, mouth open in a hiss, staring up at the horizon.",
-                "camera": "close-up",
-                "characters": [
-                  "morse"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "It’s a Fata Morgana, light bending in cold air.",
-            "shots": [
-              {
-                "words": "It’s a Fata Morgana, light bending in cold air.",
-                "scene": "Wide shot of the horizon layering distorted light waves; the ship image ripples and shifts like heat shimmer.",
-                "camera": "wide",
-                "characters": [],
-                "fx": [
-                  "stars"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "But the ship vanishes before I can breathe.",
-            "shots": [
-              {
-                "words": "But the ship vanishes before I can breathe.",
-                "scene": "Medium shot of Ivy gasping, face pale, as the fog abruptly clears to reveal only empty, dark ocean.",
-                "camera": "medium",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Then the unplugged speaker crackles again.",
-            "shots": [
-              {
-                "words": "Then the unplugged speaker crackles again.",
-                "scene": "Insert shot of the radio dial glowing bright orange without any power source; sparks jump from the terminals.",
-                "camera": "insert",
-                "characters": [],
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "'Tomorrow, the wave comes at 4:12.'",
-            "shots": [
-              {
-                "words": "'Tomorrow, the wave comes at 4:12.'",
-                "scene": "Extreme close-up of the radio speaker cone emitting a sharp, directional pulse of light, mimicking a voice.",
-                "camera": "extreme close-up",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Follow for part 3.",
-            "shots": [
-              {
-                "words": "Follow for part 3.",
-                "scene": "Black screen with a single, pulsating red dot representing the radio signal.",
-                "camera": "top-down",
-                "characters": [],
-                "fx": []
-              }
-            ]
-          }
-        ],
-        "fact": "A Fata Morgana is a mirage caused by temperature layers bending light, making distant ships appear to float above the horizon.",
-        "recap": "Ivy discovers the radio is unplugged yet broadcasting her own voice. She witnesses a ghost ship floating due to a mirage, then hears a new warning about a specific time tomorrow.",
-        "title": "The unplugged radio speaks",
-        "caption": "The ship was fake, but the warning isn't. What time does your worst fear strike?",
-        "hashtags": [
-          "lighthouse_mystery",
-          "sea_science",
-          "short_fiction",
-          "horror_story"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "storytime",
-            "mysterytok",
-            "sciencetok",
-            "scarystories"
-          ],
-          "youtube": [
-            "shorts",
-            "mystery_story"
-          ],
-          "instagram": [
-            "artgallery",
-            "reels",
-            "storytime",
-            "mystery"
-          ]
-        }
-      },
-      "series": "signal-from-tomorrow",
-      "date": "2026-12-14T23:45",
-      "frames": {
-        "523b42fa1560af": "20261215-plan-523b42fa1560af.png",
-        "cb6db12ef87940": "20261215-plan-cb6db12ef87940.png",
-        "2329820af6f965": "20261215-plan-2329820af6f965.png",
-        "7a78fd7670dd72": "20261215-plan-7a78fd7670dd72.png",
-        "97455f97443fb7": "20261215-plan-97455f97443fb7.png",
-        "75e043c11bd81c": "20261215-plan-75e043c11bd81c.png",
-        "ebbe33bda334f7": "20261215-plan-ebbe33bda334f7.png",
-        "5d0e92dee1f99b": "20261215-plan-5d0e92dee1f99b.png",
-        "be63c8a204cc5f": "20261215-plan-be63c8a204cc5f.png",
-        "2ec3b9cf2b067a": "20261215-plan-2ec3b9cf2b067a.png"
-      }
     }
   },
   "laptop_job": {
