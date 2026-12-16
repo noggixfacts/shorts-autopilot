@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-16T01:55Z",
+ "updated": "2026-12-16T05:36Z",
  "posts": [
+  {
+   "id": "6b2223403bd148c2c9aee1a7",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-16T05:36",
+   "title": "Grandfather's log reads 3:07 — the exact time the radio speaks. What did he know?",
+   "link": "https://www.youtube.com/watch?v=b-vbnXaG1Mw",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-16T05:36"
+  },
+  {
+   "id": "6b21ef63ff6a692064618519",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-16T01:56",
+   "title": "In 1957, one student calculated that reality splits every second. Do you believe another y",
+   "link": "https://tiktok.com/@noggix.facts/video/7719714423857810740",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-16T01:54"
+  },
+  {
+   "id": "6b21ef6f39263067903511a1",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-16T01:55",
+   "title": "In 1957, one student calculated that reality splits every second. Do you believe another y",
+   "link": "https://www.instagram.com/reel/Dg_eKG3tkkX/",
+   "metrics": {},
+   "updated": "2026-12-16T01:54"
+  },
   {
    "id": "6b21b30a14db818070104702",
    "platform": "tiktok",
@@ -1081,8 +1125,15 @@
   {
    "date": "2026-12-16",
    "totals": {
+    "youtube": {
+     "posts": 12,
+     "reactions": 3.0,
+     "comments": 0.0,
+     "engagementRate": 38.09,
+     "views": 98.0
+    },
     "tiktok": {
-     "posts": 20,
+     "posts": 21,
      "reactions": 81.0,
      "comments": 0.0,
      "engagementRate": 106.83,
@@ -1093,7 +1144,7 @@
      "averageTimeWatched": 153.44
     },
     "instagram": {
-     "posts": 13,
+     "posts": 14,
      "reactions": 20.0,
      "comments": 0.0,
      "engagementRate": 90.59,
@@ -1103,25 +1154,18 @@
      "totalTimeWatched": 111.13,
      "averageTimeWatched": 109.88,
      "reach": 854.0
-    },
-    "youtube": {
-     "posts": 11,
-     "reactions": 3.0,
-     "comments": 0.0,
-     "engagementRate": 38.09,
-     "views": 98.0
     }
    },
    "youtube_channel": {
     "subscribers": 4,
-    "views": 89,
+    "views": 99,
     "videos": 10
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
-  "views": 89,
+  "views": 99,
   "videos": 10
  },
  "notes": []
