@@ -22,7 +22,8 @@
     "Signal from Tomorrow ep 2",
     "Predictive Car Safety Systems",
     "Giant Squid: The Real Kraken",
-    "The Theoretical Physics of the Multiverse"
+    "The Theoretical Physics of the Multiverse",
+    "Signal from Tomorrow ep 3"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -448,6 +449,20 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-16T05:36",
+      "kind": "story",
+      "title": "Signal from Tomorrow Part 3: The Locked Door Stands Open",
+      "topic": "Signal from Tomorrow ep 3",
+      "file": "20261216-0527-signal-from-tomorrow-ep003.mp4",
+      "results": {
+        "tiktok": "ok:6b2223363bd148c2c9aedfb3",
+        "youtube": "ok:6b2223403bd148c2c9aee1a7",
+        "instagram": "ok:6b2223441052e0dcc41c8fa3"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Kore)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -462,7 +477,7 @@
       ]
     },
     "signal-from-tomorrow": {
-      "episode": 2,
+      "episode": 3,
       "sol": 2,
       "recaps": [
         [
@@ -472,28 +487,29 @@
         [
           2,
           "Ivy discovers the radio is unplugged yet broadcasting her own voice. She witnesses a ghost ship floating due to a mirage, then hears a new warning about a specific time tomorrow."
+        ],
+        [
+          3,
+          "Ivy survives a rogue wave that destroys the jetty at 4:12 a.m., warned by her own voice on the unplugged radio. The locked lamp-room door stands open afterward, revealing her grandfather's log with its final entry timestamped 3:07."
         ]
       ]
     }
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-16T01:55",
+    "time": "2026-12-16T05:36",
     "mode": "story",
     "dry_run": false,
-    "errors": [
-      "story: Only 11 of 20 story pictures could be drawn today"
-    ],
+    "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-16 01:54 UTC",
-      "• Parallel Universes: Did Physics Prove They Exist? (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-0145-the-theoretical-physics-of-the-multivers.mp4",
-      "Paid pictures today: Cloudflare ~14,400 neurons (~$0.05), Pollinations ~$0.15",
-      "Problems: story: Only 11 of 20 story pictures could be drawn today"
+      "Shorts Autopilot run 2026-12-16 05:35 UTC",
+      "• Signal from Tomorrow Part 3: The Locked Door Stands Open (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-0527-signal-from-tomorrow-ep003.mp4",
+      "Paid pictures today: Cloudflare ~30,400 neurons (~$0.22), Pollinations ~$0.20"
     ],
     "insights": [
-      "instagram: 13 posts, reactions 20, comments 0, engagementRate 90.59, views 968, shares 2, saves 5, totalTimeWatched 111.13, averageTimeWatched 109.88, reach 854",
-      "tiktok: 20 posts, reactions 81, comments 0, engagementRate 106.83, views 4180, shares 0, reach 3513, totalTimeWatched 583.91, averageTimeWatched 153.44",
-      "youtube: 11 posts, reactions 3, comments 0, engagementRate 38.09, views 98",
+      "instagram: 14 posts, reactions 20, comments 0, engagementRate 90.59, views 968, shares 2, saves 5, totalTimeWatched 111.13, averageTimeWatched 109.88, reach 854",
+      "tiktok: 21 posts, reactions 81, comments 0, engagementRate 106.83, views 4180, shares 0, reach 3513, totalTimeWatched 583.91, averageTimeWatched 153.44",
+      "youtube: 12 posts, reactions 3, comments 0, engagementRate 38.09, views 98",
       "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
       "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
       "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
@@ -501,31 +517,27 @@
       "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
     ],
     "log": [
-      "[01:45:34] Using the planned episode script (its shots were animated on the laptop)",
-      "[01:45:34] Story: Signal from Tomorrow episode 3: Rogue Wave at Dawn",
-      "[01:45:45] Voice: Gemini gemini-3.8-flash-tts (Kore)",
-      "[01:45:51] Gemini voice: word timings matched 98% of the script",
-      "[01:45:51] Voice pauses tightened: 2 cut, 0.7s shorter",
-      "[01:45:52] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you ",
-      "[01:45:52] Cloudflare free daily allowance used up (resets 00:00 UTC)",
-      "[01:45:57] Story episode postponed: Only 11 of 20 story pictures could be drawn today",
-      "[01:45:57] Using the planned standalone script (two): Parallel Universes: Did Physics Prove They Exist?",
-      "[01:46:07] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[01:46:11] Gemini voice: word timings matched 100% of the script",
-      "[01:46:11] Voice pauses tightened: 6 cut, 1.6s shorter",
-      "[01:47:47] Depth model loaded",
-      "[01:49:44] Standalone pictures: 16 drawn for 16 shots, animated",
-      "[01:49:58] Music: mystery (The script explores a baffling scientific paradox and unresolved historical puzzle, perfectly matching the moody visuals and suspenseful cliffhanger.)",
-      "[01:52:26] Speech check: 1.9 words/s (end 2.1), 0 missing, 0 extra words",
-      "[01:54:31] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
-      "[01:54:31] Quality check passed: Parallel Universes: Did Physics Prove They Exist? (Part 1)",
-      "[01:54:42] Posting: Parallel Universes: Did Physics Prove They Exist? (Part 1)",
-      "[01:54:43] Buffer channels found: tiktok, instagram, youtube",
-      "[01:54:54]   tiktok: posted (6b21ef63ff6a692064618519)",
-      "[01:54:55]   youtube: posted (6b21ef6e11a78920f85b7f6e)",
-      "[01:55:06]   instagram: posted (6b21ef6f39263067903511a1)",
-      "[01:55:06] Shorts Autopilot run 2026-12-16 01:54 UTC\n• Parallel Universes: Did Physics Prove They Exist? (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-0145-the-theoretical-physics-of-the-multivers.mp4\nPaid pictures today: Cloudflare ~14,400 neurons (~$0.05), Pollinations ~$0.15\nProblems: story: Only 11 of 20 story pictures could be drawn today",
-      "[01:55:07] Insights: 44 posts tracked; views by platform {'tiktok': 4180.0, 'instagram': 968.0, 'youtube': 98.0}; YouTube {'subscribers': 4, 'views': 89, 'videos': 10}"
+      "[05:23:07] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 219 column 7 (char 7667))",
+      "[05:27:35] Writers' room: 2 episode drafts (gemini, openrouter); judge picked openrouter (scores {1: 55.0, 2: 65.0}): Draft 2 establishes immediate tension with a stronger visual hook and builds sensory atmosphere much more effectively.",
+      "[05:27:35] Story: Signal from Tomorrow episode 3: The Wave That Broke Time",
+      "[05:27:48] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[05:27:51] Gemini voice: trimmed extra speech ('4 .11' at the start, 0 words at the end)",
+      "[05:27:51] Gemini voice: word timings matched 93% of the script",
+      "[05:27:51] Voice pauses tightened: 15 cut, 7.6s shorter",
+      "[05:29:21] Depth model loaded",
+      "[05:30:42] Story motion: 21 of 21 shots with parallax and effects",
+      "[05:30:42] Story pictures: 21 drawn for 21 shots (11 sentences)",
+      "[05:32:59] Music: tension (The narrative focuses on immediate survival danger, mounting suspense, and an unresolved cliffhanger.)",
+      "[05:34:41] Speech check: 2.2 words/s (end 2.2), 3 missing, 1 extra words",
+      "[05:35:37] AI review: {'hook': 7, 'visual_match': 7, 'polish': 7, 'accuracy': 7} verdict=post problems=[]",
+      "[05:35:37] Quality check passed: Signal from Tomorrow Part 3: The Locked Door Stands Open",
+      "[05:35:49] Posting: Signal from Tomorrow Part 3: The Locked Door Stands Open",
+      "[05:35:49] Buffer channels found: tiktok, instagram, youtube",
+      "[05:36:00]   tiktok: posted (6b2223363bd148c2c9aedfb3)",
+      "[05:36:04]   youtube: posted (6b2223403bd148c2c9aee1a7)",
+      "[05:36:15]   instagram: posted (6b2223441052e0dcc41c8fa3)",
+      "[05:36:15] Shorts Autopilot run 2026-12-16 05:35 UTC\n• Signal from Tomorrow Part 3: The Locked Door Stands Open (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-0527-signal-from-tomorrow-ep003.mp4\nPaid pictures today: Cloudflare ~30,400 neurons (~$0.22), Pollinations ~$0.20",
+      "[05:36:15] Insights: 47 posts tracked; views by platform {'youtube': 98.0, 'tiktok': 4180.0, 'instagram': 968.0}; YouTube {'subscribers': 4, 'views': 99, 'videos': 10}"
     ]
   },
   "standalone_count": 10,
@@ -869,8 +881,8 @@
   },
   "spend": {
     "date": "2026-12-16",
-    "cf_neurons": 14400,
-    "poll_usd": 0.152
+    "cf_neurons": 30400,
+    "poll_usd": 0.196
   },
   "planned": {
     "tiktok": {
