@@ -238,7 +238,7 @@ hashtags:
 # used first and cost nothing. These caps stop a bad day from running up a bill: when one is reached the
 # run falls back to cheaper models, or postpones the video as before. Counted per UTC day in history.json.
 spend:
-  cf_daily_neurons: 40000          # 10,000 a day are included; above that $0.011 per 1,000 (~$0.33/day at most)
+  cf_daily_neurons: 60000          # 10,000 a day are included; above that $0.011 per 1,000 (~$0.55/day at most, ~$17/month worst case)
   cf_neurons_per_picture: {"flux-2-klein-9b": 1600, "flux-2-klein-4b": 200, "flux-1-schnell": 100}   # estimates, 768x1344
   pollinations_daily_usd: 0.25     # ~60 Z-Image pictures a day at most; $5 lasts 20+ days even at the cap
   pollinations_usd_per_picture: {"zimage": 0.004, "flux": 0.002}

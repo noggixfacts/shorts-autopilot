@@ -62,6 +62,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     lines = []
     clean = [dict(w, word=_esc(w["word"])) for w in words if _esc(w["word"])]
     groups = _groups(clean, per_line)
+    # When the end card ("FOLLOW FOR PART 3") is on screen the spoken words underneath would say the same
+    # thing twice, overlapping (flagged by the AI review): word captions stop where the end card starts.
+    cut = max(total - outro_seconds, 0) if (outro and total) else None
     for gi, g in enumerate(groups):
         next_start = groups[gi + 1][0]["start"] if gi + 1 < len(groups) else None
         for wi, w in enumerate(g):
@@ -74,6 +77,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     end = next_start
             if end <= start:
                 end = start + 0.08
+            if cut is not None:
+                if start >= cut - 0.05:
+                    continue
+                end = min(end, cut)
             parts = []
             for wj, x in enumerate(g):
                 txt = x["word"].upper() if upper else x["word"]
