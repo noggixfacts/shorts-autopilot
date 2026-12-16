@@ -315,7 +315,44 @@ def _gemini_voice(text: str, out: Path, cfg: dict) -> list[dict] | None:
         shutil.move(tmp, out)
         words = [{"word": w["word"], "start": max(w["start"] - t0, 0.0), "end": max(w["end"] - t0, 0.02)} for w in words]
     log(f"Gemini voice: word timings matched {share:.0%} of the script")
-    return words
+    return _even_pace(words, out)
+
+
+def _even_pace(words: list[dict], out: Path) -> list[dict]:
+    """Gemini voices tend to rush the last lines (2.3 -> 3.1 words/s), which fails the quality check every
+    time. Slow the rushed tail back to the opening pace (atempo keeps the pitch) and stretch its word
+    timings by the same factor, so captions stay in sync."""
+    import shutil
+    import subprocess
+    if len(words) < 16:
+        return words
+    k = int(len(words) * 0.75)
+    first, last = words[:k], words[k:]
+    rate = lambda ws: len(ws) / max(float(ws[-1]["end"]) - float(ws[0]["start"]), 0.5)   # noqa: E731
+    r_first, r_last = rate(first), rate(last)
+    if r_last <= 1.08 * r_first:
+        return words
+    factor = max(r_first * 1.03 / r_last, 0.72)          # < 1 = slower; never more than 28% slower
+    cut = (float(words[k - 1]["end"]) + float(words[k]["start"])) / 2
+    head, tail, tmp = (out.with_suffix(x) for x in (".head.wav", ".tail.wav", ".even.mp3"))
+    try:
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out), "-t", f"{cut:.3f}", str(head)], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{cut:.3f}", "-i", str(out),
+                        "-af", f"atempo={factor:.4f}", str(tail)], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(head), "-i", str(tail), "-filter_complex",
+                        "[0:a][1:a]concat=n=2:v=0:a=1", "-c:a", "libmp3lame", "-b:a", "160k", str(tmp)], check=True)
+        shutil.move(tmp, out)
+    except Exception as e:  # noqa: BLE001
+        log(f"Voice pace evening skipped ({e})")
+        return words
+    finally:
+        for f in (head, tail):
+            f.unlink(missing_ok=True)
+    def move(t):
+        t = float(t)
+        return t if t <= cut else cut + (t - cut) / factor
+    log(f"Voice pace evened: last quarter {r_last:.1f} -> {r_last * factor:.1f} words/s (opening {r_first:.1f})")
+    return [dict(w, start=move(w["start"]), end=move(w["end"])) for w in words]
 
 
 def _laptop_voice(text: str, out: Path, cfg: dict) -> list[dict] | None:
