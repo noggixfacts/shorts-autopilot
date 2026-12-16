@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:12Z",
+ "updated": "2026-12-16T21:41Z",
  "posts": [
   {
    "id": "6b2223441052e0dcc41c8fa3",
@@ -32,13 +32,13 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0,
+    "views": 73,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
+    "totalTimeWatched": 5.52,
+    "averageTimeWatched": 3.72
    },
-   "updated": "2026-12-16T05:35"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b2223403bd148c2c9aee1a7",
@@ -63,16 +63,16 @@
    "title": "In 1957, one student calculated that reality splits every second. Do you believe another y",
    "link": "https://tiktok.com/@noggix.facts/video/7719714423857810740",
    "metrics": {
-    "reactions": 0,
+    "reactions": 2,
     "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
+    "engagementRate": 1.32,
+    "views": 152,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
+    "totalTimeWatched": 21.87,
+    "averageTimeWatched": 8.31
    },
-   "updated": "2026-12-16T01:54"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b21ef6f39263067903511a1",
@@ -102,16 +102,16 @@
    "title": "The Kraken is real but weirder than myths. Scientists found it edits its own RNA to surviv",
    "link": "https://tiktok.com/@noggix.facts/video/7719648012246519047",
    "metrics": {
-    "reactions": 0,
+    "reactions": 4,
     "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
+    "engagementRate": 2.2,
+    "views": 182,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
+    "totalTimeWatched": 32.17,
+    "averageTimeWatched": 9.61
    },
-   "updated": "2026-12-15T21:37"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b2182ff775bf43bef007956",
@@ -141,16 +141,16 @@
    "title": "Why your car brakes before you blink. Share with someone who trusts their reflexes too muc",
    "link": "https://tiktok.com/@noggix.facts/video/7719595191643983124",
    "metrics": {
-    "reactions": 3,
+    "reactions": 6,
     "comments": 0,
-    "engagementRate": 7.69,
-    "views": 39,
+    "engagementRate": 2.82,
+    "views": 213,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 7.15,
-    "averageTimeWatched": 13.87
+    "totalTimeWatched": 42.57,
+    "averageTimeWatched": 10.87
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b20a604cc96372284443133",
@@ -182,14 +182,14 @@
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 1.08,
-    "views": 93,
+    "engagementRate": 1.04,
+    "views": 96,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 5.23,
-    "averageTimeWatched": 2.81
+    "totalTimeWatched": 5.47,
+    "averageTimeWatched": 2.79
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b20a602ac21d036a8d14273",
@@ -214,16 +214,16 @@
    "title": "How do games create infinite maps without designers placing every tree? The math is wilder",
    "link": "https://tiktok.com/@noggix.facts/video/7719276728215932178",
    "metrics": {
-    "reactions": 5,
+    "reactions": 7,
     "comments": 0,
-    "engagementRate": 4.13,
-    "views": 121,
+    "engagementRate": 5,
+    "views": 140,
     "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 12.97,
-    "averageTimeWatched": 6.13
+    "reach": 27,
+    "totalTimeWatched": 15.68,
+    "averageTimeWatched": 6.15
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b2035baa2b5b15bb00630c9",
@@ -238,11 +238,11 @@
     "engagementRate": 1.55,
     "views": 193,
     "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 26.32,
-    "averageTimeWatched": 7.71
+    "reach": 71,
+    "totalTimeWatched": 26.33,
+    "averageTimeWatched": 7.67
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b2035c95c4880fc6d76c97b",
@@ -292,11 +292,11 @@
     "engagementRate": 2.5,
     "views": 160,
     "shares": 0,
-    "reach": 32,
-    "totalTimeWatched": 26.13,
-    "averageTimeWatched": 10.82
+    "reach": 160,
+    "totalTimeWatched": 26.15,
+    "averageTimeWatched": 10.75
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b1eda284e5641fbccd854f0",
@@ -346,11 +346,11 @@
     "engagementRate": 0,
     "views": 175,
     "shares": 0,
-    "reach": 102,
-    "totalTimeWatched": 11.87,
-    "averageTimeWatched": 8.38
+    "reach": 175,
+    "totalTimeWatched": 11.88,
+    "averageTimeWatched": 8.29
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b1e04412efac0defcf00020",
@@ -365,11 +365,11 @@
     "engagementRate": 1.65,
     "views": 121,
     "shares": 0,
-    "reach": 113,
+    "reach": 121,
     "totalTimeWatched": 6.13,
-    "averageTimeWatched": 4.28
+    "averageTimeWatched": 4.24
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b1e044d74fb13340928ecdc",
@@ -424,11 +424,11 @@
     "engagementRate": 1,
     "views": 100,
     "shares": 0,
-    "reach": 99,
-    "totalTimeWatched": 6.45,
-    "averageTimeWatched": 4.79
+    "reach": 100,
+    "totalTimeWatched": 6.47,
+    "averageTimeWatched": 4.74
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b1dbfaf669944ad5ff99fc0",
@@ -443,11 +443,11 @@
     "engagementRate": 0.9,
     "views": 554,
     "shares": 0,
-    "reach": 552,
-    "totalTimeWatched": 84.9,
-    "averageTimeWatched": 14.23
+    "reach": 554,
+    "totalTimeWatched": 84.92,
+    "averageTimeWatched": 14.19
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b1dbfc4466ad54a0790a792",
@@ -497,11 +497,11 @@
     "engagementRate": 1.16,
     "views": 517,
     "shares": 0,
-    "reach": 511,
-    "totalTimeWatched": 87.6,
-    "averageTimeWatched": 9.81
+    "reach": 516,
+    "totalTimeWatched": 87.62,
+    "averageTimeWatched": 9.79
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b1cb3626424bceeb2f24ac0",
@@ -531,11 +531,11 @@
     "engagementRate": 2.86,
     "views": 175,
     "shares": 0,
-    "reach": 174,
-    "totalTimeWatched": 20.48,
-    "averageTimeWatched": 7.36
+    "reach": 175,
+    "totalTimeWatched": 20.5,
+    "averageTimeWatched": 7.32
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b1c4433b64bd9c0f1de3a42",
@@ -571,10 +571,10 @@
     "views": 368,
     "shares": 0,
     "reach": 368,
-    "totalTimeWatched": 26.55,
-    "averageTimeWatched": 5.13
+    "totalTimeWatched": 26.57,
+    "averageTimeWatched": 5.11
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b1c4426493a6639d48cbd89",
@@ -589,11 +589,11 @@
     "engagementRate": 2.44,
     "views": 533,
     "shares": 0,
-    "reach": 532,
-    "totalTimeWatched": 71.13,
-    "averageTimeWatched": 9.14
+    "reach": 533,
+    "totalTimeWatched": 71.15,
+    "averageTimeWatched": 9.12
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b1c44302db604a5089793cd",
@@ -641,13 +641,13 @@
     "reactions": 10,
     "comments": 0,
     "engagementRate": 2.2,
-    "views": 454,
+    "views": 455,
     "shares": 0,
     "reach": 454,
-    "totalTimeWatched": 65.1,
-    "averageTimeWatched": 7.56
+    "totalTimeWatched": 65.13,
+    "averageTimeWatched": 7.53
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b1aee5e3fbcff3fb6ce823b",
@@ -674,14 +674,14 @@
    "metrics": {
     "reactions": 4,
     "comments": 0,
-    "engagementRate": 1.88,
-    "views": 213,
+    "engagementRate": 1.87,
+    "views": 214,
     "shares": 0,
     "reach": 213,
     "totalTimeWatched": 86.33,
-    "averageTimeWatched": 20.16
+    "averageTimeWatched": 20.08
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b1a1588bb66ce25c467265a",
@@ -720,7 +720,7 @@
     "totalTimeWatched": 12.82,
     "averageTimeWatched": 6.11
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b1a1586033b52d9fd760631",
@@ -754,7 +754,7 @@
     "totalTimeWatched": 25.92,
     "averageTimeWatched": 5.15
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b19d3b661ea0ae765d0aee1",
@@ -852,7 +852,7 @@
     "totalTimeWatched": 0.83,
     "averageTimeWatched": 10
    },
-   "updated": "2026-12-15T21:20"
+   "updated": "2026-12-16T20:22"
   },
   {
    "id": "6b165a3ed51de05ba65fc544",
@@ -1188,14 +1188,14 @@
     },
     "tiktok": {
      "posts": 22,
-     "reactions": 81.0,
+     "reactions": 92.0,
      "comments": 0.0,
-     "engagementRate": 106.83,
-     "views": 4180.0,
+     "engagementRate": 106.3,
+     "views": 4785.0,
      "shares": 0.0,
-     "reach": 3513.0,
-     "totalTimeWatched": 583.91,
-     "averageTimeWatched": 153.44
+     "reach": 3830.0,
+     "totalTimeWatched": 682.03,
+     "averageTimeWatched": 171.54
     },
     "youtube": {
      "posts": 12,
