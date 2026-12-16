@@ -24,7 +24,8 @@
     "Giant Squid: The Real Kraken",
     "The Theoretical Physics of the Multiverse",
     "Signal from Tomorrow ep 3",
-    "Hole Through Earth Physics"
+    "Hole Through Earth Physics",
+    "The Real Science of Desert Survival"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -514,6 +515,40 @@
         "voice speeds up at the end (2.0 -> 3.1 words/s)",
         "AI review: visual_match 3/10 (pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit; The first two frames use generic imagery that doesn't match the specific claims of the text.; The final four frames use the exact same generic galaxy image, ignoring the changing captions.)"
       ]
+    },
+    {
+      "date": "2026-12-16T20:12",
+      "kind": "scratch",
+      "title": "Cactus Water: The Deadly Survival Myth (Part 1)",
+      "topic": "The Real Science of Desert Survival",
+      "file": "20261216-1952-the-real-science-of-desert-survival-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b22f0b8c1701d6494a43686",
+        "youtube": "ok:6b22f0b873b7df8d08985351",
+        "instagram": "ok:6b22f0b95ee1b74468d6b01c"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "voice speeds up at the end (2.4 -> 3.1 words/s)",
+        "AI review red flag (visual_match): frame 3: severely deformed hand with unnatural finger structure and missing joints; frame 10: the white substance looks like physical foam or clay rather than fog, creating a confusing visual",
+        "AI review: verdict hold (The hand in frame 3 is a major AI artifact that looks disturbing and unprofessional.; The visual style is inconsistent; while most frames look like claymation, frame 10 looks like shaving cream on sand, failing to clearly represent fog.)"
+      ]
+    },
+    {
+      "date": "2026-12-16T20:12",
+      "kind": "scratch",
+      "title": "Can You Fall Through Earth?",
+      "topic": "Hole Through Earth Physics",
+      "file": "20261216-2006-hole-through-earth-physics-r1.mp4",
+      "results": {
+        "tiktok": "ok:6b22f0bac1701d6494a4368a",
+        "youtube": "ok:6b22f0ba3cd13139e9cc27a7",
+        "instagram": "ok:6b22f0bb3cd13139e9cc27a8"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "AI review: polish 5/10 (The final frame's caption is incomplete ('REACHES ONLY SEVEN'), missing units like miles or kilometers.; Frame 4 is a generic filler image of a sphere that doesn't relate to the topic.; Frame 6 shows a generic Earth while talking about a 'fatal' event, lacking visual impact.)"
+      ]
     }
   ],
   "story": {
@@ -547,219 +582,6 @@
     }
   },
   "held": [
-    {
-      "title": "Earth Hole: Why You'd Never Survive",
-      "tries": 0,
-      "recipe": {
-        "kind": "scratch",
-        "idea": {
-          "topic": "Hole Through Earth Physics",
-          "hook_text": "You can't fall through Earth",
-          "sentences": [
-            {
-              "text": "You can't fall through the Earth.",
-              "shots": [
-                {
-                  "words": "You can't fall through the Earth",
-                  "scene": "First-person view standing at the edge of a dark, perfectly round shaft cutting through the ground",
-                  "camera": "extreme wide",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "earth hole pov"
-            },
-            {
-              "text": "First, the core's pressure is more crushing than the deepest ocean.",
-              "shots": [
-                {
-                  "words": "First, the core's pressure is",
-                  "scene": "A heavy metal sphere slowly buckling and collapsing under an invisible force",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "more crushing than the deepest ocean",
-                  "scene": "A deep-sea submersible descending into a pitch-black abyssal plain",
-                  "camera": "wide",
-                  "fx": [
-                    "smoke"
-                  ]
-                }
-              ],
-              "visual": "ocean abyss"
-            },
-            {
-              "text": "You’d hit terminal velocity, then slow as gravity fades.",
-              "shots": [
-                {
-                  "words": "You’d hit terminal velocity",
-                  "scene": "First-person plummet through a glowing rock tunnel, walls blurring into orange streaks",
-                  "camera": "extreme close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "then slow as gravity fades",
-                  "scene": "The POV slows down, drifting weightlessly past a glowing molten core",
-                  "camera": "medium",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "falling tunnel"
-            },
-            {
-              "text": "But the real killer is the spin.",
-              "shots": [
-                {
-                  "words": "But the real killer is the spin",
-                  "scene": "Earth rotating in space with a straight white line drilled through its center",
-                  "camera": "extreme wide",
-                  "fx": [
-                    "stars"
-                  ]
-                }
-              ],
-              "visual": "rotating earth"
-            },
-            {
-              "text": "Because Earth rotates, you wouldn't fall straight.",
-              "shots": [
-                {
-                  "words": "Because Earth rotates, you wouldn't fall straight",
-                  "scene": "A small metal ball spiraling wildly inside a clear glass tube",
-                  "camera": "medium",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "spiral motion"
-            },
-            {
-              "text": "You’d hit the wall like a bullet.",
-              "shots": [
-                {
-                  "words": "You’d hit the wall like a bullet",
-                  "scene": "A metal projectile smashing into a concrete wall, debris exploding outward",
-                  "camera": "macro",
-                  "fx": [
-                    "sparks"
-                  ]
-                }
-              ],
-              "visual": "high speed impact"
-            },
-            {
-              "text": "The Coriolis effect slams you sideways at thousands of miles per hour.",
-              "shots": [
-                {
-                  "words": "The Coriolis effect slams you sideways",
-                  "scene": "A dark silhouette of a person flattened against a curved rock wall",
-                  "camera": "wide",
-                  "fx": [
-                    "smoke"
-                  ]
-                },
-                {
-                  "words": "at thousands of miles per hour",
-                  "scene": "Blurry streaks of grey rock rushing past a stationary object",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "impact silhouette"
-            },
-            {
-              "text": "This is why our deepest holes barely scratch the crust.",
-              "shots": [
-                {
-                  "words": "This is why our deepest holes barely scratch the crust",
-                  "scene": "A rusted Soviet drilling rig standing on a frozen, barren tundra",
-                  "camera": "low angle",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "drilling rig"
-            },
-            {
-              "text": "Send this to anyone planning a commute through the core.",
-              "shots": [
-                {
-                  "words": "Send this to anyone planning a commute through the core",
-                  "scene": "A thumb tapping a glowing share button on a smartphone screen",
-                  "camera": "extreme close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "phone share"
-            },
-            {
-              "text": "You can't fall through the Earth.",
-              "shots": [
-                {
-                  "words": "You can't fall through the Earth",
-                  "scene": "A heavy steel plate being welded shut over a dark hole in the ground",
-                  "camera": "extreme wide",
-                  "fx": [
-                    "storm"
-                  ]
-                }
-              ],
-              "visual": "sealed hole"
-            }
-          ],
-          "title": "Earth Hole: Why You'd Never Survive",
-          "caption": "What happens if you fall through Earth? The answer is faster and flatter than you think.",
-          "hashtags": [
-            "physics",
-            "earth",
-            "gravity",
-            "whatif",
-            "science"
-          ],
-          "platform_hashtags": {
-            "tiktok": [
-              "physicsfacts",
-              "whatif",
-              "sciencetok",
-              "learnontiktok"
-            ],
-            "youtube": [
-              "physics",
-              "science"
-            ],
-            "instagram": [
-              "physicsfun",
-              "earthscience",
-              "sciencefacts",
-              "spacelovers"
-            ]
-          },
-          "hook_checked": true
-        },
-        "ep": null,
-        "used": [],
-        "seed_shift": 0
-      },
-      "problems": [
-        "voice speeds up at the end (2.6 -> 3.2 words/s)",
-        "AI review: visual_match 2/10, polish 5/10, accuracy 4/10 (pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater; Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.; The narrative flow is disjointed and the imagery feels random.)"
-      ],
-      "date": "2026-12-16T19:17"
-    },
     {
       "title": "Multiverse Theory: Are Other Versions of You Real? (Part 2)",
       "tries": 1,
@@ -967,21 +789,440 @@
         "AI review: visual_match 3/10 (pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit; The first two frames use generic imagery that doesn't match the specific claims of the text.; The final four frames use the exact same generic galaxy image, ignoring the changing captions.)"
       ],
       "date": "2026-12-16T19:17"
+    },
+    {
+      "title": "Cactus Water: The Deadly Survival Myth (Part 1)",
+      "tries": 0,
+      "recipe": {
+        "kind": "scratch",
+        "idea": {
+          "hook_text": "Never Drink Cactus Water",
+          "sentences": [
+            {
+              "text": "Drinking cactus water can actually make you sicker.",
+              "shots": [
+                {
+                  "words": "Drinking cactus water",
+                  "scene": "First-person view of hands bringing a sliced green cactus pad up to drink liquid from it",
+                  "camera": "close-up",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "can actually make you sicker.",
+                  "scene": "A silhouette of a person sitting on desert sand holding their stomach in distress next to a sliced cactus",
+                  "camera": "wide",
+                  "fx": []
+                }
+              ],
+              "visual": "dry desert ground"
+            },
+            {
+              "text": "Movies often show travelers cutting cacti for quick hydration.",
+              "shots": [
+                {
+                  "words": "Movies often show travelers",
+                  "scene": "A silhouette of a traveler wearing a backpack standing beside a tall green desert cactus",
+                  "camera": "medium",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "cutting cacti for quick hydration.",
+                  "scene": "A hand holding a metal knife slicing into a green cactus pad, revealing green moist plant pulp inside",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "slicing cactus pad"
+            },
+            {
+              "text": "In reality, most cactus sap contains bitter toxic compounds.",
+              "shots": [
+                {
+                  "words": "In reality, most cactus sap contains",
+                  "scene": "Milky green plant sap dripping down the fresh cut surface of a sliced green cactus",
+                  "camera": "macro",
+                  "fx": []
+                },
+                {
+                  "words": "bitter toxic compounds.",
+                  "scene": "Macro view of cloudy, yellowish sap bubbling out from the cut edge of a green cactus pad",
+                  "camera": "extreme close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "cactus sap dripping"
+            },
+            {
+              "text": "Drinking it triggers severe vomiting, accelerating dangerous dehydration.",
+              "shots": [
+                {
+                  "words": "Drinking it triggers severe vomiting,",
+                  "scene": "First-person view of hands dropping a cut cactus pad onto hot desert sand while leaning over",
+                  "camera": "low angle",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "accelerating dangerous dehydration.",
+                  "scene": "A simple visual metaphor of an hourglass sitting on hot cracked desert soil with its sand quickly running out",
+                  "camera": "extreme wide",
+                  "fx": []
+                }
+              ],
+              "visual": "desert heatwave"
+            },
+            {
+              "text": "Yet deep in the sand, one insect gets water differently.",
+              "shots": [
+                {
+                  "words": "Yet deep in the sand,",
+                  "scene": "Vast golden sand dunes stretching deep across a sunny desert landscape",
+                  "camera": "wide",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "one insect gets water differently.",
+                  "scene": "A small shiny black darkling beetle crawling across smooth desert sand",
+                  "camera": "medium",
+                  "fx": []
+                }
+              ],
+              "visual": "desert sand dune"
+            },
+            {
+              "text": "In the Namib Desert, a beetle harvests ocean mist.",
+              "shots": [
+                {
+                  "words": "In the Namib Desert,",
+                  "scene": "Massive barren sand dunes of a coastal desert under a bright sky",
+                  "camera": "extreme wide",
+                  "fx": []
+                },
+                {
+                  "words": "a beetle harvests ocean mist.",
+                  "scene": "A tiny black darkling beetle standing on a sandy crest facing incoming white ocean mist",
+                  "camera": "close-up",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "beetle on dune ridge"
+            },
+            {
+              "text": "At dawn, it tilts its body directly into sea fog.",
+              "shots": [
+                {
+                  "words": "At dawn, it tilts its body",
+                  "scene": "A black darkling beetle tilting its rear body high up into the air on top of a sandy dune",
+                  "camera": "low angle",
+                  "fx": []
+                },
+                {
+                  "words": "directly into sea fog.",
+                  "scene": "Thick white ocean fog rolling across the curves of desert sand dunes at dawn",
+                  "camera": "wide",
+                  "fx": []
+                }
+              ],
+              "visual": "mist over desert dunes"
+            },
+            {
+              "text": "Special bumps on its shell trap tiny droplets of drinking water.",
+              "shots": [
+                {
+                  "words": "Special bumps on its shell",
+                  "scene": "Extreme close-up of tiny smooth bumps on the black shell of a beetle",
+                  "camera": "extreme close-up",
+                  "fx": []
+                },
+                {
+                  "words": "trap tiny droplets of drinking water.",
+                  "scene": "Tiny clear liquid water droplets gathering on the black shell bumps of a beetle",
+                  "camera": "macro",
+                  "fx": []
+                }
+              ],
+              "visual": "water condensing on beetle"
+            },
+            {
+              "text": "Follow for part two.",
+              "shots": [
+                {
+                  "words": "Follow for part two.",
+                  "scene": "A silhouette of a small beetle walking across a sand dune toward the rising sun",
+                  "camera": "wide",
+                  "fx": []
+                }
+              ],
+              "visual": "beetle at sunrise"
+            }
+          ],
+          "title": "Cactus Water: The Deadly Survival Myth",
+          "caption": "Hollywood lied about desert survival. Which movie survival trick do you secretly think is fake?",
+          "hashtags": [
+            "desertsurvival",
+            "sciencefacts",
+            "biomimicry",
+            "naturewonders"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "#desertlife",
+              "#biology",
+              "#scifireality",
+              "#sciencetok"
+            ],
+            "youtube": [
+              "#sciencefacts",
+              "#nature"
+            ],
+            "instagram": [
+              "#ecology",
+              "#naturefacts",
+              "#scienceexplained",
+              "#survivalfacts"
+            ]
+          },
+          "topic": "The Real Science of Desert Survival",
+          "hook_checked": true
+        },
+        "ep": {
+          "name": "Desert Survival Deception",
+          "part": 1,
+          "of": 2
+        },
+        "used": [],
+        "seed_shift": 3000
+      },
+      "problems": [
+        "voice speeds up at the end (2.4 -> 3.1 words/s)",
+        "AI review red flag (visual_match): frame 3: severely deformed hand with unnatural finger structure and missing joints; frame 10: the white substance looks like physical foam or clay rather than fog, creating a confusing visual",
+        "AI review: verdict hold (The hand in frame 3 is a major AI artifact that looks disturbing and unprofessional.; The visual style is inconsistent; while most frames look like claymation, frame 10 looks like shaving cream on sand, failing to clearly represent fog.)"
+      ],
+      "date": "2026-12-16T20:12"
+    },
+    {
+      "title": "Earth Hole: Why You'd Never Survive",
+      "tries": 1,
+      "recipe": {
+        "kind": "scratch",
+        "idea": {
+          "topic": "Hole Through Earth Physics",
+          "hook_text": "Can You Fall Through Earth?",
+          "sentences": [
+            {
+              "text": "Could you actually fall through the Earth?",
+              "shots": [
+                {
+                  "words": "Could you actually fall through the Earth",
+                  "scene": "A clean 3D cutaway model of planet Earth floating in space, showing a straight vertical tunnel bored from pole to pole",
+                  "camera": "wide",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "earth cutaway tunnel diagram"
+            },
+            {
+              "text": "If you jumped into a shaft, gravity would rapidly accelerate you.",
+              "shots": [
+                {
+                  "words": "If you jumped into a shaft",
+                  "scene": "A first-person view looking down over a pair of gloved hands leaning over the edge of a massive circular stone shaft",
+                  "camera": "medium",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "gravity would rapidly accelerate you",
+                  "scene": "A first-person view looking downward past outstretched boots as dark rocky cavern walls rush rapidly upward",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "vertical tunnel descent"
+            },
+            {
+              "text": "At the planet's core, gravitational forces cancel out to zero.",
+              "shots": [
+                {
+                  "words": "At the planet's core",
+                  "scene": "A glowing orange cross-section view of Earth's molten core surrounding an open central chamber",
+                  "camera": "wide",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "gravitational forces cancel out to zero",
+                  "scene": "A single smooth metallic sphere floating weightlessly and motionlessly in zero gravity inside a subterranean chamber",
+                  "camera": "close-up",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "zero gravity core chamber"
+            },
+            {
+              "text": "However, Earth's constant rotation creates a fatal problem.",
+              "shots": [
+                {
+                  "words": "However, Earth's constant rotation creates a fatal problem",
+                  "scene": "A photorealistic planet Earth spinning on its axis against a black star-filled space background",
+                  "camera": "wide",
+                  "fx": [
+                    "stars"
+                  ]
+                }
+              ],
+              "visual": "spinning earth in space"
+            },
+            {
+              "text": "Because the ground moves, you drift sideways as you fall.",
+              "shots": [
+                {
+                  "words": "Because the ground moves",
+                  "scene": "A top-down view of Earth rotating counterclockwise with visible cloud patterns",
+                  "camera": "top-down",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "you drift sideways as you fall",
+                  "scene": "A first-person view looking down a deep vertical shaft as the falling trajectory drifts diagonally toward a steep rock face",
+                  "camera": "medium",
+                  "fx": [
+                    "smoke"
+                  ]
+                }
+              ],
+              "visual": "sideways falling trajectory"
+            },
+            {
+              "text": "This Coriolis effect slams you directly into the stone wall.",
+              "shots": [
+                {
+                  "words": "This Coriolis effect slams you directly into the stone wall",
+                  "scene": "A single metallic probe colliding forcefully into a dark granite cavern wall, scattering rock chips and dust",
+                  "camera": "close-up",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "wall collision impact"
+            },
+            {
+              "text": "Brutal heat and crushing atmospheric pressure would end you first.",
+              "shots": [
+                {
+                  "words": "Brutal heat and crushing atmospheric pressure",
+                  "scene": "Superheated geothermal steam and glowing orange heatwaves surging through a narrow rocky chasm",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "would end you first",
+                  "scene": "A thick steel container buckling and collapsing inward under immense atmospheric pressure and geothermal heat",
+                  "camera": "macro",
+                  "fx": [
+                    "sparks"
+                  ]
+                }
+              ],
+              "visual": "extreme geothermal pressure"
+            },
+            {
+              "text": "That is why humanity's deepest borehole reaches only seven miles.",
+              "shots": [
+                {
+                  "words": "That is why humanity's deepest borehole",
+                  "scene": "A massive industrial drilling rig operating over a heavy steel wellhead covered in ice and mud",
+                  "camera": "low angle",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "reaches only seven miles",
+                  "scene": "A diagrammatic cross-section showing a thin drill shaft barely scratching the very outer crust of Earth",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "superdeep borehole wellhead"
+            }
+          ],
+          "title": "Can You Fall Through Earth?",
+          "caption": "Why digging a hole straight through Earth is physically impossible.",
+          "hashtags": [
+            "physics",
+            "earth",
+            "gravity",
+            "sciencefacts",
+            "whatif"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "physicsfacts",
+              "whatif",
+              "sciencetok",
+              "learnontiktok"
+            ],
+            "youtube": [
+              "physics",
+              "science"
+            ],
+            "instagram": [
+              "physicsfun",
+              "earthscience",
+              "sciencefacts",
+              "spacelovers"
+            ]
+          },
+          "hook_checked": true
+        },
+        "ep": null,
+        "used": [],
+        "seed_shift": 4000
+      },
+      "problems": [
+        "AI review: polish 5/10 (The final frame's caption is incomplete ('REACHES ONLY SEVEN'), missing units like miles or kilometers.; Frame 4 is a generic filler image of a sphere that doesn't relate to the topic.; Frame 6 shows a generic Earth while talking about a 'fatal' event, lacking visual impact.)"
+      ],
+      "date": "2026-12-16T20:12"
     }
   ],
   "last_run": {
-    "time": "2026-12-16T19:17",
+    "time": "2026-12-16T20:12",
     "mode": "scratch",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-16 19:16 UTC",
-      "• Earth Hole: Why You'd Never Survive (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (2.6 -> 3.2 words/s); AI review: visual_match 2/10, polish 5/10, accuracy 4/10 (pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater; Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.; The narrative flow is disjointed and the imagery feels random.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-1853-hole-through-earth-physics.mp4",
-      "• Multiverse Theory: Are Other Versions of You Real? (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (2.0 -> 3.1 words/s); AI review: visual_match 3/10 (pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit; The first two frames use generic imagery that doesn't match the specific claims of the text.; The final four frames use the exact same generic galaxy image, ignoring the changing captions.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-1859-the-theoretical-physics-of-the-multivers-r3.mp4",
-      "Paid pictures today: Cloudflare ~60,000 neurons (~$0.55), Pollinations ~$0.25"
+      "Shorts Autopilot run 2026-12-16 20:12 UTC",
+      "• Cactus Water: The Deadly Survival Myth (Part 1) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (2.4 -> 3.1 words/s); AI review red flag (visual_match): frame 3: severely deformed hand with unnatural finger structure and missing joints; frame 10: the white substance looks like physical foam or clay rather than fog, creating a confusing visual; AI review: verdict hold (The hand in frame 3 is a major AI artifact that looks disturbing and unprofessional.; The visual style is inconsistent; while most frames look like claymation, frame 10 looks like shaving cream on sand, failing to clearly represent fog.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-1952-the-real-science-of-desert-survival-r2.mp4",
+      "• Can You Fall Through Earth? (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: polish 5/10 (The final frame's caption is incomplete ('REACHES ONLY SEVEN'), missing units like miles or kilometers.; Frame 4 is a generic filler image of a sphere that doesn't relate to the topic.; Frame 6 shows a generic Earth while talking about a 'fatal' event, lacking visual impact.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-2006-hole-through-earth-physics-r1.mp4",
+      "Paid pictures today: Cloudflare ~75,000 neurons (~$0.71), Pollinations ~$0.25"
     ],
     "insights": [
-      "instagram: 15 posts, reactions 20, comments 0, engagementRate 90.52, views 1112, shares 2, saves 5, totalTimeWatched 131.27, averageTimeWatched 122.6, reach 975",
+      "instagram: 15 posts, reactions 20, comments 0, engagementRate 90.51, views 1124, shares 2, saves 5, totalTimeWatched 133.26, averageTimeWatched 132.93, reach 988",
       "tiktok: 22 posts, reactions 81, comments 0, engagementRate 106.83, views 4180, shares 0, reach 3513, totalTimeWatched 583.91, averageTimeWatched 153.44",
       "youtube: 12 posts, reactions 3, comments 0, engagementRate 38.09, views 98",
       "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
@@ -991,159 +1232,159 @@
       "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
     ],
     "log": [
-      "[18:42:27] Trends on TikTok (today's real trend data): ['The History and Science of Photography', 'Ancient Mythology and Epic Origins', 'The Physics of Space and Sci-Fi Reality', 'The Evolution of Visual Effects (VFX) Technology', 'Desert Ecology and Survival Science', 'The History of Video Game Engineering', 'The Psychology of Heroic Archetypes', 'The Science of Cinematic Soundscapes']",
-      "[18:42:27] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[18:43:45] AI answer from gemma",
-      "[18:43:45] Trends on Instagram Reels (today's real trend data): [\"The Evolution of the Internet's Address System\", 'The Science of Landscape Photography', 'The Economics of Global Cinema', \"The Psychology of the 'Epic' Narrative\", 'The History of E-Commerce Logistics', 'The Architecture of Modern Mythology', 'The History of Investment Philosophy']",
-      "[18:45:34] AI answer from gemma",
-      "[18:45:34] Cross-platform picks: The Secret Logic of Domain Names (YT 8/TT 7/IG 9); The Real Science of Desert Survival (YT 9/TT 9/IG 8); The 'Hole Through Earth' Thought Experiment (YT 10/TT 8/IG 8); The Physics of Undersea Power Cables (YT 10/TT 8/IG 7); The Psychology of the 'Hero's Journey' (YT 7/TT 9/IG 9); The Evolution of Light Capture (YT 8/TT 8/IG 9)",
-      "[18:50:36] AI answer from gemma",
-      "[18:50:36] Writers' room: 3 standalone drafts (groq, openrouter, gemma); judge picked openrouter (scores {1: 43.0, 2: 75.0, 3: 62.0}): It uses a counter-intuitive hook and visceral imagery (the 'slam') to create tension, ending with a perfect loop that mirrors the channel's successful physics-based content.",
-      "[18:53:10] AI answer from gemma",
-      "[18:53:10] Editor pass applied (85 words). Hook: You can't fall through the Earth.",
-      "[18:53:10] Scratch topic: Hole Through Earth Physics",
-      "[18:53:24] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[18:53:26] Gemini voice: word timings matched 96% of the script",
-      "[18:53:26] Voice pauses tightened: 5 cut, 0.7s shorter",
-      "[18:53:27] Pollinations zimage: today's spending cap reached",
-      "[18:53:27] Pollinations flux: today's spending cap reached",
-      "[18:53:30] Pollinations zimage: today's spending cap reached",
-      "[18:53:30] Pollinations flux: today's spending cap reached",
-      "[18:53:34] Pollinations zimage: today's spending cap reached",
-      "[18:53:34] Pollinations flux: today's spending cap reached",
-      "[18:53:37] Pollinations zimage: today's spending cap reached",
-      "[18:53:37] Pollinations flux: today's spending cap reached",
-      "[18:53:41] Pollinations zimage: today's spending cap reached",
-      "[18:53:41] Pollinations flux: today's spending cap reached",
-      "[18:53:44] Pollinations zimage: today's spending cap reached",
-      "[18:53:44] Pollinations flux: today's spending cap reached",
-      "[18:53:49] Pollinations zimage: today's spending cap reached",
-      "[18:53:49] Pollinations flux: today's spending cap reached",
-      "[18:53:51] Pollinations zimage: today's spending cap reached",
-      "[18:53:51] Pollinations flux: today's spending cap reached",
-      "[18:53:54] Pollinations zimage: today's spending cap reached",
-      "[18:53:54] Pollinations flux: today's spending cap reached",
-      "[18:53:57] Pollinations zimage: today's spending cap reached",
-      "[18:53:57] Pollinations flux: today's spending cap reached",
-      "[18:54:00] Pollinations zimage: today's spending cap reached",
-      "[18:54:00] Pollinations flux: today's spending cap reached",
-      "[18:54:04] Pollinations zimage: today's spending cap reached",
-      "[18:54:04] Pollinations flux: today's spending cap reached",
-      "[18:54:07] Pollinations zimage: today's spending cap reached",
-      "[18:54:07] Pollinations flux: today's spending cap reached",
-      "[18:54:09] Depth model loaded",
-      "[18:54:58] Standalone pictures: 13 drawn for 13 shots, animated",
-      "[18:58:04] AI answer from gemma",
-      "[18:58:04] Music: tension (The script emphasizes the lethal danger and intense physical forces of the Earth, requiring a suspenseful tone to match the survival theme.)",
-      "[18:59:13] Retrying a held video: Multiverse Theory: Are Other Versions of You Real? (Part 2)",
-      "[18:59:23] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[18:59:24] Gemini voice: word timings matched 97% of the script",
-      "[18:59:25] Voice pauses tightened: 5 cut, 0.8s shorter",
-      "[18:59:25] Pollinations zimage: today's spending cap reached",
-      "[18:59:25] Pollinations flux: today's spending cap reached",
-      "[18:59:28] Pollinations zimage: today's spending cap reached",
-      "[18:59:28] Pollinations flux: today's spending cap reached",
-      "[18:59:32] Pollinations zimage: today's spending cap reached",
-      "[18:59:32] Pollinations flux: today's spending cap reached",
-      "[18:59:36] Pollinations zimage: today's spending cap reached",
-      "[18:59:36] Pollinations flux: today's spending cap reached",
-      "[18:59:39] Pollinations zimage: today's spending cap reached",
-      "[18:59:39] Pollinations flux: today's spending cap reached",
-      "[18:59:43] Pollinations zimage: today's spending cap reached",
-      "[18:59:43] Pollinations flux: today's spending cap reached",
-      "[18:59:45] Pollinations zimage: today's spending cap reached",
-      "[18:59:45] Pollinations flux: today's spending cap reached",
-      "[18:59:48] Pollinations zimage: today's spending cap reached",
-      "[18:59:48] Pollinations flux: today's spending cap reached",
-      "[18:59:53] Pollinations zimage: today's spending cap reached",
-      "[18:59:53] Pollinations flux: today's spending cap reached",
-      "[18:59:56] Pollinations zimage: today's spending cap reached",
-      "[18:59:56] Pollinations flux: today's spending cap reached",
-      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
-      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
-      "[18:59:56] Pollinations zimage: today's spending cap reached",
-      "[18:59:56] Pollinations flux: today's spending cap reached",
-      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
-      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
-      "[18:59:56] Pollinations zimage: today's spending cap reached",
-      "[18:59:56] Pollinations flux: today's spending cap reached",
-      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
-      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
-      "[18:59:56] Pollinations zimage: today's spending cap reached",
-      "[18:59:56] Pollinations flux: today's spending cap reached",
-      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
-      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
-      "[18:59:56] Pollinations zimage: today's spending cap reached",
-      "[18:59:56] Pollinations flux: today's spending cap reached",
-      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
-      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
-      "[19:00:45] Standalone pictures: 9 drawn for 14 shots, animated",
-      "[19:00:45] Music: mystery (same as Part 1)",
-      "[19:02:00] Speech check: 2.7 words/s (end 3.2), 3 missing, 2 extra words",
-      "[19:03:38] AI answer from gemma",
-      "[19:03:38] AI review: {'hook': 7, 'visual_match': 2, 'polish': 5, 'accuracy': 4} verdict=hold problems=[\"pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater\", 'Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.', 'The narrative flow is disjointed and the imagery feels random.']",
-      "[19:03:38] Quality check FAILED: Earth Hole: Why You'd Never Survive -> ['voice speeds up at the end (2.6 -> 3.2 words/s)', \"AI review: visual_match 2/10, polish 5/10, accuracy 4/10 (pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater; Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.; The narrative flow is disjointed and the imagery feels random.)\"]",
-      "[19:03:38] Repairing 'Earth Hole: Why You'd Never Survive' (attempt 1): ['voice speeds up at the end (2.6 -> 3.2 words/s)', \"AI review: visual_match 2/10, polish 5/10, accuracy 4/10 (pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater; Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.; The narrative flow is disjointed and the imagery feels random.)\"]",
-      "[19:08:38] AI answer from groq",
-      "[19:08:38] Script repaired (94 words). Hook: You can’t fall straight through the planet.",
-      "[19:10:06] AI answer from gemma",
-      "[19:10:06] Shot scenes rewritten to match the words",
-      "[19:10:16] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[19:10:18] Gemini voice: word timings matched 99% of the script",
-      "[19:10:18] Voice pauses tightened: 7 cut, 1.8s shorter",
-      "[19:10:18] Pollinations zimage: today's spending cap reached",
-      "[19:10:18] Pollinations flux: today's spending cap reached",
-      "[19:10:18] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
-      "[19:10:18] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
-      "[19:10:18] Pollinations zimage: today's spending cap reached",
-      "[19:10:18] Pollinations flux: today's spending cap reached",
-      "[19:10:18] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
-      "[19:10:18] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
-      "[19:10:18] Pollinations zimage: today's spending cap reached",
-      "[19:10:18] Pollinations flux: today's spending cap reached",
-      "[19:10:18] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
-      "[19:10:18] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
-      "[19:10:18] No pictures could be drawn (allowance used up or service down); using stock footage",
-      "[19:10:18] Repair attempt failed: no AI pictures available; video postponed to the next run",
-      "[19:10:23] Speech check: 2.2 words/s (end 3.1), 2 missing, 2 extra words",
-      "[19:11:43] All AI providers busy; waiting 60s for one more round",
-      "[19:14:21] AI answer from gemma",
-      "[19:14:21] AI review: {'hook': 6, 'visual_match': 3, 'polish': 9, 'accuracy': 10} verdict=hold problems=[\"pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit\", \"The first two frames use generic imagery that doesn't match the specific claims of the text.\", 'The final four frames use the exact same generic galaxy image, ignoring the changing captions.']",
-      "[19:14:21] Quality check FAILED: Multiverse Theory: Are Other Versions of You Real? (Part 2) -> ['voice speeds up at the end (2.0 -> 3.1 words/s)', \"AI review: visual_match 3/10 (pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit; The first two frames use generic imagery that doesn't match the specific claims of the text.; The final four frames use the exact same generic galaxy image, ignoring the changing captions.)\"]",
-      "[19:14:21] Repairing 'Multiverse Theory: Are Other Versions of You Real? (Part 2)' (attempt 1): ['voice speeds up at the end (2.0 -> 3.1 words/s)', \"AI review: visual_match 3/10 (pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit; The first two frames use generic imagery that doesn't match the specific claims of the text.; The final four frames use the exact same generic galaxy image, ignoring the changing captions.)\"]",
-      "[19:16:35] AI answer from gemma",
-      "[19:16:35] Shot scenes rewritten to match the words",
-      "[19:16:45] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[19:16:47] Gemini voice: word timings matched 97% of the script",
-      "[19:16:47] Voice pauses tightened: 5 cut, 0.9s shorter",
-      "[19:16:47] Pollinations zimage: today's spending cap reached",
-      "[19:16:47] Pollinations flux: today's spending cap reached",
-      "[19:16:47] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
-      "[19:16:47] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
-      "[19:16:47] Pollinations zimage: today's spending cap reached",
-      "[19:16:47] Pollinations flux: today's spending cap reached",
-      "[19:16:47] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
-      "[19:16:47] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
-      "[19:16:47] Pollinations zimage: today's spending cap reached",
-      "[19:16:47] Pollinations flux: today's spending cap reached",
-      "[19:16:47] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
-      "[19:16:47] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
-      "[19:16:47] No pictures could be drawn (allowance used up or service down); using stock footage",
-      "[19:16:47] Repair attempt failed: no AI pictures available; video postponed to the next run",
-      "[19:17:04] Posting: Earth Hole: Why You'd Never Survive",
-      "[19:17:05] Buffer channels found: tiktok, instagram, youtube",
-      "[19:17:06]   tiktok: drafted (6b22e3b23cd13139e9c7ac82)",
-      "[19:17:07]   youtube: drafted (6b22e3b26cc3958aef050eaa)",
-      "[19:17:07]   instagram: drafted (6b22e3b3c1701d64949ffd99)",
-      "[19:17:07] Posting: Multiverse Theory: Are Other Versions of You Real? (Part 2)",
-      "[19:17:08]   tiktok: drafted (6b22e3b43cd13139e9c7acae)",
-      "[19:17:09]   youtube: drafted (6b22e3b56cc3958aef050eb4)",
-      "[19:17:09]   instagram: drafted (6b22e3b56cc3958aef050ff9)",
-      "[19:17:09] Shorts Autopilot run 2026-12-16 19:16 UTC\n• Earth Hole: Why You'd Never Survive (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (2.6 -> 3.2 words/s); AI review: visual_match 2/10, polish 5/10, accuracy 4/10 (pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater; Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.; The narra",
-      "[19:17:10] Insights: 49 posts tracked; views by platform {'instagram': 1112.0, 'tiktok': 4180.0, 'youtube': 98.0}; YouTube {'subscribers': 4, 'views': 101, 'videos': 11}"
+      "[19:38:13] Pollinations zimage: today's spending cap reached",
+      "[19:38:13] Pollinations flux: today's spending cap reached",
+      "[19:38:16] Pollinations zimage: today's spending cap reached",
+      "[19:38:16] Pollinations flux: today's spending cap reached",
+      "[19:38:19] Pollinations zimage: today's spending cap reached",
+      "[19:38:19] Pollinations flux: today's spending cap reached",
+      "[19:38:22] Pollinations zimage: today's spending cap reached",
+      "[19:38:22] Pollinations flux: today's spending cap reached",
+      "[19:38:25] Pollinations zimage: today's spending cap reached",
+      "[19:38:25] Pollinations flux: today's spending cap reached",
+      "[19:39:50] Standalone pictures: 14 drawn for 14 shots, animated",
+      "[19:42:20] Music: wonder (The video explores a cinematic scientific thought experiment filled with awe, physics, and dramatic natural forces.)",
+      "[19:44:19] Speech check: 2.4 words/s (end 2.8), 1 missing, 0 extra words",
+      "[19:45:03] AI review: {'hook': 8, 'visual_match': 3, 'polish': 6, 'accuracy': 5} verdict=hold problems=[\"pictures don't match: 'DESERT SURVIVAL DECEPTION - PART 1/2 CACTI FOR HYDRATION.' shows A cactus being cut open to reveal what looks like cooked spaghetti inside.; 'DESERT SURVIVAL DECEPTION - PART 1/2 SWALLOWING THIS FLUID' shows A character crawling in the sand toward a red clay jug.\", 'Frame 3 shows spaghetti inside a cactus, which is a clear AI hallucination.', 'Frame 10 depicts fog as purple and yellow cotton balls, which is nonsensical.', 'Frame 9 shows a lush forest scene that contra",
+      "[19:45:03] Quality check FAILED: Cactus Water: The Deadly Survival Myth (Part 1) -> ['voice speeds up at the end (2.3 -> 2.8 words/s)', 'AI review red flag (visual_match): frame 3: AI hallucination showing spaghetti inside a cactus; frame 9: Unrelated lush forest environment for a desert survival video; frame 10: AI hallucination showing cotton balls instead of fog', \"AI review: visual_match 3/10, accuracy 5/10 (pictures don't match: 'DESERT SURVIVAL DECEPTION - PART 1/2 CACTI FOR HYDRATION.' shows A cactus being cut open to reveal what looks like cooked spaghetti inside.; 'DESERT SURVIVAL DEC",
+      "[19:45:03] Repairing 'Cactus Water: The Deadly Survival Myth (Part 1)' (attempt 1): ['voice speeds up at the end (2.3 -> 2.8 words/s)', 'AI review red flag (visual_match): frame 3: AI hallucination showing spaghetti inside a cactus; frame 9: Unrelated lush forest environment for a desert survival video; frame 10: AI hallucination showing cotton balls instead of fog', \"AI review: visual_match 3/10, accuracy 5/10 (pictures don't match: 'DESERT SURVIVAL DECEPTION - PART 1/2 CACTI FOR HYDRATION.' shows A cactus being cut open to reveal what looks like cooked spaghetti inside.; 'DESERT SURVIVAL DEC",
+      "[19:45:51] Script repaired (78 words). Hook: Drinking cactus water can actually make you sicker.",
+      "[19:46:34] Shot scenes rewritten to match the words",
+      "[19:46:43] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[19:46:46] Gemini voice: word timings matched 96% of the script",
+      "[19:46:47] Voice pauses tightened: 2 cut, 0.1s shorter",
+      "[19:46:47] Pollinations zimage: today's spending cap reached",
+      "[19:46:47] Pollinations flux: today's spending cap reached",
+      "[19:46:50] Pollinations zimage: today's spending cap reached",
+      "[19:46:50] Pollinations flux: today's spending cap reached",
+      "[19:46:52] Pollinations zimage: today's spending cap reached",
+      "[19:46:52] Pollinations flux: today's spending cap reached",
+      "[19:46:56] Pollinations zimage: today's spending cap reached",
+      "[19:46:56] Pollinations flux: today's spending cap reached",
+      "[19:46:58] Pollinations zimage: today's spending cap reached",
+      "[19:46:58] Pollinations flux: today's spending cap reached",
+      "[19:47:01] Pollinations zimage: today's spending cap reached",
+      "[19:47:01] Pollinations flux: today's spending cap reached",
+      "[19:47:04] Pollinations zimage: today's spending cap reached",
+      "[19:47:04] Pollinations flux: today's spending cap reached",
+      "[19:47:07] Pollinations zimage: today's spending cap reached",
+      "[19:47:07] Pollinations flux: today's spending cap reached",
+      "[19:47:09] Pollinations zimage: today's spending cap reached",
+      "[19:47:09] Pollinations flux: today's spending cap reached",
+      "[19:47:12] Pollinations zimage: today's spending cap reached",
+      "[19:47:12] Pollinations flux: today's spending cap reached",
+      "[19:47:16] Pollinations zimage: today's spending cap reached",
+      "[19:47:16] Pollinations flux: today's spending cap reached",
+      "[19:47:18] Pollinations zimage: today's spending cap reached",
+      "[19:47:18] Pollinations flux: today's spending cap reached",
+      "[19:47:22] Pollinations zimage: today's spending cap reached",
+      "[19:47:22] Pollinations flux: today's spending cap reached",
+      "[19:47:26] Pollinations zimage: today's spending cap reached",
+      "[19:47:26] Pollinations flux: today's spending cap reached",
+      "[19:47:29] Pollinations zimage: today's spending cap reached",
+      "[19:47:29] Pollinations flux: today's spending cap reached",
+      "[19:47:35] Pollinations zimage: today's spending cap reached",
+      "[19:47:35] Pollinations flux: today's spending cap reached",
+      "[19:49:01] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[19:49:17] Music: tension (The script emphasizes the lethal dangers of the survival myth and concludes with a cliffhanger, requiring a sense of suspense that outweighs the playful art style.)",
+      "[19:51:17] Speech check: 2.2 words/s (end 2.7), 2 missing, 0 extra words",
+      "[19:52:56] AI review: {'hook': 9, 'visual_match': 10, 'polish': 9, 'accuracy': 10} verdict=post problems=[]",
+      "[19:52:56] Quality check FAILED: Cactus Water: The Deadly Survival Myth (Part 1) -> ['voice speeds up at the end (2.1 -> 2.7 words/s)']",
+      "[19:52:56] Repairing 'Cactus Water: The Deadly Survival Myth (Part 1)' (attempt 2): ['voice speeds up at the end (2.1 -> 2.7 words/s)']",
+      "[19:53:04] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[19:53:08] Gemini voice: word timings matched 96% of the script",
+      "[19:53:08] Voice pauses tightened: 6 cut, 1.0s shorter",
+      "[19:53:08] Pollinations zimage: today's spending cap reached",
+      "[19:53:08] Pollinations flux: today's spending cap reached",
+      "[19:53:11] Pollinations zimage: today's spending cap reached",
+      "[19:53:11] Pollinations flux: today's spending cap reached",
+      "[19:53:14] Pollinations zimage: today's spending cap reached",
+      "[19:53:14] Pollinations flux: today's spending cap reached",
+      "[19:53:16] Pollinations zimage: today's spending cap reached",
+      "[19:53:16] Pollinations flux: today's spending cap reached",
+      "[19:53:19] Pollinations zimage: today's spending cap reached",
+      "[19:53:19] Pollinations flux: today's spending cap reached",
+      "[19:53:21] Pollinations zimage: today's spending cap reached",
+      "[19:53:21] Pollinations flux: today's spending cap reached",
+      "[19:53:23] Pollinations zimage: today's spending cap reached",
+      "[19:53:23] Pollinations flux: today's spending cap reached",
+      "[19:53:28] Pollinations zimage: today's spending cap reached",
+      "[19:53:28] Pollinations flux: today's spending cap reached",
+      "[19:53:32] Pollinations zimage: today's spending cap reached",
+      "[19:53:32] Pollinations flux: today's spending cap reached",
+      "[19:53:34] Pollinations zimage: today's spending cap reached",
+      "[19:53:34] Pollinations flux: today's spending cap reached",
+      "[19:53:36] Pollinations zimage: today's spending cap reached",
+      "[19:53:36] Pollinations flux: today's spending cap reached",
+      "[19:53:39] Pollinations zimage: today's spending cap reached",
+      "[19:53:39] Pollinations flux: today's spending cap reached",
+      "[19:53:43] Pollinations zimage: today's spending cap reached",
+      "[19:53:43] Pollinations flux: today's spending cap reached",
+      "[19:53:47] Pollinations zimage: today's spending cap reached",
+      "[19:53:47] Pollinations flux: today's spending cap reached",
+      "[19:53:51] Pollinations zimage: today's spending cap reached",
+      "[19:53:51] Pollinations flux: today's spending cap reached",
+      "[19:53:54] Pollinations zimage: today's spending cap reached",
+      "[19:53:54] Pollinations flux: today's spending cap reached",
+      "[19:55:15] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[19:55:50] Music: tension (The story centers on a deadly survival myth and dangerous dehydration, ending on an unresolved cliffhanger.)",
+      "[19:57:39] Speech check: 2.5 words/s (end 3.1), 3 missing, 1 extra words",
+      "[20:01:23] AI review: {'hook': 8, 'visual_match': 8, 'polish': 6, 'accuracy': 10} verdict=hold problems=['The hand in frame 3 is a major AI artifact that looks disturbing and unprofessional.', 'The visual style is inconsistent; while most frames look like claymation, frame 10 looks like shaving cream on sand, failing to clearly represent fog.']",
+      "[20:01:23] Quality check FAILED: Cactus Water: The Deadly Survival Myth (Part 1) -> ['voice speeds up at the end (2.4 -> 3.1 words/s)', 'AI review red flag (visual_match): frame 3: severely deformed hand with unnatural finger structure and missing joints; frame 10: the white substance looks like physical foam or clay rather than fog, creating a confusing visual', 'AI review: verdict hold (The hand in frame 3 is a major AI artifact that looks disturbing and unprofessional.; The visual style is inconsistent; while most frames look like claymation, frame 10 looks like shaving cream on sand, faili",
+      "[20:01:30] Speech check: 2.4 words/s (end 3.1), 0 missing, 0 extra words",
+      "[20:02:12] AI review: {'hook': 8, 'visual_match': 8, 'polish': 6, 'accuracy': 9} verdict=hold problems=['Frame 1 has a severe AI visual glitch with two bodies melted together in the silhouette.']",
+      "[20:02:12] Quality check FAILED: Can You Fall Through Earth? -> ['voice speeds up at the end (2.3 -> 3.1 words/s)', 'AI review red flag (visual_match): frame 1: AI glitch showing two human figures melted into a single silhouette with extra limbs/heads', 'AI review: verdict hold (Frame 1 has a severe AI visual glitch with two bodies melted together in the silhouette.)']",
+      "[20:02:12] Repairing 'Can You Fall Through Earth?' (attempt 1): ['voice speeds up at the end (2.3 -> 3.1 words/s)', 'AI review red flag (visual_match): frame 1: AI glitch showing two human figures melted into a single silhouette with extra limbs/heads', 'AI review: verdict hold (Frame 1 has a severe AI visual glitch with two bodies melted together in the silhouette.)']",
+      "[20:05:02] Script repaired (76 words). Hook: Could you actually fall through the Earth?",
+      "[20:06:46] Shot scenes rewritten to match the words",
+      "[20:06:55] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[20:06:59] Gemini voice: word timings matched 100% of the script",
+      "[20:06:59] Voice pauses tightened: 7 cut, 2.0s shorter",
+      "[20:06:59] Pollinations zimage: today's spending cap reached",
+      "[20:06:59] Pollinations flux: today's spending cap reached",
+      "[20:07:02] Pollinations zimage: today's spending cap reached",
+      "[20:07:02] Pollinations flux: today's spending cap reached",
+      "[20:07:05] Pollinations zimage: today's spending cap reached",
+      "[20:07:05] Pollinations flux: today's spending cap reached",
+      "[20:07:10] Pollinations zimage: today's spending cap reached",
+      "[20:07:10] Pollinations flux: today's spending cap reached",
+      "[20:07:12] Pollinations zimage: today's spending cap reached",
+      "[20:07:12] Pollinations flux: today's spending cap reached",
+      "[20:07:14] Pollinations zimage: today's spending cap reached",
+      "[20:07:14] Pollinations flux: today's spending cap reached",
+      "[20:07:18] Pollinations zimage: today's spending cap reached",
+      "[20:07:18] Pollinations flux: today's spending cap reached",
+      "[20:07:21] Pollinations zimage: today's spending cap reached",
+      "[20:07:21] Pollinations flux: today's spending cap reached",
+      "[20:07:25] Pollinations zimage: today's spending cap reached",
+      "[20:07:25] Pollinations flux: today's spending cap reached",
+      "[20:07:29] Pollinations zimage: today's spending cap reached",
+      "[20:07:29] Pollinations flux: today's spending cap reached",
+      "[20:07:33] Pollinations zimage: today's spending cap reached",
+      "[20:07:33] Pollinations flux: today's spending cap reached",
+      "[20:07:37] Pollinations zimage: today's spending cap reached",
+      "[20:07:37] Pollinations flux: today's spending cap reached",
+      "[20:07:40] Pollinations zimage: today's spending cap reached",
+      "[20:07:40] Pollinations flux: today's spending cap reached",
+      "[20:09:06] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[20:09:53] Music: tension (The script emphasizes severe physical dangers like fatal rotation, crushing pressure, and brutal heat, building natural suspense around a dangerous fall.)",
+      "[20:11:57] Speech check: 2.2 words/s (end 2.3), 0 missing, 0 extra words",
+      "[20:12:21] AI review: {'hook': 8, 'visual_match': 6, 'polish': 5, 'accuracy': 7} verdict=hold problems=[\"The final frame's caption is incomplete ('REACHES ONLY SEVEN'), missing units like miles or kilometers.\", \"Frame 4 is a generic filler image of a sphere that doesn't relate to the topic.\", \"Frame 6 shows a generic Earth while talking about a 'fatal' event, lacking visual impact.\", 'Frame 11 is a highly inaccurate, exaggerated representation of the actual Kola Superdeep Borehole.']",
+      "[20:12:21] Quality check FAILED: Can You Fall Through Earth? -> [\"AI review: polish 5/10 (The final frame's caption is incomplete ('REACHES ONLY SEVEN'), missing units like miles or kilometers.; Frame 4 is a generic filler image of a sphere that doesn't relate to the topic.; Frame 6 shows a generic Earth while talking about a 'fatal' event, lacking visual impact.)\"]",
+      "[20:12:39] Posting: Cactus Water: The Deadly Survival Myth (Part 1)",
+      "[20:12:39] Buffer channels found: tiktok, instagram, youtube",
+      "[20:12:40]   tiktok: drafted (6b22f0b8c1701d6494a43686)",
+      "[20:12:41]   youtube: drafted (6b22f0b873b7df8d08985351)",
+      "[20:12:41]   instagram: drafted (6b22f0b95ee1b74468d6b01c)",
+      "[20:12:41] Posting: Can You Fall Through Earth?",
+      "[20:12:42]   tiktok: drafted (6b22f0bac1701d6494a4368a)",
+      "[20:12:42]   youtube: drafted (6b22f0ba3cd13139e9cc27a7)",
+      "[20:12:43]   instagram: drafted (6b22f0bb3cd13139e9cc27a8)",
+      "[20:12:43] Shorts Autopilot run 2026-12-16 20:12 UTC\n• Cactus Water: The Deadly Survival Myth (Part 1) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (2.4 -> 3.1 words/s); AI review red flag (visual_match): frame 3: severely deformed hand with unnatural finger structure and missing joints; frame 10: the white substance looks like physical foam or clay rather than fog, creating a confusing visual; AI review: verdict hold (The hand in frame 3 is a major AI artifact that looks disturbing and unprofessional.",
+      "[20:12:43] Insights: 49 posts tracked; views by platform {'instagram': 1124.0, 'tiktok': 4180.0, 'youtube': 98.0}; YouTube {'subscribers': 4, 'views': 101, 'videos': 11}"
     ]
   },
-  "standalone_count": 12,
+  "standalone_count": 13,
   "trends": {
     "date": "2026-12-16",
     "common": [
@@ -1481,7 +1722,7 @@
   },
   "spend": {
     "date": "2026-12-16",
-    "cf_neurons": 60000,
+    "cf_neurons": 75000,
     "poll_usd": 0.25
   },
   "planned": {
@@ -2761,5 +3002,193 @@
         "text": "The multiverse is real physics, not just comic books. By the end, you will see how reality splits every millisecond. In 1956, a young graduate student named Hugh Everett tackled quantum physics' biggest mystery. He had to resolve a paradox threatening the foundation of modern science. Quantum experiments showed particles exist in multiple states at once until measured. Leading physicists insisted that observation magically forces nature to pick just one path. But Everett realized that sudden collapse was an arbitrary rule with no mathematical proof. Working with his advisor, he proposed a radical mathematical alternative. What if the wave function of reality never collapses at all? Instead, every time a quantum decision occurs, the entire universe branches in two. In one branch, a radioactive atom decays and triggers a detector. In an identical sister branch, that exact same atom remains completely stable. Established physicists dismissed his paper, and Everett left academic research for defense work. Decades later, quantum pioneer David Deutsch showed quantum computing relies on these parallel states. While interpretations are still debated, many physicists now consider Many-Worlds a serious reality. Your life is not a single thread moving forward in time. You are navigating an endless forest of simultaneously existing timelines. If every possible version of you exists, which one is the real you?"
       }
     ]
+  },
+  "part2_pending": {
+    "idea": {
+      "hook_text": "Drinking Water From Thin Air",
+      "sentences": [
+        {
+          "text": "This beetle drinks water straight from thin air.",
+          "shots": [
+            {
+              "words": "This beetle drinks water",
+              "scene": "A Namib beetle standing head-down on a desert sand dune",
+              "camera": "medium",
+              "fx": [
+                "dust"
+              ]
+            },
+            {
+              "words": "straight from thin air.",
+              "scene": "Morning sea mist washing over the beetle's dark shell",
+              "camera": "close-up",
+              "fx": []
+            }
+          ],
+          "visual": "beetle desert fog"
+        },
+        {
+          "text": "Its back has microscopic peaks that attract water, surrounded by waxy channels that repel it.",
+          "shots": [
+            {
+              "words": "Its back has microscopic peaks",
+              "scene": "Microscopic bumps covering the beetle's hardened shell catching morning light",
+              "camera": "macro",
+              "fx": []
+            },
+            {
+              "words": "that attract water, surrounded",
+              "scene": "Moisture droplets gathering and clinging to the micro-bump tips",
+              "camera": "extreme close-up",
+              "fx": []
+            },
+            {
+              "words": "by waxy channels that repel it.",
+              "scene": "Smooth waxy grooves between bumps pushing water away",
+              "camera": "close-up",
+              "fx": []
+            }
+          ],
+          "visual": "hydrophobic surface water"
+        },
+        {
+          "text": "Dense fog condenses into heavy beads until gravity pulls them loose.",
+          "shots": [
+            {
+              "words": "Dense fog condenses into",
+              "scene": "Ocean fog rolling over sand dunes and swarming the beetle",
+              "camera": "wide",
+              "fx": []
+            },
+            {
+              "words": "heavy beads until",
+              "scene": "A large water droplet swelling on top of a shell bump",
+              "camera": "extreme close-up",
+              "fx": []
+            },
+            {
+              "words": "gravity pulls them loose.",
+              "scene": "The heavy droplet breaking free from the peak",
+              "camera": "macro",
+              "fx": []
+            }
+          ],
+          "visual": "water bead rolling"
+        },
+        {
+          "text": "The droplets roll down slick channels straight into its mouth.",
+          "shots": [
+            {
+              "words": "The droplets roll down slick channels",
+              "scene": "Water droplets sliding rapidly along smooth grooves down the tilted beetle shell",
+              "camera": "close-up",
+              "fx": []
+            },
+            {
+              "words": "straight into its mouth.",
+              "scene": "Droplets funneling into the beetle's waiting mouthparts",
+              "camera": "extreme close-up",
+              "fx": []
+            }
+          ],
+          "visual": "beetle drinking water"
+        },
+        {
+          "text": "Engineers now copy this geometry to create power-free fog nets for drought-stricken villages.",
+          "shots": [
+            {
+              "words": "Engineers now copy this geometry",
+              "scene": "An engineer examining a textured biomimetic sheet under laboratory light",
+              "camera": "medium",
+              "fx": []
+            },
+            {
+              "words": "to create power-free fog nets",
+              "scene": "A large woven mesh net trapping thick fog in a dry mountain valley",
+              "camera": "wide",
+              "fx": []
+            },
+            {
+              "words": "for drought-stricken villages.",
+              "scene": "Water trickling from the net pipe into a clean storage bucket",
+              "camera": "close-up",
+              "fx": []
+            }
+          ],
+          "visual": "fog collector net"
+        },
+        {
+          "text": "Nature never searches for water; it forces the passing wind to surrender it.",
+          "shots": [
+            {
+              "words": "Nature never searches for water;",
+              "scene": "Golden desert sand dunes stretching toward the horizon as mist clears",
+              "camera": "extreme wide",
+              "fx": []
+            },
+            {
+              "words": "it forces the passing wind to surrender it.",
+              "scene": "The beetle standing firm against desert wind gusts on a dune ridge",
+              "camera": "low angle",
+              "fx": [
+                "dust"
+              ]
+            }
+          ],
+          "visual": "desert wind dunes"
+        },
+        {
+          "text": "What other survival myth do you still believe would save you?",
+          "shots": [
+            {
+              "words": "What other survival myth",
+              "scene": "A vintage metal compass resting on sun-baked cracked earth",
+              "camera": "top-down",
+              "fx": []
+            },
+            {
+              "words": "do you still believe would save you?",
+              "scene": "Heat waves shimmering above an empty asphalt road vanishing into the desert",
+              "camera": "wide",
+              "fx": []
+            }
+          ],
+          "visual": "desert heat mirage"
+        }
+      ],
+      "title": "Namib Beetle Drinks Water From Air",
+      "caption": "Nature solved drought millions of years ago with zero electricity. Would you survive a week in the Namib?",
+      "hashtags": [
+        "biomimicry",
+        "desertbiology",
+        "engineeringnature",
+        "survivalscience"
+      ],
+      "platform_hashtags": {
+        "tiktok": [
+          "#desertlife",
+          "#biology",
+          "#scifireality",
+          "#sciencetok"
+        ],
+        "youtube": [
+          "#sciencefacts",
+          "#nature"
+        ],
+        "instagram": [
+          "#ecology",
+          "#naturefacts",
+          "#scienceexplained",
+          "#survivalfacts"
+        ]
+      },
+      "topic": "The Real Science of Desert Survival"
+    },
+    "ep": {
+      "name": "Desert Survival Deception",
+      "part": 2,
+      "of": 2,
+      "music": "tension"
+    }
   }
 }
