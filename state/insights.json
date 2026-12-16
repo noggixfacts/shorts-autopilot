@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-15T21:37Z",
+ "updated": "2026-12-16T01:55Z",
  "posts": [
+  {
+   "id": "6b21b30a14db818070104702",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-15T21:38",
+   "title": "The Kraken is real but weirder than myths. Scientists found it edits its own RNA to surviv",
+   "link": "https://tiktok.com/@noggix.facts/video/7719648012246519047",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-15T21:37"
+  },
   {
    "id": "6b2182ff775bf43bef007956",
    "platform": "instagram",
@@ -90,9 +109,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0
+    "views": 1
    },
-   "updated": "2026-12-15T02:30"
+   "updated": "2026-12-15T22:23"
   },
   {
    "id": "6b20614295f1294aacdd3efb",
@@ -163,9 +182,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0
+    "views": 32
    },
-   "updated": "2026-12-14T19:45"
+   "updated": "2026-12-15T22:23"
   },
   {
    "id": "6b1f0b085764005428a04a26",
@@ -219,7 +238,7 @@
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-14T19:45"
+   "updated": "2026-12-15T22:23"
   },
   {
    "id": "6b1eda1ba50980c69c64de8a",
@@ -350,7 +369,7 @@
     "engagementRate": 0,
     "views": 1
    },
-   "updated": "2026-12-14T19:45"
+   "updated": "2026-12-15T22:23"
   },
   {
    "id": "6b1cb3656424bceeb2f24ac5",
@@ -402,9 +421,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 8
+    "views": 9
    },
-   "updated": "2026-12-14T19:45"
+   "updated": "2026-12-15T22:23"
   },
   {
    "id": "6b1c6d602db604a508a3dee8",
@@ -496,7 +515,7 @@
     "engagementRate": 0,
     "views": 5
    },
-   "updated": "2026-12-14T19:45"
+   "updated": "2026-12-15T22:23"
   },
   {
    "id": "6b1aee60469d3ea2d4f25223",
@@ -550,7 +569,7 @@
     "engagementRate": 33.33,
     "views": 3
    },
-   "updated": "2026-12-14T19:45"
+   "updated": "2026-12-15T22:23"
   },
   {
    "id": "6b1a15931299f579c176757c",
@@ -623,7 +642,7 @@
     "engagementRate": 0,
     "views": 3
    },
-   "updated": "2026-12-14T19:45"
+   "updated": "2026-12-15T22:23"
   },
   {
    "id": "6b19d3a903c5bc798ebd84b7",
@@ -677,7 +696,7 @@
     "engagementRate": 0,
     "views": 2
    },
-   "updated": "2026-12-14T19:45"
+   "updated": "2026-12-15T22:23"
   },
   {
    "id": "6b1999dd5232f4ddc2aeddd7",
@@ -775,7 +794,7 @@
     "engagementRate": 4.76,
     "views": 42
    },
-   "updated": "2026-12-14T19:45"
+   "updated": "2026-12-15T22:23"
   }
  ],
  "history": [
@@ -1051,6 +1070,46 @@
      "comments": 0.0,
      "engagementRate": 38.09,
      "views": 64.0
+    }
+   },
+   "youtube_channel": {
+    "subscribers": 4,
+    "views": 89,
+    "videos": 10
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "totals": {
+    "tiktok": {
+     "posts": 20,
+     "reactions": 81.0,
+     "comments": 0.0,
+     "engagementRate": 106.83,
+     "views": 4180.0,
+     "shares": 0.0,
+     "reach": 3513.0,
+     "totalTimeWatched": 583.91,
+     "averageTimeWatched": 153.44
+    },
+    "instagram": {
+     "posts": 13,
+     "reactions": 20.0,
+     "comments": 0.0,
+     "engagementRate": 90.59,
+     "views": 968.0,
+     "shares": 2.0,
+     "saves": 5.0,
+     "totalTimeWatched": 111.13,
+     "averageTimeWatched": 109.88,
+     "reach": 854.0
+    },
+    "youtube": {
+     "posts": 11,
+     "reactions": 3.0,
+     "comments": 0.0,
+     "engagementRate": 38.09,
+     "views": 98.0
     }
    },
    "youtube_channel": {
