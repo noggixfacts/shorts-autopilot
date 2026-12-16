@@ -70,8 +70,9 @@ Write ONE new, original short. Rules:
   in any picture; family-friendly, no gore.
   Abstract ideas (pressure, heat, time, energy, numbers, feelings) get ONE clear concrete visual
   metaphor a child would instantly link to the words (e.g. "heat dome" = a giant glass dome trapping
-  shimmering heat over a city). When the words say "you", show it from the viewer's own point of view
-  (first-person: their hands and what they see), never a face. Show people only when the words are
+  shimmering heat over a city). When the words say "you", show the idea itself, never a random face: what
+  "you" do as a first-person view (your hands, what you see), and what "you" are or have as a
+  faceless figure (a silhouette, a mirror reflection, a figure seen from behind) acting out the words. Show people only when the words are
   about specific people, and never more people than the words call for. Every character and creature
   is an original design, never an existing cartoon, film, game or brand character or mascot. The
   last shot shows the topic itself (never a random mascot or creature).
@@ -668,8 +669,9 @@ extra people, a known cartoon character, melted bodies or garbled text):
 {problems}
 Rewrite ONLY the "scene" of every shot so it literally shows what its "words" say: a concrete subject
 doing the action, or for an abstract idea one clear visual metaphor a child would instantly link to the
-words. When the words say "you", show the viewer's own point of view (their hands and what they see),
-never a face. Show people only when the words are about specific people. Every character and creature
+words. When the words say "you", show the idea itself, never a random face: what "you" do as a
+first-person view (your hands, what you see), what "you" are or have as a faceless figure (a silhouette,
+a mirror reflection, a figure seen from behind) acting out the words. Show people only when the words are about specific people. Every character and creature
 is an original design, never an existing cartoon, film, game or brand character or mascot. No text,
 logos or writing in any scene. Keep "words", "camera" and "fx" unchanged.
 Return the same JSON with only the scenes changed.
