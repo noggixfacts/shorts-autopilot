@@ -497,47 +497,22 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-16T05:36",
-    "mode": "story",
+    "time": "2026-12-16T09:34",
+    "mode": "plan",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-16 05:35 UTC",
-      "• Signal from Tomorrow Part 3: The Locked Door Stands Open (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-0527-signal-from-tomorrow-ep003.mp4",
-      "Paid pictures today: Cloudflare ~30,400 neurons (~$0.22), Pollinations ~$0.20"
-    ],
-    "insights": [
-      "instagram: 14 posts, reactions 20, comments 0, engagementRate 90.59, views 968, shares 2, saves 5, totalTimeWatched 111.13, averageTimeWatched 109.88, reach 854",
-      "tiktok: 21 posts, reactions 81, comments 0, engagementRate 106.83, views 4180, shares 0, reach 3513, totalTimeWatched 583.91, averageTimeWatched 153.44",
-      "youtube: 12 posts, reactions 3, comments 0, engagementRate 38.09, views 98",
-      "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
-      "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
-      "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
-      "top: tiktok 454 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
-      "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
+      "standalone (part2): Multiverse Theory: Are Other Versions of You Real?",
+      "tiktok: Multiverse Physics: How Parallel Universes Work",
+      "episode 4: The Glowing Shore",
+      "laptop job: 70 shots"
     ],
     "log": [
-      "[05:23:07] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 219 column 7 (char 7667))",
-      "[05:27:35] Writers' room: 2 episode drafts (gemini, openrouter); judge picked openrouter (scores {1: 55.0, 2: 65.0}): Draft 2 establishes immediate tension with a stronger visual hook and builds sensory atmosphere much more effectively.",
-      "[05:27:35] Story: Signal from Tomorrow episode 3: The Wave That Broke Time",
-      "[05:27:48] Voice: Gemini gemini-3.8-flash-tts (Kore)",
-      "[05:27:51] Gemini voice: trimmed extra speech ('4 .11' at the start, 0 words at the end)",
-      "[05:27:51] Gemini voice: word timings matched 93% of the script",
-      "[05:27:51] Voice pauses tightened: 15 cut, 7.6s shorter",
-      "[05:29:21] Depth model loaded",
-      "[05:30:42] Story motion: 21 of 21 shots with parallax and effects",
-      "[05:30:42] Story pictures: 21 drawn for 21 shots (11 sentences)",
-      "[05:32:59] Music: tension (The narrative focuses on immediate survival danger, mounting suspense, and an unresolved cliffhanger.)",
-      "[05:34:41] Speech check: 2.2 words/s (end 2.2), 3 missing, 1 extra words",
-      "[05:35:37] AI review: {'hook': 7, 'visual_match': 7, 'polish': 7, 'accuracy': 7} verdict=post problems=[]",
-      "[05:35:37] Quality check passed: Signal from Tomorrow Part 3: The Locked Door Stands Open",
-      "[05:35:49] Posting: Signal from Tomorrow Part 3: The Locked Door Stands Open",
-      "[05:35:49] Buffer channels found: tiktok, instagram, youtube",
-      "[05:36:00]   tiktok: posted (6b2223363bd148c2c9aedfb3)",
-      "[05:36:04]   youtube: posted (6b2223403bd148c2c9aee1a7)",
-      "[05:36:15]   instagram: posted (6b2223441052e0dcc41c8fa3)",
-      "[05:36:15] Shorts Autopilot run 2026-12-16 05:35 UTC\n• Signal from Tomorrow Part 3: The Locked Door Stands Open (story)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Kore)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-0527-signal-from-tomorrow-ep003.mp4\nPaid pictures today: Cloudflare ~30,400 neurons (~$0.22), Pollinations ~$0.20",
-      "[05:36:15] Insights: 47 posts tracked; views by platform {'youtube': 98.0, 'tiktok': 4180.0, 'instagram': 968.0}; YouTube {'subscribers': 4, 'views': 99, 'videos': 10}"
+      "[09:32:31] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
+      "[09:33:09] Writers' room: 2 episode drafts (gemini, groq); judge picked gemini (scores {1: 56.0, 2: 51.0}): Draft 1 has a far more intriguing hook and delivers a sharper final punchline without the hand-holding rhetorical questions of Draft 2.",
+      "[09:33:09] Story: Signal from Tomorrow episode 4: The Glowing Shore",
+      "[09:34:59] Planned episode 4: 20 first frames drawn for the laptop",
+      "[09:34:59] Planned: standalone (part2): Multiverse Theory: Are Other Versions of You Real?; tiktok: Multiverse Physics: How Parallel Universes Work; episode 4: The Glowing Shore; laptop job: 70 shots"
     ]
   },
   "standalone_count": 10,
@@ -881,8 +856,8 @@
   },
   "spend": {
     "date": "2026-12-16",
-    "cf_neurons": 30400,
-    "poll_usd": 0.196
+    "cf_neurons": 48000,
+    "poll_usd": 0.232
   },
   "planned": {
     "tiktok": {
@@ -1274,10 +1249,298 @@
         }
       },
       "date": "2026-12-15T23:49"
+    },
+    "episode": {
+      "n": 4,
+      "ep": {
+        "episode_title": "The Glowing Shore",
+        "sol": 3,
+        "hook_text": "He knew Grandpa's secret name",
+        "sentences": [
+          {
+            "text": "3:07 a.m. Grandpa heard it too.",
+            "shots": [
+              {
+                "words": "3:07 a.m.",
+                "scene": "A brass oil lantern flickers beside the massive concentric rings of the glass Fresnel lens in the lantern room.",
+                "camera": "close-up",
+                "characters": [],
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "Grandpa heard it too.",
+                "scene": "Ivy turns sharply toward the sea window, her copper-red hair loose and eyes wide with sudden realization.",
+                "camera": "close-up",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "For three nights, my dead radio warned me in my own voice.",
+            "shots": [
+              {
+                "words": "For three nights, my dead radio",
+                "scene": "An antique brass shortwave radio sits cold on the wooden desk, its heavy black power plug dangling loose against the wall.",
+                "camera": "insert",
+                "characters": [],
+                "fx": []
+              },
+              {
+                "words": "warned me in my own voice.",
+                "scene": "Ivy touches her throat in disbelief, leaning over the silent radio casing inside the stone cottage.",
+                "camera": "medium",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "Outside, the crashing waves suddenly blaze electric blue.",
+            "shots": [
+              {
+                "words": "Outside, the crashing waves",
+                "scene": "Towering black ocean rollers smash into the jagged dark rocks of Gannet Rock under a starry sky.",
+                "camera": "wide",
+                "characters": [],
+                "fx": [
+                  "stars",
+                  "storm"
+                ]
+              },
+              {
+                "words": "suddenly blaze electric blue.",
+                "scene": "Surging whitewater bursts into luminous electric cyan and sparkling turquoise as waves impact the cliff face.",
+                "camera": "extreme wide",
+                "characters": [],
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "Bioluminescent plankton flash glowing blue whenever turbulent water disturbs them.",
+            "shots": [
+              {
+                "words": "Bioluminescent plankton flash glowing blue",
+                "scene": "Microscopic blue lights sparkle intensely within agitated seawater churning against smooth wet stones.",
+                "camera": "extreme close-up",
+                "characters": [],
+                "fx": []
+              },
+              {
+                "words": "whenever turbulent water disturbs them.",
+                "scene": "Ivy pushes open the heavy outer door, clutching her yellow oilskin coat against the wind while gazing down at the glowing surf.",
+                "camera": "medium",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": [
+                  "storm"
+                ]
+              }
+            ]
+          },
+          {
+            "text": "In that eerie light, wet bare footprints lead straight to my door.",
+            "shots": [
+              {
+                "words": "In that eerie light, wet bare footprints",
+                "scene": "Wet humanoid footprints glow faint blue on the cold flagstone path, leaving luminescent sea residue in the dark.",
+                "camera": "top-down",
+                "characters": [],
+                "fx": []
+              },
+              {
+                "words": "lead straight to my door.",
+                "scene": "Ivy aims a heavy brass flashlight at the damp ground, tracing the glowing steps that terminate at her cottage threshold.",
+                "camera": "over-the-shoulder",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "Morse hisses at the cold threshold, arching his scruffy back.",
+            "shots": [
+              {
+                "words": "Morse hisses at the cold threshold,",
+                "scene": "Morse the tuxedo cat crouches low near the entrance, baring his teeth with ears pinned back and amber eyes dilated.",
+                "camera": "close-up",
+                "characters": [
+                  "morse"
+                ],
+                "fx": []
+              },
+              {
+                "words": "arching his scruffy back.",
+                "scene": "Ivy kneels beside Morse on the stone floor, resting a protective hand on the cat's bristling fur.",
+                "camera": "low angle",
+                "characters": [
+                  "ivy",
+                  "morse"
+                ],
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "At sunrise, a bearded fisherman in a green jacket docks at the rocks.",
+            "shots": [
+              {
+                "words": "At sunrise,",
+                "scene": "Pale orange dawn light creeps across the cold North Atlantic swell behind the outline of the lighthouse tower.",
+                "camera": "wide",
+                "characters": [],
+                "fx": []
+              },
+              {
+                "words": "a bearded fisherman in a green jacket",
+                "scene": "Callum, a broad-shouldered man with a grey beanie and dark green jacket, loops a thick mooring line onto an iron ring.",
+                "camera": "medium",
+                "characters": [
+                  "callum"
+                ],
+                "fx": []
+              },
+              {
+                "words": "docks at the rocks.",
+                "scene": "Ivy watches from the cliff path as Callum steps out of his battered wooden fishing skiff onto the broken jetty stones.",
+                "camera": "wide",
+                "characters": [
+                  "ivy",
+                  "callum"
+                ],
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "He offers help, then asks if old Tom ever returned.",
+            "shots": [
+              {
+                "words": "He offers help,",
+                "scene": "Callum raises a calloused hand in greeting, his weathered face creasing into a friendly, reassuring smile.",
+                "camera": "close-up",
+                "characters": [
+                  "callum"
+                ],
+                "fx": []
+              },
+              {
+                "words": "then asks if old Tom ever returned.",
+                "scene": "Callum looks up at Ivy, gesturing casually toward the cottage door behind her.",
+                "camera": "over-the-shoulder",
+                "characters": [
+                  "callum",
+                  "ivy"
+                ],
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "Only our family ever called my grandfather Tom.",
+            "shots": [
+              {
+                "words": "Only our family",
+                "scene": "Ivy's jaw tightens and her green eyes go completely still with shock.",
+                "camera": "close-up",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": []
+              },
+              {
+                "words": "ever called my grandfather Tom.",
+                "scene": "Ivy pulls her oilskin coat shut, subtly stepping back across the threshold away from the smiling stranger.",
+                "camera": "medium",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "Follow for part 5.",
+            "shots": [
+              {
+                "words": "Follow for part 5.",
+                "scene": "Ivy looks down toward the jetty with tense suspicion as morning sea mist swirls past her red hair.",
+                "camera": "close-up",
+                "characters": [
+                  "ivy"
+                ],
+                "fx": []
+              }
+            ]
+          }
+        ],
+        "fact": "Tiny bioluminescent plankton emit an electric blue light when physical motion or turbulent water disturbs them.",
+        "recap": "Ivy sees the sea glow blue with bioluminescence and spots glowing bare footprints leading to her cottage. At dawn, a fisherman arrives offering help but casually mentions a private family nickname.",
+        "title": "Only family called him that.",
+        "caption": "He smiled and offered to help, but how does he know that name? Would you trust a stranger on an isolated island?",
+        "hashtags": [
+          "lighthousestories",
+          "bioluminescence",
+          "mysteryseries",
+          "coastalmysteries"
+        ],
+        "platform_hashtags": {
+          "tiktok": [
+            "storytime",
+            "mysterytok",
+            "sciencetok",
+            "creepyfacts"
+          ],
+          "youtube": [
+            "lighthousestory",
+            "oceanmystery"
+          ],
+          "instagram": [
+            "shortstories",
+            "oceanlore",
+            "coastalvibes",
+            "spookystories"
+          ]
+        }
+      },
+      "series": "signal-from-tomorrow",
+      "date": "2026-12-16T09:26",
+      "frames": {
+        "c374bfedb86244": "20261216-plan-c374bfedb86244.png",
+        "b8240d1c3527b8": "20261216-plan-b8240d1c3527b8.png",
+        "716695ff84ccda": "20261216-plan-716695ff84ccda.png",
+        "82d2bf465b4d42": "20261216-plan-82d2bf465b4d42.png",
+        "71f4f75b20769a": "20261216-plan-71f4f75b20769a.png",
+        "aeef8951fa5c78": "20261216-plan-aeef8951fa5c78.png",
+        "e53089f1dc4a09": "20261216-plan-e53089f1dc4a09.png",
+        "3b6be6849ea6bb": "20261216-plan-3b6be6849ea6bb.png",
+        "20ab44a3d9f3ad": "20261216-plan-20ab44a3d9f3ad.png",
+        "97c4af7e98a839": "20261216-plan-97c4af7e98a839.png",
+        "497d87e66da062": "20261216-plan-497d87e66da062.png",
+        "6a49caf0e3d679": "20261216-plan-6a49caf0e3d679.png",
+        "615995ac2672dd": "20261216-plan-615995ac2672dd.png",
+        "92e50d4caf1d72": "20261216-plan-92e50d4caf1d72.png",
+        "6cbe8339806a64": "20261216-plan-6cbe8339806a64.png",
+        "79a33ce02808b8": "20261216-plan-79a33ce02808b8.png",
+        "380dc2f091c7e2": "20261216-plan-380dc2f091c7e2.png",
+        "4de0575928116e": "20261216-plan-4de0575928116e.png",
+        "5ad4d4df12779f": "20261216-plan-5ad4d4df12779f.png",
+        "cda9cbf3892ee2": "20261216-plan-cda9cbf3892ee2.png"
+      }
     }
   },
   "laptop_job": {
-    "date": "2026-12-15T23:49",
+    "date": "2026-12-16T09:26",
     "width": 544,
     "height": 960,
     "videos": [
@@ -1285,140 +1548,116 @@
         "name": "standalone",
         "shots": [
           {
-            "key": "7af0a4ce97a503",
+            "key": "8744da7439be2d",
             "words": "Another version of you",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: A man staring into a dark bathroom mirror as his reflection blinks independently. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A man staring into a dark bathroom mirror as his reflection blinks independently.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: A young person staring directly into the lens under warm cinematic backlight. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A young person staring directly into the lens under warm cinematic backlight.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 45,
             "seed": 4100
           },
           {
-            "key": "1e2dc52d860d75",
+            "key": "31b929cbd0aad5",
             "words": "exists right now.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: The mirror reflection stepping backward into a dimly lit duplicate hallway. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The mirror reflection stepping backward into a dimly lit duplicate hallway.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: An identical twin person suddenly appearing beside them with a serious expression. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. An identical twin person suddenly appearing beside them with a serious expression.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
             "frames": 37,
             "seed": 4101
           },
           {
-            "key": "8cc643affa9500",
-            "words": "In 1957, a physics student",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: low angle shot. Scene: A young researcher in vintage 1950s attire writing frantic chalk formulas across a dark university blackboard. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A young researcher in vintage 1950s attire writing frantic chalk formulas across a dark university blackboard.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 49,
+            "key": "bded77eb740ed3",
+            "words": "In 1957, physicist Hugh Everett proposed",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: A researcher in a mid-century suit scribbling mathematical equations onto a black chalkboard. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A researcher in a mid-century suit scribbling mathematical equations onto a black chalkboard.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4102
           },
           {
-            "key": "3dedf9c24d6109",
-            "words": "noticed a baffling quantum paradox.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: A piece of white chalk snapping abruptly against the dark slate under a sharp desk lamp. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A piece of white chalk snapping abruptly against the dark slate under a sharp desk lamp.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 49,
+            "key": "e76b7e46bc1424",
+            "words": "the Many-Worlds interpretation of quantum mechanics.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: Chalk dust floating over complex quantum wave equations written across the board. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Chalk dust floating over complex quantum wave equations written across the board.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4103
           },
           {
-            "key": "f991c23f61e5d2",
-            "words": "Whenever subatomic particles were observed,",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A cluster of luminescent blue spheres hovering motionless inside a glass laboratory vacuum chamber. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A cluster of luminescent blue spheres hovering motionless inside a glass laboratory vacuum chamber.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 49,
+            "key": "b1657b4bdf0f1d",
+            "words": "Whenever quantum particles face multiple outcomes,",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A bright glowing blue photon beam firing toward a dual-slit metal barrier. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A bright glowing blue photon beam firing toward a dual-slit metal barrier.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4104
           },
           {
-            "key": "da217fff144f8e",
-            "words": "they seemed to pick just one location.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: top-down shot. Scene: A single glowing particle snapping instantly toward one slot on a metallic detector plate. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A single glowing particle snapping instantly toward one slot on a metallic detector plate.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow overhead rotation. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "01c1eca4c0badc",
+            "words": "reality doesn't choose—it branches.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: top-down shot. Scene: The single photon dividing cleanly into two diverging neon light trails. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The single photon dividing cleanly into two diverging neon light trails.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow overhead rotation. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4105
           },
           {
-            "key": "1ab5d0cf3785d7",
-            "words": "Scientists claimed the act of observation",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: Three researchers in white laboratory coats staring intently downward through optical eyepieces. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Three researchers in white laboratory coats staring intently downward through optical eyepieces.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "key": "63a0a647117b62",
+            "words": "Every single possibility plays out simultaneously",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: The planet Earth splitting symmetrically into multiple glowing holographic spheres. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The planet Earth splitting symmetrically into multiple glowing holographic spheres.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 57,
             "seed": 4106
           },
           {
-            "key": "8862424329221b",
-            "words": "forced reality to decide.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: A brass focus knob on a vintage microscope turning sharply under bright spotlighting. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A brass focus knob on a vintage microscope turning sharply under bright spotlighting.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 45,
+            "key": "eb9ccc310a54ea",
+            "words": "across an endless web of parallel universes.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme wide shot. Scene: Thousands of floating blue planetary spheres drifting through a starry cosmic void. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Thousands of floating blue planetary spheres drifting through a starry cosmic void.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: sweeping aerial fly-through. Smooth and cinematic, no text.",
+            "frames": 65,
             "seed": 4107
           },
           {
-            "key": "b9139c1dddab0c",
-            "words": "Hugh Everett calculated the data",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: Hands sliding a wooden rule across parchment covered in dense mathematical equations. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Hands sliding a wooden rule across parchment covered in dense mathematical equations.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 49,
+            "key": "1ba68ab853bc7e",
+            "words": "While unproven, Everett's daring framework remains",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: The polished copper and gold plates of a quantum chandelier refrigerator in a lab. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The polished copper and gold plates of a quantum chandelier refrigerator in a lab.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4108
           },
           {
-            "key": "1661660f9d1070",
-            "words": "and proposed something radical.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: low angle shot. Scene: A young man looking up from a paper-strewn desk with wide, startled eyes. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A young man looking up from a paper-strewn desk with wide, startled eyes.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 45,
+            "key": "981ebc7a823c02",
+            "words": "one of modern physics' most fascinating",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: A scientist in protective goggles examining glowing blue vacuum cables. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A scientist in protective goggles examining glowing blue vacuum cables.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4109
           },
           {
-            "key": "5ba7545c7a2c20",
-            "words": "The particles",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A single pulsating orb of bright white light floating in dark space. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A single pulsating orb of bright white light floating in dark space.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 37,
+            "key": "fb347b7383b74f",
+            "words": "explanations for our reality.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A vast lattice of glowing fiber optic nodes branching into dark empty space. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A vast lattice of glowing fiber optic nodes branching into dark empty space.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4110
           },
           {
-            "key": "90a7cdc727041f",
-            "words": "never chose.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: The single light orb splitting cleanly into two identical glowing spheres moving in opposite directions. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The single light orb splitting cleanly into two identical glowing spheres moving in opposite directions.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 37,
+            "key": "9153f8ac995690",
+            "words": "Which version of your life",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: A person looking into a cracked mirror where each glass fragment shows a different expression. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A person looking into a cracked mirror where each glass fragment shows a different expression.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4111
           },
           {
-            "key": "3da67168d3192a",
-            "words": "Instead, reality itself was constantly splitting",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A vintage wooden lecture hall cracking down the center with a vivid beam of violet light. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A vintage wooden lecture hall cracking down the center with a vivid beam of violet light.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 57,
+            "key": "42f1d3c3046245",
+            "words": "do you think made",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: One mirrored reflection smiling slightly while the subject's face stays deadpan. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. One mirrored reflection smiling slightly while the subject's face stays deadpan.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4112
           },
           {
-            "key": "af55a05291d57b",
-            "words": "into separate universes.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: Two duplicate lecture rooms sliding apart horizontally into a deep cosmic starfield. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Two duplicate lecture rooms sliding apart horizontally into a deep cosmic starfield.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 37,
-            "seed": 4113
-          },
-          {
-            "key": "6b66511e1d6b01",
-            "words": "When he presented his discovery,",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: low angle shot. Scene: A lone speaker standing behind a wooden podium beneath a harsh theater spotlight. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A lone speaker standing behind a wooden podium beneath a harsh theater spotlight.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 49,
-            "seed": 4114
-          },
-          {
-            "key": "e90ad9cb530d77",
-            "words": "top scientists dismissed him completely.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A seated row of senior academics in suits simultaneously turning their backs in shadow. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A seated row of senior academics in suits simultaneously turning their backs in shadow.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
-            "frames": 49,
-            "seed": 4115
-          },
-          {
-            "key": "517830ccdfefd6",
-            "words": "Follow for part two.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: An antique glass hourglass where dark sand flows upward against gravity. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. An antique glass hourglass where dark sand flows upward against gravity.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "key": "0aafa87ebabf52",
+            "words": "the better choice today?",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: low angle shot. Scene: A silhouetted person standing at a glowing crossroads stretching infinitely into darkness. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A silhouetted person standing at a glowing crossroads stretching infinitely into darkness.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow upward tilt. Smooth and cinematic, no text.",
             "frames": 45,
-            "seed": 4116
+            "seed": 4113
           }
         ]
       },
@@ -1428,288 +1667,288 @@
           {
             "key": "0b567ca2b7349a",
             "words": "The multiverse is real physics,",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A glowing web of branching dimensional filaments spreading through an infinite dark void, illuminated by intense cyan energy, mystical and scientifically profound. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A glowing web of branching dimensional filaments spreading through an infinite dark void, illuminated by intense cyan energy, mystical and scientifically profound.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A glowing web of branching dimensional filaments spreading through an infinite dark void, illuminated by intense cyan energy, mystical and scientifically profound. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A glowing web of branching dimensional filaments spreading through an infinite dark void, illuminated by intense cyan energy, mystical and scientifically profound.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 49,
             "seed": 4100
           },
           {
             "key": "cb89f06c4825a5",
             "words": "not just comic books.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: A vintage wooden drawing table with scattered blank sketchboards and artist ink jars, bathed in warm amber lamplight, nostalgic atmosphere. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A vintage wooden drawing table with scattered blank sketchboards and artist ink jars, bathed in warm amber lamplight, nostalgic atmosphere.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: A vintage wooden drawing table with scattered blank sketchboards and artist ink jars, bathed in warm amber lamplight, nostalgic atmosphere. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A vintage wooden drawing table with scattered blank sketchboards and artist ink jars, bathed in warm amber lamplight, nostalgic atmosphere.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 45,
             "seed": 4101
           },
           {
             "key": "c635d977818ee0",
             "words": "By the end, you will see",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: A lone human silhouette standing before a massive glass observation window looking into a swirling cosmic vortex, dramatic backlighting. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A lone human silhouette standing before a massive glass observation window looking into a swirling cosmic vortex, dramatic backlighting.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: A lone human silhouette standing before a massive glass observation window looking into a swirling cosmic vortex, dramatic backlighting. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A lone human silhouette standing before a massive glass observation window looking into a swirling cosmic vortex, dramatic backlighting.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
             "frames": 57,
             "seed": 4102
           },
           {
             "key": "2a3401b268a698",
             "words": "how reality splits every millisecond.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A single drop of liquid splitting into thousands of floating droplets in zero gravity, backlit by pristine white light. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A single drop of liquid splitting into thousands of floating droplets in zero gravity, backlit by pristine white light.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A single drop of liquid splitting into thousands of floating droplets in zero gravity, backlit by pristine white light. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A single drop of liquid splitting into thousands of floating droplets in zero gravity, backlit by pristine white light.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 49,
             "seed": 4103
           },
           {
             "key": "a0a6d3801d5a54",
             "words": "In 1956, a young graduate student named Hugh Everett",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: A young researcher in a tailored mid-century wool suit sitting at a heavy oak library desk surrounded by towering stacks of blank hardcovers, soft dusty sunbeams through tall Gothic windows. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A young researcher in a tailored mid-century wool suit sitting at a heavy oak library desk surrounded by towering stacks of blank hardcovers, soft dusty sunbeams through tall Gothic windows.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: A young researcher in a tailored mid-century wool suit sitting at a heavy oak library desk surrounded by towering stacks of blank hardcovers, soft dusty sunbeams through tall Gothic windows. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A young researcher in a tailored mid-century wool suit sitting at a heavy oak library desk surrounded by towering stacks of blank hardcovers, soft dusty sunbeams through tall Gothic windows.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
             "frames": 69,
             "seed": 4104
           },
           {
             "key": "cac494ab8b52d4",
             "words": "tackled quantum physics' biggest mystery.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: Complex equations being written rapidly on a massive slate chalkboard, illuminated by harsh white light. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Complex equations being written rapidly on a massive slate chalkboard, illuminated by harsh white light.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: Complex equations being written rapidly on a massive slate chalkboard, illuminated by harsh white light. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Complex equations being written rapidly on a massive slate chalkboard, illuminated by harsh white light.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 49,
             "seed": 4105
           },
           {
             "key": "6222175bbc644f",
             "words": "He had to resolve a paradox",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: top-down shot. Scene: A pair of hands rolling a pair of polished stone dice across a dark chalkboard surface, high contrast studio lighting. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A pair of hands rolling a pair of polished stone dice across a dark chalkboard surface, high contrast studio lighting.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow overhead rotation. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: top-down shot. Scene: A pair of hands rolling a pair of polished stone dice across a dark chalkboard surface, high contrast studio lighting. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A pair of hands rolling a pair of polished stone dice across a dark chalkboard surface, high contrast studio lighting.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow overhead rotation. Smooth and cinematic, no text.",
             "frames": 57,
             "seed": 4106
           },
           {
             "key": "f7a06b7dde02f0",
             "words": "threatening the foundation of modern science.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: low angle shot. Scene: Massive concrete laboratory pillars trembling slightly, surrounded by heavy copper coils and high-voltage vacuum tubes, tense atmosphere. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Massive concrete laboratory pillars trembling slightly, surrounded by heavy copper coils and high-voltage vacuum tubes, tense atmosphere.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: low angle shot. Scene: Massive concrete laboratory pillars trembling slightly, surrounded by heavy copper coils and high-voltage vacuum tubes, tense atmosphere. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Massive concrete laboratory pillars trembling slightly, surrounded by heavy copper coils and high-voltage vacuum tubes, tense atmosphere.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow upward tilt. Smooth and cinematic, no text.",
             "frames": 57,
             "seed": 4107
           },
           {
             "key": "d988b017094b1c",
             "words": "Quantum experiments showed particles exist",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A microscopic photon vibrating into three ghostly overlapping positions simultaneously inside a dark vacuum chamber, neon violet glow. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A microscopic photon vibrating into three ghostly overlapping positions simultaneously inside a dark vacuum chamber, neon violet glow.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A microscopic photon vibrating into three ghostly overlapping positions simultaneously inside a dark vacuum chamber, neon violet glow. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A microscopic photon vibrating into three ghostly overlapping positions simultaneously inside a dark vacuum chamber, neon violet glow.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 49,
             "seed": 4108
           },
           {
             "key": "cae13f200296ce",
             "words": "in multiple states at once until measured.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: An eye pupil dilating intensely in extreme detail, reflecting a pinpoint burst of white illumination. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. An eye pupil dilating intensely in extreme detail, reflecting a pinpoint burst of white illumination.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: An eye pupil dilating intensely in extreme detail, reflecting a pinpoint burst of white illumination. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. An eye pupil dilating intensely in extreme detail, reflecting a pinpoint burst of white illumination.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 65,
             "seed": 4109
           },
           {
             "key": "a25f56419ee7a8",
             "words": "Leading physicists insisted that observation",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A circle of elderly academics in dark suits sitting in a dimly lit amphitheater, watching an empty demonstration podium. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A circle of elderly academics in dark suits sitting in a dimly lit amphitheater, watching an empty demonstration podium.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A circle of elderly academics in dark suits sitting in a dimly lit amphitheater, watching an empty demonstration podium. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A circle of elderly academics in dark suits sitting in a dimly lit amphitheater, watching an empty demonstration podium.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 49,
             "seed": 4110
           },
           {
             "key": "4d4ef5f5f96d72",
             "words": "magically forces nature to pick just one path.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: A straight beam of coherent emerald laser light striking a dark prism and snapping sharply into a single line, mysterious mood. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A straight beam of coherent emerald laser light striking a dark prism and snapping sharply into a single line, mysterious mood.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: A straight beam of coherent emerald laser light striking a dark prism and snapping sharply into a single line, mysterious mood. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A straight beam of coherent emerald laser light striking a dark prism and snapping sharply into a single line, mysterious mood.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 69,
             "seed": 4111
           },
           {
             "key": "6f05635fc0e995",
             "words": "But Everett realized that sudden collapse",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: low angle shot. Scene: A young scientist leaning back against an old wooden chalkboard, gripping a stick of chalk, looking upward in deep revelation. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A young scientist leaning back against an old wooden chalkboard, gripping a stick of chalk, looking upward in deep revelation.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: low angle shot. Scene: A young scientist leaning back against an old wooden chalkboard, gripping a stick of chalk, looking upward in deep revelation. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A young scientist leaning back against an old wooden chalkboard, gripping a stick of chalk, looking upward in deep revelation.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow upward tilt. Smooth and cinematic, no text.",
             "frames": 57,
             "seed": 4112
           },
           {
             "key": "f9c90980fb1a32",
             "words": "was an arbitrary rule with no mathematical proof.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A mathematical formula fading away into mist on a chalkboard under stark blue lighting. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A mathematical formula fading away into mist on a chalkboard under stark blue lighting.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A mathematical formula fading away into mist on a chalkboard under stark blue lighting. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A mathematical formula fading away into mist on a chalkboard under stark blue lighting.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 69,
             "seed": 4113
           },
           {
             "key": "11d2b4b412ff7d",
             "words": "Working with his advisor,",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: Two scientists in 1950s attire debating over paper schematics in a warm lamp-lit office. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Two scientists in 1950s attire debating over paper schematics in a warm lamp-lit office.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: Two scientists in 1950s attire debating over paper schematics in a warm lamp-lit office. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Two scientists in 1950s attire debating over paper schematics in a warm lamp-lit office.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
             "frames": 45,
             "seed": 4114
           },
           {
             "key": "7034cf67506f8b",
             "words": "he proposed a radical mathematical alternative.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: top-down shot. Scene: A fountain pen tip gliding smoothly across coarse parchment paper leaving a thick black ink wave pattern, overhead perspective. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A fountain pen tip gliding smoothly across coarse parchment paper leaving a thick black ink wave pattern, overhead perspective.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow overhead rotation. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: top-down shot. Scene: A fountain pen tip gliding smoothly across coarse parchment paper leaving a thick black ink wave pattern, overhead perspective. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A fountain pen tip gliding smoothly across coarse parchment paper leaving a thick black ink wave pattern, overhead perspective.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow overhead rotation. Smooth and cinematic, no text.",
             "frames": 57,
             "seed": 4115
           },
           {
             "key": "083c4cb84dfc0c",
             "words": "What if the wave function",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: A vibrant blue electromagnetic ripple undulating across a dark rippling liquid surface, surreal and ethereal. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A vibrant blue electromagnetic ripple undulating across a dark rippling liquid surface, surreal and ethereal.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: A vibrant blue electromagnetic ripple undulating across a dark rippling liquid surface, surreal and ethereal. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A vibrant blue electromagnetic ripple undulating across a dark rippling liquid surface, surreal and ethereal.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
             "frames": 49,
             "seed": 4116
           },
           {
             "key": "17aa1fd1376d76",
             "words": "of reality never collapses at all?",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: Two identical silhouettes facing opposite directions inside an infinite hall of mirrors, dark sci-fi aesthetic. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Two identical silhouettes facing opposite directions inside an infinite hall of mirrors, dark sci-fi aesthetic.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: Two identical silhouettes facing opposite directions inside an infinite hall of mirrors, dark sci-fi aesthetic. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Two identical silhouettes facing opposite directions inside an infinite hall of mirrors, dark sci-fi aesthetic.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 57,
             "seed": 4117
           },
           {
             "key": "e96247072de83c",
             "words": "Instead, every time a quantum decision occurs,",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A glowing atomic core suspended in absolute blackness, suddenly quivering with intense internal radiation. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A glowing atomic core suspended in absolute blackness, suddenly quivering with intense internal radiation.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A glowing atomic core suspended in absolute blackness, suddenly quivering with intense internal radiation. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A glowing atomic core suspended in absolute blackness, suddenly quivering with intense internal radiation.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 65,
             "seed": 4118
           },
           {
             "key": "18b5dfc1a0b77e",
             "words": "the entire universe branches in two.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme wide shot. Scene: A majestic spiral galaxy cleanly cleaving into two mirror-image duplicates that drift apart into the void. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A majestic spiral galaxy cleanly cleaving into two mirror-image duplicates that drift apart into the void.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: sweeping aerial fly-through. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme wide shot. Scene: A majestic spiral galaxy cleanly cleaving into two mirror-image duplicates that drift apart into the void. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A majestic spiral galaxy cleanly cleaving into two mirror-image duplicates that drift apart into the void.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: sweeping aerial fly-through. Smooth and cinematic, no text.",
             "frames": 57,
             "seed": 4119
           },
           {
             "key": "af395138a2ba95",
             "words": "In one branch, a radioactive atom decays",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: A tiny metallic cylinder emitting a faint emerald luminescence inside a thick glass containment bell. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A tiny metallic cylinder emitting a faint emerald luminescence inside a thick glass containment bell.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: A tiny metallic cylinder emitting a faint emerald luminescence inside a thick glass containment bell. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A tiny metallic cylinder emitting a faint emerald luminescence inside a thick glass containment bell.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 65,
             "seed": 4120
           },
           {
             "key": "1569c9653b3cc3",
             "words": "and triggers a detector.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: low angle shot. Scene: A vintage industrial red warning light spinning rapidly on a concrete bunker wall, casting flashing crimson light. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A vintage industrial red warning light spinning rapidly on a concrete bunker wall, casting flashing crimson light.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow upward tilt. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: low angle shot. Scene: A vintage industrial red warning light spinning rapidly on a concrete bunker wall, casting flashing crimson light. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A vintage industrial red warning light spinning rapidly on a concrete bunker wall, casting flashing crimson light.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow upward tilt. Smooth and cinematic, no text.",
             "frames": 45,
             "seed": 4121
           },
           {
             "key": "a550f8416a7335",
             "words": "In an identical sister branch,",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: The exact same concrete bunker bathed in serene cool blue light, completely peaceful and silent. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The exact same concrete bunker bathed in serene cool blue light, completely peaceful and silent.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: The exact same concrete bunker bathed in serene cool blue light, completely peaceful and silent. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The exact same concrete bunker bathed in serene cool blue light, completely peaceful and silent.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
             "frames": 49,
             "seed": 4122
           },
           {
             "key": "361316ec5c01bc",
             "words": "that exact same atom remains completely stable.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: The metallic cylinder sitting completely inert and dormant inside the glass bell jar under soft daylight. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The metallic cylinder sitting completely inert and dormant inside the glass bell jar under soft daylight.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: The metallic cylinder sitting completely inert and dormant inside the glass bell jar under soft daylight. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The metallic cylinder sitting completely inert and dormant inside the glass bell jar under soft daylight.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 65,
             "seed": 4123
           },
           {
             "key": "eca0367c38fc84",
             "words": "Established physicists dismissed his paper,",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A heavy wooden door slamming shut in a grand university corridor, casting long shadows across marble flooring. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A heavy wooden door slamming shut in a grand university corridor, casting long shadows across marble flooring.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A heavy wooden door slamming shut in a grand university corridor, casting long shadows across marble flooring. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A heavy wooden door slamming shut in a grand university corridor, casting long shadows across marble flooring.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 49,
             "seed": 4124
           },
           {
             "key": "2cc26691f6514c",
             "words": "and Everett left academic research for defense work.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A man in a trench coat walking alone into a rainy nocturnal city street, taillights reflecting in wet asphalt. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A man in a trench coat walking alone into a rainy nocturnal city street, taillights reflecting in wet asphalt.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A man in a trench coat walking alone into a rainy nocturnal city street, taillights reflecting in wet asphalt. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A man in a trench coat walking alone into a rainy nocturnal city street, taillights reflecting in wet asphalt.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 69,
             "seed": 4125
           },
           {
             "key": "e3adae46bea6d3",
             "words": "Decades later, quantum pioneer David Deutsch showed",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: A golden chandelier-like quantum processor hanging in a pristine white laboratory, intricate spiraling copper tubes and gold plates. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A golden chandelier-like quantum processor hanging in a pristine white laboratory, intricate spiraling copper tubes and gold plates.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: A golden chandelier-like quantum processor hanging in a pristine white laboratory, intricate spiraling copper tubes and gold plates. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A golden chandelier-like quantum processor hanging in a pristine white laboratory, intricate spiraling copper tubes and gold plates.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
             "frames": 65,
             "seed": 4126
           },
           {
             "key": "712133843862b8",
             "words": "quantum computing relies on these parallel states.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: Superconducting microchips emitting pulsing fiber-optic signals in total darkness, awe-inspiring technology. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Superconducting microchips emitting pulsing fiber-optic signals in total darkness, awe-inspiring technology.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: Superconducting microchips emitting pulsing fiber-optic signals in total darkness, awe-inspiring technology. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Superconducting microchips emitting pulsing fiber-optic signals in total darkness, awe-inspiring technology.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 65,
             "seed": 4127
           },
           {
             "key": "5dc63d806d363c",
             "words": "While interpretations are still debated,",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: Intricate laser grids intersecting inside a cryogenic cylinder, creating crystalline patterns of pure light. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Intricate laser grids intersecting inside a cryogenic cylinder, creating crystalline patterns of pure light.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: Intricate laser grids intersecting inside a cryogenic cylinder, creating crystalline patterns of pure light. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Intricate laser grids intersecting inside a cryogenic cylinder, creating crystalline patterns of pure light.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 49,
             "seed": 4128
           },
           {
             "key": "bcdbd7a4f84ea1",
             "words": "many physicists now consider Many-Worlds a serious reality.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: Multiple translucent copies of the same quantum machine superimposed over each other, vibrating in parallel. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Multiple translucent copies of the same quantum machine superimposed over each other, vibrating in parallel.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle handheld drift. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: Multiple translucent copies of the same quantum machine superimposed over each other, vibrating in parallel. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Multiple translucent copies of the same quantum machine superimposed over each other, vibrating in parallel.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
             "frames": 69,
             "seed": 4129
           },
           {
             "key": "1621deb280e122",
             "words": "Your life is not a single thread",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A single golden rope fraying into dozens of delicate shimmering strands in front of a dark void. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A single golden rope fraying into dozens of delicate shimmering strands in front of a dark void.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A single golden rope fraying into dozens of delicate shimmering strands in front of a dark void. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A single golden rope fraying into dozens of delicate shimmering strands in front of a dark void.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 65,
             "seed": 4130
           },
           {
             "key": "6d5895cd0e321d",
             "words": "moving forward in time.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A figure standing at a crossroads of glowing illuminated pathways branching off into a dense dark forest. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A figure standing at a crossroads of glowing illuminated pathways branching off into a dense dark forest.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A figure standing at a crossroads of glowing illuminated pathways branching off into a dense dark forest. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A figure standing at a crossroads of glowing illuminated pathways branching off into a dense dark forest.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 45,
             "seed": 4131
           },
           {
             "key": "a1ef600dd1dff0",
             "words": "You are navigating an endless forest",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: top-down shot. Scene: An aerial view of an infinite glowing root network spreading across a dark continent like lightning. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. An aerial view of an infinite glowing root network spreading across a dark continent like lightning.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow overhead rotation. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: top-down shot. Scene: An aerial view of an infinite glowing root network spreading across a dark continent like lightning. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. An aerial view of an infinite glowing root network spreading across a dark continent like lightning.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow overhead rotation. Smooth and cinematic, no text.",
             "frames": 57,
             "seed": 4132
           },
           {
             "key": "c389bb640270ab",
             "words": "of simultaneously existing timelines.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: A human face reflected into an infinite repeating prism of subtle variations and distinct expressions. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A human face reflected into an infinite repeating prism of subtle variations and distinct expressions.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: slow push in. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: A human face reflected into an infinite repeating prism of subtle variations and distinct expressions. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A human face reflected into an infinite repeating prism of subtle variations and distinct expressions.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 45,
             "seed": 4133
           },
           {
             "key": "6ac324992c3153",
             "words": "If every possible version of you exists,",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A solitary human silhouette standing at the center of an ocean of stars, surrounded by faint parallel shadows. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A solitary human silhouette standing at the center of an ocean of stars, surrounded by faint parallel shadows.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: steady dolly forward. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A solitary human silhouette standing at the center of an ocean of stars, surrounded by faint parallel shadows. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A solitary human silhouette standing at the center of an ocean of stars, surrounded by faint parallel shadows.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 65,
             "seed": 4134
           },
           {
             "key": "198ee7f0ad2287",
             "words": "which one is the real you?",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: An intense, direct gaze of a person staring directly into the camera lens in dramatic split-lighting, questioning and mysterious. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. An intense, direct gaze of a person staring directly into the camera lens in dramatic split-lighting, questioning and mysterious.. The scene comes alive with natural, lively motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, birds fly. The camera keeps moving the whole time: gentle camera motion. Never a still frame. Smooth and cinematic, no text.",
+            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: An intense, direct gaze of a person staring directly into the camera lens in dramatic split-lighting, questioning and mysterious. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. An intense, direct gaze of a person staring directly into the camera lens in dramatic split-lighting, questioning and mysterious.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 57,
             "seed": 4135
           }
@@ -1719,164 +1958,164 @@
         "name": "episode",
         "shots": [
           {
-            "key": "59bb4b33e12a9d",
-            "words": "4:11 a.m. the sea",
-            "image": "20261216-plan-59bb4b33e12a9d.png",
-            "frames": 45,
-            "seed": 6100,
-            "motion": "3D animated film style. Pre‑dawn ocean stretching to the horizon, glass‑calm water reflecting faint stars.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: sweeping aerial fly-through. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
-          },
-          {
-            "key": "f06530caa14eaa",
-            "words": "goes eerily silent.",
-            "image": "20261216-plan-f06530caa14eaa.png",
+            "key": "c374bfedb86244",
+            "words": "3:07 a.m.",
+            "image": "20261216-plan-c374bfedb86244.png",
             "frames": 37,
-            "seed": 6101,
-            "motion": "3D animated film style. Close‑up of water surface, ripples fading into stillness.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "seed": 6100,
+            "motion": "3D animated film style. A brass oil lantern flickers beside the massive concentric rings of the glass Fresnel lens in the lantern room.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text."
           },
           {
-            "key": "0e256e216eb9d5",
-            "words": "Every night at 3:07 my radio",
-            "image": "20261216-plan-0e256e216eb9d5.png",
+            "key": "b8240d1c3527b8",
+            "words": "Grandpa heard it too.",
+            "image": "20261216-plan-b8240d1c3527b8.png",
+            "frames": 45,
+            "seed": 6101,
+            "motion": "3D animated film style. Ivy turns sharply toward the sea window, her copper-red hair loose and eyes wide with sudden realization.. Ivy Marsh is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text."
+          },
+          {
+            "key": "716695ff84ccda",
+            "words": "For three nights, my dead radio",
+            "image": "20261216-plan-716695ff84ccda.png",
             "frames": 57,
             "seed": 6102,
-            "motion": "3D animated film style. Ivy's hand hovers over the glowing brass shortwave in the stone cottage.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle handheld drift. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. An antique brass shortwave radio sits cold on the wooden desk, its heavy black power plug dangling loose against the wall.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text."
           },
           {
-            "key": "0569088d4973c2",
-            "words": "warns me in my own voice.",
-            "image": "20261216-plan-0569088d4973c2.png",
+            "key": "82d2bf465b4d42",
+            "words": "warned me in my own voice.",
+            "image": "20261216-plan-82d2bf465b4d42.png",
             "frames": 57,
             "seed": 6103,
-            "motion": "3D animated film style. Radio dial pulsing, Ivy leans in listening, eyes wide.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Ivy touches her throat in disbelief, leaning over the silent radio casing inside the stone cottage.. Ivy Marsh is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text."
           },
           {
-            "key": "0011ead8531e0c",
-            "words": "I tie down the lanterns",
-            "image": "20261216-plan-0011ead8531e0c.png",
-            "frames": 49,
+            "key": "71f4f75b20769a",
+            "words": "Outside, the crashing waves",
+            "image": "20261216-plan-71f4f75b20769a.png",
+            "frames": 45,
             "seed": 6104,
-            "motion": "3D animated film style. Ivy on the lantern deck, wind whipping her yellow oilskin as she knots rope around lantern bases.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow upward tilt. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Towering black ocean rollers smash into the jagged dark rocks of Gannet Rock under a starry sky.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text."
           },
           {
-            "key": "13f35462725759",
-            "words": "and secure the heavy hatch.",
-            "image": "20261216-plan-13f35462725759.png",
-            "frames": 49,
+            "key": "aeef8951fa5c78",
+            "words": "suddenly blaze electric blue.",
+            "image": "20261216-plan-aeef8951fa5c78.png",
+            "frames": 45,
             "seed": 6105,
-            "motion": "3D animated film style. Ivy turns a massive metal hatch wheel, muscles straining, spray flying.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle handheld drift. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Surging whitewater bursts into luminous electric cyan and sparkling turquoise as waves impact the cliff face.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: sweeping aerial fly-through. Smooth and cinematic, no text."
           },
           {
-            "key": "1626c9950e722c",
-            "words": "Morse watches, tail flicking, unimpressed",
-            "image": "20261216-plan-1626c9950e722c.png",
+            "key": "e53089f1dc4a09",
+            "words": "Bioluminescent plankton flash glowing blue",
+            "image": "20261216-plan-e53089f1dc4a09.png",
             "frames": 49,
             "seed": 6106,
-            "motion": "3D animated film style. Tuxedo cat perched on the windowsill, tail swishing, amber eyes fixed on Ivy.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Microscopic blue lights sparkle intensely within agitated seawater churning against smooth wet stones.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text."
           },
           {
-            "key": "e8f2d504029e4b",
-            "words": "by my rising panic.",
-            "image": "20261216-plan-e8f2d504029e4b.png",
-            "frames": 45,
+            "key": "3b6be6849ea6bb",
+            "words": "whenever turbulent water disturbs them.",
+            "image": "20261216-plan-3b6be6849ea6bb.png",
+            "frames": 49,
             "seed": 6107,
-            "motion": "3D animated film style. Ivy's face, breath quickening, eyes darting to the sea.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Ivy pushes open the heavy outer door, clutching her yellow oilskin coat against the wind while gazing down at the glowing surf.. Ivy Marsh is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text."
           },
           {
-            "key": "6be6811b0ade79",
-            "words": "A rogue wave can",
-            "image": "20261216-plan-6be6811b0ade79.png",
-            "frames": 45,
+            "key": "20ab44a3d9f3ad",
+            "words": "In that eerie light, wet bare footprints",
+            "image": "20261216-plan-20ab44a3d9f3ad.png",
+            "frames": 65,
             "seed": 6108,
-            "motion": "3D animated film style. Wide view of normal rolling swells under a pale sky.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: sweeping aerial fly-through. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Wet humanoid footprints glow faint blue on the cold flagstone path, leaving luminescent sea residue in the dark.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow overhead rotation. Smooth and cinematic, no text."
           },
           {
-            "key": "5dd9a712085f14",
-            "words": "tower more than twice the",
-            "image": "20261216-plan-5dd9a712085f14.png",
+            "key": "97c4af7e98a839",
+            "words": "lead straight to my door.",
+            "image": "20261216-plan-97c4af7e98a839.png",
             "frames": 49,
             "seed": 6109,
-            "motion": "3D animated film style. A single colossal wave rearing up, dwarfing the surrounding sea.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: sweeping aerial fly-through. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Ivy aims a heavy brass flashlight at the damp ground, tracing the glowing steps that terminate at her cottage threshold.. Ivy Marsh is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text."
           },
           {
-            "key": "4ba70c150105de",
-            "words": "height of its neighbors.",
-            "image": "20261216-plan-4ba70c150105de.png",
-            "frames": 45,
+            "key": "497d87e66da062",
+            "words": "Morse hisses at the cold threshold,",
+            "image": "20261216-plan-497d87e66da062.png",
+            "frames": 57,
             "seed": 6110,
-            "motion": "3D animated film style. Top‑down comparison showing the massive crest beside smaller waves.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow overhead rotation. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Morse the tuxedo cat crouches low near the entrance, baring his teeth with ears pinned back and amber eyes dilated.. Morse the cat is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text."
           },
           {
-            "key": "04b37c69fc66e8",
-            "words": "At 4:12 the massive wall of",
-            "image": "20261216-plan-04b37c69fc66e8.png",
-            "frames": 57,
+            "key": "6a49caf0e3d679",
+            "words": "arching his scruffy back.",
+            "image": "20261216-plan-6a49caf0e3d679.png",
+            "frames": 45,
             "seed": 6111,
-            "motion": "3D animated film style. Lighthouse beam sweeping across the dark, illuminating the cliff edge.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: steady dolly forward. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Ivy kneels beside Morse on the stone floor, resting a protective hand on the cat's bristling fur.. Ivy Marsh and Morse the cat are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow upward tilt. Smooth and cinematic, no text."
           },
           {
-            "key": "4219316fba1e53",
-            "words": "water crashes over the cliffs.",
-            "image": "20261216-plan-4219316fba1e53.png",
-            "frames": 49,
-            "seed": 6112,
-            "motion": "3D animated film style. Huge wave smashing the basalt cliffs, spray erupting like fireworks.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow upward tilt. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
-          },
-          {
-            "key": "238d40179676eb",
-            "words": "The lantern room door, locked moments",
-            "image": "20261216-plan-238d40179676eb.png",
-            "frames": 57,
-            "seed": 6113,
-            "motion": "3D animated film style. Heavy oak door with iron bolt engaged, dim lantern light seeping through cracks.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle handheld drift. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
-          },
-          {
-            "key": "d9a336d2d483a0",
-            "words": "ago, now stands wide open.",
-            "image": "20261216-plan-d9a336d2d483a0.png",
-            "frames": 49,
-            "seed": 6114,
-            "motion": "3D animated film style. Door swung inward, brilliant Fresnel light spilling onto stone stairs, Ivy peering inside.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: steady dolly forward. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
-          },
-          {
-            "key": "748d2a0b51145f",
-            "words": "The brass radio crackles, but",
-            "image": "20261216-plan-748d2a0b51145f.png",
-            "frames": 49,
-            "seed": 6115,
-            "motion": "3D animated film style. Speaker grille vibrating, static hiss filling the cottage.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: gentle camera motion. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
-          },
-          {
-            "key": "830d4af10b1a93",
-            "words": "no voice answers back.",
-            "image": "20261216-plan-830d4af10b1a93.png",
-            "frames": 45,
-            "seed": 6116,
-            "motion": "3D animated film style. Ivy leans closer, hand on dial, frustration etched on her face.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
-          },
-          {
-            "key": "48220c82576020",
-            "words": "Grandfather's log lies there,",
-            "image": "20261216-plan-48220c82576020.png",
-            "frames": 45,
-            "seed": 6117,
-            "motion": "3D animated film style. Weathered leather‑bound logbook open on a wooden table, pages blank.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow overhead rotation. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
-          },
-          {
-            "key": "3c0f5b6c67e749",
-            "words": "last entry 3:07.",
-            "image": "20261216-plan-3c0f5b6c67e749.png",
+            "key": "615995ac2672dd",
+            "words": "At sunrise,",
+            "image": "20261216-plan-615995ac2672dd.png",
             "frames": 37,
-            "seed": 6118,
-            "motion": "3D animated film style. Ivy's fingertips hover over the final line, the lamp glow reflecting in her eyes.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: slow push in. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "seed": 6112,
+            "motion": "3D animated film style. Pale orange dawn light creeps across the cold North Atlantic swell behind the outline of the lighthouse tower.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text."
           },
           {
-            "key": "84ec61d43000f2",
-            "words": "Follow for part 4.",
-            "image": "20261216-plan-84ec61d43000f2.png",
+            "key": "92e50d4caf1d72",
+            "words": "a bearded fisherman in a green jacket",
+            "image": "20261216-plan-92e50d4caf1d72.png",
+            "frames": 65,
+            "seed": 6113,
+            "motion": "3D animated film style. Callum, a broad-shouldered man with a grey beanie and dark green jacket, loops a thick mooring line onto an iron ring.. Callum is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text."
+          },
+          {
+            "key": "6cbe8339806a64",
+            "words": "docks at the rocks.",
+            "image": "20261216-plan-6cbe8339806a64.png",
+            "frames": 45,
+            "seed": 6114,
+            "motion": "3D animated film style. Ivy watches from the cliff path as Callum steps out of his battered wooden fishing skiff onto the broken jetty stones.. Ivy Marsh and Callum are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text."
+          },
+          {
+            "key": "79a33ce02808b8",
+            "words": "He offers help,",
+            "image": "20261216-plan-79a33ce02808b8.png",
+            "frames": 37,
+            "seed": 6115,
+            "motion": "3D animated film style. Callum raises a calloused hand in greeting, his weathered face creasing into a friendly, reassuring smile.. Callum is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text."
+          },
+          {
+            "key": "380dc2f091c7e2",
+            "words": "then asks if old Tom ever returned.",
+            "image": "20261216-plan-380dc2f091c7e2.png",
+            "frames": 65,
+            "seed": 6116,
+            "motion": "3D animated film style. Callum looks up at Ivy, gesturing casually toward the cottage door behind her.. Callum and Ivy Marsh are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text."
+          },
+          {
+            "key": "4de0575928116e",
+            "words": "Only our family",
+            "image": "20261216-plan-4de0575928116e.png",
+            "frames": 37,
+            "seed": 6117,
+            "motion": "3D animated film style. Ivy's jaw tightens and her green eyes go completely still with shock.. Ivy Marsh is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text."
+          },
+          {
+            "key": "5ad4d4df12779f",
+            "words": "ever called my grandfather Tom.",
+            "image": "20261216-plan-5ad4d4df12779f.png",
+            "frames": 49,
+            "seed": 6118,
+            "motion": "3D animated film style. Ivy pulls her oilskin coat shut, subtly stepping back across the threshold away from the smiling stranger.. Ivy Marsh is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text."
+          },
+          {
+            "key": "cda9cbf3892ee2",
+            "words": "Follow for part 5.",
+            "image": "20261216-plan-cda9cbf3892ee2.png",
             "frames": 45,
             "seed": 6119,
-            "motion": "3D animated film style. Lighthouse beam sweeping outward into the night, pulsing like a heartbeat.. The scene comes alive with natural, lively motion: characters move and react, hair, coats and water move, light flickers. The camera keeps moving the whole time: sweeping aerial fly-through. Keep every character's look exactly the same. Never a still frame. Smooth and cinematic, no text."
+            "motion": "3D animated film style. Ivy looks down toward the jetty with tense suspicion as morning sea mist swirls past her red hair.. Ivy Marsh is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text."
           }
         ]
       }
@@ -1888,8 +2127,8 @@
     "narration": [
       {
         "name": "standalone",
-        "key": "357eb46bc4cf9a",
-        "text": "Another version of you exists right now. In 1957, a physics student noticed a baffling quantum paradox. Whenever subatomic particles were observed, they seemed to pick just one location. Scientists claimed the act of observation forced reality to decide. Hugh Everett calculated the data and proposed something radical. The particles never chose. Instead, reality itself was constantly splitting into separate universes. When he presented his discovery, top scientists dismissed him completely. Follow for part two."
+        "key": "ac96846b8f2c5c",
+        "text": "Another version of you exists right now. In 1957, physicist Hugh Everett proposed the Many-Worlds interpretation of quantum mechanics. Whenever quantum particles face multiple outcomes, reality doesn't choose—it branches. Every single possibility plays out simultaneously across an endless web of parallel universes. While unproven, Everett's daring framework remains one of modern physics' most fascinating explanations for our reality. Which version of your life do you think made the better choice today?"
       },
       {
         "name": "tiktok",
