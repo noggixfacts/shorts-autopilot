@@ -1,6 +1,6 @@
 """Plan the next videos ahead of time so Hamid's laptop can animate their shots overnight.
 
-"--mode plan" (daily, early evening Sydney time, right after Gemini's free quota resets) writes the next
+"--mode plan" (daily 08:31 UTC = 7:31 pm Melbourne, right after Gemini's free quota resets) writes the next
 standalone and TikTok scripts exactly as the posting runs would, stores them in state "planned", and
 stores a "laptop_job": every shot's picture prompt, motion prompt and clip length. The laptop
 (D:\\NoggixStudio\\nightly.ps1) reads it from main, draws and animates the shots with Wan 2.2 and pushes
