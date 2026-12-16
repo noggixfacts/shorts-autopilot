@@ -21,7 +21,8 @@
     "Procedural Generation / Infinite Game Worlds",
     "Signal from Tomorrow ep 2",
     "Predictive Car Safety Systems",
-    "Giant Squid: The Real Kraken"
+    "Giant Squid: The Real Kraken",
+    "The Theoretical Physics of the Multiverse"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -433,6 +434,20 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-16T01:55",
+      "kind": "scratch",
+      "title": "Parallel Universes: Did Physics Prove They Exist? (Part 1)",
+      "topic": "The Theoretical Physics of the Multiverse",
+      "file": "20261216-0145-the-theoretical-physics-of-the-multivers.mp4",
+      "results": {
+        "tiktok": "ok:6b21ef63ff6a692064618519",
+        "youtube": "ok:6b21ef6e11a78920f85b7f6e",
+        "instagram": "ok:6b21ef6f39263067903511a1"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -463,33 +478,57 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-16T00:15",
-    "mode": "plan",
+    "time": "2026-12-16T01:55",
+    "mode": "story",
     "dry_run": false,
-    "errors": [],
+    "errors": [
+      "story: Only 11 of 20 story pictures could be drawn today"
+    ],
     "report": [
-      "standalone (two): Parallel Universes: Did Physics Prove They Exist?",
-      "tiktok: Multiverse Physics: How Parallel Universes Work",
-      "episode 3: Rogue Wave at Dawn",
-      "laptop job: 73 shots"
+      "Shorts Autopilot run 2026-12-16 01:54 UTC",
+      "• Parallel Universes: Did Physics Prove They Exist? (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-0145-the-theoretical-physics-of-the-multivers.mp4",
+      "Paid pictures today: Cloudflare ~14,400 neurons (~$0.05), Pollinations ~$0.15",
+      "Problems: story: Only 11 of 20 story pictures could be drawn today"
+    ],
+    "insights": [
+      "instagram: 13 posts, reactions 20, comments 0, engagementRate 90.59, views 968, shares 2, saves 5, totalTimeWatched 111.13, averageTimeWatched 109.88, reach 854",
+      "tiktok: 20 posts, reactions 81, comments 0, engagementRate 106.83, views 4180, shares 0, reach 3513, totalTimeWatched 583.91, averageTimeWatched 153.44",
+      "youtube: 11 posts, reactions 3, comments 0, engagementRate 38.09, views 98",
+      "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
+      "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
+      "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
+      "top: tiktok 454 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
+      "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
     ],
     "log": [
-      "[23:51:36] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 242 column 22 (char 8140))",
-      "[23:55:40] Writers' room: 2 two-part drafts (gemini, openrouter); judge picked gemini (scores {1: 58.0, 2: 44.0}): Draft 1 has a fast, high-contrast hook aligned with our top-performing historical science videos, whereas Draft 2 violates hook constraints and falsely claims that measurements kill off alternate versions.",
-      "[23:56:28] Fact-check of 'The Theoretical Physics of the Multiverse': fix [\"Hugh Everett's Many-Worlds formulation is a theoretical interpretation of quantum mechanics, not an empirically proven fact; claiming 'Parallel Universes Actually Exist', 'presented his proof', or that his math was 'completely right' treats an unverified hypothesis as confirmed fact.\", \"Bohr and other prominent physicists dismissed Everett's relative-state formulation when he visited Copenhagen in 1959, but they did not 'silence' him; Everett chose to pursue defense analysis and private industry rather than academia.\",",
-      "[23:56:51] Editor pass applied (75 words). Hook: Another version of you exists right now.",
-      "[23:58:03] Editor pass applied (71 words). Hook: Another version of you exists right now.",
-      "[23:59:13] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 223 column 15 (char 7528))",
-      "[23:59:56] Writers' room: openrouter's TikTok draft unusable",
-      "[23:59:56] Writers' room: only gemini answered; using its TikTok",
-      "[00:08:31] TikTok fact-check: fix [\"Fabricated detail: Hugh Everett did not face a 'strict thirty-day deadline'.\", \"Factual error: The Copenhagen interpretation does not break the 'laws of energy'; Everett objected because wavefunction collapse was an arbitrary, ad-hoc rule without a mathematical basis in Schrödinger's equation.\", \"Factual error: Quantum computers do not 'prove' the Many-Worlds interpretation right; quantum mechanics interpretations are experimentally indistinguishable. Quantum computing utilizes quantum superposition, which pioneer David Deutsch argued supports Many-Worlds, b",
-      "[00:13:12] Writers' room: 3 episode drafts (gemini, groq, openrouter); judge picked openrouter (scores {1: 40.0, 2: 32.0, 3: 53.0}): Draft 3 creates the strongest immediate atmospheric hook, escalates tension logically through sensory details, and passes the baseline accuracy threshold with real rogue wave science.",
-      "[00:13:12] Story: Signal from Tomorrow episode 3: Rogue Wave at Dawn",
-      "[00:15:11] Planned episode 3: 20 first frames drawn for the laptop",
-      "[00:15:11] Planned: standalone (two): Parallel Universes: Did Physics Prove They Exist?; tiktok: Multiverse Physics: How Parallel Universes Work; episode 3: Rogue Wave at Dawn; laptop job: 73 shots"
+      "[01:45:34] Using the planned episode script (its shots were animated on the laptop)",
+      "[01:45:34] Story: Signal from Tomorrow episode 3: Rogue Wave at Dawn",
+      "[01:45:45] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[01:45:51] Gemini voice: word timings matched 98% of the script",
+      "[01:45:51] Voice pauses tightened: 2 cut, 0.7s shorter",
+      "[01:45:52] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: HTTP 429 {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you ",
+      "[01:45:52] Cloudflare free daily allowance used up (resets 00:00 UTC)",
+      "[01:45:57] Story episode postponed: Only 11 of 20 story pictures could be drawn today",
+      "[01:45:57] Using the planned standalone script (two): Parallel Universes: Did Physics Prove They Exist?",
+      "[01:46:07] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:46:11] Gemini voice: word timings matched 100% of the script",
+      "[01:46:11] Voice pauses tightened: 6 cut, 1.6s shorter",
+      "[01:47:47] Depth model loaded",
+      "[01:49:44] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[01:49:58] Music: mystery (The script explores a baffling scientific paradox and unresolved historical puzzle, perfectly matching the moody visuals and suspenseful cliffhanger.)",
+      "[01:52:26] Speech check: 1.9 words/s (end 2.1), 0 missing, 0 extra words",
+      "[01:54:31] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
+      "[01:54:31] Quality check passed: Parallel Universes: Did Physics Prove They Exist? (Part 1)",
+      "[01:54:42] Posting: Parallel Universes: Did Physics Prove They Exist? (Part 1)",
+      "[01:54:43] Buffer channels found: tiktok, instagram, youtube",
+      "[01:54:54]   tiktok: posted (6b21ef63ff6a692064618519)",
+      "[01:54:55]   youtube: posted (6b21ef6e11a78920f85b7f6e)",
+      "[01:55:06]   instagram: posted (6b21ef6f39263067903511a1)",
+      "[01:55:06] Shorts Autopilot run 2026-12-16 01:54 UTC\n• Parallel Universes: Did Physics Prove They Exist? (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-0145-the-theoretical-physics-of-the-multivers.mp4\nPaid pictures today: Cloudflare ~14,400 neurons (~$0.05), Pollinations ~$0.15\nProblems: story: Only 11 of 20 story pictures could be drawn today",
+      "[01:55:07] Insights: 44 posts tracked; views by platform {'tiktok': 4180.0, 'instagram': 968.0, 'youtube': 98.0}; YouTube {'subscribers': 4, 'views': 89, 'videos': 10}"
     ]
   },
-  "standalone_count": 9,
+  "standalone_count": 10,
   "trends": {
     "date": "2026-12-15",
     "common": [
@@ -831,418 +870,9 @@
   "spend": {
     "date": "2026-12-16",
     "cf_neurons": 14400,
-    "poll_usd": 0.044
+    "poll_usd": 0.152
   },
   "planned": {
-    "standalone": {
-      "kind": "two",
-      "idea": {
-        "hook_text": "Another You Exists Right Now",
-        "sentences": [
-          {
-            "text": "Another version of you exists right now.",
-            "shots": [
-              {
-                "words": "Another version of you",
-                "scene": "A man staring into a dark bathroom mirror as his reflection blinks independently.",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "exists right now.",
-                "scene": "The mirror reflection stepping backward into a dimly lit duplicate hallway.",
-                "camera": "medium",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "mirror reflection split"
-          },
-          {
-            "text": "In 1957, a physics student noticed a baffling quantum paradox.",
-            "shots": [
-              {
-                "words": "In 1957, a physics student",
-                "scene": "A young researcher in vintage 1950s attire writing frantic chalk formulas across a dark university blackboard.",
-                "camera": "low angle",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "noticed a baffling quantum paradox.",
-                "scene": "A piece of white chalk snapping abruptly against the dark slate under a sharp desk lamp.",
-                "camera": "extreme close-up",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "physicist writing blackboard"
-          },
-          {
-            "text": "Whenever subatomic particles were observed, they seemed to pick just one location.",
-            "shots": [
-              {
-                "words": "Whenever subatomic particles were observed,",
-                "scene": "A cluster of luminescent blue spheres hovering motionless inside a glass laboratory vacuum chamber.",
-                "camera": "macro",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "they seemed to pick just one location.",
-                "scene": "A single glowing particle snapping instantly toward one slot on a metallic detector plate.",
-                "camera": "top-down",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "quantum particle detector"
-          },
-          {
-            "text": "Scientists claimed the act of observation forced reality to decide.",
-            "shots": [
-              {
-                "words": "Scientists claimed the act of observation",
-                "scene": "Three researchers in white laboratory coats staring intently downward through optical eyepieces.",
-                "camera": "wide",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "forced reality to decide.",
-                "scene": "A brass focus knob on a vintage microscope turning sharply under bright spotlighting.",
-                "camera": "close-up",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "scientists examining microscope"
-          },
-          {
-            "text": "Hugh Everett calculated the data and proposed something radical.",
-            "shots": [
-              {
-                "words": "Hugh Everett calculated the data",
-                "scene": "Hands sliding a wooden rule across parchment covered in dense mathematical equations.",
-                "camera": "close-up",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "and proposed something radical.",
-                "scene": "A young man looking up from a paper-strewn desk with wide, startled eyes.",
-                "camera": "low angle",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "researcher calculating desk"
-          },
-          {
-            "text": "The particles never chose.",
-            "shots": [
-              {
-                "words": "The particles",
-                "scene": "A single pulsating orb of bright white light floating in dark space.",
-                "camera": "macro",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "never chose.",
-                "scene": "The single light orb splitting cleanly into two identical glowing spheres moving in opposite directions.",
-                "camera": "extreme close-up",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "glowing sphere splitting"
-          },
-          {
-            "text": "Instead, reality itself was constantly splitting into separate universes.",
-            "shots": [
-              {
-                "words": "Instead, reality itself was constantly splitting",
-                "scene": "A vintage wooden lecture hall cracking down the center with a vivid beam of violet light.",
-                "camera": "wide",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "into separate universes.",
-                "scene": "Two duplicate lecture rooms sliding apart horizontally into a deep cosmic starfield.",
-                "camera": "medium",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "universe splitting apart"
-          },
-          {
-            "text": "When he presented his discovery, top scientists dismissed him completely.",
-            "shots": [
-              {
-                "words": "When he presented his discovery,",
-                "scene": "A lone speaker standing behind a wooden podium beneath a harsh theater spotlight.",
-                "camera": "low angle",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "top scientists dismissed him completely.",
-                "scene": "A seated row of senior academics in suits simultaneously turning their backs in shadow.",
-                "camera": "wide",
-                "fx": [
-                  "smoke"
-                ]
-              }
-            ],
-            "visual": "auditorium audience leaving"
-          },
-          {
-            "text": "Follow for part two.",
-            "shots": [
-              {
-                "words": "Follow for part two.",
-                "scene": "An antique glass hourglass where dark sand flows upward against gravity.",
-                "camera": "close-up",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "hourglass sand floating"
-          }
-        ],
-        "title": "Parallel Universes: Did Physics Prove They Exist?",
-        "caption": "In 1957, one student calculated that reality splits every second. Do you believe another you is out there?",
-        "hashtags": [
-          "quantumphysics",
-          "multiverse",
-          "paralleluniverses",
-          "quantummechanics"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "#ScienceTok",
-            "#Physics",
-            "#MarvelFacts",
-            "#storytime"
-          ],
-          "youtube": [
-            "#quantumphysics",
-            "#multiverse"
-          ],
-          "instagram": [
-            "#Cosmos",
-            "#QuantumMechanics",
-            "#MindBlown",
-            "#ScienceFacts"
-          ]
-        },
-        "topic": "The Theoretical Physics of the Multiverse"
-      },
-      "part2": {
-        "hook_text": "Another Version Of You Exists",
-        "sentences": [
-          {
-            "text": "Another version of you exists right now.",
-            "shots": [
-              {
-                "words": "Another version of you",
-                "scene": "A young person staring directly into the lens under warm cinematic backlight.",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "exists right now.",
-                "scene": "An identical twin person suddenly appearing beside them with a serious expression.",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "twin person standing"
-          },
-          {
-            "text": "In 1957, physicist Hugh Everett proposed the Many-Worlds interpretation of quantum mechanics.",
-            "shots": [
-              {
-                "words": "In 1957, physicist Hugh Everett proposed",
-                "scene": "A researcher in a mid-century suit scribbling mathematical equations onto a black chalkboard.",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "the Many-Worlds interpretation of quantum mechanics.",
-                "scene": "Chalk dust floating over complex quantum wave equations written across the board.",
-                "camera": "close-up",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "physicist writing chalkboard"
-          },
-          {
-            "text": "Whenever quantum particles face multiple outcomes, reality doesn't choose—it branches.",
-            "shots": [
-              {
-                "words": "Whenever quantum particles face multiple outcomes,",
-                "scene": "A bright glowing blue photon beam firing toward a dual-slit metal barrier.",
-                "camera": "macro",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "reality doesn't choose—it branches.",
-                "scene": "The single photon dividing cleanly into two diverging neon light trails.",
-                "camera": "top-down",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "beam splitting prism"
-          },
-          {
-            "text": "Every single possibility plays out simultaneously across an endless web of parallel universes.",
-            "shots": [
-              {
-                "words": "Every single possibility plays out simultaneously",
-                "scene": "The planet Earth splitting symmetrically into multiple glowing holographic spheres.",
-                "camera": "wide",
-                "fx": [
-                  "stars"
-                ]
-              },
-              {
-                "words": "across an endless web of parallel universes.",
-                "scene": "Thousands of floating blue planetary spheres drifting through a starry cosmic void.",
-                "camera": "extreme wide",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "parallel universes cosmos"
-          },
-          {
-            "text": "While unproven, Everett's daring framework remains one of modern physics' most fascinating explanations for our reality.",
-            "shots": [
-              {
-                "words": "While unproven, Everett's daring framework remains",
-                "scene": "The polished copper and gold plates of a quantum chandelier refrigerator in a lab.",
-                "camera": "extreme close-up",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "one of modern physics' most fascinating",
-                "scene": "A scientist in protective goggles examining glowing blue vacuum cables.",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "explanations for our reality.",
-                "scene": "A vast lattice of glowing fiber optic nodes branching into dark empty space.",
-                "camera": "wide",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "quantum computer chandelier"
-          },
-          {
-            "text": "Which version of your life do you think made the better choice today?",
-            "shots": [
-              {
-                "words": "Which version of your life",
-                "scene": "A person looking into a cracked mirror where each glass fragment shows a different expression.",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "do you think made",
-                "scene": "One mirrored reflection smiling slightly while the subject's face stays deadpan.",
-                "camera": "extreme close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "the better choice today?",
-                "scene": "A silhouetted person standing at a glowing crossroads stretching infinitely into darkness.",
-                "camera": "low angle",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "cracked mirror reflection"
-          }
-        ],
-        "title": "Multiverse Theory: Are Other Versions of You Real?",
-        "caption": "Could an alternate version of you be living a completely different life? Here is how Everett's Many-Worlds interpretation works.",
-        "hashtags": [
-          "multiverse",
-          "quantumphysics",
-          "paralleluniverse",
-          "quantummechanics"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "#ScienceTok",
-            "#Physics",
-            "#Multiverse",
-            "#QuantumMechanics"
-          ],
-          "youtube": [
-            "#quantumphysics",
-            "#multiverse",
-            "#spacefacts"
-          ],
-          "instagram": [
-            "#Cosmos",
-            "#QuantumMechanics",
-            "#MindBlown",
-            "#ParallelUniverse"
-          ]
-        },
-        "topic": "The Theoretical Physics of the Multiverse"
-      },
-      "topic": "The Theoretical Physics of the Multiverse",
-      "name": "The Multiverse Mystery",
-      "date": "2026-12-15T23:49"
-    },
     "tiktok": {
       "idea": {
         "topic": "The Theoretical Physics of the Multiverse",
@@ -1632,301 +1262,6 @@
         }
       },
       "date": "2026-12-15T23:49"
-    },
-    "episode": {
-      "n": 3,
-      "ep": {
-        "episode_title": "Rogue Wave at Dawn",
-        "sol": 0,
-        "hook_text": "4:11 a.m. sea goes silent",
-        "sentences": [
-          {
-            "text": "4:11 a.m. the sea goes eerily silent.",
-            "shots": [
-              {
-                "words": "4:11 a.m. the sea",
-                "scene": "Pre‑dawn ocean stretching to the horizon, glass‑calm water reflecting faint stars.",
-                "camera": "extreme wide",
-                "characters": [],
-                "fx": [
-                  "stars"
-                ]
-              },
-              {
-                "words": "goes eerily silent.",
-                "scene": "Close‑up of water surface, ripples fading into stillness.",
-                "camera": "close-up",
-                "characters": [],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Every night at 3:07 my radio warns me in my own voice.",
-            "shots": [
-              {
-                "words": "Every night at 3:07 my radio",
-                "scene": "Ivy's hand hovers over the glowing brass shortwave in the stone cottage.",
-                "camera": "medium",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "warns me in my own voice.",
-                "scene": "Radio dial pulsing, Ivy leans in listening, eyes wide.",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "I tie down the lanterns and secure the heavy hatch.",
-            "shots": [
-              {
-                "words": "I tie down the lanterns",
-                "scene": "Ivy on the lantern deck, wind whipping her yellow oilskin as she knots rope around lantern bases.",
-                "camera": "low angle",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "and secure the heavy hatch.",
-                "scene": "Ivy turns a massive metal hatch wheel, muscles straining, spray flying.",
-                "camera": "medium",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "storm"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Morse watches, tail flicking, unimpressed by my rising panic.",
-            "shots": [
-              {
-                "words": "Morse watches, tail flicking, unimpressed",
-                "scene": "Tuxedo cat perched on the windowsill, tail swishing, amber eyes fixed on Ivy.",
-                "camera": "close-up",
-                "characters": [
-                  "morse"
-                ],
-                "fx": []
-              },
-              {
-                "words": "by my rising panic.",
-                "scene": "Ivy's face, breath quickening, eyes darting to the sea.",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "A rogue wave can tower more than twice the height of its neighbors.",
-            "shots": [
-              {
-                "words": "A rogue wave can",
-                "scene": "Wide view of normal rolling swells under a pale sky.",
-                "camera": "extreme wide",
-                "characters": [],
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "tower more than twice the",
-                "scene": "A single colossal wave rearing up, dwarfing the surrounding sea.",
-                "camera": "extreme wide",
-                "characters": [],
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "height of its neighbors.",
-                "scene": "Top‑down comparison showing the massive crest beside smaller waves.",
-                "camera": "top-down",
-                "characters": [],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "At 4:12 the massive wall of water crashes over the cliffs.",
-            "shots": [
-              {
-                "words": "At 4:12 the massive wall of",
-                "scene": "Lighthouse beam sweeping across the dark, illuminating the cliff edge.",
-                "camera": "wide",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "water crashes over the cliffs.",
-                "scene": "Huge wave smashing the basalt cliffs, spray erupting like fireworks.",
-                "camera": "low angle",
-                "characters": [],
-                "fx": [
-                  "storm"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "The lantern room door, locked moments ago, now stands wide open.",
-            "shots": [
-              {
-                "words": "The lantern room door, locked moments",
-                "scene": "Heavy oak door with iron bolt engaged, dim lantern light seeping through cracks.",
-                "camera": "medium",
-                "characters": [],
-                "fx": []
-              },
-              {
-                "words": "ago, now stands wide open.",
-                "scene": "Door swung inward, brilliant Fresnel light spilling onto stone stairs, Ivy peering inside.",
-                "camera": "wide",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "The brass radio crackles, but no voice answers back.",
-            "shots": [
-              {
-                "words": "The brass radio crackles, but",
-                "scene": "Speaker grille vibrating, static hiss filling the cottage.",
-                "camera": "insert",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "no voice answers back.",
-                "scene": "Ivy leans closer, hand on dial, frustration etched on her face.",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Grandfather's log lies there, last entry 3:07.",
-            "shots": [
-              {
-                "words": "Grandfather's log lies there,",
-                "scene": "Weathered leather‑bound logbook open on a wooden table, pages blank.",
-                "camera": "top-down",
-                "characters": [],
-                "fx": []
-              },
-              {
-                "words": "last entry 3:07.",
-                "scene": "Ivy's fingertips hover over the final line, the lamp glow reflecting in her eyes.",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Follow for part 4.",
-            "shots": [
-              {
-                "words": "Follow for part 4.",
-                "scene": "Lighthouse beam sweeping outward into the night, pulsing like a heartbeat.",
-                "camera": "extreme wide",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          }
-        ],
-        "fact": "Rogue waves can be more than twice the height of surrounding waves.",
-        "recap": "Ivy secures the lighthouse as a rogue wave strikes at 4:12. The lantern room door is found open with her grandfather's log showing the last entry at 3:07.",
-        "title": "Why is the lantern door open?",
-        "caption": "The lantern door stands wide open—what does the log say? Would you read it?",
-        "hashtags": [
-          "lighthouse mystery",
-          "rogue wave",
-          "time signal",
-          "north atlantic",
-          "short story"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "storytime",
-            "mysterytok",
-            "sciencetok",
-            "lighthousestories"
-          ],
-          "youtube": [
-            "lighthouse mystery",
-            "rogue wave science"
-          ],
-          "instagram": [
-            "lighthousephotography",
-            "sea stories",
-            "mystery fiction",
-            "shortstory"
-          ]
-        }
-      },
-      "series": "signal-from-tomorrow",
-      "date": "2026-12-15T23:49",
-      "frames": {
-        "59bb4b33e12a9d": "20261216-plan-59bb4b33e12a9d.png",
-        "f06530caa14eaa": "20261216-plan-f06530caa14eaa.png",
-        "0e256e216eb9d5": "20261216-plan-0e256e216eb9d5.png",
-        "0569088d4973c2": "20261216-plan-0569088d4973c2.png",
-        "0011ead8531e0c": "20261216-plan-0011ead8531e0c.png",
-        "13f35462725759": "20261216-plan-13f35462725759.png",
-        "1626c9950e722c": "20261216-plan-1626c9950e722c.png",
-        "e8f2d504029e4b": "20261216-plan-e8f2d504029e4b.png",
-        "6be6811b0ade79": "20261216-plan-6be6811b0ade79.png",
-        "5dd9a712085f14": "20261216-plan-5dd9a712085f14.png",
-        "4ba70c150105de": "20261216-plan-4ba70c150105de.png",
-        "04b37c69fc66e8": "20261216-plan-04b37c69fc66e8.png",
-        "4219316fba1e53": "20261216-plan-4219316fba1e53.png",
-        "238d40179676eb": "20261216-plan-238d40179676eb.png",
-        "d9a336d2d483a0": "20261216-plan-d9a336d2d483a0.png",
-        "748d2a0b51145f": "20261216-plan-748d2a0b51145f.png",
-        "830d4af10b1a93": "20261216-plan-830d4af10b1a93.png",
-        "48220c82576020": "20261216-plan-48220c82576020.png",
-        "3c0f5b6c67e749": "20261216-plan-3c0f5b6c67e749.png",
-        "84ec61d43000f2": "20261216-plan-84ec61d43000f2.png"
-      }
     }
   },
   "laptop_job": {
@@ -2550,5 +1885,194 @@
         "text": "The multiverse is real physics, not just comic books. By the end, you will see how reality splits every millisecond. In 1956, a young graduate student named Hugh Everett tackled quantum physics' biggest mystery. He had to resolve a paradox threatening the foundation of modern science. Quantum experiments showed particles exist in multiple states at once until measured. Leading physicists insisted that observation magically forces nature to pick just one path. But Everett realized that sudden collapse was an arbitrary rule with no mathematical proof. Working with his advisor, he proposed a radical mathematical alternative. What if the wave function of reality never collapses at all? Instead, every time a quantum decision occurs, the entire universe branches in two. In one branch, a radioactive atom decays and triggers a detector. In an identical sister branch, that exact same atom remains completely stable. Established physicists dismissed his paper, and Everett left academic research for defense work. Decades later, quantum pioneer David Deutsch showed quantum computing relies on these parallel states. While interpretations are still debated, many physicists now consider Many-Worlds a serious reality. Your life is not a single thread moving forward in time. You are navigating an endless forest of simultaneously existing timelines. If every possible version of you exists, which one is the real you?"
       }
     ]
+  },
+  "part2_pending": {
+    "idea": {
+      "hook_text": "Another Version Of You Exists",
+      "sentences": [
+        {
+          "text": "Another version of you exists right now.",
+          "shots": [
+            {
+              "words": "Another version of you",
+              "scene": "A young person staring directly into the lens under warm cinematic backlight.",
+              "camera": "close-up",
+              "fx": [
+                "flicker"
+              ]
+            },
+            {
+              "words": "exists right now.",
+              "scene": "An identical twin person suddenly appearing beside them with a serious expression.",
+              "camera": "medium",
+              "fx": [
+                "flicker"
+              ]
+            }
+          ],
+          "visual": "twin person standing"
+        },
+        {
+          "text": "In 1957, physicist Hugh Everett proposed the Many-Worlds interpretation of quantum mechanics.",
+          "shots": [
+            {
+              "words": "In 1957, physicist Hugh Everett proposed",
+              "scene": "A researcher in a mid-century suit scribbling mathematical equations onto a black chalkboard.",
+              "camera": "medium",
+              "fx": [
+                "dust"
+              ]
+            },
+            {
+              "words": "the Many-Worlds interpretation of quantum mechanics.",
+              "scene": "Chalk dust floating over complex quantum wave equations written across the board.",
+              "camera": "close-up",
+              "fx": [
+                "dust"
+              ]
+            }
+          ],
+          "visual": "physicist writing chalkboard"
+        },
+        {
+          "text": "Whenever quantum particles face multiple outcomes, reality doesn't choose—it branches.",
+          "shots": [
+            {
+              "words": "Whenever quantum particles face multiple outcomes,",
+              "scene": "A bright glowing blue photon beam firing toward a dual-slit metal barrier.",
+              "camera": "macro",
+              "fx": [
+                "sparks"
+              ]
+            },
+            {
+              "words": "reality doesn't choose—it branches.",
+              "scene": "The single photon dividing cleanly into two diverging neon light trails.",
+              "camera": "top-down",
+              "fx": [
+                "sparks"
+              ]
+            }
+          ],
+          "visual": "beam splitting prism"
+        },
+        {
+          "text": "Every single possibility plays out simultaneously across an endless web of parallel universes.",
+          "shots": [
+            {
+              "words": "Every single possibility plays out simultaneously",
+              "scene": "The planet Earth splitting symmetrically into multiple glowing holographic spheres.",
+              "camera": "wide",
+              "fx": [
+                "stars"
+              ]
+            },
+            {
+              "words": "across an endless web of parallel universes.",
+              "scene": "Thousands of floating blue planetary spheres drifting through a starry cosmic void.",
+              "camera": "extreme wide",
+              "fx": [
+                "stars"
+              ]
+            }
+          ],
+          "visual": "parallel universes cosmos"
+        },
+        {
+          "text": "While unproven, Everett's daring framework remains one of modern physics' most fascinating explanations for our reality.",
+          "shots": [
+            {
+              "words": "While unproven, Everett's daring framework remains",
+              "scene": "The polished copper and gold plates of a quantum chandelier refrigerator in a lab.",
+              "camera": "extreme close-up",
+              "fx": [
+                "sparks"
+              ]
+            },
+            {
+              "words": "one of modern physics' most fascinating",
+              "scene": "A scientist in protective goggles examining glowing blue vacuum cables.",
+              "camera": "medium",
+              "fx": [
+                "flicker"
+              ]
+            },
+            {
+              "words": "explanations for our reality.",
+              "scene": "A vast lattice of glowing fiber optic nodes branching into dark empty space.",
+              "camera": "wide",
+              "fx": [
+                "stars"
+              ]
+            }
+          ],
+          "visual": "quantum computer chandelier"
+        },
+        {
+          "text": "Which version of your life do you think made the better choice today?",
+          "shots": [
+            {
+              "words": "Which version of your life",
+              "scene": "A person looking into a cracked mirror where each glass fragment shows a different expression.",
+              "camera": "close-up",
+              "fx": [
+                "flicker"
+              ]
+            },
+            {
+              "words": "do you think made",
+              "scene": "One mirrored reflection smiling slightly while the subject's face stays deadpan.",
+              "camera": "extreme close-up",
+              "fx": [
+                "flicker"
+              ]
+            },
+            {
+              "words": "the better choice today?",
+              "scene": "A silhouetted person standing at a glowing crossroads stretching infinitely into darkness.",
+              "camera": "low angle",
+              "fx": [
+                "stars"
+              ]
+            }
+          ],
+          "visual": "cracked mirror reflection"
+        }
+      ],
+      "title": "Multiverse Theory: Are Other Versions of You Real?",
+      "caption": "Could an alternate version of you be living a completely different life? Here is how Everett's Many-Worlds interpretation works.",
+      "hashtags": [
+        "multiverse",
+        "quantumphysics",
+        "paralleluniverse",
+        "quantummechanics"
+      ],
+      "platform_hashtags": {
+        "tiktok": [
+          "#ScienceTok",
+          "#Physics",
+          "#Multiverse",
+          "#QuantumMechanics"
+        ],
+        "youtube": [
+          "#quantumphysics",
+          "#multiverse",
+          "#spacefacts"
+        ],
+        "instagram": [
+          "#Cosmos",
+          "#QuantumMechanics",
+          "#MindBlown",
+          "#ParallelUniverse"
+        ]
+      },
+      "topic": "The Theoretical Physics of the Multiverse"
+    },
+    "ep": {
+      "name": "The Multiverse Mystery",
+      "part": 2,
+      "of": 2,
+      "music": "mystery"
+    }
   }
 }
