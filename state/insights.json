@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:17Z",
+ "updated": "2026-12-16T20:12Z",
  "posts": [
   {
    "id": "6b2223441052e0dcc41c8fa3",
@@ -12,14 +12,14 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0,
+    "views": 10,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0,
-    "reach": 0
+    "totalTimeWatched": 1.77,
+    "averageTimeWatched": 10.64,
+    "reach": 10
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b2223363bd148c2c9aedfb3",
@@ -85,14 +85,14 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 137,
+    "views": 138,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 18.39,
-    "averageTimeWatched": 9.51,
-    "reach": 116
+    "totalTimeWatched": 18.48,
+    "averageTimeWatched": 9.4,
+    "reach": 118
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b21b30a14db818070104702",
@@ -123,15 +123,15 @@
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 1.83,
-    "views": 127,
+    "engagementRate": 1.82,
+    "views": 128,
     "shares": 0,
     "saves": 1,
-    "totalTimeWatched": 14.73,
-    "averageTimeWatched": 8.18,
-    "reach": 109
+    "totalTimeWatched": 14.83,
+    "averageTimeWatched": 8.09,
+    "reach": 110
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b2182ec775bf43bef006e29",
@@ -170,7 +170,7 @@
     "averageTimeWatched": 11.67,
     "reach": 5
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b20a5f78f61f5c2da48cf61",
@@ -262,7 +262,7 @@
     "averageTimeWatched": 5.39,
     "reach": 120
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b2035c5877a81e6f1192baf",
@@ -312,11 +312,11 @@
     "views": 123,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 11.91,
-    "averageTimeWatched": 6.74,
+    "totalTimeWatched": 11.93,
+    "averageTimeWatched": 6.69,
     "reach": 105
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b1eda26bee0e9daaef58a11",
@@ -389,7 +389,7 @@
     "averageTimeWatched": 6.62,
     "reach": 107
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b1dbfc7466ad54a0790a797",
@@ -409,7 +409,7 @@
     "averageTimeWatched": 5.61,
     "reach": 117
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b1dbfba466ad54a0790a00d",
@@ -478,11 +478,11 @@
     "views": 135,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 17.81,
-    "averageTimeWatched": 9.05,
+    "totalTimeWatched": 17.82,
+    "averageTimeWatched": 8.99,
     "reach": 115
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b1cb358eb81417f37e6491e",
@@ -555,7 +555,7 @@
     "averageTimeWatched": 7.89,
     "reach": 109
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b1c443e8f298016c6581939",
@@ -628,7 +628,7 @@
     "averageTimeWatched": 9.99,
     "reach": 16
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b1aee537ff66efb3694edb0",
@@ -701,7 +701,7 @@
     "averageTimeWatched": 11.15,
     "reach": 15
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b1a157b40c646cba9885942",
@@ -774,7 +774,7 @@
     "averageTimeWatched": 19.71,
     "reach": 19
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b19d3b4658bb36a5f6a52a0",
@@ -872,7 +872,7 @@
     "averageTimeWatched": 11.09,
     "reach": 22
    },
-   "updated": "2026-12-16T05:40"
+   "updated": "2026-12-16T20:00"
   },
   {
    "id": "6b165a3d85735df213a1b1eb",
@@ -1178,13 +1178,13 @@
      "posts": 15,
      "reactions": 20.0,
      "comments": 0.0,
-     "engagementRate": 90.52,
-     "views": 1112.0,
+     "engagementRate": 90.51,
+     "views": 1124.0,
      "shares": 2.0,
      "saves": 5.0,
-     "totalTimeWatched": 131.27,
-     "averageTimeWatched": 122.6,
-     "reach": 975.0
+     "totalTimeWatched": 133.26,
+     "averageTimeWatched": 132.93,
+     "reach": 988.0
     },
     "tiktok": {
      "posts": 22,
