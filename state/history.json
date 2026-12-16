@@ -25,7 +25,8 @@
     "The Theoretical Physics of the Multiverse",
     "Signal from Tomorrow ep 3",
     "Hole Through Earth Physics",
-    "The Real Science of Desert Survival"
+    "The Real Science of Desert Survival",
+    "The Theoretical Physics of the Multiverse"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -549,6 +550,32 @@
       "quality": [
         "AI review: polish 5/10 (The final frame's caption is incomplete ('REACHES ONLY SEVEN'), missing units like miles or kilometers.; Frame 4 is a generic filler image of a sphere that doesn't relate to the topic.; Frame 6 shows a generic Earth while talking about a 'fatal' event, lacking visual impact.)"
       ]
+    },
+    {
+      "date": "2026-12-16T21:41",
+      "kind": "tiktok",
+      "title": "Multiverse Physics: How Parallel Universes Work",
+      "topic": "The Theoretical Physics of the Multiverse",
+      "file": "20261216-2113-the-theoretical-physics-of-the-multivers-tiktok-r1.mp4",
+      "results": {
+        "tiktok": "ok:6b23057a95c98ae7d4a07737"
+      },
+      "voice": "laptop Qwen3-TTS (Aiden)",
+      "quality": "passed"
+    },
+    {
+      "date": "2026-12-16T21:41",
+      "kind": "scratch",
+      "title": "Multiverse Theory: Are Other Versions of You Real? (Part 2)",
+      "topic": "The Theoretical Physics of the Multiverse",
+      "file": "20261216-2106-the-theoretical-physics-of-the-multivers-r4.mp4",
+      "results": {
+        "tiktok": "ok:6b230585d3b1d000f9e54339",
+        "youtube": "ok:6b230590255e67d267634361",
+        "instagram": "ok:6b230591607d38ae5a483aa8"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -582,214 +609,6 @@
     }
   },
   "held": [
-    {
-      "title": "Multiverse Theory: Are Other Versions of You Real? (Part 2)",
-      "tries": 1,
-      "recipe": {
-        "kind": "scratch",
-        "idea": {
-          "hook_text": "Another Version Of You Exists",
-          "sentences": [
-            {
-              "text": "Another version of you exists right now.",
-              "shots": [
-                {
-                  "words": "Another version of you",
-                  "scene": "First-person point of view of the viewer's hands resting flat on a polished table.",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "exists right now.",
-                  "scene": "First-person point of view of an identical duplicate pair of hands resting directly opposite on the table.",
-                  "camera": "medium",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "twin person standing"
-            },
-            {
-              "text": "In 1957, physicist Hugh Everett introduced the radical Many-Worlds theory.",
-              "shots": [
-                {
-                  "words": "In 1957, physicist Hugh Everett",
-                  "scene": "Physicist Hugh Everett, a mid-century man in horn-rimmed glasses and a vintage suit, sitting quietly at a bare wooden desk.",
-                  "camera": "medium",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "introduced the radical Many-Worlds theory.",
-                  "scene": "Hugh Everett's hands opening an unlabelled beige folder as glowing branch lines emerge across the desk.",
-                  "camera": "close-up",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "scientist at vintage desk"
-            },
-            {
-              "text": "When tiny quantum particles face multiple paths, reality never chooses just one.",
-              "shots": [
-                {
-                  "words": "When tiny quantum particles face multiple paths,",
-                  "scene": "A glowing blue quantum particle speeding along a glass track toward a Y-shaped fork.",
-                  "camera": "macro",
-                  "fx": [
-                    "sparks"
-                  ]
-                },
-                {
-                  "words": "reality never chooses just one.",
-                  "scene": "The glowing blue quantum particle splitting into two identical particles that travel down both branching tracks.",
-                  "camera": "top-down",
-                  "fx": [
-                    "sparks"
-                  ]
-                }
-              ],
-              "visual": "laser beam splitting prism"
-            },
-            {
-              "text": "Instead, the timeline instantly splits into completely separate parallel realities.",
-              "shots": [
-                {
-                  "words": "Instead, the timeline instantly splits",
-                  "scene": "A luminous golden line along a dark floor splitting cleanly into two separate diverging paths.",
-                  "camera": "medium",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "into completely separate parallel realities.",
-                  "scene": "Two identical furnished living rooms standing side by side, completely separated by a transparent glass partition.",
-                  "camera": "wide",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "parallel rooms branching"
-            },
-            {
-              "text": "Every physical possibility unfolds simultaneously across an endless multiverse.",
-              "shots": [
-                {
-                  "words": "Every physical possibility unfolds simultaneously",
-                  "scene": "A glowing spiral galaxy spinning smoothly in deep space.",
-                  "camera": "wide",
-                  "fx": [
-                    "stars"
-                  ]
-                },
-                {
-                  "words": "across an endless multiverse.",
-                  "scene": "A vast expanse of glowing bubble universes floating together through endless dark space.",
-                  "camera": "extreme wide",
-                  "fx": [
-                    "stars"
-                  ]
-                }
-              ],
-              "visual": "spiral galaxies in multiverse"
-            },
-            {
-              "text": "Today, this mind-bending concept remains one of modern physics' biggest puzzles.",
-              "shots": [
-                {
-                  "words": "Today, this mind-bending concept",
-                  "scene": "A sleek golden quantum computer chandelier suspended in a clean, minimalist laboratory.",
-                  "camera": "medium",
-                  "fx": [
-                    "sparks"
-                  ]
-                },
-                {
-                  "words": "remains one of modern physics' biggest puzzles.",
-                  "scene": "A glowing, complex jigsaw puzzle cube of light rotating and shifting its interlocking pieces in midair.",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "quantum laboratory research"
-            },
-            {
-              "text": "What do you think your alternate self is doing at this exact moment?",
-              "shots": [
-                {
-                  "words": "What do you think your alternate self",
-                  "scene": "First-person point of view of the viewer's hands holding a plain ceramic coffee cup.",
-                  "camera": "medium",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "is doing at this exact moment?",
-                  "scene": "First-person point of view looking across at an identical duplicate pair of hands holding the exact same ceramic cup.",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "person facing studio mirror"
-            }
-          ],
-          "title": "Multiverse Theory: Are Other Versions of You Real?",
-          "caption": "Could an alternate version of you be living right now? Here is how Hugh Everett's Many-Worlds theory explains the multiverse.",
-          "hashtags": [
-            "multiverse",
-            "quantumphysics",
-            "paralleluniverse",
-            "quantummechanics"
-          ],
-          "platform_hashtags": {
-            "tiktok": [
-              "#ScienceTok",
-              "#Physics",
-              "#Multiverse",
-              "#QuantumMechanics"
-            ],
-            "youtube": [
-              "#quantumphysics",
-              "#multiverse",
-              "#spacefacts"
-            ],
-            "instagram": [
-              "#Cosmos",
-              "#QuantumMechanics",
-              "#MindBlown",
-              "#ParallelUniverse"
-            ]
-          },
-          "topic": "The Theoretical Physics of the Multiverse",
-          "hook_checked": true
-        },
-        "ep": {
-          "name": "The Multiverse Mystery",
-          "part": 2,
-          "of": 2,
-          "music": "mystery"
-        },
-        "used": [],
-        "seed_shift": 6000
-      },
-      "problems": [
-        "voice speeds up at the end (2.0 -> 3.1 words/s)",
-        "AI review: visual_match 3/10 (pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit; The first two frames use generic imagery that doesn't match the specific claims of the text.; The final four frames use the exact same generic galaxy image, ignoring the changing captions.)"
-      ],
-      "date": "2026-12-16T19:17"
-    },
     {
       "title": "Cactus Water: The Deadly Survival Myth (Part 1)",
       "tries": 0,
@@ -1211,177 +1030,99 @@
     }
   ],
   "last_run": {
-    "time": "2026-12-16T20:12",
-    "mode": "scratch",
+    "time": "2026-12-16T21:41",
+    "mode": "tiktok",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-16 20:12 UTC",
-      "• Cactus Water: The Deadly Survival Myth (Part 1) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (2.4 -> 3.1 words/s); AI review red flag (visual_match): frame 3: severely deformed hand with unnatural finger structure and missing joints; frame 10: the white substance looks like physical foam or clay rather than fog, creating a confusing visual; AI review: verdict hold (The hand in frame 3 is a major AI artifact that looks disturbing and unprofessional.; The visual style is inconsistent; while most frames look like claymation, frame 10 looks like shaving cream on sand, failing to clearly represent fog.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-1952-the-real-science-of-desert-survival-r2.mp4",
-      "• Can You Fall Through Earth? (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: polish 5/10 (The final frame's caption is incomplete ('REACHES ONLY SEVEN'), missing units like miles or kilometers.; Frame 4 is a generic filler image of a sphere that doesn't relate to the topic.; Frame 6 shows a generic Earth while talking about a 'fatal' event, lacking visual impact.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-2006-hole-through-earth-physics-r1.mp4",
-      "Paid pictures today: Cloudflare ~75,000 neurons (~$0.71), Pollinations ~$0.25"
+      "Shorts Autopilot run 2026-12-16 21:37 UTC",
+      "• Multiverse Physics: How Parallel Universes Work (tiktok)\n  posted: tiktok\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-2113-the-theoretical-physics-of-the-multivers-tiktok-r1.mp4",
+      "• Multiverse Theory: Are Other Versions of You Real? (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-2106-the-theoretical-physics-of-the-multivers-r4.mp4",
+      "Paid pictures today: Cloudflare ~77,800 neurons (~$0.75), Pollinations ~$0.25"
     ],
     "insights": [
       "instagram: 15 posts, reactions 20, comments 0, engagementRate 90.51, views 1124, shares 2, saves 5, totalTimeWatched 133.26, averageTimeWatched 132.93, reach 988",
-      "tiktok: 22 posts, reactions 81, comments 0, engagementRate 106.83, views 4180, shares 0, reach 3513, totalTimeWatched 583.91, averageTimeWatched 153.44",
+      "tiktok: 22 posts, reactions 92, comments 0, engagementRate 106.3, views 4785, shares 0, reach 3830, totalTimeWatched 682.03, averageTimeWatched 171.54",
       "youtube: 12 posts, reactions 3, comments 0, engagementRate 38.09, views 98",
       "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
       "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
       "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
-      "top: tiktok 454 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
+      "top: tiktok 455 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
       "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
     ],
     "log": [
-      "[19:38:13] Pollinations zimage: today's spending cap reached",
-      "[19:38:13] Pollinations flux: today's spending cap reached",
-      "[19:38:16] Pollinations zimage: today's spending cap reached",
-      "[19:38:16] Pollinations flux: today's spending cap reached",
-      "[19:38:19] Pollinations zimage: today's spending cap reached",
-      "[19:38:19] Pollinations flux: today's spending cap reached",
-      "[19:38:22] Pollinations zimage: today's spending cap reached",
-      "[19:38:22] Pollinations flux: today's spending cap reached",
-      "[19:38:25] Pollinations zimage: today's spending cap reached",
-      "[19:38:25] Pollinations flux: today's spending cap reached",
-      "[19:39:50] Standalone pictures: 14 drawn for 14 shots, animated",
-      "[19:42:20] Music: wonder (The video explores a cinematic scientific thought experiment filled with awe, physics, and dramatic natural forces.)",
-      "[19:44:19] Speech check: 2.4 words/s (end 2.8), 1 missing, 0 extra words",
-      "[19:45:03] AI review: {'hook': 8, 'visual_match': 3, 'polish': 6, 'accuracy': 5} verdict=hold problems=[\"pictures don't match: 'DESERT SURVIVAL DECEPTION - PART 1/2 CACTI FOR HYDRATION.' shows A cactus being cut open to reveal what looks like cooked spaghetti inside.; 'DESERT SURVIVAL DECEPTION - PART 1/2 SWALLOWING THIS FLUID' shows A character crawling in the sand toward a red clay jug.\", 'Frame 3 shows spaghetti inside a cactus, which is a clear AI hallucination.', 'Frame 10 depicts fog as purple and yellow cotton balls, which is nonsensical.', 'Frame 9 shows a lush forest scene that contra",
-      "[19:45:03] Quality check FAILED: Cactus Water: The Deadly Survival Myth (Part 1) -> ['voice speeds up at the end (2.3 -> 2.8 words/s)', 'AI review red flag (visual_match): frame 3: AI hallucination showing spaghetti inside a cactus; frame 9: Unrelated lush forest environment for a desert survival video; frame 10: AI hallucination showing cotton balls instead of fog', \"AI review: visual_match 3/10, accuracy 5/10 (pictures don't match: 'DESERT SURVIVAL DECEPTION - PART 1/2 CACTI FOR HYDRATION.' shows A cactus being cut open to reveal what looks like cooked spaghetti inside.; 'DESERT SURVIVAL DEC",
-      "[19:45:03] Repairing 'Cactus Water: The Deadly Survival Myth (Part 1)' (attempt 1): ['voice speeds up at the end (2.3 -> 2.8 words/s)', 'AI review red flag (visual_match): frame 3: AI hallucination showing spaghetti inside a cactus; frame 9: Unrelated lush forest environment for a desert survival video; frame 10: AI hallucination showing cotton balls instead of fog', \"AI review: visual_match 3/10, accuracy 5/10 (pictures don't match: 'DESERT SURVIVAL DECEPTION - PART 1/2 CACTI FOR HYDRATION.' shows A cactus being cut open to reveal what looks like cooked spaghetti inside.; 'DESERT SURVIVAL DEC",
-      "[19:45:51] Script repaired (78 words). Hook: Drinking cactus water can actually make you sicker.",
-      "[19:46:34] Shot scenes rewritten to match the words",
-      "[19:46:43] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[19:46:46] Gemini voice: word timings matched 96% of the script",
-      "[19:46:47] Voice pauses tightened: 2 cut, 0.1s shorter",
-      "[19:46:47] Pollinations zimage: today's spending cap reached",
-      "[19:46:47] Pollinations flux: today's spending cap reached",
-      "[19:46:50] Pollinations zimage: today's spending cap reached",
-      "[19:46:50] Pollinations flux: today's spending cap reached",
-      "[19:46:52] Pollinations zimage: today's spending cap reached",
-      "[19:46:52] Pollinations flux: today's spending cap reached",
-      "[19:46:56] Pollinations zimage: today's spending cap reached",
-      "[19:46:56] Pollinations flux: today's spending cap reached",
-      "[19:46:58] Pollinations zimage: today's spending cap reached",
-      "[19:46:58] Pollinations flux: today's spending cap reached",
-      "[19:47:01] Pollinations zimage: today's spending cap reached",
-      "[19:47:01] Pollinations flux: today's spending cap reached",
-      "[19:47:04] Pollinations zimage: today's spending cap reached",
-      "[19:47:04] Pollinations flux: today's spending cap reached",
-      "[19:47:07] Pollinations zimage: today's spending cap reached",
-      "[19:47:07] Pollinations flux: today's spending cap reached",
-      "[19:47:09] Pollinations zimage: today's spending cap reached",
-      "[19:47:09] Pollinations flux: today's spending cap reached",
-      "[19:47:12] Pollinations zimage: today's spending cap reached",
-      "[19:47:12] Pollinations flux: today's spending cap reached",
-      "[19:47:16] Pollinations zimage: today's spending cap reached",
-      "[19:47:16] Pollinations flux: today's spending cap reached",
-      "[19:47:18] Pollinations zimage: today's spending cap reached",
-      "[19:47:18] Pollinations flux: today's spending cap reached",
-      "[19:47:22] Pollinations zimage: today's spending cap reached",
-      "[19:47:22] Pollinations flux: today's spending cap reached",
-      "[19:47:26] Pollinations zimage: today's spending cap reached",
-      "[19:47:26] Pollinations flux: today's spending cap reached",
-      "[19:47:29] Pollinations zimage: today's spending cap reached",
-      "[19:47:29] Pollinations flux: today's spending cap reached",
-      "[19:47:35] Pollinations zimage: today's spending cap reached",
-      "[19:47:35] Pollinations flux: today's spending cap reached",
-      "[19:49:01] Standalone pictures: 16 drawn for 16 shots, animated",
-      "[19:49:17] Music: tension (The script emphasizes the lethal dangers of the survival myth and concludes with a cliffhanger, requiring a sense of suspense that outweighs the playful art style.)",
-      "[19:51:17] Speech check: 2.2 words/s (end 2.7), 2 missing, 0 extra words",
-      "[19:52:56] AI review: {'hook': 9, 'visual_match': 10, 'polish': 9, 'accuracy': 10} verdict=post problems=[]",
-      "[19:52:56] Quality check FAILED: Cactus Water: The Deadly Survival Myth (Part 1) -> ['voice speeds up at the end (2.1 -> 2.7 words/s)']",
-      "[19:52:56] Repairing 'Cactus Water: The Deadly Survival Myth (Part 1)' (attempt 2): ['voice speeds up at the end (2.1 -> 2.7 words/s)']",
-      "[19:53:04] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[19:53:08] Gemini voice: word timings matched 96% of the script",
-      "[19:53:08] Voice pauses tightened: 6 cut, 1.0s shorter",
-      "[19:53:08] Pollinations zimage: today's spending cap reached",
-      "[19:53:08] Pollinations flux: today's spending cap reached",
-      "[19:53:11] Pollinations zimage: today's spending cap reached",
-      "[19:53:11] Pollinations flux: today's spending cap reached",
-      "[19:53:14] Pollinations zimage: today's spending cap reached",
-      "[19:53:14] Pollinations flux: today's spending cap reached",
-      "[19:53:16] Pollinations zimage: today's spending cap reached",
-      "[19:53:16] Pollinations flux: today's spending cap reached",
-      "[19:53:19] Pollinations zimage: today's spending cap reached",
-      "[19:53:19] Pollinations flux: today's spending cap reached",
-      "[19:53:21] Pollinations zimage: today's spending cap reached",
-      "[19:53:21] Pollinations flux: today's spending cap reached",
-      "[19:53:23] Pollinations zimage: today's spending cap reached",
-      "[19:53:23] Pollinations flux: today's spending cap reached",
-      "[19:53:28] Pollinations zimage: today's spending cap reached",
-      "[19:53:28] Pollinations flux: today's spending cap reached",
-      "[19:53:32] Pollinations zimage: today's spending cap reached",
-      "[19:53:32] Pollinations flux: today's spending cap reached",
-      "[19:53:34] Pollinations zimage: today's spending cap reached",
-      "[19:53:34] Pollinations flux: today's spending cap reached",
-      "[19:53:36] Pollinations zimage: today's spending cap reached",
-      "[19:53:36] Pollinations flux: today's spending cap reached",
-      "[19:53:39] Pollinations zimage: today's spending cap reached",
-      "[19:53:39] Pollinations flux: today's spending cap reached",
-      "[19:53:43] Pollinations zimage: today's spending cap reached",
-      "[19:53:43] Pollinations flux: today's spending cap reached",
-      "[19:53:47] Pollinations zimage: today's spending cap reached",
-      "[19:53:47] Pollinations flux: today's spending cap reached",
-      "[19:53:51] Pollinations zimage: today's spending cap reached",
-      "[19:53:51] Pollinations flux: today's spending cap reached",
-      "[19:53:54] Pollinations zimage: today's spending cap reached",
-      "[19:53:54] Pollinations flux: today's spending cap reached",
-      "[19:55:15] Standalone pictures: 16 drawn for 16 shots, animated",
-      "[19:55:50] Music: tension (The story centers on a deadly survival myth and dangerous dehydration, ending on an unresolved cliffhanger.)",
-      "[19:57:39] Speech check: 2.5 words/s (end 3.1), 3 missing, 1 extra words",
-      "[20:01:23] AI review: {'hook': 8, 'visual_match': 8, 'polish': 6, 'accuracy': 10} verdict=hold problems=['The hand in frame 3 is a major AI artifact that looks disturbing and unprofessional.', 'The visual style is inconsistent; while most frames look like claymation, frame 10 looks like shaving cream on sand, failing to clearly represent fog.']",
-      "[20:01:23] Quality check FAILED: Cactus Water: The Deadly Survival Myth (Part 1) -> ['voice speeds up at the end (2.4 -> 3.1 words/s)', 'AI review red flag (visual_match): frame 3: severely deformed hand with unnatural finger structure and missing joints; frame 10: the white substance looks like physical foam or clay rather than fog, creating a confusing visual', 'AI review: verdict hold (The hand in frame 3 is a major AI artifact that looks disturbing and unprofessional.; The visual style is inconsistent; while most frames look like claymation, frame 10 looks like shaving cream on sand, faili",
-      "[20:01:30] Speech check: 2.4 words/s (end 3.1), 0 missing, 0 extra words",
-      "[20:02:12] AI review: {'hook': 8, 'visual_match': 8, 'polish': 6, 'accuracy': 9} verdict=hold problems=['Frame 1 has a severe AI visual glitch with two bodies melted together in the silhouette.']",
-      "[20:02:12] Quality check FAILED: Can You Fall Through Earth? -> ['voice speeds up at the end (2.3 -> 3.1 words/s)', 'AI review red flag (visual_match): frame 1: AI glitch showing two human figures melted into a single silhouette with extra limbs/heads', 'AI review: verdict hold (Frame 1 has a severe AI visual glitch with two bodies melted together in the silhouette.)']",
-      "[20:02:12] Repairing 'Can You Fall Through Earth?' (attempt 1): ['voice speeds up at the end (2.3 -> 3.1 words/s)', 'AI review red flag (visual_match): frame 1: AI glitch showing two human figures melted into a single silhouette with extra limbs/heads', 'AI review: verdict hold (Frame 1 has a severe AI visual glitch with two bodies melted together in the silhouette.)']",
-      "[20:05:02] Script repaired (76 words). Hook: Could you actually fall through the Earth?",
-      "[20:06:46] Shot scenes rewritten to match the words",
-      "[20:06:55] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[20:06:59] Gemini voice: word timings matched 100% of the script",
-      "[20:06:59] Voice pauses tightened: 7 cut, 2.0s shorter",
-      "[20:06:59] Pollinations zimage: today's spending cap reached",
-      "[20:06:59] Pollinations flux: today's spending cap reached",
-      "[20:07:02] Pollinations zimage: today's spending cap reached",
-      "[20:07:02] Pollinations flux: today's spending cap reached",
-      "[20:07:05] Pollinations zimage: today's spending cap reached",
-      "[20:07:05] Pollinations flux: today's spending cap reached",
-      "[20:07:10] Pollinations zimage: today's spending cap reached",
-      "[20:07:10] Pollinations flux: today's spending cap reached",
-      "[20:07:12] Pollinations zimage: today's spending cap reached",
-      "[20:07:12] Pollinations flux: today's spending cap reached",
-      "[20:07:14] Pollinations zimage: today's spending cap reached",
-      "[20:07:14] Pollinations flux: today's spending cap reached",
-      "[20:07:18] Pollinations zimage: today's spending cap reached",
-      "[20:07:18] Pollinations flux: today's spending cap reached",
-      "[20:07:21] Pollinations zimage: today's spending cap reached",
-      "[20:07:21] Pollinations flux: today's spending cap reached",
-      "[20:07:25] Pollinations zimage: today's spending cap reached",
-      "[20:07:25] Pollinations flux: today's spending cap reached",
-      "[20:07:29] Pollinations zimage: today's spending cap reached",
-      "[20:07:29] Pollinations flux: today's spending cap reached",
-      "[20:07:33] Pollinations zimage: today's spending cap reached",
-      "[20:07:33] Pollinations flux: today's spending cap reached",
-      "[20:07:37] Pollinations zimage: today's spending cap reached",
-      "[20:07:37] Pollinations flux: today's spending cap reached",
-      "[20:07:40] Pollinations zimage: today's spending cap reached",
-      "[20:07:40] Pollinations flux: today's spending cap reached",
-      "[20:09:06] Standalone pictures: 13 drawn for 13 shots, animated",
-      "[20:09:53] Music: tension (The script emphasizes severe physical dangers like fatal rotation, crushing pressure, and brutal heat, building natural suspense around a dangerous fall.)",
-      "[20:11:57] Speech check: 2.2 words/s (end 2.3), 0 missing, 0 extra words",
-      "[20:12:21] AI review: {'hook': 8, 'visual_match': 6, 'polish': 5, 'accuracy': 7} verdict=hold problems=[\"The final frame's caption is incomplete ('REACHES ONLY SEVEN'), missing units like miles or kilometers.\", \"Frame 4 is a generic filler image of a sphere that doesn't relate to the topic.\", \"Frame 6 shows a generic Earth while talking about a 'fatal' event, lacking visual impact.\", 'Frame 11 is a highly inaccurate, exaggerated representation of the actual Kola Superdeep Borehole.']",
-      "[20:12:21] Quality check FAILED: Can You Fall Through Earth? -> [\"AI review: polish 5/10 (The final frame's caption is incomplete ('REACHES ONLY SEVEN'), missing units like miles or kilometers.; Frame 4 is a generic filler image of a sphere that doesn't relate to the topic.; Frame 6 shows a generic Earth while talking about a 'fatal' event, lacking visual impact.)\"]",
-      "[20:12:39] Posting: Cactus Water: The Deadly Survival Myth (Part 1)",
-      "[20:12:39] Buffer channels found: tiktok, instagram, youtube",
-      "[20:12:40]   tiktok: drafted (6b22f0b8c1701d6494a43686)",
-      "[20:12:41]   youtube: drafted (6b22f0b873b7df8d08985351)",
-      "[20:12:41]   instagram: drafted (6b22f0b95ee1b74468d6b01c)",
-      "[20:12:41] Posting: Can You Fall Through Earth?",
-      "[20:12:42]   tiktok: drafted (6b22f0bac1701d6494a4368a)",
-      "[20:12:42]   youtube: drafted (6b22f0ba3cd13139e9cc27a7)",
-      "[20:12:43]   instagram: drafted (6b22f0bb3cd13139e9cc27a8)",
-      "[20:12:43] Shorts Autopilot run 2026-12-16 20:12 UTC\n• Cactus Water: The Deadly Survival Myth (Part 1) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (2.4 -> 3.1 words/s); AI review red flag (visual_match): frame 3: severely deformed hand with unnatural finger structure and missing joints; frame 10: the white substance looks like physical foam or clay rather than fog, creating a confusing visual; AI review: verdict hold (The hand in frame 3 is a major AI artifact that looks disturbing and unprofessional.",
-      "[20:12:43] Insights: 49 posts tracked; views by platform {'instagram': 1124.0, 'tiktok': 4180.0, 'youtube': 98.0}; YouTube {'subscribers': 4, 'views': 101, 'videos': 11}"
+      "[20:45:18] Using the planned TikTok script",
+      "[20:45:18] TikTok video: Multiverse Physics: How Parallel Universes Work (trend: The Theoretical Physics of the Multiverse (Avengers Doomsday / Quantum Physics), 216 words)",
+      "[20:45:46] Voice: laptop Qwen3-TTS (Aiden), word timings matched 100% of the script",
+      "[20:45:46] Voice pauses tightened: 7 cut, 1.5s shorter",
+      "[20:49:23] Laptop clip 32 is almost still; animating its first frame instead",
+      "[20:58:58] Depth model loaded",
+      "[20:59:50] Laptop AI video clips used for 35 of 36 shots",
+      "[20:59:50] Standalone pictures: 36 drawn for 36 shots, animated",
+      "[20:59:54] Music: wonder (The script inspires profound scientific awe and mind-bending curiosity about the nature of reality and parallel universes.)",
+      "[21:04:00] Retrying a held video: Multiverse Theory: Are Other Versions of You Real? (Part 2)",
+      "[21:06:32] Shot scenes rewritten to match the words",
+      "[21:06:42] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[21:06:45] Gemini voice: word timings matched 97% of the script",
+      "[21:06:45] Voice pace evened: last quarter 2.6 -> 1.8 words/s (opening 1.7)",
+      "[21:06:45] Voice pauses tightened: 4 cut, 1.0s shorter",
+      "[21:06:46] Pollinations zimage: today's spending cap reached",
+      "[21:06:46] Pollinations flux: today's spending cap reached",
+      "[21:06:49] Pollinations zimage: today's spending cap reached",
+      "[21:06:49] Pollinations flux: today's spending cap reached",
+      "[21:06:51] Pollinations zimage: today's spending cap reached",
+      "[21:06:51] Pollinations flux: today's spending cap reached",
+      "[21:06:56] Pollinations zimage: today's spending cap reached",
+      "[21:06:56] Pollinations flux: today's spending cap reached",
+      "[21:07:00] Pollinations zimage: today's spending cap reached",
+      "[21:07:00] Pollinations flux: today's spending cap reached",
+      "[21:07:04] Pollinations zimage: today's spending cap reached",
+      "[21:07:04] Pollinations flux: today's spending cap reached",
+      "[21:07:08] Pollinations zimage: today's spending cap reached",
+      "[21:07:08] Pollinations flux: today's spending cap reached",
+      "[21:07:11] Pollinations zimage: today's spending cap reached",
+      "[21:07:11] Pollinations flux: today's spending cap reached",
+      "[21:07:15] Pollinations zimage: today's spending cap reached",
+      "[21:07:15] Pollinations flux: today's spending cap reached",
+      "[21:07:19] Pollinations zimage: today's spending cap reached",
+      "[21:07:19] Pollinations flux: today's spending cap reached",
+      "[21:07:23] Pollinations zimage: today's spending cap reached",
+      "[21:07:23] Pollinations flux: today's spending cap reached",
+      "[21:07:26] Pollinations zimage: today's spending cap reached",
+      "[21:07:26] Pollinations flux: today's spending cap reached",
+      "[21:07:31] Pollinations zimage: today's spending cap reached",
+      "[21:07:31] Pollinations flux: today's spending cap reached",
+      "[21:07:33] Pollinations zimage: today's spending cap reached",
+      "[21:07:33] Pollinations flux: today's spending cap reached",
+      "[21:08:48] Standalone pictures: 14 drawn for 14 shots, animated",
+      "[21:08:48] Music: mystery (same as Part 1)",
+      "[21:10:45] Speech check: 2.0 words/s (end 2.2), 1 missing, 2 extra words",
+      "[21:12:39] AI review: {'hook': 8, 'visual_match': 8, 'polish': 7, 'accuracy': 9} verdict=hold problems=['Frame 5 contains garbled AI-generated mathematical symbols and syntax on the blackboard.', 'Frame 8 features duplicate character models drawn on both sides of the central jar object.']",
+      "[21:12:39] Quality check FAILED: Multiverse Physics: How Parallel Universes Work -> ['AI review red flag (visual_match): frame 5: garbled letters or fake words drawn in the picture on the chalkboard; frame 8: the same main character twice in one picture', 'AI review: verdict hold (Frame 5 contains garbled AI-generated mathematical symbols and syntax on the blackboard.; Frame 8 features duplicate character models drawn on both sides of the central jar object.)']",
+      "[21:12:39] Repairing 'Multiverse Physics: How Parallel Universes Work' (attempt 1): ['AI review red flag (visual_match): frame 5: garbled letters or fake words drawn in the picture on the chalkboard; frame 8: the same main character twice in one picture', 'AI review: verdict hold (Frame 5 contains garbled AI-generated mathematical symbols and syntax on the blackboard.; Frame 8 features duplicate character models drawn on both sides of the central jar object.)']",
+      "[21:13:28] Script repair skipped: 'list' object has no attribute 'get'",
+      "[21:13:36] Voice: laptop Qwen3-TTS (Aiden), word timings matched 100% of the script",
+      "[21:13:36] Voice pauses tightened: 7 cut, 1.5s shorter",
+      "[21:17:14] Laptop clip 32 is almost still; animating its first frame instead",
+      "[21:27:45] Laptop AI video clips used for 35 of 36 shots",
+      "[21:27:45] Standalone pictures: 36 drawn for 36 shots, animated",
+      "[21:28:15] Music: wonder (The video explores profound scientific concepts and the awe-inspiring nature of parallel universes, matching the narrator's sense of wonder.)",
+      "[21:32:33] Speech check: 2.0 words/s (end 2.2), 1 missing, 2 extra words",
+      "[21:34:12] AI review: {'hook': 6, 'visual_match': 6, 'polish': 6, 'accuracy': 6} verdict=post problems=[]",
+      "[21:34:12] Quality check passed: Multiverse Physics: How Parallel Universes Work",
+      "[21:34:18] Speech check: 1.8 words/s (end 2.0), 2 missing, 2 extra words",
+      "[21:37:58] AI review: {'hook': 9, 'visual_match': 10, 'polish': 9, 'accuracy': 10} verdict=post problems=[]",
+      "[21:37:58] Quality check passed: Multiverse Theory: Are Other Versions of You Real? (Part 2)",
+      "[21:40:53] 20261216-2113-the-theoretical-physics-of-the-multivers-tiktok-r1.mp4: 83 MB is too big to host; re-encoded at 3005 kbps",
+      "[21:41:13] Posting: Multiverse Physics: How Parallel Universes Work",
+      "[21:41:14] Buffer channels found: tiktok, instagram, youtube",
+      "[21:41:25]   tiktok: posted (6b23057a95c98ae7d4a07737)",
+      "[21:41:25] Posting: Multiverse Theory: Are Other Versions of You Real? (Part 2)",
+      "[21:41:36]   tiktok: posted (6b230585d3b1d000f9e54339)",
+      "[21:41:37]   youtube: posted (6b230590255e67d267634361)",
+      "[21:41:48]   instagram: posted (6b230591607d38ae5a483aa8)",
+      "[21:41:48] Shorts Autopilot run 2026-12-16 21:37 UTC\n• Multiverse Physics: How Parallel Universes Work (tiktok)\n  posted: tiktok\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-2113-the-theoretical-physics-of-the-multivers-tiktok-r1.mp4\n• Multiverse Theory: Are Other Versions of You Real? (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-2106-the-theore",
+      "[21:41:49] Insights: 49 posts tracked; views by platform {'instagram': 1124.0, 'tiktok': 4785.0, 'youtube': 98.0}; YouTube {'subscribers': 4, 'views': 101, 'videos': 11}"
     ]
   },
   "standalone_count": 13,
@@ -1722,400 +1463,10 @@
   },
   "spend": {
     "date": "2026-12-16",
-    "cf_neurons": 75000,
+    "cf_neurons": 77800,
     "poll_usd": 0.25
   },
   "planned": {
-    "tiktok": {
-      "idea": {
-        "topic": "The Theoretical Physics of the Multiverse",
-        "trend": "The Theoretical Physics of the Multiverse (Avengers Doomsday / Quantum Physics)",
-        "hook_text": "The Multiverse Is Actually Real",
-        "sentences": [
-          {
-            "text": "The multiverse is real physics, not just comic books.",
-            "shots": [
-              {
-                "words": "The multiverse is real physics,",
-                "scene": "A glowing web of branching dimensional filaments spreading through an infinite dark void, illuminated by intense cyan energy, mystical and scientifically profound.",
-                "camera": "wide",
-                "fx": [
-                  "stars"
-                ]
-              },
-              {
-                "words": "not just comic books.",
-                "scene": "A vintage wooden drawing table with scattered blank sketchboards and artist ink jars, bathed in warm amber lamplight, nostalgic atmosphere.",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "multiverse physics"
-          },
-          {
-            "text": "By the end, you will see how reality splits every millisecond.",
-            "shots": [
-              {
-                "words": "By the end, you will see",
-                "scene": "A lone human silhouette standing before a massive glass observation window looking into a swirling cosmic vortex, dramatic backlighting.",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "how reality splits every millisecond.",
-                "scene": "A single drop of liquid splitting into thousands of floating droplets in zero gravity, backlit by pristine white light.",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "splitting particles"
-          },
-          {
-            "text": "In 1956, a young graduate student named Hugh Everett tackled quantum physics' biggest mystery.",
-            "shots": [
-              {
-                "words": "In 1956, a young graduate student named Hugh Everett",
-                "scene": "A young researcher in a tailored mid-century wool suit sitting at a heavy oak library desk surrounded by towering stacks of blank hardcovers, soft dusty sunbeams through tall Gothic windows.",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "tackled quantum physics' biggest mystery.",
-                "scene": "Complex equations being written rapidly on a massive slate chalkboard, illuminated by harsh white light.",
-                "camera": "extreme close-up",
-                "fx": []
-              }
-            ],
-            "visual": "chalkboard equations"
-          },
-          {
-            "text": "He had to resolve a paradox threatening the foundation of modern science.",
-            "shots": [
-              {
-                "words": "He had to resolve a paradox",
-                "scene": "A pair of hands rolling a pair of polished stone dice across a dark chalkboard surface, high contrast studio lighting.",
-                "camera": "top-down",
-                "fx": []
-              },
-              {
-                "words": "threatening the foundation of modern science.",
-                "scene": "Massive concrete laboratory pillars trembling slightly, surrounded by heavy copper coils and high-voltage vacuum tubes, tense atmosphere.",
-                "camera": "low angle",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "quantum physics laboratory"
-          },
-          {
-            "text": "Quantum experiments showed particles exist in multiple states at once until measured.",
-            "shots": [
-              {
-                "words": "Quantum experiments showed particles exist",
-                "scene": "A microscopic photon vibrating into three ghostly overlapping positions simultaneously inside a dark vacuum chamber, neon violet glow.",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "in multiple states at once until measured.",
-                "scene": "An eye pupil dilating intensely in extreme detail, reflecting a pinpoint burst of white illumination.",
-                "camera": "extreme close-up",
-                "fx": []
-              }
-            ],
-            "visual": "human eye pupil"
-          },
-          {
-            "text": "Leading physicists insisted that observation magically forces nature to pick just one path.",
-            "shots": [
-              {
-                "words": "Leading physicists insisted that observation",
-                "scene": "A circle of elderly academics in dark suits sitting in a dimly lit amphitheater, watching an empty demonstration podium.",
-                "camera": "wide",
-                "fx": [
-                  "smoke"
-                ]
-              },
-              {
-                "words": "magically forces nature to pick just one path.",
-                "scene": "A straight beam of coherent emerald laser light striking a dark prism and snapping sharply into a single line, mysterious mood.",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "laser prism experiment"
-          },
-          {
-            "text": "But Everett realized that sudden collapse was an arbitrary rule with no mathematical proof.",
-            "shots": [
-              {
-                "words": "But Everett realized that sudden collapse",
-                "scene": "A young scientist leaning back against an old wooden chalkboard, gripping a stick of chalk, looking upward in deep revelation.",
-                "camera": "low angle",
-                "fx": []
-              },
-              {
-                "words": "was an arbitrary rule with no mathematical proof.",
-                "scene": "A mathematical formula fading away into mist on a chalkboard under stark blue lighting.",
-                "camera": "macro",
-                "fx": [
-                  "smoke"
-                ]
-              }
-            ],
-            "visual": "fading chalkboard formulas"
-          },
-          {
-            "text": "Working with his advisor, he proposed a radical mathematical alternative.",
-            "shots": [
-              {
-                "words": "Working with his advisor,",
-                "scene": "Two scientists in 1950s attire debating over paper schematics in a warm lamp-lit office.",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "he proposed a radical mathematical alternative.",
-                "scene": "A fountain pen tip gliding smoothly across coarse parchment paper leaving a thick black ink wave pattern, overhead perspective.",
-                "camera": "top-down",
-                "fx": []
-              }
-            ],
-            "visual": "fountain pen writing"
-          },
-          {
-            "text": "What if the wave function of reality never collapses at all?",
-            "shots": [
-              {
-                "words": "What if the wave function",
-                "scene": "A vibrant blue electromagnetic ripple undulating across a dark rippling liquid surface, surreal and ethereal.",
-                "camera": "medium",
-                "fx": [
-                  "stars"
-                ]
-              },
-              {
-                "words": "of reality never collapses at all?",
-                "scene": "Two identical silhouettes facing opposite directions inside an infinite hall of mirrors, dark sci-fi aesthetic.",
-                "camera": "wide",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "hall of mirrors"
-          },
-          {
-            "text": "Instead, every time a quantum decision occurs, the entire universe branches in two.",
-            "shots": [
-              {
-                "words": "Instead, every time a quantum decision occurs,",
-                "scene": "A glowing atomic core suspended in absolute blackness, suddenly quivering with intense internal radiation.",
-                "camera": "macro",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "the entire universe branches in two.",
-                "scene": "A majestic spiral galaxy cleanly cleaving into two mirror-image duplicates that drift apart into the void.",
-                "camera": "extreme wide",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "galaxy splitting space"
-          },
-          {
-            "text": "In one branch, a radioactive atom decays and triggers a detector.",
-            "shots": [
-              {
-                "words": "In one branch, a radioactive atom decays",
-                "scene": "A tiny metallic cylinder emitting a faint emerald luminescence inside a thick glass containment bell.",
-                "camera": "close-up",
-                "fx": [
-                  "smoke"
-                ]
-              },
-              {
-                "words": "and triggers a detector.",
-                "scene": "A vintage industrial red warning light spinning rapidly on a concrete bunker wall, casting flashing crimson light.",
-                "camera": "low angle",
-                "fx": [
-                  "alarm"
-                ]
-              }
-            ],
-            "visual": "red warning strobe"
-          },
-          {
-            "text": "In an identical sister branch, that exact same atom remains completely stable.",
-            "shots": [
-              {
-                "words": "In an identical sister branch,",
-                "scene": "The exact same concrete bunker bathed in serene cool blue light, completely peaceful and silent.",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "that exact same atom remains completely stable.",
-                "scene": "The metallic cylinder sitting completely inert and dormant inside the glass bell jar under soft daylight.",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "quiet laboratory chamber"
-          },
-          {
-            "text": "Established physicists dismissed his paper, and Everett left academic research for defense work.",
-            "shots": [
-              {
-                "words": "Established physicists dismissed his paper,",
-                "scene": "A heavy wooden door slamming shut in a grand university corridor, casting long shadows across marble flooring.",
-                "camera": "wide",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "and Everett left academic research for defense work.",
-                "scene": "A man in a trench coat walking alone into a rainy nocturnal city street, taillights reflecting in wet asphalt.",
-                "camera": "wide",
-                "fx": [
-                  "storm"
-                ]
-              }
-            ],
-            "visual": "walking rainy street"
-          },
-          {
-            "text": "Decades later, quantum pioneer David Deutsch showed quantum computing relies on these parallel states.",
-            "shots": [
-              {
-                "words": "Decades later, quantum pioneer David Deutsch showed",
-                "scene": "A golden chandelier-like quantum processor hanging in a pristine white laboratory, intricate spiraling copper tubes and gold plates.",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "quantum computing relies on these parallel states.",
-                "scene": "Superconducting microchips emitting pulsing fiber-optic signals in total darkness, awe-inspiring technology.",
-                "camera": "extreme close-up",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "quantum computer chandelier"
-          },
-          {
-            "text": "While interpretations are still debated, many physicists now consider Many-Worlds a serious reality.",
-            "shots": [
-              {
-                "words": "While interpretations are still debated,",
-                "scene": "Intricate laser grids intersecting inside a cryogenic cylinder, creating crystalline patterns of pure light.",
-                "camera": "close-up",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "many physicists now consider Many-Worlds a serious reality.",
-                "scene": "Multiple translucent copies of the same quantum machine superimposed over each other, vibrating in parallel.",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "superconducting microchip laser"
-          },
-          {
-            "text": "Your life is not a single thread moving forward in time.",
-            "shots": [
-              {
-                "words": "Your life is not a single thread",
-                "scene": "A single golden rope fraying into dozens of delicate shimmering strands in front of a dark void.",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "moving forward in time.",
-                "scene": "A figure standing at a crossroads of glowing illuminated pathways branching off into a dense dark forest.",
-                "camera": "wide",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "branching glowing path"
-          },
-          {
-            "text": "You are navigating an endless forest of simultaneously existing timelines.",
-            "shots": [
-              {
-                "words": "You are navigating an endless forest",
-                "scene": "An aerial view of an infinite glowing root network spreading across a dark continent like lightning.",
-                "camera": "top-down",
-                "fx": [
-                  "stars"
-                ]
-              },
-              {
-                "words": "of simultaneously existing timelines.",
-                "scene": "A human face reflected into an infinite repeating prism of subtle variations and distinct expressions.",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "infinite mirror reflection"
-          },
-          {
-            "text": "If every possible version of you exists, which one is the real you?",
-            "shots": [
-              {
-                "words": "If every possible version of you exists,",
-                "scene": "A solitary human silhouette standing at the center of an ocean of stars, surrounded by faint parallel shadows.",
-                "camera": "wide",
-                "fx": [
-                  "stars"
-                ]
-              },
-              {
-                "words": "which one is the real you?",
-                "scene": "An intense, direct gaze of a person staring directly into the camera lens in dramatic split-lighting, questioning and mysterious.",
-                "camera": "extreme close-up",
-                "fx": []
-              }
-            ],
-            "visual": "dramatic human eye"
-          }
-        ],
-        "title": "Multiverse Physics: How Parallel Universes Work",
-        "caption": "Is the multiverse real? Here is the true scientific history behind Hugh Everett and Many-Worlds quantum physics. If parallel universes exist, what do you think another version of you is doing right now?",
-        "hashtags": [
-          "#multiverse",
-          "#quantumphysics",
-          "#sciencefacts",
-          "#paralleluniverse"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "#ScienceTok",
-            "#MarvelFacts",
-            "#Physics",
-            "#LearnOnTikTok"
-          ]
-        }
-      },
-      "date": "2026-12-15T23:49"
-    },
     "episode": {
       "n": 4,
       "ep": {
