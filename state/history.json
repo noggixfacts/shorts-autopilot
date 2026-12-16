@@ -23,7 +23,8 @@
     "Predictive Car Safety Systems",
     "Giant Squid: The Real Kraken",
     "The Theoretical Physics of the Multiverse",
-    "Signal from Tomorrow ep 3"
+    "Signal from Tomorrow ep 3",
+    "Hole Through Earth Physics"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -479,6 +480,40 @@
       "quality": [
         "voice speeds up at the end (1.6 -> 3.0 words/s)"
       ]
+    },
+    {
+      "date": "2026-12-16T19:17",
+      "kind": "scratch",
+      "title": "Earth Hole: Why You'd Never Survive",
+      "topic": "Hole Through Earth Physics",
+      "file": "20261216-1853-hole-through-earth-physics.mp4",
+      "results": {
+        "tiktok": "ok:6b22e3b23cd13139e9c7ac82",
+        "youtube": "ok:6b22e3b26cc3958aef050eaa",
+        "instagram": "ok:6b22e3b3c1701d64949ffd99"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "voice speeds up at the end (2.6 -> 3.2 words/s)",
+        "AI review: visual_match 2/10, polish 5/10, accuracy 4/10 (pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater; Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.; The narrative flow is disjointed and the imagery feels random.)"
+      ]
+    },
+    {
+      "date": "2026-12-16T19:17",
+      "kind": "scratch",
+      "title": "Multiverse Theory: Are Other Versions of You Real? (Part 2)",
+      "topic": "The Theoretical Physics of the Multiverse",
+      "file": "20261216-1859-the-theoretical-physics-of-the-multivers-r3.mp4",
+      "results": {
+        "tiktok": "ok:6b22e3b43cd13139e9c7acae",
+        "youtube": "ok:6b22e3b56cc3958aef050eb4",
+        "instagram": "ok:6b22e3b56cc3958aef050ff9"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "voice speeds up at the end (2.0 -> 3.1 words/s)",
+        "AI review: visual_match 3/10 (pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit; The first two frames use generic imagery that doesn't match the specific claims of the text.; The final four frames use the exact same generic galaxy image, ignoring the changing captions.)"
+      ]
     }
   ],
   "story": {
@@ -513,8 +548,221 @@
   },
   "held": [
     {
-      "title": "Multiverse Theory: Are Other Versions of You Real? (Part 2)",
+      "title": "Earth Hole: Why You'd Never Survive",
       "tries": 0,
+      "recipe": {
+        "kind": "scratch",
+        "idea": {
+          "topic": "Hole Through Earth Physics",
+          "hook_text": "You can't fall through Earth",
+          "sentences": [
+            {
+              "text": "You can't fall through the Earth.",
+              "shots": [
+                {
+                  "words": "You can't fall through the Earth",
+                  "scene": "First-person view standing at the edge of a dark, perfectly round shaft cutting through the ground",
+                  "camera": "extreme wide",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "earth hole pov"
+            },
+            {
+              "text": "First, the core's pressure is more crushing than the deepest ocean.",
+              "shots": [
+                {
+                  "words": "First, the core's pressure is",
+                  "scene": "A heavy metal sphere slowly buckling and collapsing under an invisible force",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "more crushing than the deepest ocean",
+                  "scene": "A deep-sea submersible descending into a pitch-black abyssal plain",
+                  "camera": "wide",
+                  "fx": [
+                    "smoke"
+                  ]
+                }
+              ],
+              "visual": "ocean abyss"
+            },
+            {
+              "text": "You’d hit terminal velocity, then slow as gravity fades.",
+              "shots": [
+                {
+                  "words": "You’d hit terminal velocity",
+                  "scene": "First-person plummet through a glowing rock tunnel, walls blurring into orange streaks",
+                  "camera": "extreme close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "then slow as gravity fades",
+                  "scene": "The POV slows down, drifting weightlessly past a glowing molten core",
+                  "camera": "medium",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "falling tunnel"
+            },
+            {
+              "text": "But the real killer is the spin.",
+              "shots": [
+                {
+                  "words": "But the real killer is the spin",
+                  "scene": "Earth rotating in space with a straight white line drilled through its center",
+                  "camera": "extreme wide",
+                  "fx": [
+                    "stars"
+                  ]
+                }
+              ],
+              "visual": "rotating earth"
+            },
+            {
+              "text": "Because Earth rotates, you wouldn't fall straight.",
+              "shots": [
+                {
+                  "words": "Because Earth rotates, you wouldn't fall straight",
+                  "scene": "A small metal ball spiraling wildly inside a clear glass tube",
+                  "camera": "medium",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "spiral motion"
+            },
+            {
+              "text": "You’d hit the wall like a bullet.",
+              "shots": [
+                {
+                  "words": "You’d hit the wall like a bullet",
+                  "scene": "A metal projectile smashing into a concrete wall, debris exploding outward",
+                  "camera": "macro",
+                  "fx": [
+                    "sparks"
+                  ]
+                }
+              ],
+              "visual": "high speed impact"
+            },
+            {
+              "text": "The Coriolis effect slams you sideways at thousands of miles per hour.",
+              "shots": [
+                {
+                  "words": "The Coriolis effect slams you sideways",
+                  "scene": "A dark silhouette of a person flattened against a curved rock wall",
+                  "camera": "wide",
+                  "fx": [
+                    "smoke"
+                  ]
+                },
+                {
+                  "words": "at thousands of miles per hour",
+                  "scene": "Blurry streaks of grey rock rushing past a stationary object",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "impact silhouette"
+            },
+            {
+              "text": "This is why our deepest holes barely scratch the crust.",
+              "shots": [
+                {
+                  "words": "This is why our deepest holes barely scratch the crust",
+                  "scene": "A rusted Soviet drilling rig standing on a frozen, barren tundra",
+                  "camera": "low angle",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "drilling rig"
+            },
+            {
+              "text": "Send this to anyone planning a commute through the core.",
+              "shots": [
+                {
+                  "words": "Send this to anyone planning a commute through the core",
+                  "scene": "A thumb tapping a glowing share button on a smartphone screen",
+                  "camera": "extreme close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "phone share"
+            },
+            {
+              "text": "You can't fall through the Earth.",
+              "shots": [
+                {
+                  "words": "You can't fall through the Earth",
+                  "scene": "A heavy steel plate being welded shut over a dark hole in the ground",
+                  "camera": "extreme wide",
+                  "fx": [
+                    "storm"
+                  ]
+                }
+              ],
+              "visual": "sealed hole"
+            }
+          ],
+          "title": "Earth Hole: Why You'd Never Survive",
+          "caption": "What happens if you fall through Earth? The answer is faster and flatter than you think.",
+          "hashtags": [
+            "physics",
+            "earth",
+            "gravity",
+            "whatif",
+            "science"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "physicsfacts",
+              "whatif",
+              "sciencetok",
+              "learnontiktok"
+            ],
+            "youtube": [
+              "physics",
+              "science"
+            ],
+            "instagram": [
+              "physicsfun",
+              "earthscience",
+              "sciencefacts",
+              "spacelovers"
+            ]
+          },
+          "hook_checked": true
+        },
+        "ep": null,
+        "used": [],
+        "seed_shift": 0
+      },
+      "problems": [
+        "voice speeds up at the end (2.6 -> 3.2 words/s)",
+        "AI review: visual_match 2/10, polish 5/10, accuracy 4/10 (pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater; Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.; The narrative flow is disjointed and the imagery feels random.)"
+      ],
+      "date": "2026-12-16T19:17"
+    },
+    {
+      "title": "Multiverse Theory: Are Other Versions of You Real? (Part 2)",
+      "tries": 1,
       "recipe": {
         "kind": "scratch",
         "idea": {
@@ -712,23 +960,25 @@
           "music": "mystery"
         },
         "used": [],
-        "seed_shift": 3000
+        "seed_shift": 6000
       },
       "problems": [
-        "voice speeds up at the end (1.6 -> 3.0 words/s)"
+        "voice speeds up at the end (2.0 -> 3.1 words/s)",
+        "AI review: visual_match 3/10 (pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit; The first two frames use generic imagery that doesn't match the specific claims of the text.; The final four frames use the exact same generic galaxy image, ignoring the changing captions.)"
       ],
-      "date": "2026-12-16T17:43"
+      "date": "2026-12-16T19:17"
     }
   ],
   "last_run": {
-    "time": "2026-12-16T17:43",
-    "mode": "auto",
+    "time": "2026-12-16T19:17",
+    "mode": "scratch",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-16 17:42 UTC",
-      "• Multiverse Theory: Are Other Versions of You Real? (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (1.6 -> 3.0 words/s)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-1734-the-theoretical-physics-of-the-multivers-r2.mp4",
-      "Paid pictures today: Cloudflare ~55,600 neurons (~$0.50), Pollinations ~$0.25"
+      "Shorts Autopilot run 2026-12-16 19:16 UTC",
+      "• Earth Hole: Why You'd Never Survive (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (2.6 -> 3.2 words/s); AI review: visual_match 2/10, polish 5/10, accuracy 4/10 (pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater; Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.; The narrative flow is disjointed and the imagery feels random.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-1853-hole-through-earth-physics.mp4",
+      "• Multiverse Theory: Are Other Versions of You Real? (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (2.0 -> 3.1 words/s); AI review: visual_match 3/10 (pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit; The first two frames use generic imagery that doesn't match the specific claims of the text.; The final four frames use the exact same generic galaxy image, ignoring the changing captions.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-1859-the-theoretical-physics-of-the-multivers-r3.mp4",
+      "Paid pictures today: Cloudflare ~60,000 neurons (~$0.55), Pollinations ~$0.25"
     ],
     "insights": [
       "instagram: 15 posts, reactions 20, comments 0, engagementRate 90.52, views 1112, shares 2, saves 5, totalTimeWatched 131.27, averageTimeWatched 122.6, reach 975",
@@ -741,464 +991,497 @@
       "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
     ],
     "log": [
-      "[17:18:31] Two-parter: making Part 2 of The Multiverse Mystery",
-      "[17:18:39] Voice: laptop Qwen3-TTS (Aiden), word timings matched 97% of the script",
-      "[17:18:39] Voice pauses tightened: 4 cut, 1.0s shorter",
-      "[17:18:57] Pollinations zimage: today's spending cap reached",
-      "[17:19:02] Pollinations zimage: today's spending cap reached",
-      "[17:19:02] Pollinations flux: today's spending cap reached",
-      "[17:19:06] Pollinations zimage: today's spending cap reached",
-      "[17:19:06] Pollinations flux: today's spending cap reached",
-      "[17:19:10] Pollinations zimage: today's spending cap reached",
-      "[17:19:10] Pollinations flux: today's spending cap reached",
-      "[17:19:15] Pollinations zimage: today's spending cap reached",
-      "[17:19:15] Pollinations flux: today's spending cap reached",
-      "[17:19:19] Pollinations zimage: today's spending cap reached",
-      "[17:19:19] Pollinations flux: today's spending cap reached",
-      "[17:19:23] Pollinations zimage: today's spending cap reached",
-      "[17:19:23] Pollinations flux: today's spending cap reached",
-      "[17:19:25] Picture came out blank or almost black; drawing it again",
-      "[17:19:25] Pollinations zimage: today's spending cap reached",
-      "[17:19:25] Pollinations flux: today's spending cap reached",
-      "[17:19:29] Pollinations zimage: today's spending cap reached",
-      "[17:19:29] Pollinations flux: today's spending cap reached",
-      "[17:19:33] Pollinations zimage: today's spending cap reached",
-      "[17:19:33] Pollinations flux: today's spending cap reached",
-      "[17:19:37] Pollinations zimage: today's spending cap reached",
-      "[17:19:37] Pollinations flux: today's spending cap reached",
-      "[17:19:43] Depth model loaded",
-      "[17:20:47] Standalone pictures: 14 drawn for 14 shots, animated",
-      "[17:20:47] Music: mystery (same as Part 1)",
-      "[17:22:16] Speech check: 2.1 words/s (end 2.7), 2 missing, 2 extra words",
-      "[17:27:44] AI review: {'hook': 8, 'visual_match': 8, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
-      "[17:27:44] Quality check FAILED: Multiverse Theory: Are Other Versions of You Real? (Part 2) -> ['voice speeds up at the end (2.0 -> 2.7 words/s)']",
-      "[17:27:44] Repairing 'Multiverse Theory: Are Other Versions of You Real? (Part 2)' (attempt 1): ['voice speeds up at the end (2.0 -> 2.7 words/s)']",
-      "[17:27:46] Voice: laptop Qwen3-TTS (Aiden), word timings matched 97% of the script",
-      "[17:27:46] Voice pauses tightened: 4 cut, 1.0s shorter",
-      "[17:27:46] Pollinations zimage: today's spending cap reached",
-      "[17:27:46] Pollinations flux: today's spending cap reached",
-      "[17:27:49] Pollinations zimage: today's spending cap reached",
-      "[17:27:49] Pollinations flux: today's spending cap reached",
-      "[17:27:52] Pollinations zimage: today's spending cap reached",
-      "[17:27:52] Pollinations flux: today's spending cap reached",
-      "[17:27:54] Pollinations zimage: today's spending cap reached",
-      "[17:27:54] Pollinations flux: today's spending cap reached",
-      "[17:27:58] Pollinations zimage: today's spending cap reached",
-      "[17:27:58] Pollinations flux: today's spending cap reached",
-      "[17:28:01] Pollinations zimage: today's spending cap reached",
-      "[17:28:01] Pollinations flux: today's spending cap reached",
-      "[17:28:05] Pollinations zimage: today's spending cap reached",
-      "[17:28:05] Pollinations flux: today's spending cap reached",
-      "[17:28:10] Pollinations zimage: today's spending cap reached",
-      "[17:28:10] Pollinations flux: today's spending cap reached",
-      "[17:28:12] Pollinations zimage: today's spending cap reached",
-      "[17:28:12] Pollinations flux: today's spending cap reached",
-      "[17:28:16] Pollinations zimage: today's spending cap reached",
-      "[17:28:16] Pollinations flux: today's spending cap reached",
-      "[17:28:19] Pollinations zimage: today's spending cap reached",
-      "[17:28:19] Pollinations flux: today's spending cap reached",
-      "[17:28:20] Pollinations zimage: today's spending cap reached",
-      "[17:28:20] Pollinations flux: today's spending cap reached",
-      "[17:28:23] Pollinations zimage: today's spending cap reached",
-      "[17:28:23] Pollinations flux: today's spending cap reached",
-      "[17:28:26] Pollinations zimage: today's spending cap reached",
-      "[17:28:26] Pollinations flux: today's spending cap reached",
-      "[17:29:34] Standalone pictures: 14 drawn for 14 shots, animated",
-      "[17:29:34] Music: mystery (same as Part 1)",
-      "[17:31:04] Speech check: 2.1 words/s (end 2.7), 2 missing, 2 extra words",
-      "[17:33:57] AI review: {'hook': 6, 'visual_match': 6, 'polish': 6, 'accuracy': 6} verdict=hold problems=['AI-generated gibberish equations on the blackboard in frame 3', 'Missing lower subtitle text across frames 4 through 6']",
-      "[17:33:57] Quality check FAILED: Multiverse Theory: Are Other Versions of You Real? (Part 2) -> ['voice speeds up at the end (2.0 -> 2.7 words/s)', 'AI review red flag (visual_match): frame 3: garbled symbols and pseudo-mathematical text drawn on the board', 'AI review: verdict hold (AI-generated gibberish equations on the blackboard in frame 3; Missing lower subtitle text across frames 4 through 6)']",
-      "[17:33:57] Repairing 'Multiverse Theory: Are Other Versions of You Real? (Part 2)' (attempt 2): ['voice speeds up at the end (2.0 -> 2.7 words/s)', 'AI review red flag (visual_match): frame 3: garbled symbols and pseudo-mathematical text drawn on the board', 'AI review: verdict hold (AI-generated gibberish equations on the blackboard in frame 3; Missing lower subtitle text across frames 4 through 6)']",
-      "[17:34:14] Script repaired (72 words). Hook: Another version of you exists right now.",
-      "[17:34:56] Shot scenes rewritten to match the words",
-      "[17:35:07] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[17:35:09] Gemini voice: trimmed extra speech ('But' at the start, 0 words at the end)",
-      "[17:35:10] Gemini voice: word timings matched 97% of the script",
-      "[17:35:10] Voice pauses tightened: 6 cut, 1.9s shorter",
-      "[17:35:10] Pollinations zimage: today's spending cap reached",
-      "[17:35:10] Pollinations flux: today's spending cap reached",
-      "[17:35:12] Pollinations zimage: today's spending cap reached",
-      "[17:35:12] Pollinations flux: today's spending cap reached",
-      "[17:35:16] Pollinations zimage: today's spending cap reached",
-      "[17:35:16] Pollinations flux: today's spending cap reached",
-      "[17:35:18] Pollinations zimage: today's spending cap reached",
-      "[17:35:18] Pollinations flux: today's spending cap reached",
-      "[17:35:23] Pollinations zimage: today's spending cap reached",
-      "[17:35:23] Pollinations flux: today's spending cap reached",
-      "[17:35:26] Pollinations zimage: today's spending cap reached",
-      "[17:35:26] Pollinations flux: today's spending cap reached",
-      "[17:35:28] Pollinations zimage: today's spending cap reached",
-      "[17:35:28] Pollinations flux: today's spending cap reached",
-      "[17:35:31] Pollinations zimage: today's spending cap reached",
-      "[17:35:31] Pollinations flux: today's spending cap reached",
-      "[17:35:34] Pollinations zimage: today's spending cap reached",
-      "[17:35:34] Pollinations flux: today's spending cap reached",
-      "[17:35:38] Pollinations zimage: today's spending cap reached",
-      "[17:35:38] Pollinations flux: today's spending cap reached",
-      "[17:35:41] Pollinations zimage: today's spending cap reached",
-      "[17:35:41] Pollinations flux: today's spending cap reached",
-      "[17:35:44] Pollinations zimage: today's spending cap reached",
-      "[17:35:44] Pollinations flux: today's spending cap reached",
-      "[17:35:46] Pollinations zimage: today's spending cap reached",
-      "[17:35:46] Pollinations flux: today's spending cap reached",
-      "[17:35:50] Pollinations zimage: today's spending cap reached",
-      "[17:35:50] Pollinations flux: today's spending cap reached",
-      "[17:37:07] Standalone pictures: 14 drawn for 14 shots, animated",
-      "[17:37:07] Music: mystery (same as Part 1)",
-      "[17:38:56] Speech check: 1.8 words/s (end 3.0), 2 missing, 2 extra words",
-      "[17:42:44] AI review: {'hook': 6, 'visual_match': 7, 'polish': 7, 'accuracy': 7} verdict=post problems=[]",
-      "[17:42:44] Quality check FAILED: Multiverse Theory: Are Other Versions of You Real? (Part 2) -> ['voice speeds up at the end (1.6 -> 3.0 words/s)']",
-      "[17:43:00] Posting: Multiverse Theory: Are Other Versions of You Real? (Part 2)",
-      "[17:43:01] Buffer channels found: tiktok, instagram, youtube",
-      "[17:43:01]   tiktok: drafted (6b22cda52c4d4e4a72e42b48)",
-      "[17:43:01]   youtube: drafted (6b22cda55d022a505aaa413d)",
-      "[17:43:02]   instagram: drafted (6b22cda61ef302c1842f5cad)",
-      "[17:43:02] Shorts Autopilot run 2026-12-16 17:42 UTC\n• Multiverse Theory: Are Other Versions of You Real? (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (1.6 -> 3.0 words/s)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-1734-the-theoretical-physics-of-the-multivers-r2.mp4\nPaid pictures today: Cloudflare ~55,600 neurons (~$0.50), Pollinations ~$0.25",
-      "[17:43:03] Insights: 49 posts tracked; views by platform {'instagram': 1112.0, 'tiktok': 4180.0, 'youtube': 98.0}; YouTube {'subscribers': 4, 'views': 101, 'videos': 11}"
+      "[18:42:27] Trends on TikTok (today's real trend data): ['The History and Science of Photography', 'Ancient Mythology and Epic Origins', 'The Physics of Space and Sci-Fi Reality', 'The Evolution of Visual Effects (VFX) Technology', 'Desert Ecology and Survival Science', 'The History of Video Game Engineering', 'The Psychology of Heroic Archetypes', 'The Science of Cinematic Soundscapes']",
+      "[18:42:27] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[18:43:45] AI answer from gemma",
+      "[18:43:45] Trends on Instagram Reels (today's real trend data): [\"The Evolution of the Internet's Address System\", 'The Science of Landscape Photography', 'The Economics of Global Cinema', \"The Psychology of the 'Epic' Narrative\", 'The History of E-Commerce Logistics', 'The Architecture of Modern Mythology', 'The History of Investment Philosophy']",
+      "[18:45:34] AI answer from gemma",
+      "[18:45:34] Cross-platform picks: The Secret Logic of Domain Names (YT 8/TT 7/IG 9); The Real Science of Desert Survival (YT 9/TT 9/IG 8); The 'Hole Through Earth' Thought Experiment (YT 10/TT 8/IG 8); The Physics of Undersea Power Cables (YT 10/TT 8/IG 7); The Psychology of the 'Hero's Journey' (YT 7/TT 9/IG 9); The Evolution of Light Capture (YT 8/TT 8/IG 9)",
+      "[18:50:36] AI answer from gemma",
+      "[18:50:36] Writers' room: 3 standalone drafts (groq, openrouter, gemma); judge picked openrouter (scores {1: 43.0, 2: 75.0, 3: 62.0}): It uses a counter-intuitive hook and visceral imagery (the 'slam') to create tension, ending with a perfect loop that mirrors the channel's successful physics-based content.",
+      "[18:53:10] AI answer from gemma",
+      "[18:53:10] Editor pass applied (85 words). Hook: You can't fall through the Earth.",
+      "[18:53:10] Scratch topic: Hole Through Earth Physics",
+      "[18:53:24] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[18:53:26] Gemini voice: word timings matched 96% of the script",
+      "[18:53:26] Voice pauses tightened: 5 cut, 0.7s shorter",
+      "[18:53:27] Pollinations zimage: today's spending cap reached",
+      "[18:53:27] Pollinations flux: today's spending cap reached",
+      "[18:53:30] Pollinations zimage: today's spending cap reached",
+      "[18:53:30] Pollinations flux: today's spending cap reached",
+      "[18:53:34] Pollinations zimage: today's spending cap reached",
+      "[18:53:34] Pollinations flux: today's spending cap reached",
+      "[18:53:37] Pollinations zimage: today's spending cap reached",
+      "[18:53:37] Pollinations flux: today's spending cap reached",
+      "[18:53:41] Pollinations zimage: today's spending cap reached",
+      "[18:53:41] Pollinations flux: today's spending cap reached",
+      "[18:53:44] Pollinations zimage: today's spending cap reached",
+      "[18:53:44] Pollinations flux: today's spending cap reached",
+      "[18:53:49] Pollinations zimage: today's spending cap reached",
+      "[18:53:49] Pollinations flux: today's spending cap reached",
+      "[18:53:51] Pollinations zimage: today's spending cap reached",
+      "[18:53:51] Pollinations flux: today's spending cap reached",
+      "[18:53:54] Pollinations zimage: today's spending cap reached",
+      "[18:53:54] Pollinations flux: today's spending cap reached",
+      "[18:53:57] Pollinations zimage: today's spending cap reached",
+      "[18:53:57] Pollinations flux: today's spending cap reached",
+      "[18:54:00] Pollinations zimage: today's spending cap reached",
+      "[18:54:00] Pollinations flux: today's spending cap reached",
+      "[18:54:04] Pollinations zimage: today's spending cap reached",
+      "[18:54:04] Pollinations flux: today's spending cap reached",
+      "[18:54:07] Pollinations zimage: today's spending cap reached",
+      "[18:54:07] Pollinations flux: today's spending cap reached",
+      "[18:54:09] Depth model loaded",
+      "[18:54:58] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[18:58:04] AI answer from gemma",
+      "[18:58:04] Music: tension (The script emphasizes the lethal danger and intense physical forces of the Earth, requiring a suspenseful tone to match the survival theme.)",
+      "[18:59:13] Retrying a held video: Multiverse Theory: Are Other Versions of You Real? (Part 2)",
+      "[18:59:23] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[18:59:24] Gemini voice: word timings matched 97% of the script",
+      "[18:59:25] Voice pauses tightened: 5 cut, 0.8s shorter",
+      "[18:59:25] Pollinations zimage: today's spending cap reached",
+      "[18:59:25] Pollinations flux: today's spending cap reached",
+      "[18:59:28] Pollinations zimage: today's spending cap reached",
+      "[18:59:28] Pollinations flux: today's spending cap reached",
+      "[18:59:32] Pollinations zimage: today's spending cap reached",
+      "[18:59:32] Pollinations flux: today's spending cap reached",
+      "[18:59:36] Pollinations zimage: today's spending cap reached",
+      "[18:59:36] Pollinations flux: today's spending cap reached",
+      "[18:59:39] Pollinations zimage: today's spending cap reached",
+      "[18:59:39] Pollinations flux: today's spending cap reached",
+      "[18:59:43] Pollinations zimage: today's spending cap reached",
+      "[18:59:43] Pollinations flux: today's spending cap reached",
+      "[18:59:45] Pollinations zimage: today's spending cap reached",
+      "[18:59:45] Pollinations flux: today's spending cap reached",
+      "[18:59:48] Pollinations zimage: today's spending cap reached",
+      "[18:59:48] Pollinations flux: today's spending cap reached",
+      "[18:59:53] Pollinations zimage: today's spending cap reached",
+      "[18:59:53] Pollinations flux: today's spending cap reached",
+      "[18:59:56] Pollinations zimage: today's spending cap reached",
+      "[18:59:56] Pollinations flux: today's spending cap reached",
+      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[18:59:56] Pollinations zimage: today's spending cap reached",
+      "[18:59:56] Pollinations flux: today's spending cap reached",
+      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[18:59:56] Pollinations zimage: today's spending cap reached",
+      "[18:59:56] Pollinations flux: today's spending cap reached",
+      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[18:59:56] Pollinations zimage: today's spending cap reached",
+      "[18:59:56] Pollinations flux: today's spending cap reached",
+      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[18:59:56] Pollinations zimage: today's spending cap reached",
+      "[18:59:56] Pollinations flux: today's spending cap reached",
+      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[18:59:56] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[19:00:45] Standalone pictures: 9 drawn for 14 shots, animated",
+      "[19:00:45] Music: mystery (same as Part 1)",
+      "[19:02:00] Speech check: 2.7 words/s (end 3.2), 3 missing, 2 extra words",
+      "[19:03:38] AI answer from gemma",
+      "[19:03:38] AI review: {'hook': 7, 'visual_match': 2, 'polish': 5, 'accuracy': 4} verdict=hold problems=[\"pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater\", 'Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.', 'The narrative flow is disjointed and the imagery feels random.']",
+      "[19:03:38] Quality check FAILED: Earth Hole: Why You'd Never Survive -> ['voice speeds up at the end (2.6 -> 3.2 words/s)', \"AI review: visual_match 2/10, polish 5/10, accuracy 4/10 (pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater; Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.; The narrative flow is disjointed and the imagery feels random.)\"]",
+      "[19:03:38] Repairing 'Earth Hole: Why You'd Never Survive' (attempt 1): ['voice speeds up at the end (2.6 -> 3.2 words/s)', \"AI review: visual_match 2/10, polish 5/10, accuracy 4/10 (pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater; Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.; The narrative flow is disjointed and the imagery feels random.)\"]",
+      "[19:08:38] AI answer from groq",
+      "[19:08:38] Script repaired (94 words). Hook: You can’t fall straight through the planet.",
+      "[19:10:06] AI answer from gemma",
+      "[19:10:06] Shot scenes rewritten to match the words",
+      "[19:10:16] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[19:10:18] Gemini voice: word timings matched 99% of the script",
+      "[19:10:18] Voice pauses tightened: 7 cut, 1.8s shorter",
+      "[19:10:18] Pollinations zimage: today's spending cap reached",
+      "[19:10:18] Pollinations flux: today's spending cap reached",
+      "[19:10:18] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[19:10:18] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[19:10:18] Pollinations zimage: today's spending cap reached",
+      "[19:10:18] Pollinations flux: today's spending cap reached",
+      "[19:10:18] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[19:10:18] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[19:10:18] Pollinations zimage: today's spending cap reached",
+      "[19:10:18] Pollinations flux: today's spending cap reached",
+      "[19:10:18] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[19:10:18] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[19:10:18] No pictures could be drawn (allowance used up or service down); using stock footage",
+      "[19:10:18] Repair attempt failed: no AI pictures available; video postponed to the next run",
+      "[19:10:23] Speech check: 2.2 words/s (end 3.1), 2 missing, 2 extra words",
+      "[19:11:43] All AI providers busy; waiting 60s for one more round",
+      "[19:14:21] AI answer from gemma",
+      "[19:14:21] AI review: {'hook': 6, 'visual_match': 3, 'polish': 9, 'accuracy': 10} verdict=hold problems=[\"pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit\", \"The first two frames use generic imagery that doesn't match the specific claims of the text.\", 'The final four frames use the exact same generic galaxy image, ignoring the changing captions.']",
+      "[19:14:21] Quality check FAILED: Multiverse Theory: Are Other Versions of You Real? (Part 2) -> ['voice speeds up at the end (2.0 -> 3.1 words/s)', \"AI review: visual_match 3/10 (pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit; The first two frames use generic imagery that doesn't match the specific claims of the text.; The final four frames use the exact same generic galaxy image, ignoring the changing captions.)\"]",
+      "[19:14:21] Repairing 'Multiverse Theory: Are Other Versions of You Real? (Part 2)' (attempt 1): ['voice speeds up at the end (2.0 -> 3.1 words/s)', \"AI review: visual_match 3/10 (pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit; The first two frames use generic imagery that doesn't match the specific claims of the text.; The final four frames use the exact same generic galaxy image, ignoring the changing captions.)\"]",
+      "[19:16:35] AI answer from gemma",
+      "[19:16:35] Shot scenes rewritten to match the words",
+      "[19:16:45] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[19:16:47] Gemini voice: word timings matched 97% of the script",
+      "[19:16:47] Voice pauses tightened: 5 cut, 0.9s shorter",
+      "[19:16:47] Pollinations zimage: today's spending cap reached",
+      "[19:16:47] Pollinations flux: today's spending cap reached",
+      "[19:16:47] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[19:16:47] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[19:16:47] Pollinations zimage: today's spending cap reached",
+      "[19:16:47] Pollinations flux: today's spending cap reached",
+      "[19:16:47] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[19:16:47] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[19:16:47] Pollinations zimage: today's spending cap reached",
+      "[19:16:47] Pollinations flux: today's spending cap reached",
+      "[19:16:47] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[19:16:47] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[19:16:47] No pictures could be drawn (allowance used up or service down); using stock footage",
+      "[19:16:47] Repair attempt failed: no AI pictures available; video postponed to the next run",
+      "[19:17:04] Posting: Earth Hole: Why You'd Never Survive",
+      "[19:17:05] Buffer channels found: tiktok, instagram, youtube",
+      "[19:17:06]   tiktok: drafted (6b22e3b23cd13139e9c7ac82)",
+      "[19:17:07]   youtube: drafted (6b22e3b26cc3958aef050eaa)",
+      "[19:17:07]   instagram: drafted (6b22e3b3c1701d64949ffd99)",
+      "[19:17:07] Posting: Multiverse Theory: Are Other Versions of You Real? (Part 2)",
+      "[19:17:08]   tiktok: drafted (6b22e3b43cd13139e9c7acae)",
+      "[19:17:09]   youtube: drafted (6b22e3b56cc3958aef050eb4)",
+      "[19:17:09]   instagram: drafted (6b22e3b56cc3958aef050ff9)",
+      "[19:17:09] Shorts Autopilot run 2026-12-16 19:16 UTC\n• Earth Hole: Why You'd Never Survive (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (2.6 -> 3.2 words/s); AI review: visual_match 2/10, polish 5/10, accuracy 4/10 (pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater; Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.; The narra",
+      "[19:17:10] Insights: 49 posts tracked; views by platform {'instagram': 1112.0, 'tiktok': 4180.0, 'youtube': 98.0}; YouTube {'subscribers': 4, 'views': 101, 'videos': 11}"
     ]
   },
-  "standalone_count": 11,
+  "standalone_count": 12,
   "trends": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "common": [
       {
-        "topic": "The Science of the Giant Squid (The Kraken)",
-        "angle": "Debunking the myth of the Kraken by explaining the terrifying biological reality of the Giant Squid and how it survives the deep ocean.",
-        "emotion": "awe",
-        "format": "Mystery-to-Explanation",
-        "hook": "You've heard of the Kraken, but the real version is even weirder...",
+        "topic": "The Secret Logic of Domain Names",
+        "angle": "Explain the transition from simple .com/.org to the 'wild west' of TLDs like .xyz and .xxx, revealing the hidden infrastructure of the internet's address system.",
+        "emotion": "surprise",
+        "format": "Fast-paced 'How it Works' Explainer",
+        "hook": "The secret reason why your internet address doesn't just end in .com...",
         "scores": {
           "youtube": 8,
-          "tiktok": 9,
+          "tiktok": 7,
           "instagram": 9
         },
-        "why": "Taps into the 'Kraken' trend on TikTok/IG and the 'Deep Sea Mystery' trend dominating YouTube Shorts.",
+        "why": "Trending on Wikipedia and Instagram; fits the 'technology/inventions' niche and appeals to the curiosity of how the digital world is organized.",
         "hashtags": {
           "youtube": [
-            "#marinebiology",
-            "#deepsea",
-            "#oceanmysteries"
-          ],
-          "tiktok": [
-            "#ScienceTok",
-            "#AnimalFacts",
-            "#Kraken"
-          ],
-          "instagram": [
-            "#NatureLovers",
-            "#DeepOcean",
-            "#DidYouKnow"
-          ]
-        }
-      },
-      {
-        "topic": "The Physics of Terminal Velocity",
-        "angle": "Explaining why a human falling from a plane stops accelerating at a certain speed, turning a terrifying experience into a physics lesson.",
-        "emotion": "tension",
-        "format": "POV Narration with Visual Demos",
-        "hook": "Ever wonder why you don't just keep accelerating when you fall?",
-        "scores": {
-          "youtube": 7,
-          "tiktok": 9,
-          "instagram": 8
-        },
-        "why": "Directly leverages the 'skydive' trend across TikTok and Instagram while fitting YouTube's 'Physics of Impossible Feats' interest.",
-        "hashtags": {
-          "youtube": [
-            "#physicsfacts",
-            "#scienceexplained",
-            "#gravity"
-          ],
-          "tiktok": [
-            "#Physics",
-            "#Skydiving",
-            "#LearnOnTikTok"
-          ],
-          "instagram": [
-            "#ScienceFacts",
-            "#Adrenaline",
-            "#HowItWorks"
-          ]
-        }
-      },
-      {
-        "topic": "Undersea Power Cable Insulation",
-        "angle": "Solving the mystery of how 500,000 volts of electricity can travel across the ocean floor without electrocuting the entire sea.",
-        "emotion": "surprise",
-        "format": "Industrial 'How it Works' Breakdown",
-        "hook": "How does a 500,000-volt cable not electrocute the entire ocean?",
-        "scores": {
-          "youtube": 10,
-          "tiktok": 7,
-          "instagram": 7
-        },
-        "why": "This is a high-performing 'Industrial Mystery' on YouTube; the visual curiosity of megastructures translates well to IG/TikTok.",
-        "hashtags": {
-          "youtube": [
-            "#engineering",
-            "#electricity",
+            "#technology",
+            "#internet",
             "#howitworks"
           ],
           "tiktok": [
-            "#TechTok",
-            "#Engineering",
-            "#FactCheck"
+            "#techfacts",
+            "#didyouknow",
+            "#internetsecrets"
           ],
           "instagram": [
-            "#Innovation",
-            "#Technology",
-            "#Science"
+            "#techhistory",
+            "#webdesign",
+            "#digitalworld"
           ]
         }
       },
       {
-        "topic": "Jaguar Biology: The Skull-Crushing Bite",
-        "angle": "Focusing on the jaguar's unique evolutionary ability to bite through turtle shells and skulls, contrasting it with other big cats.",
+        "topic": "The Real Science of Desert Survival",
+        "angle": "Using the hype of 'Dune' to explain the actual biological and geological adaptations of desert life and the physics of water scarcity.",
         "emotion": "awe",
-        "format": "Fast-paced B-roll Montage",
-        "hook": "The most dangerous predator in the Americas isn't a lion—it's a jaguar. Here's why...",
+        "format": "The 'Science Behind the Fiction' breakdown",
+        "hook": "Dune makes it look like magic, but the real science of desert survival is even wilder.",
         "scores": {
-          "youtube": 7,
-          "tiktok": 10,
-          "instagram": 9
+          "youtube": 9,
+          "tiktok": 9,
+          "instagram": 8
         },
-        "why": "Massive search volume for 'jaguars' on TikTok/IG; fits the 'surprising animal facts' niche perfectly.",
+        "why": "Strong overlap between YouTube's desert science trends and TikTok/Instagram's cinematic interest in Dune.",
         "hashtags": {
           "youtube": [
-            "#animalfacts",
-            "#wildlife",
-            "#nature"
+            "#sciencefacts",
+            "#nature",
+            "#dune"
           ],
           "tiktok": [
-            "#AnimalTok",
-            "#Jaguar",
-            "#WildAnimals"
+            "#desertlife",
+            "#biology",
+            "#scifireality"
           ],
           "instagram": [
-            "#WildlifePhotography",
-            "#NatureFacts",
-            "#BigCats"
+            "#ecology",
+            "#naturefacts",
+            "#scienceexplained"
           ]
         }
       },
       {
-        "topic": "The Theoretical Physics of the Multiverse",
-        "angle": "Using the pop-culture hype of 'Avengers Doomsday' to explain the actual scientific theories (Many-Worlds Interpretation) behind parallel universes.",
+        "topic": "The 'Hole Through Earth' Thought Experiment",
+        "angle": "A deep dive into the physics of gravity, centrifugal force, and air resistance if you actually fell through a tunnel to the other side of the planet.",
+        "emotion": "tension",
+        "format": "The 'What If' Scenario",
+        "hook": "What would actually happen if you dug a hole straight through the Earth?",
+        "scores": {
+          "youtube": 10,
+          "tiktok": 8,
+          "instagram": 8
+        },
+        "why": "Extremely high performance on YouTube Shorts; 'What If' physics scenarios are evergreen and highly shareable across all short-form platforms.",
+        "hashtags": {
+          "youtube": [
+            "#physics",
+            "#space",
+            "#whatif"
+          ],
+          "tiktok": [
+            "#scienceexperiment",
+            "#earth",
+            "#mindblowing"
+          ],
+          "instagram": [
+            "#physicsfacts",
+            "#sciencecuriosity",
+            "#earthscience"
+          ]
+        }
+      },
+      {
+        "topic": "The Physics of Undersea Power Cables",
+        "angle": "Explain the engineering marvel of how 500,000 volts can travel across an ocean without electrocuting the water or the fish.",
+        "emotion": "awe",
+        "format": "Visual Experiment Breakdown",
+        "hook": "How does a half-million volt cable sit in the ocean without electrocuting everything?",
+        "scores": {
+          "youtube": 10,
+          "tiktok": 8,
+          "instagram": 7
+        },
+        "why": "Directly mirrors a top-performing YouTube Short; appeals to the 'engineering awe' that performs well on TikTok and Reels.",
+        "hashtags": {
+          "youtube": [
+            "#engineering",
+            "#technology",
+            "#physics"
+          ],
+          "tiktok": [
+            "#howitworks",
+            "#sciencefacts",
+            "#ocean"
+          ],
+          "instagram": [
+            "#techmarvels",
+            "#engineeringlife",
+            "#science"
+          ]
+        }
+      },
+      {
+        "topic": "The Psychology of the 'Hero's Journey'",
+        "angle": "Analyze why the human brain is hardwired to love the same narrative structure in the Ramayana, Star Wars, and the MCU.",
         "emotion": "surprise",
-        "format": "Split-screen: Movie Clip vs. Science Visual",
-        "hook": "The Multiverse isn't just for movies—theoretical physics says it might actually exist.",
+        "format": "The 'Deep Dive' loop",
+        "hook": "There is a hidden psychological pattern in every great story ever told.",
+        "scores": {
+          "youtube": 7,
+          "tiktok": 9,
+          "instagram": 9
+        },
+        "why": "Taps into the massive current interest in MCU, Ramayana, and Dune across TikTok and Instagram, pivoting from entertainment to psychology.",
+        "hashtags": {
+          "youtube": [
+            "#psychology",
+            "#storytelling",
+            "#history"
+          ],
+          "tiktok": [
+            "#psychologyfacts",
+            "#mcu",
+            "#storytime"
+          ],
+          "instagram": [
+            "#mindset",
+            "#narrative",
+            "#humanbehavior"
+          ]
+        }
+      },
+      {
+        "topic": "The Evolution of Light Capture",
+        "angle": "From the chemistry of silver halides in Ansel Adams' film to the physics of CMOS sensors in smartphones.",
+        "emotion": "awe",
+        "format": "Visual 'Evolution of Tech' timelines",
+        "hook": "We stopped using chemicals to take photos, but the physics of light never changed.",
         "scores": {
           "youtube": 8,
           "tiktok": 8,
-          "instagram": 8
+          "instagram": 9
         },
-        "why": "Bridges the gap between trending entertainment (Avengers) and evergreen science/space content.",
+        "why": "Strong trend on Instagram and TikTok regarding Ansel Adams and visual arts; fits the 'inventions/science' niche perfectly.",
         "hashtags": {
           "youtube": [
-            "#quantumphysics",
-            "#spacefacts",
-            "#multiverse"
+            "#photography",
+            "#science",
+            "#inventions"
           ],
           "tiktok": [
-            "#ScienceTok",
-            "#MarvelFacts",
-            "#Physics"
+            "#artscience",
+            "#historytok",
+            "#tech"
           ],
           "instagram": [
-            "#Cosmos",
-            "#QuantumMechanics",
-            "#MindBlown"
-          ]
-        }
-      },
-      {
-        "topic": "The Psychology of the 'Beginner's Mind'",
-        "angle": "Explaining the 'Shoshin' concept: why novices often solve problems faster than experts because they lack cognitive bias.",
-        "emotion": "surprise",
-        "format": "Kinetic Typography Explainer",
-        "hook": "Being a rookie isn't a disadvantage—it's actually a brain hack for faster learning.",
-        "scores": {
-          "youtube": 7,
-          "tiktok": 8,
-          "instagram": 8
-        },
-        "why": "Pivots the 'The Rookie' trend into a psychology insight, matching the high-retention 'mind-fact' format.",
-        "hashtags": {
-          "youtube": [
-            "#psychologyfacts",
-            "#learning",
-            "#mindset"
-          ],
-          "tiktok": [
-            "#Psychology",
-            "#GrowthMindset",
-            "#LifeHacks"
-          ],
-          "instagram": [
-            "#MentalHealth",
-            "#BrainPower",
-            "#SelfImprovement"
+            "#photographylovers",
+            "#visualarts",
+            "#sciencehistory"
           ]
         }
       }
     ],
     "formats": [
-      "The 'Mystery-to-Explanation' arc (Weird visual $\rightarrow$ Scientific answer)",
-      "Split-screen (Satisfying/Trending footage on bottom, factual storytelling on top)",
-      "Fast-paced B-roll montage with dynamic kinetic captions",
-      "The 'Myth vs. Fact' comparison"
+      "The 'What If' Scenario",
+      "The 'Science Behind the Fiction' breakdown",
+      "Visual 'Evolution of Tech' timelines",
+      "Fast-paced 'How it Works' Explainer"
     ],
     "hook_styles": [
-      "The '99% Don't Know' challenge",
-      "The 'How is this even possible?' curiosity gap",
-      "The 'What if I told you...' pattern interrupt",
-      "The 'This looks like magic, but it's actually physics' reframe"
+      "The '99% Don't Know' Reveal",
+      "The 'Impossible' Question (How does X do Y?)",
+      "The 'Hidden Pattern' Hook",
+      "The 'Fiction vs Reality' Contrast"
     ],
     "platform_notes": {
-      "youtube": "Prioritize 'Industrial Mysteries' and high-scale engineering; use 'How it Works' in the title.",
-      "tiktok": "Keep it under 45 seconds, use high-energy trending audio, and encourage comments with a question.",
-      "instagram": "Focus on high-quality aesthetic B-roll and 'Saveable' listicle-style information."
+      "youtube": "Prioritize high-arousal physics and 'impossible' engineering feats; use high-contrast thumbnails.",
+      "tiktok": "Leverage trending cinematic universes (Dune, MCU) as a gateway to educational content.",
+      "instagram": "Focus on aesthetic visual transitions and the intersection of technology, art, and psychology."
     },
     "youtube_top": [
       {
         "title": "5 गुना भारी लोहा 135 KM पाइप में पानी की तरह कैसे बहता है?! 😱🔥 #shorts #shortsfeed",
-        "views": 11258279,
-        "views_per_day": 2489674,
-        "likes": 236042,
-        "comments": 517,
+        "views": 11442707,
+        "views_per_day": 1817514,
+        "likes": 240855,
+        "comments": 521,
         "channel": "Tufani Logic  "
       },
       {
         "title": "Daaru Nahi Peeta, Phir Bhi Fatty Liver? #shorts #ytshorts #facts #science #documentary #factsinhindi",
-        "views": 8634662,
-        "views_per_day": 1956454,
+        "views": 10385338,
+        "views_per_day": 1678510,
         "likes": 0,
-        "comments": 1550,
+        "comments": 1897,
         "channel": "Meanwhilefact"
       },
       {
-        "title": "गहरे समंदर के पानी के बीच बिना सीमेंट के सिर्फ़ रेत से पूरा शहर कैसे बनाते हैं?😱 #shorts #shortsfeed",
-        "views": 2877416,
-        "views_per_day": 1714486,
-        "likes": 65770,
-        "comments": 197,
-        "channel": "FACT RADAR"
+        "title": "10 weird things you didn't know about Manni L. Perez #lucia #shorts",
+        "views": 3809192,
+        "views_per_day": 1189791,
+        "likes": 117210,
+        "comments": 731,
+        "channel": "PanelCast"
       },
       {
-        "title": "99% लोग नहीं जानते विज्ञान के ये Amazing Experiments! 😱#shorts  #sciencefacts",
-        "views": 2201256,
-        "views_per_day": 1111545,
-        "likes": 0,
-        "comments": 45,
-        "channel": "Science Lab Hindi"
+        "title": "what should do after snake bite #shorts #ytshorts #science #biology #facts #snake #snakebite #venom",
+        "views": 2757426,
+        "views_per_day": 867339,
+        "likes": 8453,
+        "comments": 6,
+        "channel": "IT'S NEXUS"
       },
       {
         "title": "Thums Up + Toothpaste +Lemon😱 Amazing Color Changing Experiment! #shorts #experiment #science #viral",
-        "views": 2085114,
-        "views_per_day": 1075444,
-        "likes": 12031,
-        "comments": 36,
+        "views": 2451243,
+        "views_per_day": 660240,
+        "likes": 14415,
+        "comments": 39,
         "channel": "Deepak Experiment Lab "
       },
       {
-        "title": "Types of Grease Explained! 😱",
-        "views": 5298274,
-        "views_per_day": 787387,
-        "likes": 44227,
-        "comments": 67,
-        "channel": "FactAisle हिंदी"
-      },
-      {
         "title": "How doesn't a 500,000-volt undersea cable electrocute the ocean? 😱 #shorts #shortsfeed",
-        "views": 3422904,
-        "views_per_day": 761637,
-        "likes": 82968,
-        "comments": 72,
+        "views": 3936775,
+        "views_per_day": 628080,
+        "likes": 94644,
+        "comments": 85,
         "channel": "Jevix Fact"
       },
       {
-        "title": "How Airbags Saved Khan Sir’s Life? 😱 | Airbag & Seat Belt Science #Shorts  #youtubeshorts",
-        "views": 2617656,
-        "views_per_day": 589759,
-        "likes": 74326,
-        "comments": 206,
-        "channel": "Ananya Hemani"
+        "title": "99% लोग नहीं जानते विज्ञान के ये Amazing Experiments! 😱#shorts  #sciencefacts",
+        "views": 2213897,
+        "views_per_day": 589717,
+        "likes": 0,
+        "comments": 46,
+        "channel": "Science Lab Hindi"
+      },
+      {
+        "title": "What things look like in slow motion #surprisefacts #facts #viralshort",
+        "views": 1191273,
+        "views_per_day": 554116,
+        "likes": 0,
+        "comments": 3,
+        "channel": "Surprise Facts "
       }
     ],
     "tiktok": {
       "platform": "TikTok",
       "topics": [
         {
-          "topic": "Jaguars (US, 20000+)",
-          "why": "High interest animal subject perfect for bite‑size facts about hunting tactics, genetics, and conservation that fit a faceless, educational style.",
-          "evidence": "Google Trends data shows \"jaguars\" with 20,000+ searches in the US today."
+          "topic": "The History and Science of Photography",
+          "why": "Using the legacy of masters to explain the evolution of light capture and visual technology.",
+          "evidence": "Ansel Adams (Wikipedia)"
         },
         {
-          "topic": "Kraken (AU, 100+)",
-          "why": "Mythical sea monster that can be debunked with real science about giant squids, offering a surprising true‑story angle.",
-          "evidence": "Google Trends data shows \"kraken\" with 100+ searches in Australia today."
+          "topic": "Ancient Mythology and Epic Origins",
+          "why": "Exploring the historical roots and cultural impact of ancient legendary tales.",
+          "evidence": "Ramayana (Wikipedia)"
         },
         {
-          "topic": "Skydive (AU, 100+)",
-          "why": "Physics of free‑fall, terminal velocity, and human perception make for a thrilling, family‑friendly explainer.",
-          "evidence": "Google Trends data shows \"skydive\" with 100+ searches in Australia today."
+          "topic": "The Physics of Space and Sci-Fi Reality",
+          "why": "Breaking down the real-world science behind famous cinematic space travel and cosmic settings.",
+          "evidence": "Star Wars KOTOR, Dune, and Avengers (Google Trends & Wikipedia)"
         },
         {
-          "topic": "ChatGPT Skydive (AU, 500+)",
-          "why": "Combines AI creativity with physics; can showcase how ChatGPT generates a sky‑diving simulation script, highlighting tech and science.",
-          "evidence": "Google Trends data shows \"chatgpt skydive\" with 500+ searches in Australia today."
+          "topic": "The Evolution of Visual Effects (VFX) Technology",
+          "why": "Explaining the technological inventions that moved cinema from practical effects to digital worlds.",
+          "evidence": "Marvel Cinematic Universe, Dune, and Lord of the Rings (Wikipedia)"
         },
         {
-          "topic": "Avengers Doomsday Reviews (GB, 200+)",
-          "why": "Focus on the real‑world technology and visual‑effects breakthroughs used in the film, turning pop‑culture into a tech‑history story.",
-          "evidence": "Google Trends data shows \"avengers doomsday reviews\" with 200+ searches in Great Britain today."
+          "topic": "Desert Ecology and Survival Science",
+          "why": "Using popular sci-fi settings to explain real-world desert biology, geology, and water scarcity.",
+          "evidence": "Dune (Wikipedia)"
         },
         {
-          "topic": "The Rookie (US, 1000+)",
-          "why": "Use the concept of a 'rookie' to explore how novices learn complex skills in fields like spaceflight, medicine, or sports – a psychology‑learning angle.",
-          "evidence": "Google Trends data shows \"the rookie\" with 1,000+ searches in the US today."
+          "topic": "The History of Video Game Engineering",
+          "why": "Tracing how early digital worlds and mechanics evolved into modern immersive experiences.",
+          "evidence": "Star Wars Knights of the Old Republic (Google Trends)"
         },
         {
-          "topic": "Space‑related physics in skydiving (derived from skydive & chatgpt skydive)",
-          "why": "Merges two trending queries to explain how atmospheric density and gravity affect free‑fall, tying into space science.",
-          "evidence": "Combined insight from \"skydive\" and \"chatgpt skydive\" trends."
+          "topic": "The Psychology of Heroic Archetypes",
+          "why": "Explaining why certain character structures in epic stories resonate so deeply with the human brain.",
+          "evidence": "Marvel, Lord of the Rings, and Dune (Wikipedia)"
+        },
+        {
+          "topic": "The Science of Cinematic Soundscapes",
+          "why": "How sound design and psychoacoustics are used to create immersive emotional responses.",
+          "evidence": "Lord of the Rings and Dune (Wikipedia)"
         }
       ],
       "formats": [
-        "Fast‑paced voice‑over with kinetic typography",
-        "Animated whiteboard sketches synced to a beat",
-        "30‑second “Did you know?” hook followed by quick visual demos",
-        "Stitch/duet with a trending creator to add credibility",
-        "POV narration (e.g., \"Imagine you’re falling at 120 mph…\")",
-        "Split‑screen comparison (myth vs. fact) using stock footage"
+        "The 'Science Behind the Fiction' breakdown",
+        "Rapid-fire 'Did you know?' historical facts",
+        "Visual 'Evolution of Tech' timelines",
+        "Green-screen commentary over cinematic/historical imagery"
       ],
       "hooks": [
-        "\"What if I told you the biggest sea monster is actually a real animal?\"",
-        "\"Ever wondered why you don’t keep falling forever when you skydive?\"",
-        "\"The most dangerous predator on land isn’t a lion – it’s a jaguar. Here’s why…\"",
-        "\"ChatGPT just wrote a sky‑diving script in 10 seconds – watch the physics it got right (and wrong).\"",
-        "\"The Avengers used a technology that was invented 30 years ago – let’s break it down.\"",
-        "\"Being a rookie isn’t just a TV show – it’s a brain hack that speeds up learning.\""
+        "You won't believe the real science behind this movie...",
+        "Most people think [X] is magic, but it's actually science...",
+        "The hidden history of how we actually [invented/captured] this...",
+        "Why your brain reacts this way to [topic]..."
       ],
       "hashtags": [
-        "#ScienceTok",
-        "#DidYouKnow",
-        "#FactCheck",
-        "#AnimalFacts",
-        "#Physics",
-        "#AI",
-        "#MovieTech",
-        "#LearnOnTikTok",
-        "#QuickFacts",
-        "#Explainer"
+        "#sciencefacts",
+        "#historytok",
+        "#didyouknow",
+        "#techhistory",
+        "#spacefacts",
+        "#storytime"
       ],
-      "notes": "This week TikTok’s algorithm favors short, high‑energy explainers that use a trending sound or song in the background. Pair each video with a 2‑second hook, keep the total length under 45 seconds, and add a caption that asks a question to boost comments. Leverage the \"Stitch\" feature with popular creators who posted skydiving or animal‑related content to increase discoverability.",
+      "notes": "There is a massive surge in interest regarding cinematic universes (Marvel, Dune, Star Wars). The most effective strategy this week is to use these trending entertainment topics as 'hooks' to transition into educational content about science, history, or technology.",
       "researched_with": "today's real trend data"
     }
   },
   "spend": {
     "date": "2026-12-16",
-    "cf_neurons": 55600,
+    "cf_neurons": 60000,
     "poll_usd": 0.25
   },
   "planned": {
