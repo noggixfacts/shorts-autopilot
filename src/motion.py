@@ -309,8 +309,7 @@ def animate(img_path: Path, frames: int, out: Path, cfg: dict, index: int, fx: l
 
     vf = f"scale={OW}:{OH}:flags=lanczos,setsar=1"
     fade = 2 / fps
-    if index > 0:
-        vf += f",fade=t=in:st=0:d={fade:.3f}:color=0x1a0d08"
+    # (no dip to dark at each cut: the 2-frame flash read as black frames and glitches)
     if last:
         vf += f",fade=t=out:st={max(seconds - 0.35, 0):.3f}:d=0.35:color=0x1a0d08"
     proc = subprocess.Popen(

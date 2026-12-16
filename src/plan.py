@@ -8,6 +8,7 @@ the clips to the "laptop" branch; the posting runs then use the planned script a
 If the laptop is off, the posting runs simply use the planned scripts with animated pictures."""
 import datetime as dt
 import math
+import re
 
 from . import laptop, scratch, story, tiktok
 from .common import State, log, slug
@@ -27,6 +28,30 @@ def _frames(words: str) -> int:
     return min(int(math.ceil((max(sec * 16 + 4, 37) - 1) / 4) * 4 + 1), 69)
 
 
+PEOPLE = re.compile(r"\b(person|people|man|men|woman|women|boy|girl|child(ren)?|kids?|crowd|workers?|"
+                    r"scientists?|engineers?|divers?|sailors?|drivers?|pilots?|doctors?|family|players?|students?|"
+                    r"astronauts?|someone|he|she|his|her|they|hands?|face|fingers?)\b", re.I)
+
+
+def motion_prompt(style: str, scene: str, cam: str, who: list[str] | None = None) -> str:
+    """What the laptop's video model (Wan 2.2) is told to animate. It adds whatever the words ask for,
+    so it is only ever asked to move what is already in the picture. The old wording ("people walk,
+    move, gesture...", "birds fly") filled empty landscapes with crowds and made the cat and Ivy melt
+    into one creature (Signal from Tomorrow ep 1)."""
+    if who:
+        names = " and ".join(who)
+        one = len(who) == 1 and not who[0].startswith("the people")
+        body = (f"{names} {'is' if one else 'are'} the only {'figure' if one else 'figures'} in this shot from start "
+                f"to end; nobody else appears, enters or walks in. {'It stays' if one else 'Each stays'} one separate, "
+                f"whole body with exactly the same face, shape and clothes, moving naturally and realistically "
+                f"as described; hair, clothes and surroundings move with the wind and light.")
+    else:
+        body = ("An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, "
+                "smoke, flames, glowing lights and shadows); the place and every object keep their shape.")
+    return (f"{style}. {scene}. {body} The camera keeps moving the whole time: {cam}. "
+            f"Smooth and cinematic, no text.")
+
+
 def shots_for(idea: dict, cfg: dict) -> list[dict]:
     style = scratch._style(cfg, idea.get("topic", ""))
     out = []
@@ -38,10 +63,9 @@ def shots_for(idea: dict, cfg: dict) -> list[dict]:
             cam = CAMERA_MOVES.get(str(sh.get("camera", "")), "gentle camera motion")
             out.append({"key": laptop.key(sh["scene"]), "words": words,
                         "picture": scratch._picture_prompt(cfg, sh, words, style),
-                        "motion": (f"{style.split('.')[0]}. {sh['scene']}. The scene comes alive with natural, lively "
-                                   f"motion: people walk, move, gesture and react, cloth and hair sway, smoke and light drift, "
-                                   f"birds fly. The camera keeps moving the whole time: {cam}. Never a still frame. "
-                                   f"Smooth and cinematic, no text."),
+                        "motion": motion_prompt(style.split('.')[0], sh["scene"], cam,
+                                                ["the people already in the picture"] if PEOPLE.search(sh["scene"])
+                                                else None),
                         "frames": _frames(words), "seed": 4100 + len(out)})
     return out
 
@@ -90,10 +114,8 @@ def _plan_episode(cfg: dict, state: State, planned: dict, today: str, report: li
             continue
         cam = CAMERA_MOVES.get(str(shot.get("camera", "")), "gentle camera motion")
         shots.append({"key": k, "words": line, "image": frames[k], "frames": _frames(line), "seed": 6100 + i,
-                      "motion": (f"{style}. {story.clean_scene(shot['scene'])}. The scene comes alive with natural, "
-                                 f"lively motion: characters move and react, hair, coats and water move, light "
-                                 f"flickers. The camera keeps moving the whole time: {cam}. Keep every character's "
-                                 f"look exactly the same. Never a still frame. Smooth and cinematic, no text.")})
+                      "motion": motion_prompt(style, story.clean_scene(shot["scene"]), cam,
+                                              story.shot_names(b, pl["n"], shot))})
     return {"name": "episode", "shots": shots} if shots else None
 
 

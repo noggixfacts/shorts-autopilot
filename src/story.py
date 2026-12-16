@@ -72,7 +72,11 @@ Rules (these follow how the most-followed short-form series are written):
   "fx": moving effects that fit the shot, from: dust, storm, stars, flicker, alarm, smoke, sparks
         ([] if none fit; e.g. a dust storm = storm, a night sky = stars, failing power = flicker).
   Vary the camera and location from shot to shot; never repeat a composition. At least a third of
-  all shots must have no characters (objects, landscape, events, close-ups of equipment).
+  all shots must have no characters (objects, landscape, events, close-ups of equipment), but the
+  lead character is in at least half of all shots, and the outside of the main building or place
+  (e.g. the lighthouse seen from outside) is in at most 2 shots per episode. Each character appears
+  at most once per shot (never two copies of the lead), animals stay clearly animals, and no other
+  people appear unless the scene names them.
   Characters are always DOING the action in the words (running, kneeling, fixing, shielding
   their face), never just standing and posing. {shot_rules}
   Every shot will become a moving AI video clip: describe motion that can happen in about 3 seconds
@@ -151,12 +155,15 @@ def _image_prompt(b: dict, scene: str, chars: list[str], camera: str = "", line:
                 f"for how {refs} look; compose a completely new shot with the camera angle, pose, "
                 "place and background described in the scene.")
     else:   # no reference is sent for these, so the model must not invent people
-        cast = "Nobody is in this shot: no people, astronauts, children, robots or creatures."
+        # positive wording: listing "people, children, creatures" (even after "no") makes FLUX draw them
+        cast = "An empty, deserted, uninhabited place; the scene is only the setting and its objects."
     cam = f"Camera: {camera} shot. " if camera else ""
     said = ""
     world = (str(b.get("world") or "World: the planet Mars, rust-red rocky desert, thin butterscotch sky.")).strip() + " "
     return (f"{b['style'].strip()}. {world}{cam}Scene: {clean_scene(scene)} {said}{cast} "
-            "Keep each character's design exactly consistent. Clearly stylised 3D animation, never photorealistic. "
+            "Keep each character's design exactly consistent. Every character and creature is an original design, "
+            "never an existing cartoon, film, game or brand character or mascot. "
+            "Clearly stylised 3D animation, never photorealistic. "
             "Absolutely no text, letters, numbers or words "
             "anywhere, including on screens, displays and signs (screens show only simple symbols, graphs or a "
             "coloured glow). No captions or watermark.")
@@ -489,16 +496,37 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
     return build(b, n, ep, cfg, workdir)
 
 
-def draw_shot(b: dict, n: int, shot: dict, line: str, cfg: dict, ref: bytes | None, seed: int) -> bytes | None:
-    """Draw one episode shot; characters in the reference are drawn from it so they stay consistent."""
-    aliases = b.get("aliases") or {"maya": ("maya", "astronaut", " she ", " her "), "bolt": ("bolt", "robot"),
-                                   "ellis": ("ellis", "commander")}
+def _aliases(b: dict) -> dict:
+    return b.get("aliases") or {"maya": ("maya", "astronaut", " she ", " her "), "bolt": ("bolt", "robot"),
+                                "ellis": ("ellis", "commander")}
+
+
+def shot_cast(b: dict, n: int, shot: dict) -> list[str]:
+    """Character keys in a shot: the ones listed plus any named in the scene."""
     cast = _cast(b, n)
     chars = [c for c in shot.get("characters", []) if c in cast]
     text = f" {shot.get('scene', '')} ".lower()
-    for key, names in aliases.items():      # a character named in the scene must be drawn from the reference
+    for key, names in _aliases(b).items():
         if key in cast and key not in chars and any(nm in text for nm in names):
             chars.append(key)
+    return chars
+
+
+def shot_names(b: dict, n: int, shot: dict) -> list[str]:
+    """Short names for the laptop's motion prompt, e.g. ["Ivy Marsh", "Morse, a small ... cat"]."""
+    out = []
+    for c in shot_cast(b, n, shot):
+        d = " ".join(str(b["characters"].get(c, c)).split())
+        name, _, rest = d.partition(",")
+        kind = re.search(r"\b(cat|dog|bird|robot|parrot|fox|owl|horse)\b", rest, re.I)
+        out.append(f"{name.strip()} the {kind.group(1).lower()}" if kind else name.strip())
+    return out
+
+
+def draw_shot(b: dict, n: int, shot: dict, line: str, cfg: dict, ref: bytes | None, seed: int) -> bytes | None:
+    """Draw one episode shot; characters in the reference are drawn from it so they stay consistent."""
+    aliases = _aliases(b)
+    chars = shot_cast(b, n, shot)
     use_ref = ref if any(c in _ref_chars(b) for c in chars) else None   # never for side-character-only shots
     if use_ref:   # a described character who isn't in the reference blends into the lead
         chars = [c for c in chars if c in _ref_chars(b)]

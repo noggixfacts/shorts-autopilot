@@ -38,8 +38,14 @@ Score each from 1 to 10:
   background, or pictures that ignore what is being said, score 5 or lower.
 - polish: readable captions, nothing broken, looks professional.
 - accuracy: are the claims you can see sound and not misleading (health claims especially)?
+Then list in "red_flags" every one of these you see in any frame (each means the video must not be posted):
+a recognisable existing cartoon, film, game or brand character or mascot; a logo or brand name; extra
+people or a crowd that the words don't call for; two characters melted into one, or a body with the
+wrong head or face; the same main character twice in one picture; garbled letters or fake words drawn in
+the picture (the burned-in captions don't count); a black or blank frame; anything gory or scary for kids.
 Return JSON only:
 {{"frames": [{{"caption": "...", "shows": "...", "match": true}}],
+  "red_flags": ["frame 3: ...", "..."],
   "hook": 0, "visual_match": 0, "polish": 0, "accuracy": 0,
   "verdict": "post" or "hold",
   "problems": ["short reason", "..."]}}"""
@@ -184,7 +190,7 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
 
     if q.get("ai_review", True):
         try:
-            frames = _frames(path, total, 8)
+            frames = _frames(path, total, 12)
             if frames:
                 j = llm.ask_json(JUDGE.format(channel=cfg["channel"].get("name", ""), kind=short.get("kind", ""),
                                               title=short.get("title", ""), caption=short.get("caption", ""),
@@ -203,6 +209,9 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
                            if f.get("match") not in (True, "true", "yes")][:2]
                     if bad and share < 0.75:
                         j.setdefault("problems", []).insert(0, "pictures don't match: " + "; ".join(bad))
+                flags = [str(x) for x in (j.get("red_flags") or []) if str(x).strip()]
+                if flags:   # never posted: the remake rewrites those scenes (fresh pictures and clips)
+                    problems.append("AI review red flag (visual_match): " + "; ".join(flags[:3]))
                 need = int(q.get("min_score", 6))
                 low = [f"{k} {v}/10" for k, v in scores.items() if v < need]
                 log(f"AI review: {scores} verdict={j.get('verdict')} problems={j.get('problems')}")

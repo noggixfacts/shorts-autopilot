@@ -159,8 +159,7 @@ def segment(clip: Path, frames: int, out: Path, cfg: dict, index: int, last: boo
           f"crop={W}:{H}:x='(iw-{W})/2*(1-n/{n})':y='(ih-{H})/2*(1-n/{n})',"
           f"unsharp=5:5:0.5:5:5:0.0,setsar=1,{LOOK},tpad=stop_mode=clone:stop_duration={need + 1:.2f}")
     fade = 2 / fps
-    if index > 0:
-        vf += f",fade=t=in:st=0:d={fade:.3f}:color=0x1a0d08"
+    # (no dip to dark at each cut: the 2-frame flash read as black frames and glitches)
     if last:
         vf += f",fade=t=out:st={max(need - 0.35, 0):.3f}:d=0.35:color=0x1a0d08"
     run(["ffmpeg", "-y", "-v", "error", "-i", str(clip), "-vf", vf, "-frames:v", str(frames), "-r", str(fps), "-an",
