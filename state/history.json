@@ -463,6 +463,22 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Kore)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-16T17:43",
+      "kind": "scratch",
+      "title": "Multiverse Theory: Are Other Versions of You Real? (Part 2)",
+      "topic": "The Theoretical Physics of the Multiverse",
+      "file": "20261216-1734-the-theoretical-physics-of-the-multivers-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b22cda52c4d4e4a72e42b48",
+        "youtube": "ok:6b22cda55d022a505aaa413d",
+        "instagram": "ok:6b22cda61ef302c1842f5cad"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "voice speeds up at the end (1.6 -> 3.0 words/s)"
+      ]
     }
   ],
   "story": {
@@ -495,27 +511,353 @@
       ]
     }
   },
-  "held": [],
+  "held": [
+    {
+      "title": "Multiverse Theory: Are Other Versions of You Real? (Part 2)",
+      "tries": 0,
+      "recipe": {
+        "kind": "scratch",
+        "idea": {
+          "hook_text": "Another Version Of You Exists",
+          "sentences": [
+            {
+              "text": "Another version of you exists right now.",
+              "shots": [
+                {
+                  "words": "Another version of you",
+                  "scene": "First-person point of view of the viewer's hands resting flat on a polished table.",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "exists right now.",
+                  "scene": "First-person point of view of an identical duplicate pair of hands resting directly opposite on the table.",
+                  "camera": "medium",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "twin person standing"
+            },
+            {
+              "text": "In 1957, physicist Hugh Everett introduced the radical Many-Worlds theory.",
+              "shots": [
+                {
+                  "words": "In 1957, physicist Hugh Everett",
+                  "scene": "Physicist Hugh Everett, a mid-century man in horn-rimmed glasses and a vintage suit, sitting quietly at a bare wooden desk.",
+                  "camera": "medium",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "introduced the radical Many-Worlds theory.",
+                  "scene": "Hugh Everett's hands opening an unlabelled beige folder as glowing branch lines emerge across the desk.",
+                  "camera": "close-up",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "scientist at vintage desk"
+            },
+            {
+              "text": "When tiny quantum particles face multiple paths, reality never chooses just one.",
+              "shots": [
+                {
+                  "words": "When tiny quantum particles face multiple paths,",
+                  "scene": "A glowing blue quantum particle speeding along a glass track toward a Y-shaped fork.",
+                  "camera": "macro",
+                  "fx": [
+                    "sparks"
+                  ]
+                },
+                {
+                  "words": "reality never chooses just one.",
+                  "scene": "The glowing blue quantum particle splitting into two identical particles that travel down both branching tracks.",
+                  "camera": "top-down",
+                  "fx": [
+                    "sparks"
+                  ]
+                }
+              ],
+              "visual": "laser beam splitting prism"
+            },
+            {
+              "text": "Instead, the timeline instantly splits into completely separate parallel realities.",
+              "shots": [
+                {
+                  "words": "Instead, the timeline instantly splits",
+                  "scene": "A luminous golden line along a dark floor splitting cleanly into two separate diverging paths.",
+                  "camera": "medium",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "into completely separate parallel realities.",
+                  "scene": "Two identical furnished living rooms standing side by side, completely separated by a transparent glass partition.",
+                  "camera": "wide",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "parallel rooms branching"
+            },
+            {
+              "text": "Every physical possibility unfolds simultaneously across an endless multiverse.",
+              "shots": [
+                {
+                  "words": "Every physical possibility unfolds simultaneously",
+                  "scene": "A glowing spiral galaxy spinning smoothly in deep space.",
+                  "camera": "wide",
+                  "fx": [
+                    "stars"
+                  ]
+                },
+                {
+                  "words": "across an endless multiverse.",
+                  "scene": "A vast expanse of glowing bubble universes floating together through endless dark space.",
+                  "camera": "extreme wide",
+                  "fx": [
+                    "stars"
+                  ]
+                }
+              ],
+              "visual": "spiral galaxies in multiverse"
+            },
+            {
+              "text": "Today, this mind-bending concept remains one of modern physics' biggest puzzles.",
+              "shots": [
+                {
+                  "words": "Today, this mind-bending concept",
+                  "scene": "A sleek golden quantum computer chandelier suspended in a clean, minimalist laboratory.",
+                  "camera": "medium",
+                  "fx": [
+                    "sparks"
+                  ]
+                },
+                {
+                  "words": "remains one of modern physics' biggest puzzles.",
+                  "scene": "A glowing, complex jigsaw puzzle cube of light rotating and shifting its interlocking pieces in midair.",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "quantum laboratory research"
+            },
+            {
+              "text": "What do you think your alternate self is doing at this exact moment?",
+              "shots": [
+                {
+                  "words": "What do you think your alternate self",
+                  "scene": "First-person point of view of the viewer's hands holding a plain ceramic coffee cup.",
+                  "camera": "medium",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "is doing at this exact moment?",
+                  "scene": "First-person point of view looking across at an identical duplicate pair of hands holding the exact same ceramic cup.",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "person facing studio mirror"
+            }
+          ],
+          "title": "Multiverse Theory: Are Other Versions of You Real?",
+          "caption": "Could an alternate version of you be living right now? Here is how Hugh Everett's Many-Worlds theory explains the multiverse.",
+          "hashtags": [
+            "multiverse",
+            "quantumphysics",
+            "paralleluniverse",
+            "quantummechanics"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "#ScienceTok",
+              "#Physics",
+              "#Multiverse",
+              "#QuantumMechanics"
+            ],
+            "youtube": [
+              "#quantumphysics",
+              "#multiverse",
+              "#spacefacts"
+            ],
+            "instagram": [
+              "#Cosmos",
+              "#QuantumMechanics",
+              "#MindBlown",
+              "#ParallelUniverse"
+            ]
+          },
+          "topic": "The Theoretical Physics of the Multiverse",
+          "hook_checked": true
+        },
+        "ep": {
+          "name": "The Multiverse Mystery",
+          "part": 2,
+          "of": 2,
+          "music": "mystery"
+        },
+        "used": [],
+        "seed_shift": 3000
+      },
+      "problems": [
+        "voice speeds up at the end (1.6 -> 3.0 words/s)"
+      ],
+      "date": "2026-12-16T17:43"
+    }
+  ],
   "last_run": {
-    "time": "2026-12-16T09:34",
-    "mode": "plan",
+    "time": "2026-12-16T17:43",
+    "mode": "auto",
     "dry_run": false,
     "errors": [],
     "report": [
-      "standalone (part2): Multiverse Theory: Are Other Versions of You Real?",
-      "tiktok: Multiverse Physics: How Parallel Universes Work",
-      "episode 4: The Glowing Shore",
-      "laptop job: 70 shots"
+      "Shorts Autopilot run 2026-12-16 17:42 UTC",
+      "• Multiverse Theory: Are Other Versions of You Real? (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (1.6 -> 3.0 words/s)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-1734-the-theoretical-physics-of-the-multivers-r2.mp4",
+      "Paid pictures today: Cloudflare ~55,600 neurons (~$0.50), Pollinations ~$0.25"
+    ],
+    "insights": [
+      "instagram: 15 posts, reactions 20, comments 0, engagementRate 90.52, views 1112, shares 2, saves 5, totalTimeWatched 131.27, averageTimeWatched 122.6, reach 975",
+      "tiktok: 22 posts, reactions 81, comments 0, engagementRate 106.83, views 4180, shares 0, reach 3513, totalTimeWatched 583.91, averageTimeWatched 153.44",
+      "youtube: 12 posts, reactions 3, comments 0, engagementRate 38.09, views 98",
+      "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
+      "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
+      "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
+      "top: tiktok 454 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
+      "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
     ],
     "log": [
-      "[09:32:31] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[09:33:09] Writers' room: 2 episode drafts (gemini, groq); judge picked gemini (scores {1: 56.0, 2: 51.0}): Draft 1 has a far more intriguing hook and delivers a sharper final punchline without the hand-holding rhetorical questions of Draft 2.",
-      "[09:33:09] Story: Signal from Tomorrow episode 4: The Glowing Shore",
-      "[09:34:59] Planned episode 4: 20 first frames drawn for the laptop",
-      "[09:34:59] Planned: standalone (part2): Multiverse Theory: Are Other Versions of You Real?; tiktok: Multiverse Physics: How Parallel Universes Work; episode 4: The Glowing Shore; laptop job: 70 shots"
+      "[17:18:31] Two-parter: making Part 2 of The Multiverse Mystery",
+      "[17:18:39] Voice: laptop Qwen3-TTS (Aiden), word timings matched 97% of the script",
+      "[17:18:39] Voice pauses tightened: 4 cut, 1.0s shorter",
+      "[17:18:57] Pollinations zimage: today's spending cap reached",
+      "[17:19:02] Pollinations zimage: today's spending cap reached",
+      "[17:19:02] Pollinations flux: today's spending cap reached",
+      "[17:19:06] Pollinations zimage: today's spending cap reached",
+      "[17:19:06] Pollinations flux: today's spending cap reached",
+      "[17:19:10] Pollinations zimage: today's spending cap reached",
+      "[17:19:10] Pollinations flux: today's spending cap reached",
+      "[17:19:15] Pollinations zimage: today's spending cap reached",
+      "[17:19:15] Pollinations flux: today's spending cap reached",
+      "[17:19:19] Pollinations zimage: today's spending cap reached",
+      "[17:19:19] Pollinations flux: today's spending cap reached",
+      "[17:19:23] Pollinations zimage: today's spending cap reached",
+      "[17:19:23] Pollinations flux: today's spending cap reached",
+      "[17:19:25] Picture came out blank or almost black; drawing it again",
+      "[17:19:25] Pollinations zimage: today's spending cap reached",
+      "[17:19:25] Pollinations flux: today's spending cap reached",
+      "[17:19:29] Pollinations zimage: today's spending cap reached",
+      "[17:19:29] Pollinations flux: today's spending cap reached",
+      "[17:19:33] Pollinations zimage: today's spending cap reached",
+      "[17:19:33] Pollinations flux: today's spending cap reached",
+      "[17:19:37] Pollinations zimage: today's spending cap reached",
+      "[17:19:37] Pollinations flux: today's spending cap reached",
+      "[17:19:43] Depth model loaded",
+      "[17:20:47] Standalone pictures: 14 drawn for 14 shots, animated",
+      "[17:20:47] Music: mystery (same as Part 1)",
+      "[17:22:16] Speech check: 2.1 words/s (end 2.7), 2 missing, 2 extra words",
+      "[17:27:44] AI review: {'hook': 8, 'visual_match': 8, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
+      "[17:27:44] Quality check FAILED: Multiverse Theory: Are Other Versions of You Real? (Part 2) -> ['voice speeds up at the end (2.0 -> 2.7 words/s)']",
+      "[17:27:44] Repairing 'Multiverse Theory: Are Other Versions of You Real? (Part 2)' (attempt 1): ['voice speeds up at the end (2.0 -> 2.7 words/s)']",
+      "[17:27:46] Voice: laptop Qwen3-TTS (Aiden), word timings matched 97% of the script",
+      "[17:27:46] Voice pauses tightened: 4 cut, 1.0s shorter",
+      "[17:27:46] Pollinations zimage: today's spending cap reached",
+      "[17:27:46] Pollinations flux: today's spending cap reached",
+      "[17:27:49] Pollinations zimage: today's spending cap reached",
+      "[17:27:49] Pollinations flux: today's spending cap reached",
+      "[17:27:52] Pollinations zimage: today's spending cap reached",
+      "[17:27:52] Pollinations flux: today's spending cap reached",
+      "[17:27:54] Pollinations zimage: today's spending cap reached",
+      "[17:27:54] Pollinations flux: today's spending cap reached",
+      "[17:27:58] Pollinations zimage: today's spending cap reached",
+      "[17:27:58] Pollinations flux: today's spending cap reached",
+      "[17:28:01] Pollinations zimage: today's spending cap reached",
+      "[17:28:01] Pollinations flux: today's spending cap reached",
+      "[17:28:05] Pollinations zimage: today's spending cap reached",
+      "[17:28:05] Pollinations flux: today's spending cap reached",
+      "[17:28:10] Pollinations zimage: today's spending cap reached",
+      "[17:28:10] Pollinations flux: today's spending cap reached",
+      "[17:28:12] Pollinations zimage: today's spending cap reached",
+      "[17:28:12] Pollinations flux: today's spending cap reached",
+      "[17:28:16] Pollinations zimage: today's spending cap reached",
+      "[17:28:16] Pollinations flux: today's spending cap reached",
+      "[17:28:19] Pollinations zimage: today's spending cap reached",
+      "[17:28:19] Pollinations flux: today's spending cap reached",
+      "[17:28:20] Pollinations zimage: today's spending cap reached",
+      "[17:28:20] Pollinations flux: today's spending cap reached",
+      "[17:28:23] Pollinations zimage: today's spending cap reached",
+      "[17:28:23] Pollinations flux: today's spending cap reached",
+      "[17:28:26] Pollinations zimage: today's spending cap reached",
+      "[17:28:26] Pollinations flux: today's spending cap reached",
+      "[17:29:34] Standalone pictures: 14 drawn for 14 shots, animated",
+      "[17:29:34] Music: mystery (same as Part 1)",
+      "[17:31:04] Speech check: 2.1 words/s (end 2.7), 2 missing, 2 extra words",
+      "[17:33:57] AI review: {'hook': 6, 'visual_match': 6, 'polish': 6, 'accuracy': 6} verdict=hold problems=['AI-generated gibberish equations on the blackboard in frame 3', 'Missing lower subtitle text across frames 4 through 6']",
+      "[17:33:57] Quality check FAILED: Multiverse Theory: Are Other Versions of You Real? (Part 2) -> ['voice speeds up at the end (2.0 -> 2.7 words/s)', 'AI review red flag (visual_match): frame 3: garbled symbols and pseudo-mathematical text drawn on the board', 'AI review: verdict hold (AI-generated gibberish equations on the blackboard in frame 3; Missing lower subtitle text across frames 4 through 6)']",
+      "[17:33:57] Repairing 'Multiverse Theory: Are Other Versions of You Real? (Part 2)' (attempt 2): ['voice speeds up at the end (2.0 -> 2.7 words/s)', 'AI review red flag (visual_match): frame 3: garbled symbols and pseudo-mathematical text drawn on the board', 'AI review: verdict hold (AI-generated gibberish equations on the blackboard in frame 3; Missing lower subtitle text across frames 4 through 6)']",
+      "[17:34:14] Script repaired (72 words). Hook: Another version of you exists right now.",
+      "[17:34:56] Shot scenes rewritten to match the words",
+      "[17:35:07] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:35:09] Gemini voice: trimmed extra speech ('But' at the start, 0 words at the end)",
+      "[17:35:10] Gemini voice: word timings matched 97% of the script",
+      "[17:35:10] Voice pauses tightened: 6 cut, 1.9s shorter",
+      "[17:35:10] Pollinations zimage: today's spending cap reached",
+      "[17:35:10] Pollinations flux: today's spending cap reached",
+      "[17:35:12] Pollinations zimage: today's spending cap reached",
+      "[17:35:12] Pollinations flux: today's spending cap reached",
+      "[17:35:16] Pollinations zimage: today's spending cap reached",
+      "[17:35:16] Pollinations flux: today's spending cap reached",
+      "[17:35:18] Pollinations zimage: today's spending cap reached",
+      "[17:35:18] Pollinations flux: today's spending cap reached",
+      "[17:35:23] Pollinations zimage: today's spending cap reached",
+      "[17:35:23] Pollinations flux: today's spending cap reached",
+      "[17:35:26] Pollinations zimage: today's spending cap reached",
+      "[17:35:26] Pollinations flux: today's spending cap reached",
+      "[17:35:28] Pollinations zimage: today's spending cap reached",
+      "[17:35:28] Pollinations flux: today's spending cap reached",
+      "[17:35:31] Pollinations zimage: today's spending cap reached",
+      "[17:35:31] Pollinations flux: today's spending cap reached",
+      "[17:35:34] Pollinations zimage: today's spending cap reached",
+      "[17:35:34] Pollinations flux: today's spending cap reached",
+      "[17:35:38] Pollinations zimage: today's spending cap reached",
+      "[17:35:38] Pollinations flux: today's spending cap reached",
+      "[17:35:41] Pollinations zimage: today's spending cap reached",
+      "[17:35:41] Pollinations flux: today's spending cap reached",
+      "[17:35:44] Pollinations zimage: today's spending cap reached",
+      "[17:35:44] Pollinations flux: today's spending cap reached",
+      "[17:35:46] Pollinations zimage: today's spending cap reached",
+      "[17:35:46] Pollinations flux: today's spending cap reached",
+      "[17:35:50] Pollinations zimage: today's spending cap reached",
+      "[17:35:50] Pollinations flux: today's spending cap reached",
+      "[17:37:07] Standalone pictures: 14 drawn for 14 shots, animated",
+      "[17:37:07] Music: mystery (same as Part 1)",
+      "[17:38:56] Speech check: 1.8 words/s (end 3.0), 2 missing, 2 extra words",
+      "[17:42:44] AI review: {'hook': 6, 'visual_match': 7, 'polish': 7, 'accuracy': 7} verdict=post problems=[]",
+      "[17:42:44] Quality check FAILED: Multiverse Theory: Are Other Versions of You Real? (Part 2) -> ['voice speeds up at the end (1.6 -> 3.0 words/s)']",
+      "[17:43:00] Posting: Multiverse Theory: Are Other Versions of You Real? (Part 2)",
+      "[17:43:01] Buffer channels found: tiktok, instagram, youtube",
+      "[17:43:01]   tiktok: drafted (6b22cda52c4d4e4a72e42b48)",
+      "[17:43:01]   youtube: drafted (6b22cda55d022a505aaa413d)",
+      "[17:43:02]   instagram: drafted (6b22cda61ef302c1842f5cad)",
+      "[17:43:02] Shorts Autopilot run 2026-12-16 17:42 UTC\n• Multiverse Theory: Are Other Versions of You Real? (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: voice speeds up at the end (1.6 -> 3.0 words/s)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-1734-the-theoretical-physics-of-the-multivers-r2.mp4\nPaid pictures today: Cloudflare ~55,600 neurons (~$0.50), Pollinations ~$0.25",
+      "[17:43:03] Insights: 49 posts tracked; views by platform {'instagram': 1112.0, 'tiktok': 4180.0, 'youtube': 98.0}; YouTube {'subscribers': 4, 'views': 101, 'videos': 11}"
     ]
   },
-  "standalone_count": 10,
+  "standalone_count": 11,
   "trends": {
     "date": "2026-12-15",
     "common": [
@@ -856,8 +1198,8 @@
   },
   "spend": {
     "date": "2026-12-16",
-    "cf_neurons": 48000,
-    "poll_usd": 0.232
+    "cf_neurons": 55600,
+    "poll_usd": 0.25
   },
   "planned": {
     "tiktok": {
@@ -2136,194 +2478,5 @@
         "text": "The multiverse is real physics, not just comic books. By the end, you will see how reality splits every millisecond. In 1956, a young graduate student named Hugh Everett tackled quantum physics' biggest mystery. He had to resolve a paradox threatening the foundation of modern science. Quantum experiments showed particles exist in multiple states at once until measured. Leading physicists insisted that observation magically forces nature to pick just one path. But Everett realized that sudden collapse was an arbitrary rule with no mathematical proof. Working with his advisor, he proposed a radical mathematical alternative. What if the wave function of reality never collapses at all? Instead, every time a quantum decision occurs, the entire universe branches in two. In one branch, a radioactive atom decays and triggers a detector. In an identical sister branch, that exact same atom remains completely stable. Established physicists dismissed his paper, and Everett left academic research for defense work. Decades later, quantum pioneer David Deutsch showed quantum computing relies on these parallel states. While interpretations are still debated, many physicists now consider Many-Worlds a serious reality. Your life is not a single thread moving forward in time. You are navigating an endless forest of simultaneously existing timelines. If every possible version of you exists, which one is the real you?"
       }
     ]
-  },
-  "part2_pending": {
-    "idea": {
-      "hook_text": "Another Version Of You Exists",
-      "sentences": [
-        {
-          "text": "Another version of you exists right now.",
-          "shots": [
-            {
-              "words": "Another version of you",
-              "scene": "A young person staring directly into the lens under warm cinematic backlight.",
-              "camera": "close-up",
-              "fx": [
-                "flicker"
-              ]
-            },
-            {
-              "words": "exists right now.",
-              "scene": "An identical twin person suddenly appearing beside them with a serious expression.",
-              "camera": "medium",
-              "fx": [
-                "flicker"
-              ]
-            }
-          ],
-          "visual": "twin person standing"
-        },
-        {
-          "text": "In 1957, physicist Hugh Everett proposed the Many-Worlds interpretation of quantum mechanics.",
-          "shots": [
-            {
-              "words": "In 1957, physicist Hugh Everett proposed",
-              "scene": "A researcher in a mid-century suit scribbling mathematical equations onto a black chalkboard.",
-              "camera": "medium",
-              "fx": [
-                "dust"
-              ]
-            },
-            {
-              "words": "the Many-Worlds interpretation of quantum mechanics.",
-              "scene": "Chalk dust floating over complex quantum wave equations written across the board.",
-              "camera": "close-up",
-              "fx": [
-                "dust"
-              ]
-            }
-          ],
-          "visual": "physicist writing chalkboard"
-        },
-        {
-          "text": "Whenever quantum particles face multiple outcomes, reality doesn't choose—it branches.",
-          "shots": [
-            {
-              "words": "Whenever quantum particles face multiple outcomes,",
-              "scene": "A bright glowing blue photon beam firing toward a dual-slit metal barrier.",
-              "camera": "macro",
-              "fx": [
-                "sparks"
-              ]
-            },
-            {
-              "words": "reality doesn't choose—it branches.",
-              "scene": "The single photon dividing cleanly into two diverging neon light trails.",
-              "camera": "top-down",
-              "fx": [
-                "sparks"
-              ]
-            }
-          ],
-          "visual": "beam splitting prism"
-        },
-        {
-          "text": "Every single possibility plays out simultaneously across an endless web of parallel universes.",
-          "shots": [
-            {
-              "words": "Every single possibility plays out simultaneously",
-              "scene": "The planet Earth splitting symmetrically into multiple glowing holographic spheres.",
-              "camera": "wide",
-              "fx": [
-                "stars"
-              ]
-            },
-            {
-              "words": "across an endless web of parallel universes.",
-              "scene": "Thousands of floating blue planetary spheres drifting through a starry cosmic void.",
-              "camera": "extreme wide",
-              "fx": [
-                "stars"
-              ]
-            }
-          ],
-          "visual": "parallel universes cosmos"
-        },
-        {
-          "text": "While unproven, Everett's daring framework remains one of modern physics' most fascinating explanations for our reality.",
-          "shots": [
-            {
-              "words": "While unproven, Everett's daring framework remains",
-              "scene": "The polished copper and gold plates of a quantum chandelier refrigerator in a lab.",
-              "camera": "extreme close-up",
-              "fx": [
-                "sparks"
-              ]
-            },
-            {
-              "words": "one of modern physics' most fascinating",
-              "scene": "A scientist in protective goggles examining glowing blue vacuum cables.",
-              "camera": "medium",
-              "fx": [
-                "flicker"
-              ]
-            },
-            {
-              "words": "explanations for our reality.",
-              "scene": "A vast lattice of glowing fiber optic nodes branching into dark empty space.",
-              "camera": "wide",
-              "fx": [
-                "stars"
-              ]
-            }
-          ],
-          "visual": "quantum computer chandelier"
-        },
-        {
-          "text": "Which version of your life do you think made the better choice today?",
-          "shots": [
-            {
-              "words": "Which version of your life",
-              "scene": "A person looking into a cracked mirror where each glass fragment shows a different expression.",
-              "camera": "close-up",
-              "fx": [
-                "flicker"
-              ]
-            },
-            {
-              "words": "do you think made",
-              "scene": "One mirrored reflection smiling slightly while the subject's face stays deadpan.",
-              "camera": "extreme close-up",
-              "fx": [
-                "flicker"
-              ]
-            },
-            {
-              "words": "the better choice today?",
-              "scene": "A silhouetted person standing at a glowing crossroads stretching infinitely into darkness.",
-              "camera": "low angle",
-              "fx": [
-                "stars"
-              ]
-            }
-          ],
-          "visual": "cracked mirror reflection"
-        }
-      ],
-      "title": "Multiverse Theory: Are Other Versions of You Real?",
-      "caption": "Could an alternate version of you be living a completely different life? Here is how Everett's Many-Worlds interpretation works.",
-      "hashtags": [
-        "multiverse",
-        "quantumphysics",
-        "paralleluniverse",
-        "quantummechanics"
-      ],
-      "platform_hashtags": {
-        "tiktok": [
-          "#ScienceTok",
-          "#Physics",
-          "#Multiverse",
-          "#QuantumMechanics"
-        ],
-        "youtube": [
-          "#quantumphysics",
-          "#multiverse",
-          "#spacefacts"
-        ],
-        "instagram": [
-          "#Cosmos",
-          "#QuantumMechanics",
-          "#MindBlown",
-          "#ParallelUniverse"
-        ]
-      },
-      "topic": "The Theoretical Physics of the Multiverse"
-    },
-    "ep": {
-      "name": "The Multiverse Mystery",
-      "part": 2,
-      "of": 2,
-      "music": "mystery"
-    }
   }
 }
