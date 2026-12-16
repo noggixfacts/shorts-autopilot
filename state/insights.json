@@ -1,20 +1,59 @@
 {
- "updated": "2026-12-16T05:36Z",
+ "updated": "2026-12-16T17:43Z",
  "posts": [
+  {
+   "id": "6b2223441052e0dcc41c8fa3",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-16T05:37",
+   "title": "Grandfather's log reads 3:07 — the exact time the radio speaks. What did he know?",
+   "link": "https://www.instagram.com/reel/Dg_3d9MPvG6/",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0,
+    "reach": 0
+   },
+   "updated": "2026-12-16T05:40"
+  },
+  {
+   "id": "6b2223363bd148c2c9aedfb3",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-16T05:37",
+   "title": "Grandfather's log reads 3:07 — the exact time the radio speaks. What did he know?",
+   "link": "https://tiktok.com/@noggix.facts/video/7719771435144645906",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-16T05:35"
+  },
   {
    "id": "6b2223403bd148c2c9aee1a7",
    "platform": "youtube",
    "channel": "Noggix Facts",
    "sent": "2026-12-16T05:36",
    "title": "Grandfather's log reads 3:07 — the exact time the radio speaks. What did he know?",
-   "link": "https://www.youtube.com/watch?v=b-vbnXaG1Mw",
+   "link": "https://www.youtube.com/shorts/b-vbnXaG1Mw",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-16T05:36"
+   "updated": "2026-12-16T05:37"
   },
   {
    "id": "6b21ef63ff6a692064618519",
@@ -42,8 +81,18 @@
    "sent": "2026-12-16T01:55",
    "title": "In 1957, one student calculated that reality splits every second. Do you believe another y",
    "link": "https://www.instagram.com/reel/Dg_eKG3tkkX/",
-   "metrics": {},
-   "updated": "2026-12-16T01:54"
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 137,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 18.39,
+    "averageTimeWatched": 9.51,
+    "reach": 116
+   },
+   "updated": "2026-12-16T05:40"
   },
   {
    "id": "6b21b30a14db818070104702",
@@ -74,15 +123,15 @@
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 1.9,
-    "views": 121,
+    "engagementRate": 1.83,
+    "views": 127,
     "shares": 0,
     "saves": 1,
-    "totalTimeWatched": 13.45,
-    "averageTimeWatched": 7.76,
-    "reach": 105
+    "totalTimeWatched": 14.73,
+    "averageTimeWatched": 8.18,
+    "reach": 109
    },
-   "updated": "2026-12-15T21:00"
+   "updated": "2026-12-16T05:40"
   },
   {
    "id": "6b2182ec775bf43bef006e29",
@@ -114,14 +163,14 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 7,
+    "views": 8,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 0.89,
-    "averageTimeWatched": 8.88,
-    "reach": 4
+    "totalTimeWatched": 1.36,
+    "averageTimeWatched": 11.67,
+    "reach": 5
    },
-   "updated": "2026-12-15T21:00"
+   "updated": "2026-12-16T05:40"
   },
   {
    "id": "6b20a5f78f61f5c2da48cf61",
@@ -213,7 +262,7 @@
     "averageTimeWatched": 5.39,
     "reach": 120
    },
-   "updated": "2026-12-15T21:00"
+   "updated": "2026-12-16T05:40"
   },
   {
    "id": "6b2035c5877a81e6f1192baf",
@@ -267,7 +316,7 @@
     "averageTimeWatched": 6.74,
     "reach": 105
    },
-   "updated": "2026-12-15T21:00"
+   "updated": "2026-12-16T05:40"
   },
   {
    "id": "6b1eda26bee0e9daaef58a11",
@@ -340,7 +389,7 @@
     "averageTimeWatched": 6.62,
     "reach": 107
    },
-   "updated": "2026-12-15T21:00"
+   "updated": "2026-12-16T05:40"
   },
   {
    "id": "6b1dbfc7466ad54a0790a797",
@@ -360,7 +409,7 @@
     "averageTimeWatched": 5.61,
     "reach": 117
    },
-   "updated": "2026-12-15T21:00"
+   "updated": "2026-12-16T05:40"
   },
   {
    "id": "6b1dbfba466ad54a0790a00d",
@@ -433,7 +482,7 @@
     "averageTimeWatched": 9.05,
     "reach": 115
    },
-   "updated": "2026-12-15T21:00"
+   "updated": "2026-12-16T05:40"
   },
   {
    "id": "6b1cb358eb81417f37e6491e",
@@ -506,7 +555,7 @@
     "averageTimeWatched": 7.89,
     "reach": 109
    },
-   "updated": "2026-12-15T21:00"
+   "updated": "2026-12-16T05:40"
   },
   {
    "id": "6b1c443e8f298016c6581939",
@@ -579,7 +628,7 @@
     "averageTimeWatched": 9.99,
     "reach": 16
    },
-   "updated": "2026-12-15T21:00"
+   "updated": "2026-12-16T05:40"
   },
   {
    "id": "6b1aee537ff66efb3694edb0",
@@ -652,7 +701,7 @@
     "averageTimeWatched": 11.15,
     "reach": 15
    },
-   "updated": "2026-12-15T21:00"
+   "updated": "2026-12-16T05:40"
   },
   {
    "id": "6b1a157b40c646cba9885942",
@@ -725,7 +774,7 @@
     "averageTimeWatched": 19.71,
     "reach": 19
    },
-   "updated": "2026-12-15T21:00"
+   "updated": "2026-12-16T05:40"
   },
   {
    "id": "6b19d3b4658bb36a5f6a52a0",
@@ -823,7 +872,7 @@
     "averageTimeWatched": 11.09,
     "reach": 22
    },
-   "updated": "2026-12-15T21:00"
+   "updated": "2026-12-16T05:40"
   },
   {
    "id": "6b165a3d85735df213a1b1eb",
@@ -1125,15 +1174,20 @@
   {
    "date": "2026-12-16",
    "totals": {
-    "youtube": {
-     "posts": 12,
-     "reactions": 3.0,
+    "instagram": {
+     "posts": 15,
+     "reactions": 20.0,
      "comments": 0.0,
-     "engagementRate": 38.09,
-     "views": 98.0
+     "engagementRate": 90.52,
+     "views": 1112.0,
+     "shares": 2.0,
+     "saves": 5.0,
+     "totalTimeWatched": 131.27,
+     "averageTimeWatched": 122.6,
+     "reach": 975.0
     },
     "tiktok": {
-     "posts": 21,
+     "posts": 22,
      "reactions": 81.0,
      "comments": 0.0,
      "engagementRate": 106.83,
@@ -1143,30 +1197,25 @@
      "totalTimeWatched": 583.91,
      "averageTimeWatched": 153.44
     },
-    "instagram": {
-     "posts": 14,
-     "reactions": 20.0,
+    "youtube": {
+     "posts": 12,
+     "reactions": 3.0,
      "comments": 0.0,
-     "engagementRate": 90.59,
-     "views": 968.0,
-     "shares": 2.0,
-     "saves": 5.0,
-     "totalTimeWatched": 111.13,
-     "averageTimeWatched": 109.88,
-     "reach": 854.0
+     "engagementRate": 38.09,
+     "views": 98.0
     }
    },
    "youtube_channel": {
     "subscribers": 4,
-    "views": 99,
-    "videos": 10
+    "views": 101,
+    "videos": 11
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
-  "views": 99,
-  "videos": 10
+  "views": 101,
+  "videos": 11
  },
  "notes": []
 }
