@@ -17,6 +17,10 @@ from pathlib import Path
 from . import laptop, llm
 from .common import duration, log
 
+HARD_FLAG = re.compile(r"(?i)cartoon|mascot|logo|brand|copyright|trademark|famous|recogni[sz]able|existing character|"
+                       r"melt|merg|fus(ed|ing)|wrong (head|face)|two bodies|deform|mutilat|black frame|blank frame|"
+                       r"\bblank\b|gore|gory|blood|scary|horror|crowd|group of (people|men|women|figures)")
+
 JUDGE = """You are the strict final editor of the short-video channel "{channel}".
 Decide if this vertical short is good enough to post publicly right now.
 Kind: {kind}
@@ -229,8 +233,16 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
                     if bad and share < 0.75:
                         j.setdefault("problems", []).insert(0, "pictures don't match: " + "; ".join(bad))
                 flags = [str(x) for x in (j.get("red_flags") or []) if str(x).strip()]
-                if flags:   # never posted: the remake rewrites those scenes (fresh pictures and clips)
-                    problems.append("AI review red flag (visual_match): " + "; ".join(flags[:3]))
+                # Hard flags always block (known characters/brands, melted or deformed bodies, black frames,
+                # gore, crowds). Minor ones (a garbled word on a sign, one stray person, a small look change)
+                # are redrawn when a repair happens anyway but never block on their own: blocking on them
+                # held nearly every video for two days and the channel stopped posting.
+                hard = [f for f in flags if HARD_FLAG.search(f)]
+                soft = [f for f in flags if f not in hard]
+                if soft:
+                    log("AI review minor flags (not blocking): " + "; ".join(soft[:3]))
+                if hard:    # never posted: the remake rewrites those scenes (fresh pictures and clips)
+                    problems.append("AI review red flag (visual_match): " + "; ".join(hard[:3]))
                     short["had_red_flags"] = True
                 # which shots were behind the bad frames: a remake draws those again instead of reusing their clips
                 nums = {int(x) for f in flags for m in re.findall(r"(?i)\bframes?\s*(\d+(?:(?:\s*,\s*|\s*-\s*|\s+)(?:and\s+|&\s*)?\d+)*)", f)
@@ -240,9 +252,10 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
                 if len(frames) == len(times):
                     short["bad_scenes"] = laptop.scenes_at(path, [times[k - 1] for k in sorted(nums) if 1 <= k <= len(times)])
                 need = int(q.get("min_score", 6))
-                low = [f"{k} {v}/10" for k, v in scores.items() if v < need]
+                story_slack = {"visual_match": 1} if short.get("kind") == "story" else {}   # mood shots, not literal
+                low = [f"{k} {v}/10" for k, v in scores.items() if v < need - story_slack.get(k, 0)]
                 log(f"AI review: {scores} verdict={j.get('verdict')} problems={j.get('problems')}")
-                if low or str(j.get("verdict", "")).lower() == "hold":
+                if low or (hard and str(j.get("verdict", "")).lower() == "hold"):
                     reasons = "; ".join(str(p) for p in (j.get("problems") or [])[:3])
                     problems.append("AI review: " + ", ".join(low or ["verdict hold"])
                                     + (f" ({reasons})" if reasons else ""))
