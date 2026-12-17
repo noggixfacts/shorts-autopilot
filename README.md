@@ -17,6 +17,14 @@ Each run (twice a day by default):
 Cost: **$0**, using free tiers only (GitHub Actions on a public repo, Gemini, Pexels, YouTube Data API,
 Buffer free plan, Meta Graph API).
 
+## Running by itself
+
+Nothing here needs Claude or a person. After every run `src/upkeep.py` collects the numbers, retries YouTube posts
+refused by YouTube's daily upload limit, removes Buffer drafts that a newer version has replaced and writes
+**[state/REPORT.md](state/REPORT.md)** (growth, what was posted or held and why, and a "Needs you" list).
+The channel's own best and worst results are fed to the script writers automatically. With the two Telegram
+secrets set, each run also sends a message.
+
 ---
 
 ## Setup (about 45 minutes, one time)

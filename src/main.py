@@ -211,6 +211,16 @@ def main() -> int:
             report, errs = [], [f"plan: {e}"]
             log(f"Planning failed: {e}")
             traceback.print_exc()
+        if not args.dry_run:               # fresh numbers, YouTube retries, old drafts, daily report (no AI used)
+            try:
+                from . import insights, upkeep
+                state.data["last_run"] = {"errors": errs}
+                idata = insights.collect(cfg)
+                host.save_file(insights.FILE, "state/insights.json", "Update insights [skip ci]")
+                report += upkeep.run(cfg, state, idata)
+                notify(["Noggix Facts daily report", upkeep.REPORT_URL] + insights.summary(idata).splitlines())
+            except Exception as e:  # noqa: BLE001
+                log(f"Upkeep skipped: {e}")
         state.data["last_run"] = {"time": dt.datetime.utcnow().isoformat(timespec="minutes"), "mode": args.mode,
                                   "dry_run": args.dry_run, "errors": errs, "report": report, "log": LOG_LINES[-150:]}
         state.save()
@@ -459,6 +469,10 @@ def main() -> int:
         idata = insights.collect(cfg)
         insight_lines = insights.summary(idata).splitlines()
         host.save_file(insights.FILE, "state/insights.json", "Update insights [skip ci]")
+        if not args.dry_run:
+            from . import upkeep
+            state.data.setdefault("last_run", {})["errors"] = errors
+            report += upkeep.run(cfg, state, idata)
     except Exception as e:  # noqa: BLE001
         log(f"Insights not updated: {e}")
     from .common import LOG_LINES
