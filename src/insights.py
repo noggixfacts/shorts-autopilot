@@ -61,6 +61,32 @@ def _buffer_posts(days: int) -> tuple[list[dict], list[str]]:
     return out, notes
 
 
+FAILED = """query {
+  posts(first: 50, input: {organizationId: %(org)s, filter: {status: [error], channelIds: %(ch)s}}) {
+    edges { node { id text dueAt createdAt channelId channelService error { message } } }
+  }
+}"""
+
+
+def _buffer_failed(days: int) -> list[dict]:
+    """Posts Buffer accepted but could not publish. Posting only returns an id, so these looked "ok" in
+    history.json: four YouTube posts between 13 and 16 Dec 2026 never went out and nobody was told."""
+    from .publish import _gql
+    cutoff = (dt.datetime.utcnow() - dt.timedelta(days=days)).isoformat()
+    out = []
+    for org in _gql("query { account { organizations { id name } } }")["account"]["organizations"]:
+        chans = _gql('query { channels(input: {organizationId: "%s"}) { id name service } }' % org["id"])["channels"]
+        d = _gql(FAILED % {"org": json.dumps(org["id"]), "ch": json.dumps([c["id"] for c in chans])})["posts"]
+        for e in d["edges"]:
+            n = e["node"]
+            when = n.get("dueAt") or n.get("createdAt") or ""
+            if when >= cutoff:
+                out.append({"id": n["id"], "platform": str(n.get("channelService", "")).lower(), "date": when[:16],
+                            "title": (n.get("text") or "").split("\n")[0][:90],
+                            "reason": str((n.get("error") or {}).get("message") or "no reason given")[:300]})
+    return sorted(out, key=lambda p: p["date"], reverse=True)
+
+
 def _youtube_channel(cfg: dict) -> dict:
     key = env("YOUTUBE_API_KEY", required=False)
     if not key:
@@ -100,6 +126,10 @@ def collect(cfg: dict) -> dict:
     except Exception as e:  # noqa: BLE001
         posts, notes = [], [f"Buffer: {e}"[:300]]
     try:
+        failed = _buffer_failed(14)
+    except Exception as e:  # noqa: BLE001
+        failed, notes = data.get("failed_posts", []), notes + [f"Buffer failed posts: {e}"[:300]]
+    try:
         yt = _youtube_channel(cfg)
     except Exception as e:  # noqa: BLE001
         yt, notes = {}, notes + [f"YouTube: {e}"[:200]]
@@ -122,12 +152,14 @@ def collect(cfg: dict) -> dict:
     snap = {"date": today, "totals": totals, "youtube_channel": yt}
     history = [h for h in data.get("history", []) if h.get("date") != today] + [snap]
     data = {"updated": now.isoformat(timespec="minutes") + "Z", "posts": allp, "history": history[-400:],
-            "youtube_channel": yt, "notes": notes}
+            "youtube_channel": yt, "failed_posts": failed, "notes": notes}
     FILE.parent.mkdir(parents=True, exist_ok=True)
     FILE.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     views = {k: v.get("views", 0) for k, v in totals.items()}
     log(f"Insights: {len(allp)} posts tracked; views by platform {views}; YouTube {yt}" +
         (f"; notes: {notes}" if notes else ""))
+    for p in failed[:6]:
+        log(f"NOT PUBLISHED by Buffer: {p['platform']} {p['date']} {p['title'][:60]} -> {p['reason']}")
     return data
 
 
@@ -139,4 +171,6 @@ def summary(data: dict, top: int = 5) -> str:
                      ", ".join(f"{k} {int(v) if float(v).is_integer() else v}" for k, v in t.items() if k != "posts"))
     best = sorted(data.get("posts", []), key=lambda p: _num(p["metrics"].get("views")), reverse=True)[:top]
     lines += [f"top: {p['platform']} {int(_num(p['metrics'].get('views')))} views - {p['title'][:60]}" for p in best]
+    lines += [f"NOT PUBLISHED: {p['platform']} {p['date']} {p['title'][:50]} ({p['reason'][:120]})"
+              for p in data.get("failed_posts", [])[:5]]
     return "\n".join(lines)
