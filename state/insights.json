@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-17T09:41Z",
+ "updated": "2026-12-17T17:35Z",
  "posts": [
+  {
+   "id": "6b23ae46391948b0d006fb87",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-17T09:41",
+   "title": "The radio spoke my name in my own voice. Would you answer the call?",
+   "link": "https://www.youtube.com/shorts/jNZsOooVFCU",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-17T09:42"
+  },
   {
    "id": "6b230585d3b1d000f9e54339",
    "platform": "tiktok",
@@ -1272,6 +1287,13 @@
   {
    "date": "2026-12-17",
    "totals": {
+    "youtube": {
+     "posts": 13,
+     "reactions": 3.0,
+     "comments": 0.0,
+     "engagementRate": 38.09,
+     "views": 106.0
+    },
     "tiktok": {
      "posts": 24,
      "reactions": 92.0,
@@ -1294,26 +1316,19 @@
      "totalTimeWatched": 144.12,
      "averageTimeWatched": 137.55,
      "reach": 1079.0
-    },
-    "youtube": {
-     "posts": 12,
-     "reactions": 3.0,
-     "comments": 0.0,
-     "engagementRate": 38.09,
-     "views": 106.0
     }
    },
    "youtube_channel": {
     "subscribers": 4,
     "views": 106,
-    "videos": 10
+    "videos": 12
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
   "views": 106,
-  "videos": 10
+  "videos": 12
  },
  "failed_posts": [
   {
@@ -1335,13 +1350,6 @@
    "platform": "youtube",
    "date": "2026-12-15T18:12",
    "title": "Why your car brakes before you blink. Share with someone who trusts their reflexes too muc",
-   "reason": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
-  },
-  {
-   "id": "6b1e044c2efac0defcf00044",
-   "platform": "youtube",
-   "date": "2026-12-13T02:34",
-   "title": "The radio spoke my name in my own voice. Would you answer the call?",
    "reason": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
   }
  ],
