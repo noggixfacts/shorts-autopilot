@@ -56,6 +56,7 @@ def veo_prompt(style: str, scene: str, cam: str, frames: int, cast: list[str] | 
     """A self-contained prompt for Google Veo (Gemini app or Flow), for Hamid to paste by hand. The laptop
     lists these each night in D:\\NoggixStudio\\inbox; a clip saved there replaces the laptop's own clip."""
     secs = max(4, min(8, round(frames / 16 + 1)))
+    style = " ".join(str(style).split()).rstrip(". ")
     who = (" Characters (draw them exactly like this): " + " | ".join(cast) + ". Nobody else appears."
            if cast else " An empty place with no people or animals unless the scene names them.")
     return (f"{style}. {scene}.{who} Camera: {cam}. Vertical 9:16 video, {secs} seconds, cinematic and "
