@@ -26,7 +26,8 @@
     "Signal from Tomorrow ep 3",
     "Hole Through Earth Physics",
     "The Real Science of Desert Survival",
-    "The Theoretical Physics of the Multiverse"
+    "The Theoretical Physics of the Multiverse",
+    "Sinkholes"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -620,7 +621,8 @@
       "quality": [
         "AI review red flag (visual_match): frame 8: unrelated cartoon character that does not fit the topic of desert survival; frame 10: beetle has a body with the wrong head/leg placement due to AI melting; frame 11: beetle has a garbled mouth/tongue structure",
         "AI review: verdict hold (Frame 8 contains an unrelated cartoon character; AI anatomical glitches on the beetles in frames 10, 11, and 12)"
-      ]
+      ],
+      "drafts_removed": true
     },
     {
       "date": "2026-12-17T17:35",
@@ -638,6 +640,32 @@
         "AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves)",
         "AI review: verdict hold (Frame 3 depicts iconic Mario character gloves/hands.; Frame 9 is missing burnt-in caption text.)"
       ]
+    },
+    {
+      "date": "2026-12-17T21:12",
+      "kind": "tiktok",
+      "title": "Sinkholes: Why the earth swallows homes",
+      "topic": "Sinkholes",
+      "file": "20261217-2045-sinkholes-tiktok.mp4",
+      "results": {
+        "tiktok": "ok:6b2450334487d8c969fe9603"
+      },
+      "voice": "laptop Qwen3-TTS (Aiden)",
+      "quality": "passed"
+    },
+    {
+      "date": "2026-12-17T21:12",
+      "kind": "scratch",
+      "title": "The Deadly Cactus Water Myth (Part 1)",
+      "topic": "The Real Science of Desert Survival",
+      "file": "20261217-2056-the-real-science-of-desert-survival-r4.mp4",
+      "results": {
+        "tiktok": "ok:6b24503efe56bf747cc853c5",
+        "youtube": "ok:6b2450481944729d8889a5f2",
+        "instagram": "ok:6b24504a4487d8c969fea3e3"
+      },
+      "voice": "standard voice en-US-ChristopherNeural",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -671,219 +699,6 @@
     }
   },
   "held": [
-    {
-      "title": "Cactus Water: The Deadly Survival Myth (Part 1)",
-      "tries": 1,
-      "recipe": {
-        "kind": "scratch",
-        "idea": {
-          "hook_text": "Cactus Water Is A Trap",
-          "sentences": [
-            {
-              "text": "Think cactus water will save your life?",
-              "shots": [
-                {
-                  "words": "Think cactus water",
-                  "scene": "First-person perspective of hands squeezing clear liquid from a sliced green prickly pear cactus pad",
-                  "camera": "close-up",
-                  "fx": []
-                },
-                {
-                  "words": "will save your life?",
-                  "scene": "A single faceless figure seen from behind standing safely beside a glowing freshwater pool in the desert",
-                  "camera": "wide",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "prickly pear cactus in desert"
-            },
-            {
-              "text": "Most desert cacti contain toxic, bitter alkaloids.",
-              "shots": [
-                {
-                  "words": "Most desert cacti contain",
-                  "scene": "A row of spiky green desert cacti standing in dry cracked soil",
-                  "camera": "medium",
-                  "fx": []
-                },
-                {
-                  "words": "toxic, bitter alkaloids.",
-                  "scene": "Macro view of thick greenish-yellow sap bubbling with toxic foam on a sliced cactus pad",
-                  "camera": "macro",
-                  "fx": []
-                }
-              ],
-              "visual": "yellowish cactus sap"
-            },
-            {
-              "text": "Drinking this fluid often triggers severe stomach distress.",
-              "shots": [
-                {
-                  "words": "Drinking this fluid",
-                  "scene": "First-person perspective of hands bringing a cup filled with milky cactus liquid up toward the camera",
-                  "camera": "medium",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "often triggers severe distress.",
-                  "scene": "A single faceless figure seen from behind kneeling on hot desert sand while clutching their stomach in pain",
-                  "camera": "wide",
-                  "fx": []
-                }
-              ],
-              "visual": "abandoned desert gear"
-            },
-            {
-              "text": "Vomiting actually accelerates your dangerous dehydration.",
-              "shots": [
-                {
-                  "words": "Vomiting actually accelerates",
-                  "scene": "A single faceless figure seen from behind leaning forward on knees coughing over dry desert earth",
-                  "camera": "low angle",
-                  "fx": []
-                },
-                {
-                  "words": "your dangerous dehydration.",
-                  "scene": "An hourglass sitting on dry sand with its top glass empty and dry cracks spreading underneath",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "hourglass in sand"
-            },
-            {
-              "text": "But one desert resident has a better strategy.",
-              "shots": [
-                {
-                  "words": "But one desert resident",
-                  "scene": "A small shiny black beetle crawling across a ripple in bright orange sand",
-                  "camera": "medium",
-                  "fx": []
-                },
-                {
-                  "words": "has a better strategy.",
-                  "scene": "The black beetle standing atop a sand ridge facing into cool incoming fog clouds",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "beetle on sand ripple"
-            },
-            {
-              "text": "The Namib beetle survives by harvesting translucent ocean fog.",
-              "shots": [
-                {
-                  "words": "The Namib beetle survives",
-                  "scene": "A shiny black beetle walking steadily across vast high desert sand dunes",
-                  "camera": "extreme wide",
-                  "fx": []
-                },
-                {
-                  "words": "by harvesting translucent ocean fog.",
-                  "scene": "Translucent white sea mist rolling over the crest of a massive orange desert dune",
-                  "camera": "wide",
-                  "fx": []
-                }
-              ],
-              "visual": "translucent desert mist"
-            },
-            {
-              "text": "At dawn, it tilts its body to catch moisture.",
-              "shots": [
-                {
-                  "words": "At dawn, it tilts",
-                  "scene": "Golden morning sunlight hitting the black beetle as it tilts its body forward on a sand dune",
-                  "camera": "wide",
-                  "fx": []
-                },
-                {
-                  "words": "its body to catch moisture.",
-                  "scene": "The black beetle standing upside down on its head with its back legs raised to trap fog mist",
-                  "camera": "low angle",
-                  "fx": []
-                }
-              ],
-              "visual": "beetle head-standing"
-            },
-            {
-              "text": "Special bumps on its shell condense mist into droplets.",
-              "shots": [
-                {
-                  "words": "Special bumps on its shell",
-                  "scene": "Extreme macro close-up of tiny smooth bumps on the black shell of the beetle",
-                  "camera": "extreme close-up",
-                  "fx": []
-                },
-                {
-                  "words": "condense mist into droplets.",
-                  "scene": "Macro view of airborne mist gathering into clear sparkling water droplets on the beetle bumpy shell",
-                  "camera": "macro",
-                  "fx": []
-                }
-              ],
-              "visual": "water beads on shell"
-            },
-            {
-              "text": "Follow to see how nature solves the water crisis.",
-              "shots": [
-                {
-                  "words": "Follow to see how nature solves the water crisis.",
-                  "scene": "A single clear water droplet sliding down off the beetle back straight into its mouth",
-                  "camera": "wide",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "beetle walking into sun"
-            }
-          ],
-          "title": "The Deadly Cactus Water Myth",
-          "caption": "Hollywood survival tricks could cost you your life. Here is how nature actually finds water in the desert.",
-          "hashtags": [
-            "survivaltips",
-            "naturefacts",
-            "biomimicry",
-            "desertlife"
-          ],
-          "platform_hashtags": {
-            "tiktok": [
-              "#survivaltok",
-              "#naturefacts",
-              "#science",
-              "#learnontiktok"
-            ],
-            "youtube": [
-              "#sciencefacts",
-              "#nature"
-            ],
-            "instagram": [
-              "#wildlifephotography",
-              "#scienceexplained",
-              "#naturelovers"
-            ]
-          },
-          "topic": "The Real Science of Desert Survival",
-          "hook_checked": true
-        },
-        "ep": {
-          "name": "Desert Survival Deception",
-          "part": 1,
-          "of": 2
-        },
-        "used": [],
-        "seed_shift": 7000
-      },
-      "problems": [
-        "AI review red flag (visual_match): frame 8: unrelated cartoon character that does not fit the topic of desert survival; frame 10: beetle has a body with the wrong head/leg placement due to AI melting; frame 11: beetle has a garbled mouth/tongue structure",
-        "AI review: verdict hold (Frame 8 contains an unrelated cartoon character; AI anatomical glitches on the beetles in frames 10, 11, and 12)"
-      ],
-      "date": "2026-12-17T02:22"
-    },
     {
       "title": "Earth Hole: Why You'd Never Survive",
       "tries": 2,
@@ -1090,78 +905,146 @@
     }
   ],
   "last_run": {
-    "time": "2026-12-17T17:35",
-    "mode": "auto",
+    "time": "2026-12-17T21:12",
+    "mode": "tiktok",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-17 17:34 UTC",
-      "• Can You Fall Through Earth? (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves); AI review: verdict hold (Frame 3 depicts iconic Mario character gloves/hands.; Frame 9 is missing burnt-in caption text.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-1726-hole-through-earth-physics-r1.mp4",
-      "Paid pictures today: Cloudflare ~15,400 neurons (~$0.06), Pollinations ~$0.25",
-      "YouTube retry 1: Car Safety Tech: 3 Millisecond Miracles",
+      "Shorts Autopilot run 2026-12-17 21:08 UTC",
+      "• Sinkholes: Why the earth swallows homes (tiktok)\n  posted: tiktok\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-2045-sinkholes-tiktok.mp4",
+      "• The Deadly Cactus Water Myth (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-ChristopherNeural\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-2056-the-real-science-of-desert-survival-r4.mp4",
+      "Paid pictures today: Cloudflare ~23,000 neurons (~$0.14), Pollinations ~$0.25",
       "3 replaced drafts removed from Buffer"
     ],
     "insights": [
-      "instagram: 16 posts, reactions 20, comments 0, engagementRate 90.5, views 1224, shares 2, saves 5, totalTimeWatched 144.12, averageTimeWatched 137.55, reach 1079",
-      "tiktok: 24 posts, reactions 92, comments 0, engagementRate 106.3, views 4785, shares 0, reach 3830, totalTimeWatched 682.03, averageTimeWatched 171.54",
+      "instagram: 16 posts, reactions 20, comments 0, engagementRate 90.5, views 1249, shares 2, saves 5, totalTimeWatched 147.5, averageTimeWatched 136.99, reach 1106",
+      "tiktok: 24 posts, reactions 102, comments 0, engagementRate 111.06, views 5219, shares 0, reach 4383, totalTimeWatched 771.5, averageTimeWatched 194.08",
       "youtube: 13 posts, reactions 3, comments 0, engagementRate 38.09, views 106",
       "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
       "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
       "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
       "top: tiktok 455 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
       "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic",
+      "NOT PUBLISHED: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
+      "NOT PUBLISHED: youtube 2026-12-17T17:35 Why your car brakes before you blink. Share with s (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
       "NOT PUBLISHED: youtube 2026-12-16T21:41 Could an alternate version of you be living right  (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
-      "NOT PUBLISHED: youtube 2026-12-16T01:54 In 1957, one student calculated that reality split (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
-      "NOT PUBLISHED: youtube 2026-12-15T18:12 Why your car brakes before you blink. Share with s (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)"
+      "NOT PUBLISHED: youtube 2026-12-16T01:54 In 1957, one student calculated that reality split (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)"
     ],
     "log": [
-      "[17:18:53] Part 2 waits: its Part 1 is still held for rework",
-      "[17:18:53] No new standalone: Part 1 is being remade this run instead of a new video",
-      "[17:18:53] Retrying a held video: Earth Hole: Why You'd Never Survive",
-      "[17:19:04] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[17:19:08] Gemini voice: word timings matched 100% of the script",
-      "[17:19:08] Voice pace evened: last quarter 2.4 -> 2.2 words/s (opening 2.2)",
-      "[17:19:08] Voice pauses tightened: 4 cut, 0.7s shorter",
-      "[17:20:30] Depth model loaded",
-      "[17:21:35] Standalone pictures: 13 drawn for 13 shots, animated",
-      "[17:21:46] Music: tension (The script explores an inherently lethal thought experiment filled with deadly hazards like wall collisions, extreme heat, and crushing pressure.)",
-      "[17:23:24] Speech check: 2.2 words/s (end 2.3), 0 missing, 0 extra words",
-      "[17:25:07] AI review: {'hook': 6, 'visual_match': 6, 'polish': 5, 'accuracy': 6} verdict=hold problems=['External channel logo in frame 3', 'Inconsistent cartoon characters disrupt scientific topic']",
-      "[17:25:07] Quality check FAILED: Can You Fall Through Earth? -> [\"AI review red flag (visual_match): frame 3: logo or brand name 'THE COKO'; frame 7: unrelated animated mascot character\", 'AI review: polish 5/10 (External channel logo in frame 3; Inconsistent cartoon characters disrupt scientific topic)']",
-      "[17:25:07] Repairing 'Can You Fall Through Earth?' (attempt 1): [\"AI review red flag (visual_match): frame 3: logo or brand name 'THE COKO'; frame 7: unrelated animated mascot character\", 'AI review: polish 5/10 (External channel logo in frame 3; Inconsistent cartoon characters disrupt scientific topic)']",
-      "[17:26:21] 3 rejected shot scenes rewritten",
-      "[17:26:35] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[17:26:37] Gemini voice: word timings matched 100% of the script",
-      "[17:26:38] Voice pace evened: last quarter 2.5 -> 2.3 words/s (opening 2.3)",
-      "[17:26:38] Voice pauses tightened: 2 cut, 0.1s shorter",
-      "[17:27:25] Pollinations zimage: today's spending cap reached",
-      "[17:27:34] Pollinations zimage: today's spending cap reached",
-      "[17:27:34] Pollinations flux: today's spending cap reached",
-      "[17:27:37] Pollinations zimage: today's spending cap reached",
-      "[17:27:37] Pollinations flux: today's spending cap reached",
-      "[17:27:41] Pollinations zimage: today's spending cap reached",
-      "[17:27:41] Pollinations flux: today's spending cap reached",
-      "[17:27:46] Pollinations zimage: today's spending cap reached",
-      "[17:27:46] Pollinations flux: today's spending cap reached",
-      "[17:27:51] Pollinations zimage: today's spending cap reached",
-      "[17:27:51] Pollinations flux: today's spending cap reached",
-      "[17:28:58] Standalone pictures: 13 drawn for 13 shots, animated",
-      "[17:29:43] Music: tension (The script builds suspense around the deadly physical hazards, crushing pressure, and fatal consequences of falling into the Earth.)",
-      "[17:31:17] Speech check: 2.3 words/s (end 2.4), 0 missing, 0 extra words",
-      "[17:34:58] AI review: {'hook': 9, 'visual_match': 8, 'polish': 7, 'accuracy': 9} verdict=hold problems=['Frame 3 depicts iconic Mario character gloves/hands.', 'Frame 9 is missing burnt-in caption text.']",
-      "[17:34:58] Quality check FAILED: Can You Fall Through Earth? -> [\"AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves)\", 'AI review: verdict hold (Frame 3 depicts iconic Mario character gloves/hands.; Frame 9 is missing burnt-in caption text.)']",
-      "[17:35:13] Posting: Can You Fall Through Earth?",
-      "[17:35:13] Buffer channels found: tiktok, instagram, youtube",
-      "[17:35:14]   tiktok: drafted (6b241d52917ccef3f2e55905)",
-      "[17:35:15]   youtube: drafted (6b241d52917ccef3f2e5592f)",
-      "[17:35:15]   instagram: drafted (6b241d53253b16deab9163e3)",
-      "[17:35:15] Shorts Autopilot run 2026-12-17 17:34 UTC\n• Can You Fall Through Earth? (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves); AI review: verdict hold (Frame 3 depicts iconic Mario character gloves/hands.; Frame 9 is missing burnt-in caption text.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-1726-hole-through-earth",
-      "[17:35:17] Insights: 53 posts tracked; views by platform {'youtube': 106.0, 'tiktok': 4785.0, 'instagram': 1224.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 12}",
-      "[17:35:17] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[17:35:17] NOT PUBLISHED by Buffer: youtube 2026-12-16T01:54 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[17:35:17] NOT PUBLISHED by Buffer: youtube 2026-12-15T18:12 Why your car brakes before you blink. Share with someone who -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[17:35:25] Upkeep: YouTube retry 1: Car Safety Tech: 3 Millisecond Miracles",
-      "[17:35:25] Upkeep: 3 replaced drafts removed from Buffer"
+      "[20:43:05] Using the planned TikTok script",
+      "[20:43:05] TikTok video: Sinkholes: Why the earth swallows homes (trend: Sinkholes, 210 words)",
+      "[20:45:44] Hook text: 'In places with limestone bedrock, the ground beneath you can be hollow.' was weak (it is 12 words long (max 6)); now 'The ground beneath you is dissolving'",
+      "[20:45:59] Voice: laptop Qwen3-TTS (Aiden), word timings matched 98% of the script",
+      "[20:45:59] Voice pauses tightened: 8 cut, 0.9s shorter",
+      "[20:46:00] Pollinations zimage: today's spending cap reached",
+      "[20:46:00] Pollinations flux: today's spending cap reached",
+      "[20:46:04] Pollinations zimage: today's spending cap reached",
+      "[20:46:04] Pollinations flux: today's spending cap reached",
+      "[20:46:10] Pollinations zimage: today's spending cap reached",
+      "[20:46:10] Pollinations flux: today's spending cap reached",
+      "[20:46:15] Pollinations zimage: today's spending cap reached",
+      "[20:46:15] Pollinations flux: today's spending cap reached",
+      "[20:46:18] Pollinations zimage: today's spending cap reached",
+      "[20:46:18] Pollinations flux: today's spending cap reached",
+      "[20:46:28] Pollinations zimage: today's spending cap reached",
+      "[20:46:28] Pollinations flux: today's spending cap reached",
+      "[20:46:31] Pollinations zimage: today's spending cap reached",
+      "[20:46:31] Pollinations flux: today's spending cap reached",
+      "[20:46:34] Pollinations zimage: today's spending cap reached",
+      "[20:46:34] Pollinations flux: today's spending cap reached",
+      "[20:46:38] Pollinations zimage: today's spending cap reached",
+      "[20:46:38] Pollinations flux: today's spending cap reached",
+      "[20:46:39] Pollinations zimage: today's spending cap reached",
+      "[20:46:39] Pollinations flux: today's spending cap reached",
+      "[20:46:42] Pollinations zimage: today's spending cap reached",
+      "[20:46:42] Pollinations flux: today's spending cap reached",
+      "[20:46:44] Pollinations zimage: today's spending cap reached",
+      "[20:46:44] Pollinations flux: today's spending cap reached",
+      "[20:46:50] Pollinations zimage: today's spending cap reached",
+      "[20:46:50] Pollinations flux: today's spending cap reached",
+      "[20:46:52] Pollinations zimage: today's spending cap reached",
+      "[20:46:52] Pollinations flux: today's spending cap reached",
+      "[20:46:57] Pollinations zimage: today's spending cap reached",
+      "[20:46:57] Pollinations flux: today's spending cap reached",
+      "[20:47:00] Pollinations zimage: today's spending cap reached",
+      "[20:47:00] Pollinations flux: today's spending cap reached",
+      "[20:47:03] Pollinations zimage: today's spending cap reached",
+      "[20:47:03] Pollinations flux: today's spending cap reached",
+      "[20:47:07] Pollinations zimage: today's spending cap reached",
+      "[20:47:07] Pollinations flux: today's spending cap reached",
+      "[20:47:10] Pollinations zimage: today's spending cap reached",
+      "[20:47:10] Pollinations flux: today's spending cap reached",
+      "[20:47:15] Pollinations zimage: today's spending cap reached",
+      "[20:47:15] Pollinations flux: today's spending cap reached",
+      "[20:47:18] Pollinations zimage: today's spending cap reached",
+      "[20:47:18] Pollinations flux: today's spending cap reached",
+      "[20:47:23] Pollinations zimage: today's spending cap reached",
+      "[20:47:23] Pollinations flux: today's spending cap reached",
+      "[20:47:28] Depth model loaded",
+      "[20:50:08] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[20:50:14] Music: tension (The script focuses on the hidden, terrifying danger of sudden ground collapse threatening homes, demanding suspenseful and high-stakes music.)",
+      "[20:55:03] Retrying a held video: Cactus Water: The Deadly Survival Myth (Part 1)",
+      "[20:55:44] Script repaired (85 words). Hook: Never drink water from a wild desert cactus.",
+      "[20:56:17] Shot scenes rewritten to match the words",
+      "[20:56:39] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[20:56:48] Gemini voice read its cues aloud (slow); using the standard voice",
+      "[20:56:48] Voice: standard voice en-US-ChristopherNeural",
+      "[20:56:56] Voice pauses tightened: 10 cut, 5.9s shorter",
+      "[20:56:56] Pollinations zimage: today's spending cap reached",
+      "[20:56:56] Pollinations flux: today's spending cap reached",
+      "[20:56:59] Pollinations zimage: today's spending cap reached",
+      "[20:56:59] Pollinations flux: today's spending cap reached",
+      "[20:57:02] Pollinations zimage: today's spending cap reached",
+      "[20:57:02] Pollinations flux: today's spending cap reached",
+      "[20:57:04] Pollinations zimage: today's spending cap reached",
+      "[20:57:04] Pollinations flux: today's spending cap reached",
+      "[20:57:06] Pollinations zimage: today's spending cap reached",
+      "[20:57:06] Pollinations flux: today's spending cap reached",
+      "[20:57:08] Pollinations zimage: today's spending cap reached",
+      "[20:57:08] Pollinations flux: today's spending cap reached",
+      "[20:57:12] Pollinations zimage: today's spending cap reached",
+      "[20:57:12] Pollinations flux: today's spending cap reached",
+      "[20:57:15] Pollinations zimage: today's spending cap reached",
+      "[20:57:15] Pollinations flux: today's spending cap reached",
+      "[20:57:17] Pollinations zimage: today's spending cap reached",
+      "[20:57:17] Pollinations flux: today's spending cap reached",
+      "[20:57:20] Pollinations zimage: today's spending cap reached",
+      "[20:57:20] Pollinations flux: today's spending cap reached",
+      "[20:57:23] Pollinations zimage: today's spending cap reached",
+      "[20:57:23] Pollinations flux: today's spending cap reached",
+      "[20:57:25] Pollinations zimage: today's spending cap reached",
+      "[20:57:25] Pollinations flux: today's spending cap reached",
+      "[20:57:28] Pollinations zimage: today's spending cap reached",
+      "[20:57:28] Pollinations flux: today's spending cap reached",
+      "[20:57:30] Pollinations zimage: today's spending cap reached",
+      "[20:57:30] Pollinations flux: today's spending cap reached",
+      "[20:57:34] Pollinations zimage: today's spending cap reached",
+      "[20:57:34] Pollinations flux: today's spending cap reached",
+      "[20:57:36] Pollinations zimage: today's spending cap reached",
+      "[20:57:36] Pollinations flux: today's spending cap reached",
+      "[20:58:56] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[21:02:52] Music: tension (The script focuses on the fatal dangers of dehydration and toxic poisoning in a survival situation, leading into a suspenseful cliffhanger.)",
+      "[21:04:50] Speech check: 2.4 words/s (end 2.3), 5 missing, 3 extra words",
+      "[21:07:28] AI review: {'hook': 7, 'visual_match': 6, 'polish': 7, 'accuracy': 6} verdict=post problems=['A few late frames drift into abstract or sci-fi visuals instead of geological phenomena.']",
+      "[21:07:28] Quality check passed: Sinkholes: Why the earth swallows homes",
+      "[21:07:35] Speech check: 2.7 words/s (end 3.0), 2 missing, 0 extra words",
+      "[21:08:33] AI review: {'hook': 6, 'visual_match': 7, 'polish': 7, 'accuracy': 7} verdict=post problems=[]",
+      "[21:08:33] Quality check passed: The Deadly Cactus Water Myth (Part 1)",
+      "[21:11:58] 20261217-2045-sinkholes-tiktok.mp4: 70 MB is too big to host; re-encoded at 3645 kbps",
+      "[21:12:19] Posting: Sinkholes: Why the earth swallows homes",
+      "[21:12:19] Buffer channels found: tiktok, instagram, youtube",
+      "[21:12:30]   tiktok: posted (6b2450334487d8c969fe9603)",
+      "[21:12:30] Posting: The Deadly Cactus Water Myth (Part 1)",
+      "[21:12:40]   tiktok: posted (6b24503efe56bf747cc853c5)",
+      "[21:12:42]   youtube: posted (6b2450481944729d8889a5f2)",
+      "[21:12:52]   instagram: posted (6b24504a4487d8c969fea3e3)",
+      "[21:12:52] Shorts Autopilot run 2026-12-17 21:08 UTC\n• Sinkholes: Why the earth swallows homes (tiktok)\n  posted: tiktok\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-2045-sinkholes-tiktok.mp4\n• The Deadly Cactus Water Myth (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-ChristopherNeural\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-2056-the-real-science-of-desert-survival-r4.mp4\nPaid pictures today: Cloudfla",
+      "[21:12:53] Insights: 53 posts tracked; views by platform {'youtube': 106.0, 'tiktok': 5219.0, 'instagram': 1249.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 12}",
+      "[21:12:53] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[21:12:53] NOT PUBLISHED by Buffer: youtube 2026-12-17T17:35 Why your car brakes before you blink. Share with someone who -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[21:12:53] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[21:12:53] NOT PUBLISHED by Buffer: youtube 2026-12-16T01:54 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[21:12:55] Upkeep: 3 replaced drafts removed from Buffer"
     ]
   },
   "standalone_count": 13,
@@ -1504,347 +1387,10 @@
   },
   "spend": {
     "date": "2026-12-17",
-    "cf_neurons": 15400,
+    "cf_neurons": 23000,
     "poll_usd": 0.25
   },
   "planned": {
-    "tiktok": {
-      "idea": {
-        "topic": "Sinkholes",
-        "trend": "Sinkholes",
-        "hook_text": "In places with limestone bedrock, the ground beneath you can be hollow.",
-        "sentences": [
-          {
-            "text": "In places with limestone bedrock, the ground beneath you can be hollow.",
-            "shots": [
-              {
-                "words": "In places with limestone bedrock, the ground beneath you can be hollow.",
-                "scene": "A deep, dark fissure opening in a desolate, cracked desert landscape under a dim twilight sky",
-                "camera": "wide",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "dark fissure"
-          },
-          {
-            "text": "You’re about to learn the terrifying science of why the earth swallows entire homes in seconds.",
-            "shots": [
-              {
-                "words": "You’re about to learn the terrifying science of why the earth swallows entire homes",
-                "scene": "A suburban house tilting dangerously into a massive, growing hole in the earth",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "in seconds.",
-                "scene": "Chunks of asphalt and wood tumbling into a pitch-black void",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "sinkhole house"
-          },
-          {
-            "text": "Imagine waking up to find your driveway has simply vanished into a black abyss.",
-            "shots": [
-              {
-                "words": "Imagine waking up to find your driveway has simply vanished",
-                "scene": "A residential driveway ending abruptly at a jagged, dark edge",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "into a black abyss.",
-                "scene": "Looking straight down into a bottomless, lightless hole",
-                "camera": "top-down",
-                "fx": []
-              }
-            ],
-            "visual": "vanished driveway"
-          },
-          {
-            "text": "This isn't a movie effect; it’s a real, silent geological phenomenon called a sinkhole.",
-            "shots": [
-              {
-                "words": "This isn't a movie effect; it’s a real, silent geological phenomenon",
-                "scene": "A massive, natural crater in a grassy field under a cloudy sky",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "called a sinkhole.",
-                "scene": "Dust settling slowly into a large, circular opening in the ground",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "giant sinkhole"
-          },
-          {
-            "text": "These massive voids grow unseen for decades, right under homes in karst terrain.",
-            "shots": [
-              {
-                "words": "These massive voids grow unseen for decades,",
-                "scene": "A vast, empty underground cavern stretching into the darkness",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "right under homes in karst terrain.",
-                "scene": "A cross-section view showing a cozy room directly above a dark, hollow space",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "underground void"
-          },
-          {
-            "text": "You might think it's just a sudden earthquake or heavy rain causing the collapse.",
-            "shots": [
-              {
-                "words": "You might think it's just a sudden earthquake",
-                "scene": "A close-up of a trembling, cracked ground surface",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "or heavy rain causing the collapse.",
-                "scene": "Torrential rain lashing against a dark, muddy landscape",
-                "camera": "wide",
-                "fx": [
-                  "storm"
-                ]
-              }
-            ],
-            "visual": "thunderstorm rain"
-          },
-          {
-            "text": "But that's not the real culprit.",
-            "shots": [
-              {
-                "words": "But that's not the real culprit.",
-                "scene": "A single, ominous shadow moving through an underground tunnel",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "dark shadow"
-          },
-          {
-            "text": "The truth is far more insidious and chemical.",
-            "shots": [
-              {
-                "words": "The truth is far more insidious",
-                "scene": "Dark, murky water swirling in a tight, claustrophobic space",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "and chemical.",
-                "scene": "Small, violent bubbles rising through thick, dark liquid",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "murky water"
-          },
-          {
-            "text": "Deep underground, acidic groundwater wages a slow-motion war on limestone bedrock.",
-            "shots": [
-              {
-                "words": "Deep underground, acidic groundwater wages a slow-motion war",
-                "scene": "Water droplets falling rhythmically into a dark pool",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "on limestone bedrock.",
-                "scene": "Water slowly eating away at the edge of a pale, textured rock",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "dissolving rock"
-          },
-          {
-            "text": "This water eats away at the stone, carving out massive, invisible catacombs.",
-            "shots": [
-              {
-                "words": "This water eats away at the stone,",
-                "scene": "A microscopic view of rock surface crumbling under water pressure",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "carving out massive, invisible catacombs.",
-                "scene": "A sprawling network of interconnected limestone caves",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "cave system"
-          },
-          {
-            "text": "As the caves expand, the soil above loses its foundation entirely.",
-            "shots": [
-              {
-                "words": "As the caves expand,",
-                "scene": "An underground chamber growing larger as rock falls away",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "the soil above loses its foundation entirely.",
-                "scene": "Layers of earth becoming thin and disconnected from the surface",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "crumbling earth"
-          },
-          {
-            "text": "It becomes a thin, fragile crust holding up tons of concrete and life.",
-            "shots": [
-              {
-                "words": "It becomes a thin, fragile crust",
-                "scene": "A sliver of grass and dirt hovering over a dark gap",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "holding up tons of concrete and life.",
-                "scene": "A heavy, massive concrete slab sitting on unstable ground",
-                "camera": "low angle",
-                "fx": []
-              }
-            ],
-            "visual": "thin grass"
-          },
-          {
-            "text": "One single heavy storm or a leaking pipe is all it takes to break the tension.",
-            "shots": [
-              {
-                "words": "One single heavy storm",
-                "scene": "A lightning strike illuminating a dark, rain-soaked street",
-                "camera": "wide",
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "or a leaking pipe is all it takes to break the tension.",
-                "scene": "Water spraying violently from a cracked, underground pipe",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "leaking pipe"
-          },
-          {
-            "text": "In a heartbeat, the structural integrity of the ground fails.",
-            "shots": [
-              {
-                "words": "In a heartbeat, the structural integrity",
-                "scene": "A jagged crack snapping across a sidewalk surface",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "of the ground fails.",
-                "scene": "A massive section of ground dropping instantly into a hole",
-                "camera": "wide",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "cracking surface"
-          },
-          {
-            "text": "This means cities in karst regions are often built on dissolving, disappearing foundations.",
-            "shots": [
-              {
-                "words": "This means cities in karst regions are often built",
-                "scene": "A glowing city skyline at night from a distance",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "on dissolving, disappearing foundations.",
-                "scene": "The base of a tall skyscraper with cracks appearing at the street level",
-                "camera": "low angle",
-                "fx": []
-              }
-            ],
-            "visual": "city skyline"
-          },
-          {
-            "text": "In those areas, the landscape is literally melting away from beneath residents' feet.",
-            "shots": [
-              {
-                "words": "In those areas, the landscape is literally melting away",
-                "scene": "A vast, desolate landscape filled with deep, dry craters",
-                "camera": "extreme wide",
-                "fx": []
-              },
-              {
-                "words": "from beneath residents' feet.",
-                "scene": "A slow-motion shot of earth sliding into a dark pit",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "cracked landscape"
-          },
-          {
-            "text": "Look closely at cracks in your sidewalk—in karst country, they could be a warning.",
-            "shots": [
-              {
-                "words": "Look closely at cracks in your sidewalk—in karst country,",
-                "scene": "A macro view of a jagged, dark crack in gray concrete",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "they could be a warning.",
-                "scene": "A person's shadow falling over a suspicious crack in the ground",
-                "camera": "low angle",
-                "fx": []
-              }
-            ],
-            "visual": "sidewalk crack"
-          }
-        ],
-        "title": "Sinkholes: Why the earth swallows homes",
-        "caption": "The ground beneath you might be disappearing. Have you ever seen a sinkhole in person?",
-        "hashtags": [
-          "#FactTok",
-          "#ScienceFacts",
-          "#GeologyFacts",
-          "#DidYouKnow"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "#sinkhole",
-            "#geology",
-            "#sciencefacts",
-            "#learnontiktok",
-            "#scaryfacts"
-          ]
-        }
-      },
-      "date": "2026-12-17T09:21"
-    },
     "episode": {
       "n": 4,
       "ep": {
