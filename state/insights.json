@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-16T21:41Z",
+ "updated": "2026-12-17T02:22Z",
  "posts": [
+  {
+   "id": "6b230585d3b1d000f9e54339",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-16T21:43",
+   "title": "Could an alternate version of you be living right now? Here is how Hugh Everett's Many-Wor",
+   "link": "https://tiktok.com/@noggix.facts/video/7720020198807424274",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-16T21:41"
+  },
+  {
+   "id": "6b230591607d38ae5a483aa8",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-16T21:42",
+   "title": "Could an alternate version of you be living right now? Here is how Hugh Everett's Many-Wor",
+   "link": "https://www.instagram.com/reel/DhBl9wVzP8B/",
+   "metrics": {},
+   "updated": "2026-12-16T21:41"
+  },
+  {
+   "id": "6b23057a95c98ae7d4a07737",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-16T21:42",
+   "title": "Is the multiverse real? Here is the true scientific history behind Hugh Everett and Many-W",
+   "link": "https://tiktok.com/@noggix.facts/video/7720020200422214932",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-16T21:41"
+  },
   {
    "id": "6b2223441052e0dcc41c8fa3",
    "platform": "instagram",
@@ -53,7 +101,7 @@
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-16T05:37"
+   "updated": "2026-12-17T01:14"
   },
   {
    "id": "6b21ef63ff6a692064618519",
@@ -204,7 +252,7 @@
     "engagementRate": 0,
     "views": 1
    },
-   "updated": "2026-12-15T22:23"
+   "updated": "2026-12-17T01:14"
   },
   {
    "id": "6b20614295f1294aacdd3efb",
@@ -275,9 +323,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 32
+    "views": 39
    },
-   "updated": "2026-12-15T22:23"
+   "updated": "2026-12-17T01:14"
   },
   {
    "id": "6b1f0b085764005428a04a26",
@@ -331,7 +379,7 @@
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-15T22:23"
+   "updated": "2026-12-17T01:14"
   },
   {
    "id": "6b1eda1ba50980c69c64de8a",
@@ -460,9 +508,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 1
+    "views": 2
    },
-   "updated": "2026-12-15T22:23"
+   "updated": "2026-12-17T01:14"
   },
   {
    "id": "6b1cb3656424bceeb2f24ac5",
@@ -516,7 +564,7 @@
     "engagementRate": 0,
     "views": 9
    },
-   "updated": "2026-12-15T22:23"
+   "updated": "2026-12-17T01:14"
   },
   {
    "id": "6b1c6d602db604a508a3dee8",
@@ -608,7 +656,7 @@
     "engagementRate": 0,
     "views": 5
    },
-   "updated": "2026-12-15T22:23"
+   "updated": "2026-12-17T01:14"
   },
   {
    "id": "6b1aee60469d3ea2d4f25223",
@@ -662,7 +710,7 @@
     "engagementRate": 33.33,
     "views": 3
    },
-   "updated": "2026-12-15T22:23"
+   "updated": "2026-12-17T01:14"
   },
   {
    "id": "6b1a15931299f579c176757c",
@@ -735,7 +783,7 @@
     "engagementRate": 0,
     "views": 3
    },
-   "updated": "2026-12-15T22:23"
+   "updated": "2026-12-17T01:14"
   },
   {
    "id": "6b19d3a903c5bc798ebd84b7",
@@ -789,7 +837,7 @@
     "engagementRate": 0,
     "views": 2
    },
-   "updated": "2026-12-15T22:23"
+   "updated": "2026-12-17T01:14"
   },
   {
    "id": "6b1999dd5232f4ddc2aeddd7",
@@ -887,7 +935,7 @@
     "engagementRate": 4.76,
     "views": 42
    },
-   "updated": "2026-12-15T22:23"
+   "updated": "2026-12-17T01:14"
   }
  ],
  "history": [
@@ -1210,11 +1258,51 @@
     "views": 101,
     "videos": 11
    }
+  },
+  {
+   "date": "2026-12-17",
+   "totals": {
+    "tiktok": {
+     "posts": 24,
+     "reactions": 92.0,
+     "comments": 0.0,
+     "engagementRate": 106.3,
+     "views": 4785.0,
+     "shares": 0.0,
+     "reach": 3830.0,
+     "totalTimeWatched": 682.03,
+     "averageTimeWatched": 171.54
+    },
+    "instagram": {
+     "posts": 16,
+     "reactions": 20.0,
+     "comments": 0.0,
+     "engagementRate": 90.51,
+     "views": 1124.0,
+     "shares": 2.0,
+     "saves": 5.0,
+     "totalTimeWatched": 133.26,
+     "averageTimeWatched": 132.93,
+     "reach": 988.0
+    },
+    "youtube": {
+     "posts": 12,
+     "reactions": 3.0,
+     "comments": 0.0,
+     "engagementRate": 38.09,
+     "views": 106.0
+    }
+   },
+   "youtube_channel": {
+    "subscribers": 4,
+    "views": 106,
+    "videos": 11
+   }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
-  "views": 101,
+  "views": 106,
   "videos": 11
  },
  "notes": []
