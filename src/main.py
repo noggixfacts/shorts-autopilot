@@ -175,6 +175,13 @@ def main() -> int:
         data = insights.collect(cfg)
         host.save_file(insights.FILE, "state/insights.json", "Update insights [skip ci]")
         log(insights.summary(data))
+        from . import upkeep
+        from .common import LOG_LINES, STATE_FILE
+        upkeep.retry_youtube = lambda *x: ""        # practice: never post
+        rep = upkeep.run(cfg, state, data)
+        state.data["last_run"] = {"mode": "insights", "report": rep, "errors": [], "log": LOG_LINES[-150:]}
+        state.save()
+        host.save_file(STATE_FILE, "state/history.json", "Update history [skip ci]")
         return 0
 
     if args.mode == "llmtest":       # ask every AI provider one tiny question, to see which ones work
