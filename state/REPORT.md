@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 17 Dec 2026 17:35 UTC, written automatically after every run.
+Updated 17 Dec 2026 21:12 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -8,13 +8,15 @@ Updated 17 Dec 2026 17:35 UTC, written automatically after every run.
 
 ## Growth
 
-- **Tiktok**: 4,785 views (+0 in a day, +4,685 in a week), 92 likes (+86 in a week)
-- **Instagram**: 1,224 views (+100 in a day, +1,191 in a week), 20 likes (+15 in a week)
+- **Tiktok**: 5,219 views (+434 in a day, +5,119 in a week), 102 likes (+96 in a week)
+- **Instagram**: 1,249 views (+125 in a day, +1,216 in a week), 20 likes (+15 in a week)
 - **Youtube**: 106 views (+8 in a day, +64 in a week), 3 likes (+1 in a week)
 - YouTube subscribers: 4
 
 ## Last 48 hours
 
+- **Posted**: The Deadly Cactus Water Myth (Part 1) (12-17 21:12). Not published on youtube
+- **Posted**: Sinkholes: Why the earth swallows homes (12-17 21:12)
 - **Held**: Can You Fall Through Earth? (12-17 17:35). AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves)
 - **Held**: The Deadly Cactus Water Myth (Part 1) (12-17 02:22). AI review red flag (visual_match): frame 8: unrelated cartoon character that does not fit the topic of desert survival; frame 10: beetle has a body with the wro
 - **Held**: Signal from Tomorrow Part 4: Only family called him that. (12-17 02:22). AI review red flag (visual_match): frame 8: extra person (man in bowtie) not in cast list; frame 10: extra person (boy in yellow raincoat) not in cast list; fra
@@ -28,7 +30,6 @@ Updated 17 Dec 2026 17:35 UTC, written automatically after every run.
 - **Posted**: Signal from Tomorrow Part 3: The Locked Door Stands Open (12-16 05:36)
 - **Posted**: Parallel Universes: Did Physics Prove They Exist? (Part 1) (12-16 01:55). Not published on youtube
 - **Posted**: Giant Squid: The Real Kraken Exists (12-15 21:37)
-- **Posted**: Car Safety Tech: 3 Millisecond Miracles (12-15 18:12)
 
 ## Best videos (views, all platforms)
 
@@ -40,5 +41,4 @@ Updated 17 Dec 2026 17:35 UTC, written automatically after every run.
 
 ## Upkeep this run
 
-- YouTube retry 1: Car Safety Tech: 3 Millisecond Miracles
 - 3 replaced drafts removed from Buffer
