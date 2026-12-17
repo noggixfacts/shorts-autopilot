@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 17 Dec 2026 09:41 UTC, written automatically after every run.
+Updated 17 Dec 2026 17:35 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -15,6 +15,7 @@ Updated 17 Dec 2026 09:41 UTC, written automatically after every run.
 
 ## Last 48 hours
 
+- **Held**: Can You Fall Through Earth? (12-17 17:35). AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves)
 - **Held**: The Deadly Cactus Water Myth (Part 1) (12-17 02:22). AI review red flag (visual_match): frame 8: unrelated cartoon character that does not fit the topic of desert survival; frame 10: beetle has a body with the wro
 - **Held**: Signal from Tomorrow Part 4: Only family called him that. (12-17 02:22). AI review red flag (visual_match): frame 8: extra person (man in bowtie) not in cast list; frame 10: extra person (boy in yellow raincoat) not in cast list; fra
 - **Posted**: Multiverse Theory: Are Other Versions of You Real? (Part 2) (12-16 21:41). Not published on youtube
@@ -27,7 +28,7 @@ Updated 17 Dec 2026 09:41 UTC, written automatically after every run.
 - **Posted**: Signal from Tomorrow Part 3: The Locked Door Stands Open (12-16 05:36)
 - **Posted**: Parallel Universes: Did Physics Prove They Exist? (Part 1) (12-16 01:55). Not published on youtube
 - **Posted**: Giant Squid: The Real Kraken Exists (12-15 21:37)
-- **Posted**: Car Safety Tech: 3 Millisecond Miracles (12-15 18:12). Not published on youtube
+- **Posted**: Car Safety Tech: 3 Millisecond Miracles (12-15 18:12)
 
 ## Best videos (views, all platforms)
 
@@ -39,4 +40,5 @@ Updated 17 Dec 2026 09:41 UTC, written automatically after every run.
 
 ## Upkeep this run
 
-- YouTube retry 1: Signal from Tomorrow Part 1: The Radio Knows My Secret
+- YouTube retry 1: Car Safety Tech: 3 Millisecond Miracles
+- 3 replaced drafts removed from Buffer
