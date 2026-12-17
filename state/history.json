@@ -425,11 +425,13 @@
       "file": "20261215-1801-predictive-car-safety-systems.mp4",
       "results": {
         "tiktok": "ok:6b2182ec775bf43bef006e29",
-        "youtube": "ok:6b2182f8701e6e971eb9b2bf",
+        "youtube": "ok:6b241d59e535da71b75736b7",
         "instagram": "ok:6b2182ff775bf43bef007956"
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
-      "quality": "passed"
+      "quality": "passed",
+      "yt_retry": "2026-12-17T17:35",
+      "yt_tries": 1
     },
     {
       "date": "2026-12-15T21:37",
@@ -557,7 +559,8 @@
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": [
         "AI review: polish 5/10 (The final frame's caption is incomplete ('REACHES ONLY SEVEN'), missing units like miles or kilometers.; Frame 4 is a generic filler image of a sphere that doesn't relate to the topic.; Frame 6 shows a generic Earth while talking about a 'fatal' event, lacking visual impact.)"
-      ]
+      ],
+      "drafts_removed": true
     },
     {
       "date": "2026-12-16T21:41",
@@ -618,6 +621,23 @@
         "AI review red flag (visual_match): frame 8: unrelated cartoon character that does not fit the topic of desert survival; frame 10: beetle has a body with the wrong head/leg placement due to AI melting; frame 11: beetle has a garbled mouth/tongue structure",
         "AI review: verdict hold (Frame 8 contains an unrelated cartoon character; AI anatomical glitches on the beetles in frames 10, 11, and 12)"
       ]
+    },
+    {
+      "date": "2026-12-17T17:35",
+      "kind": "scratch",
+      "title": "Can You Fall Through Earth?",
+      "topic": "Hole Through Earth Physics",
+      "file": "20261217-1726-hole-through-earth-physics-r1.mp4",
+      "results": {
+        "tiktok": "ok:6b241d52917ccef3f2e55905",
+        "youtube": "ok:6b241d52917ccef3f2e5592f",
+        "instagram": "ok:6b241d53253b16deab9163e3"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves)",
+        "AI review: verdict hold (Frame 3 depicts iconic Mario character gloves/hands.; Frame 9 is missing burnt-in caption text.)"
+      ]
     }
   ],
   "story": {
@@ -651,206 +671,6 @@
     }
   },
   "held": [
-    {
-      "title": "Earth Hole: Why You'd Never Survive",
-      "tries": 1,
-      "recipe": {
-        "kind": "scratch",
-        "idea": {
-          "topic": "Hole Through Earth Physics",
-          "hook_text": "Can You Fall Through Earth?",
-          "sentences": [
-            {
-              "text": "Could you actually fall through the Earth?",
-              "shots": [
-                {
-                  "words": "Could you actually fall through the Earth",
-                  "scene": "A clean 3D cutaway model of planet Earth floating in space, showing a straight vertical tunnel bored from pole to pole",
-                  "camera": "wide",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "earth cutaway tunnel diagram"
-            },
-            {
-              "text": "If you jumped into a shaft, gravity would rapidly accelerate you.",
-              "shots": [
-                {
-                  "words": "If you jumped into a shaft",
-                  "scene": "A first-person view looking down over a pair of gloved hands leaning over the edge of a massive circular stone shaft",
-                  "camera": "medium",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "gravity would rapidly accelerate you",
-                  "scene": "A first-person view looking downward past outstretched boots as dark rocky cavern walls rush rapidly upward",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "vertical tunnel descent"
-            },
-            {
-              "text": "At the planet's core, gravitational forces cancel out to zero.",
-              "shots": [
-                {
-                  "words": "At the planet's core",
-                  "scene": "A glowing orange cross-section view of Earth's molten core surrounding an open central chamber",
-                  "camera": "wide",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "gravitational forces cancel out to zero",
-                  "scene": "A single smooth metallic sphere floating weightlessly and motionlessly in zero gravity inside a subterranean chamber",
-                  "camera": "close-up",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "zero gravity core chamber"
-            },
-            {
-              "text": "However, Earth's constant rotation creates a fatal problem.",
-              "shots": [
-                {
-                  "words": "However, Earth's constant rotation creates a fatal problem",
-                  "scene": "A photorealistic planet Earth spinning on its axis against a black star-filled space background",
-                  "camera": "wide",
-                  "fx": [
-                    "stars"
-                  ]
-                }
-              ],
-              "visual": "spinning earth in space"
-            },
-            {
-              "text": "Because the ground moves, you drift sideways as you fall.",
-              "shots": [
-                {
-                  "words": "Because the ground moves",
-                  "scene": "A top-down view of Earth rotating counterclockwise with visible cloud patterns",
-                  "camera": "top-down",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "you drift sideways as you fall",
-                  "scene": "A first-person view looking down a deep vertical shaft as the falling trajectory drifts diagonally toward a steep rock face",
-                  "camera": "medium",
-                  "fx": [
-                    "smoke"
-                  ]
-                }
-              ],
-              "visual": "sideways falling trajectory"
-            },
-            {
-              "text": "This Coriolis effect slams you directly into the stone wall.",
-              "shots": [
-                {
-                  "words": "This Coriolis effect slams you directly into the stone wall",
-                  "scene": "A single metallic probe colliding forcefully into a dark granite cavern wall, scattering rock chips and dust",
-                  "camera": "close-up",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "wall collision impact"
-            },
-            {
-              "text": "Brutal heat and crushing atmospheric pressure would end you first.",
-              "shots": [
-                {
-                  "words": "Brutal heat and crushing atmospheric pressure",
-                  "scene": "Superheated geothermal steam and glowing orange heatwaves surging through a narrow rocky chasm",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "would end you first",
-                  "scene": "A thick steel container buckling and collapsing inward under immense atmospheric pressure and geothermal heat",
-                  "camera": "macro",
-                  "fx": [
-                    "sparks"
-                  ]
-                }
-              ],
-              "visual": "extreme geothermal pressure"
-            },
-            {
-              "text": "That is why humanity's deepest borehole reaches only seven miles.",
-              "shots": [
-                {
-                  "words": "That is why humanity's deepest borehole",
-                  "scene": "A massive industrial drilling rig operating over a heavy steel wellhead covered in ice and mud",
-                  "camera": "low angle",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "reaches only seven miles",
-                  "scene": "A diagrammatic cross-section showing a thin drill shaft barely scratching the very outer crust of Earth",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "superdeep borehole wellhead"
-            }
-          ],
-          "title": "Can You Fall Through Earth?",
-          "caption": "Why digging a hole straight through Earth is physically impossible.",
-          "hashtags": [
-            "physics",
-            "earth",
-            "gravity",
-            "sciencefacts",
-            "whatif"
-          ],
-          "platform_hashtags": {
-            "tiktok": [
-              "physicsfacts",
-              "whatif",
-              "sciencetok",
-              "learnontiktok"
-            ],
-            "youtube": [
-              "physics",
-              "science"
-            ],
-            "instagram": [
-              "physicsfun",
-              "earthscience",
-              "sciencefacts",
-              "spacelovers"
-            ]
-          },
-          "hook_checked": true
-        },
-        "ep": null,
-        "used": [],
-        "seed_shift": 4000
-      },
-      "problems": [
-        "AI review: polish 5/10 (The final frame's caption is incomplete ('REACHES ONLY SEVEN'), missing units like miles or kilometers.; Frame 4 is a generic filler image of a sphere that doesn't relate to the topic.; Frame 6 shows a generic Earth while talking about a 'fatal' event, lacking visual impact.)"
-      ],
-      "date": "2026-12-16T20:12"
-    },
     {
       "title": "Cactus Water: The Deadly Survival Myth (Part 1)",
       "tries": 1,
@@ -1063,59 +883,285 @@
         "AI review: verdict hold (Frame 8 contains an unrelated cartoon character; AI anatomical glitches on the beetles in frames 10, 11, and 12)"
       ],
       "date": "2026-12-17T02:22"
+    },
+    {
+      "title": "Earth Hole: Why You'd Never Survive",
+      "tries": 2,
+      "recipe": {
+        "kind": "scratch",
+        "idea": {
+          "topic": "Hole Through Earth Physics",
+          "hook_text": "Can You Fall Through Earth?",
+          "sentences": [
+            {
+              "text": "Could you actually fall through the Earth?",
+              "shots": [
+                {
+                  "words": "Could you actually fall through the Earth",
+                  "scene": "A clean 3D cutaway model of planet Earth floating in space, showing a straight vertical tunnel bored from pole to pole",
+                  "camera": "wide",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "earth cutaway tunnel diagram"
+            },
+            {
+              "text": "If you jumped into a shaft, gravity would rapidly accelerate you.",
+              "shots": [
+                {
+                  "words": "If you jumped into a shaft",
+                  "scene": "A first-person view looking down over a pair of gloved hands leaning over the edge of a massive circular stone shaft",
+                  "camera": "medium",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "gravity would rapidly accelerate you",
+                  "scene": "A first-person view looking downward past two boots as dark textured rock walls blur and rush upward at high speed",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "vertical tunnel descent"
+            },
+            {
+              "text": "At the planet's core, gravitational forces cancel out to zero.",
+              "shots": [
+                {
+                  "words": "At the planet's core",
+                  "scene": "A glowing orange cross-section view of Earth's molten core surrounding an open central chamber",
+                  "camera": "wide",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "gravitational forces cancel out to zero",
+                  "scene": "A single smooth metallic sphere floating weightlessly and motionlessly in zero gravity inside a subterranean chamber",
+                  "camera": "close-up",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "zero gravity core chamber"
+            },
+            {
+              "text": "However, Earth's constant rotation creates a fatal problem.",
+              "shots": [
+                {
+                  "words": "However, Earth's constant rotation creates a fatal problem",
+                  "scene": "Planet Earth spinning continuously on its axis against a vast black starfield without any graphics or markers",
+                  "camera": "wide",
+                  "fx": [
+                    "stars"
+                  ]
+                }
+              ],
+              "visual": "spinning earth in space"
+            },
+            {
+              "text": "Because the ground moves, you drift sideways as you fall.",
+              "shots": [
+                {
+                  "words": "Because the ground moves",
+                  "scene": "A top-down view of Earth rotating counterclockwise with visible cloud patterns",
+                  "camera": "top-down",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "you drift sideways as you fall",
+                  "scene": "A first-person view looking down a vertical rock shaft while visibly drifting sideways toward the jagged stone wall",
+                  "camera": "medium",
+                  "fx": [
+                    "smoke"
+                  ]
+                }
+              ],
+              "visual": "sideways falling trajectory"
+            },
+            {
+              "text": "This Coriolis effect slams you directly into the stone wall.",
+              "shots": [
+                {
+                  "words": "This Coriolis effect slams you directly into the stone wall",
+                  "scene": "A single metallic probe colliding forcefully into a dark granite cavern wall, scattering rock chips and dust",
+                  "camera": "close-up",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "wall collision impact"
+            },
+            {
+              "text": "Brutal heat and crushing atmospheric pressure would end you first.",
+              "shots": [
+                {
+                  "words": "Brutal heat and crushing atmospheric pressure",
+                  "scene": "Superheated geothermal steam and glowing orange heatwaves surging through a narrow rocky chasm",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                },
+                {
+                  "words": "would end you first",
+                  "scene": "A thick steel container buckling and collapsing inward under immense atmospheric pressure and geothermal heat",
+                  "camera": "macro",
+                  "fx": [
+                    "sparks"
+                  ]
+                }
+              ],
+              "visual": "extreme geothermal pressure"
+            },
+            {
+              "text": "That is why humanity's deepest borehole reaches only seven miles.",
+              "shots": [
+                {
+                  "words": "That is why humanity's deepest borehole",
+                  "scene": "A massive industrial drilling rig operating over a heavy steel wellhead covered in ice and mud",
+                  "camera": "low angle",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "reaches only seven miles",
+                  "scene": "A diagrammatic cross-section showing a thin drill shaft barely scratching the very outer crust of Earth",
+                  "camera": "close-up",
+                  "fx": [
+                    "flicker"
+                  ]
+                }
+              ],
+              "visual": "superdeep borehole wellhead"
+            }
+          ],
+          "title": "Can You Fall Through Earth?",
+          "caption": "Why digging a hole straight through Earth is physically impossible.",
+          "hashtags": [
+            "physics",
+            "earth",
+            "gravity",
+            "sciencefacts",
+            "whatif"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "physicsfacts",
+              "whatif",
+              "sciencetok",
+              "learnontiktok"
+            ],
+            "youtube": [
+              "physics",
+              "science"
+            ],
+            "instagram": [
+              "physicsfun",
+              "earthscience",
+              "sciencefacts",
+              "spacelovers"
+            ]
+          },
+          "hook_checked": true
+        },
+        "ep": null,
+        "used": [],
+        "seed_shift": 9000
+      },
+      "problems": [
+        "AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves)",
+        "AI review: verdict hold (Frame 3 depicts iconic Mario character gloves/hands.; Frame 9 is missing burnt-in caption text.)"
+      ],
+      "date": "2026-12-17T17:35",
+      "bad_scenes": [
+        "A first-person view looking down over a pair of gloved hands leaning over the edge of a massive circular stone shaft"
+      ]
     }
   ],
   "last_run": {
-    "time": "2026-12-17T09:41",
-    "mode": "plan",
+    "time": "2026-12-17T17:35",
+    "mode": "auto",
     "dry_run": false,
     "errors": [],
     "report": [
-      "standalone (part2): Namib Beetle Drinks Water From Air",
-      "tiktok: Sinkholes: Why the earth swallows homes",
-      "episode 4: Blue Footprints at Dawn",
-      "laptop job: 68 shots",
-      "YouTube retry 1: Signal from Tomorrow Part 1: The Radio Knows My Secret"
+      "Shorts Autopilot run 2026-12-17 17:34 UTC",
+      "• Can You Fall Through Earth? (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves); AI review: verdict hold (Frame 3 depicts iconic Mario character gloves/hands.; Frame 9 is missing burnt-in caption text.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-1726-hole-through-earth-physics-r1.mp4",
+      "Paid pictures today: Cloudflare ~15,400 neurons (~$0.06), Pollinations ~$0.25",
+      "YouTube retry 1: Car Safety Tech: 3 Millisecond Miracles",
+      "3 replaced drafts removed from Buffer"
+    ],
+    "insights": [
+      "instagram: 16 posts, reactions 20, comments 0, engagementRate 90.5, views 1224, shares 2, saves 5, totalTimeWatched 144.12, averageTimeWatched 137.55, reach 1079",
+      "tiktok: 24 posts, reactions 92, comments 0, engagementRate 106.3, views 4785, shares 0, reach 3830, totalTimeWatched 682.03, averageTimeWatched 171.54",
+      "youtube: 13 posts, reactions 3, comments 0, engagementRate 38.09, views 106",
+      "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
+      "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
+      "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
+      "top: tiktok 455 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
+      "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic",
+      "NOT PUBLISHED: youtube 2026-12-16T21:41 Could an alternate version of you be living right  (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
+      "NOT PUBLISHED: youtube 2026-12-16T01:54 In 1957, one student calculated that reality split (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
+      "NOT PUBLISHED: youtube 2026-12-15T18:12 Why your car brakes before you blink. Share with s (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)"
     ],
     "log": [
-      "[09:21:09] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:21:09] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30",
-      "[09:22:23] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[09:22:23] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[09:23:40] AI answer from gemma",
-      "[09:23:40] Trends on YouTube Shorts (today's real trend data): ['Engineering Physics', 'Marine Technology', 'Human Anatomy', 'Animal History & Legends', 'Geological Phenomena', 'Tech Evolution & AI', 'Visual Science Experiments', 'History of Invention/Photography']",
-      "[09:23:40] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:25:38] AI answer from groq",
-      "[09:25:38] Trends on TikTok (today's real trend data): ['Clavicular (human collarbone) facts', 'Sinkholes and how they form', 'Apple iOS 27.3 hidden features', 'Chengdu J‑20 stealth fighter technology', 'Avengers Doomsday post‑credit scene Easter egg', 'Chipotle’s origin and food‑safety innovations', 'Modern warship propulsion systems']",
-      "[09:25:38] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:26:32] AI answer from groq",
-      "[09:26:32] Trends on Instagram Reels (today's real trend data): ['The surprising strength and healing ability of the clavicle (collarbone)', 'How sinkholes form and why they appear suddenly', 'The engineering marvel of modern warships: from wood to stealth steel', 'Inside the Chengdu J‑20: China’s fifth‑generation stealth fighter', 'Apple iOS 27.3: hidden features that boost your phone’s performance', 'Ah\\u202fMeng: the celebrity orangutan who taught us about primate intelligence', 'Affinity Water’s Baldock plant: turning river water into crystal‑clear drinking water', 'Why movies love post‑cr",
-      "[09:27:27] AI answer from groq",
-      "[09:27:27] Cross-platform picks: Clavicle (collarbone) facts (YT 8/TT 9/IG 8); Sinkholes (YT 9/TT 9/IG 9); Modern warship engineering (YT 7/TT 8/IG 8); Chengdu J‑20 stealth fighter (YT 6/TT 9/IG 9); Apple iOS 27.3 hidden features (YT 5/TT 9/IG 9); Ah Meng the celebrity orangutan (YT 7/TT 7/IG 8)",
-      "[09:28:02] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 227 column 10 (char 7284))",
-      "[09:29:39] Writers' room: openrouter's TikTok draft unusable",
-      "[09:32:39] Writers' room: only gemma answered; using its TikTok",
-      "[09:35:25] AI answer from openrouter",
-      "[09:35:25] TikTok fact-check: fix [\"The script presents sinkholes as a universal phenomenon ('the ground beneath you is hollow', 'right under your living room', 'modern cities are often built on dissolving foundations', 'we are living on a landscape melting away'). In reality, cover-collapse sinkholes only occur in karst terrain (soluble bedrock like limestone, gypsum, salt). This overgeneralization is misleading and factually incorrect for most viewers.\", \"The claim that cracks in a sidewalk 'could be a warning' lacks necessary geographic context; sidewalk cracks have many causes and are not ",
-      "[09:37:36] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
-      "[09:39:26] AI answer from gemma",
-      "[09:39:26] Writers' room: 2 episode drafts (groq, openrouter); judge picked openrouter (scores {1: 37.0, 2: 55.0}): Draft 2 builds much stronger narrative tension through logical escalation and cohesive storytelling, whereas Draft 1 feels like a collection of disconnected observations.",
-      "[09:39:26] Story: Signal from Tomorrow episode 4: Blue Footprints at Dawn",
-      "[09:41:20] Planned episode 4: 19 first frames drawn for the laptop",
-      "[09:41:20] Planned: standalone (part2): Namib Beetle Drinks Water From Air; tiktok: Sinkholes: Why the earth swallows homes; episode 4: Blue Footprints at Dawn; laptop job: 68 shots",
-      "[09:41:22] Insights: 52 posts tracked; views by platform {'tiktok': 4785.0, 'instagram': 1224.0, 'youtube': 106.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 10}",
-      "[09:41:22] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[09:41:22] NOT PUBLISHED by Buffer: youtube 2026-12-16T01:54 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[09:41:22] NOT PUBLISHED by Buffer: youtube 2026-12-15T18:12 Why your car brakes before you blink. Share with someone who -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[09:41:22] NOT PUBLISHED by Buffer: youtube 2026-12-13T02:34 The radio spoke my name in my own voice. Would you answer th -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[09:41:25] Buffer channels found: tiktok, instagram, youtube",
-      "[09:41:28] Old draft already gone (Heat Wave Physics: The Invisible Weight): Buffer error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}]",
-      "[09:41:29] Old draft already gone (Signal from Tomorrow Part 2: Why is the ): Buffer error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}]",
-      "[09:41:29] Old draft already gone (Multiverse Theory: Are Other Versions of): Buffer error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}]",
-      "[09:41:29] Old draft already gone (Earth Hole: Why You'd Never Survive): Buffer error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}]",
-      "[09:41:29] Old draft already gone (Multiverse Theory: Are Other Versions of): Buffer error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}]",
-      "[09:41:29] Old draft already gone (Cactus Water: The Deadly Survival Myth (): Buffer error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}]",
-      "[09:41:29] Upkeep: YouTube retry 1: Signal from Tomorrow Part 1: The Radio Knows My Secret"
+      "[17:18:53] Part 2 waits: its Part 1 is still held for rework",
+      "[17:18:53] No new standalone: Part 1 is being remade this run instead of a new video",
+      "[17:18:53] Retrying a held video: Earth Hole: Why You'd Never Survive",
+      "[17:19:04] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:19:08] Gemini voice: word timings matched 100% of the script",
+      "[17:19:08] Voice pace evened: last quarter 2.4 -> 2.2 words/s (opening 2.2)",
+      "[17:19:08] Voice pauses tightened: 4 cut, 0.7s shorter",
+      "[17:20:30] Depth model loaded",
+      "[17:21:35] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[17:21:46] Music: tension (The script explores an inherently lethal thought experiment filled with deadly hazards like wall collisions, extreme heat, and crushing pressure.)",
+      "[17:23:24] Speech check: 2.2 words/s (end 2.3), 0 missing, 0 extra words",
+      "[17:25:07] AI review: {'hook': 6, 'visual_match': 6, 'polish': 5, 'accuracy': 6} verdict=hold problems=['External channel logo in frame 3', 'Inconsistent cartoon characters disrupt scientific topic']",
+      "[17:25:07] Quality check FAILED: Can You Fall Through Earth? -> [\"AI review red flag (visual_match): frame 3: logo or brand name 'THE COKO'; frame 7: unrelated animated mascot character\", 'AI review: polish 5/10 (External channel logo in frame 3; Inconsistent cartoon characters disrupt scientific topic)']",
+      "[17:25:07] Repairing 'Can You Fall Through Earth?' (attempt 1): [\"AI review red flag (visual_match): frame 3: logo or brand name 'THE COKO'; frame 7: unrelated animated mascot character\", 'AI review: polish 5/10 (External channel logo in frame 3; Inconsistent cartoon characters disrupt scientific topic)']",
+      "[17:26:21] 3 rejected shot scenes rewritten",
+      "[17:26:35] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:26:37] Gemini voice: word timings matched 100% of the script",
+      "[17:26:38] Voice pace evened: last quarter 2.5 -> 2.3 words/s (opening 2.3)",
+      "[17:26:38] Voice pauses tightened: 2 cut, 0.1s shorter",
+      "[17:27:25] Pollinations zimage: today's spending cap reached",
+      "[17:27:34] Pollinations zimage: today's spending cap reached",
+      "[17:27:34] Pollinations flux: today's spending cap reached",
+      "[17:27:37] Pollinations zimage: today's spending cap reached",
+      "[17:27:37] Pollinations flux: today's spending cap reached",
+      "[17:27:41] Pollinations zimage: today's spending cap reached",
+      "[17:27:41] Pollinations flux: today's spending cap reached",
+      "[17:27:46] Pollinations zimage: today's spending cap reached",
+      "[17:27:46] Pollinations flux: today's spending cap reached",
+      "[17:27:51] Pollinations zimage: today's spending cap reached",
+      "[17:27:51] Pollinations flux: today's spending cap reached",
+      "[17:28:58] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[17:29:43] Music: tension (The script builds suspense around the deadly physical hazards, crushing pressure, and fatal consequences of falling into the Earth.)",
+      "[17:31:17] Speech check: 2.3 words/s (end 2.4), 0 missing, 0 extra words",
+      "[17:34:58] AI review: {'hook': 9, 'visual_match': 8, 'polish': 7, 'accuracy': 9} verdict=hold problems=['Frame 3 depicts iconic Mario character gloves/hands.', 'Frame 9 is missing burnt-in caption text.']",
+      "[17:34:58] Quality check FAILED: Can You Fall Through Earth? -> [\"AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves)\", 'AI review: verdict hold (Frame 3 depicts iconic Mario character gloves/hands.; Frame 9 is missing burnt-in caption text.)']",
+      "[17:35:13] Posting: Can You Fall Through Earth?",
+      "[17:35:13] Buffer channels found: tiktok, instagram, youtube",
+      "[17:35:14]   tiktok: drafted (6b241d52917ccef3f2e55905)",
+      "[17:35:15]   youtube: drafted (6b241d52917ccef3f2e5592f)",
+      "[17:35:15]   instagram: drafted (6b241d53253b16deab9163e3)",
+      "[17:35:15] Shorts Autopilot run 2026-12-17 17:34 UTC\n• Can You Fall Through Earth? (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves); AI review: verdict hold (Frame 3 depicts iconic Mario character gloves/hands.; Frame 9 is missing burnt-in caption text.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-1726-hole-through-earth",
+      "[17:35:17] Insights: 53 posts tracked; views by platform {'youtube': 106.0, 'tiktok': 4785.0, 'instagram': 1224.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 12}",
+      "[17:35:17] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[17:35:17] NOT PUBLISHED by Buffer: youtube 2026-12-16T01:54 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[17:35:17] NOT PUBLISHED by Buffer: youtube 2026-12-15T18:12 Why your car brakes before you blink. Share with someone who -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[17:35:25] Upkeep: YouTube retry 1: Car Safety Tech: 3 Millisecond Miracles",
+      "[17:35:25] Upkeep: 3 replaced drafts removed from Buffer"
     ]
   },
   "standalone_count": 13,
@@ -1458,8 +1504,8 @@
   },
   "spend": {
     "date": "2026-12-17",
-    "cf_neurons": 14400,
-    "poll_usd": 0.168
+    "cf_neurons": 15400,
+    "poll_usd": 0.25
   },
   "planned": {
     "tiktok": {
