@@ -129,6 +129,10 @@ def write(cfg: dict, state: State) -> dict:
         channel=ch.get("name", "our channel"), niche=ch["niche"], audience=ch["audience"],
         language=ch["language"], trends=trend_text, avoid=avoid, hooks=hooks.prompt_list(),
         viral=hooks.VIRAL_RULES, lessons=writers.lessons(cfg))
+    from . import topicq
+    queued = topicq.next("tiktok", state)        # approved ideas first (ideas/queue.yaml)
+    prompt += topicq.brief(queued)
+    topicq.mark(queued, state)
     idea: dict = {}
     for attempt in range(2):
         idea = writers.best_of(prompt, cfg, lambda d: _words(d) >= 175 and bool(d.get("sentences")), label="TikTok")

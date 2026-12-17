@@ -205,6 +205,7 @@ compilation:
 story:
   bible: "series/signal_from_tomorrow.yaml"   # Dec 2026 reboot: replaces Stranded on Mars, made as AI video on the laptop
   episodes_per_series: 7          # a brand-new series every week (src/series.py writes it)
+  next_series: ["series/the_glass_bathysphere.yaml"]   # approved series, run in this order before the writers pitch new ones
   # Workers Paid (Dec 2026): FLUX.2 klein 9b keeps the characters closer to the reference than 4b
   # (~$0.015 a picture). It is used only for shots with the character reference; 4b is its backup.
   cf_models: ["@cf/black-forest-labs/flux-2-klein-9b", "@cf/black-forest-labs/flux-2-klein-4b", "@cf/black-forest-labs/flux-1-schnell"]

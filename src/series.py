@@ -75,6 +75,19 @@ def rotate_if_done(cfg: dict, state: State) -> bool:
     old = yaml.safe_load((ROOT / current_path(cfg, state)).read_text(encoding="utf-8"))["title"]
     if old not in hist:
         hist.append(old)
+    # a series already written and approved (story.next_series) runs before the writers pitch a new one
+    for path in cfg.get("story", {}).get("next_series") or []:
+        try:
+            nb = yaml.safe_load((ROOT / path).read_text(encoding="utf-8"))
+        except Exception as e:  # noqa: BLE001
+            log(f"Queued series {path} unreadable ({e})"); continue
+        if nb.get("title") in hist or nb.get("title") == old:
+            continue
+        state.data["series_current"] = {"bible": path, "started": dt.datetime.utcnow().isoformat(timespec="minutes")}
+        state.data.get("planned", {}).pop("episode", None)
+        use_current(cfg, state)
+        log(f"New weekly series (queued): {nb['title']} ({path})")
+        return True
     ch = cfg["channel"]
     prompt = PITCH.format(channel=ch.get("name", "our channel"), niche=ch.get("niche", "fascinating facts"),
                           viral=hooks.VIRAL_RULES, past=", ".join(hist[-8:]) or "none yet")

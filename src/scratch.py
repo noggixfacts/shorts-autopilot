@@ -9,7 +9,7 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from . import hooks, music, trends, writers, captions, llm, motion, render, stock, tts, laptop
+from . import hooks, music, trends, writers, captions, llm, motion, render, stock, tts, laptop, topicq
 from .common import State, duration, log, slug
 
 STRUCTURES = [
@@ -285,11 +285,11 @@ def _words(p: dict) -> int:
     return sum(len(str(x.get("text", "") if isinstance(x, dict) else x).split()) for x in p.get("sentences", []))
 
 
-def _checked_two_part(cfg: dict, state: State) -> dict | None:
+def _checked_two_part(cfg: dict, state: State, queued: dict | None = None) -> dict | None:
     """Write a two-parter and have it fact-checked; one retry with a different story."""
     avoid_extra: list[str] = []
     for attempt in range(2):
-        raw = two_part_script(cfg, state, avoid_extra)
+        raw = two_part_script(cfg, state, avoid_extra, queued if attempt == 0 else None)
         p1, p2 = raw.get("part1") or {}, raw.get("part2") or {}
         if not (p1.get("sentences") and p2.get("sentences") and raw.get("topic")):
             continue
@@ -320,7 +320,8 @@ def _checked_two_part(cfg: dict, state: State) -> dict | None:
     return None
 
 
-def two_part_script(cfg: dict, state: State, avoid_extra: list[str] | None = None) -> dict:
+def two_part_script(cfg: dict, state: State, avoid_extra: list[str] | None = None,
+                    queued: dict | None = None) -> dict:
     ch = cfg["channel"]
     avoid = list(state.recent_topics()) + list(avoid_extra or [])
     prompt = TWO_PART.format(
@@ -328,12 +329,27 @@ def two_part_script(cfg: dict, state: State, avoid_extra: list[str] | None = Non
         language=ch["language"], pillars="; ".join(ch.get("content_pillars", [])),
         avoid="\n".join(f"- {t}" for t in avoid) or "- (none yet)",
         trends=trends.brief(trends.daily(cfg, state), avoid), viral=hooks.VIRAL_RULES, lessons=writers.lessons(cfg))
+    prompt += topicq.brief(queued)
     return writers.best_of(prompt, cfg, lambda d: bool((d.get("part1") or {}).get("sentences"))
                            and bool((d.get("part2") or {}).get("sentences")) and bool(d.get("topic")), label="two-part")
 
 
 def plan_standalone(cfg: dict, state: State) -> dict:
     """Write (not film) the next standalone the way make() would: a two-parter's Part 1 or a single video."""
+    q = topicq.next("fact", state)          # approved ideas first (ideas/queue.yaml); it decides the format
+    if q and q.get("format") == "two":
+        raw = _checked_two_part(cfg, state, q)
+        if raw:
+            topicq.mark(q, state)
+            p1, p2 = raw["part1"], raw["part2"]
+            for p in (p1, p2):
+                p["topic"] = raw["topic"]
+            return {"kind": "two", "idea": _review(p1, cfg), "part2": _review(p2, cfg), "topic": raw["topic"],
+                    "name": str(raw.get("series_name") or raw["topic"])[:40]}
+    if q and q.get("format") != "two":
+        idea, ep = _write_single(cfg, state, q)
+        topicq.mark(q, state)
+        return {"kind": "single", "idea": idea, "ep": ep}
     cycle = int(cfg.get("scratch", {}).get("two_part_cycle", 3))
     if cycle and int(state.data.get("standalone_count", 0)) % cycle == 0:
         raw = _checked_two_part(cfg, state)
@@ -387,7 +403,7 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
     return short
 
 
-def _write_single(cfg: dict, state: State) -> tuple[dict, dict | None]:
+def _write_single(cfg: dict, state: State, queued: dict | None = None) -> tuple[dict, dict | None]:
     ch = cfg["channel"]
     structure = STRUCTURES[len(state.data["topics"]) % len(STRUCTURES)]
     series_line, ep = _pick_series(cfg, state)
@@ -400,6 +416,7 @@ def _write_single(cfg: dict, state: State) -> tuple[dict, dict | None]:
         avoid="\n".join(f"- {t}" for t in state.recent_topics()) or "- (none yet)",
         hooks=hooks.prompt_list(), trends=trends.brief(trends.daily(cfg, state), state.recent_topics()),
         viral=hooks.VIRAL_RULES, lessons=writers.lessons(cfg))
+    prompt += topicq.brief(queued)
     idea = writers.best_of(prompt, cfg, lambda d: len(d.get("sentences") or []) >= 4 and bool(d.get("topic")),
                            label="standalone")
     return _review(idea, cfg), ep

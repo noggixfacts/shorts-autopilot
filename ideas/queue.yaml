@@ -1,0 +1,176 @@
+# Topic queue: the writers use these first, in order, one per video (fact = the daily fact video,
+# tiktok = the TikTok-only video). Brainstormed with Gemini, Dec 2026. Each is used once; when a list
+# is empty the writers pick topics themselves again. Add new ideas at the bottom.
+# format: single = one video, two = a two-parter (Part 1 ends on a cliffhanger).
+fact:
+  - topic: "The pistol shrimp's snap makes a bubble nearly as hot as the Sun's surface"
+    hook: "A thumb-sized shrimp fires a bubble nearly as hot as the sun."
+    why: "Its claw shuts so fast it shoots a water jet that tears open a bubble; the bubble collapses with a flash of light and a shockwave that stuns prey."
+    payoff: "One of the hottest, loudest flashes in the ocean hides inside one tiny claw."
+    format: single
+  - topic: "Trees share food and warnings through underground fungal networks"
+    hook: "Beneath your boots, forest trees are secretly trading sugar through living underground wires."
+    why: "Fungal threads link tree roots so sunlit trees can pass nutrients and chemical signals to shaded seedlings."
+    payoff: "A forest isn't a pile of separate trunks; it's one connected neighbourhood sharing supplies in the dark."
+    format: single
+  - topic: "Your brain hides the blur every time your eyes jump (saccadic masking)"
+    hook: "Your brain switches off your sight many times a minute, and hides the gaps."
+    why: "During each quick eye jump the brain suppresses the blur and fills in the gap, which is why a clock's second hand can seem to freeze."
+    payoff: "Next time a clock seems stuck for a beat, you just caught your brain editing reality."
+    format: single
+  - topic: "On Venus a day is longer than a year"
+    hook: "On Venus, your birthday arrives before the planet even finishes spinning once."
+    why: "Venus spins backward so slowly that one turn takes longer than one lap around the Sun."
+    payoff: "Part 2: crushing air, acid clouds, and why Venus is hotter than Mercury."
+    format: two
+  - topic: "Why your stomach doesn't digest itself"
+    hook: "Your stomach holds acid strong enough to eat through metal, yet it never melts itself."
+    why: "Its lining makes a thick protective mucus layer and constantly replaces its surface cells."
+    payoff: "Every meal happens inside a chemical truce your body rebuilds around the clock."
+    format: single
+  - topic: "Earth has more trees than the Milky Way has stars"
+    hook: "Earth has more trees than our entire galaxy has stars."
+    why: "Earth's trees are estimated in the trillions; the Milky Way's stars in the hundreds of billions."
+    payoff: "You live on a green planet that out-counts its own galaxy's suns."
+    format: single
+  - topic: "Humans can smell geosmin, the scent of rain on soil, at tiny traces"
+    hook: "Your nose can detect the smell of rain at almost unbelievably tiny traces."
+    why: "Geosmin, made by soil microbes, is released when raindrops hit dry earth, and human noses are extremely sensitive to it."
+    payoff: "That cosy smell before a storm is an ancient rain detector built into you."
+    format: single
+  - topic: "Walking through a doorway makes you forget (event boundaries)"
+    hook: "Step through a doorway and your brain closes the mental tab you had open."
+    why: "Studies suggest passing through a doorway acts as an event boundary, and the brain files away what you were thinking."
+    payoff: "You aren't forgetful; your brain sorts memories by room, which is why going back often brings the thought back."
+    format: single
+  - topic: "Why your recorded voice sounds strange to you"
+    hook: "The voice you hear in your head isn't the voice anyone else hears."
+    why: "You hear yourself partly through vibrations in your skull, which makes your voice sound deeper to you."
+    payoff: "You've been listening to yourself through built-in skull speakers your whole life."
+    format: single
+  - topic: "Astronauts say space smells like hot metal"
+    hook: "Astronauts say outer space leaves a smell like hot welding sparks on their suits."
+    why: "The smell isn't space itself; it comes from chemistry on suits and tools once they're back in the cabin air."
+    payoff: "Even empty space leaves a smoky signature on anyone who steps outside."
+    format: single
+  - topic: "Cold welding: clean metal can fuse in the vacuum of space"
+    hook: "Touch two clean metal surfaces in space and they can fuse into one piece."
+    why: "On Earth a thin oxide layer keeps metals apart; in a vacuum, clean identical metals can bond directly."
+    payoff: "Spacecraft parts need special coatings so hinges and latches don't weld themselves shut."
+    format: single
+  - topic: "The 1932 campaign against emus in Western Australia"
+    hook: "In 1932, soldiers were sent against giant flightless birds, and the birds won."
+    why: "Fast, scattering emu flocks outmanoeuvred patrols sent to protect wheat farms."
+    payoff: "Part 2: how the flocks outsmarted the patrols, and the simple fix that finally worked."
+    format: two
+  - topic: "Ancient Roman concrete heals its own cracks"
+    hook: "Two-thousand-year-old harbour walls are still getting stronger in pounding seawater."
+    why: "Roman builders mixed volcanic ash with lime, leaving lime lumps that dissolve and seal new cracks when water gets in."
+    payoff: "What looked like sloppy mixing was a self-healing recipe engineers are now copying."
+    format: single
+  - topic: "1816, the Year Without a Summer"
+    hook: "In 1816, snow fell in June because a volcano on the other side of the world stole summer."
+    why: "A huge 1815 eruption threw ash high into the atmosphere, chilling harvests across the world."
+    payoff: "Part 2: how one eruption changed weather, stories and even the first two-wheeled running machines."
+    format: two
+  - topic: "Undersea cables carry the internet as light in glass fibres"
+    hook: "This video reached you as flashes of light racing through glass thinner than a hair."
+    why: "Undersea internet cables send data as pulses of light bouncing inside glass fibres across the ocean floor."
+    payoff: "Almost every message you send crosses the seabed as trapped light."
+    format: single
+  - topic: "How AI language models write by predicting the next word"
+    hook: "AI can describe a thunderstorm without ever feeling rain, by playing a giant guessing game."
+    why: "Language models turn words into numbers and predict which piece of text most likely comes next."
+    payoff: "What feels like conversation is ultra-fast maths moving across a map of human words."
+    format: single
+  - topic: "Satellite navigation must correct for time running differently in orbit"
+    hook: "Your map app would drift off the road if satellites ignored how gravity bends time."
+    why: "Clocks on navigation satellites tick at a slightly different rate from clocks on the ground, and the system corrects for it every day."
+    payoff: "Every turn your map guides you through quietly relies on space-time physics."
+    format: single
+  - topic: "The island of Yap used giant stone discs as money"
+    hook: "On one Pacific island, people traded stone coins too heavy for anyone to carry."
+    why: "Huge stone discs stayed put while ownership changed by shared village memory, even one lying on the sea floor."
+    payoff: "Long before digital ledgers, an island proved money doesn't have to move."
+    format: single
+  - topic: "Burrs on a dog's fur inspired hook-and-loop fasteners"
+    hook: "Prickly seeds stuck to a dog's coat inspired a fastener astronauts use in zero gravity."
+    why: "Under a microscope, burrs showed hundreds of tiny hooks gripping loops of fur, which led to hook-and-loop strips."
+    payoff: "A trailside nuisance became the grip that holds tools steady in space."
+    format: single
+  - topic: "The 1630s tulip craze in the Netherlands"
+    hook: "In the 1630s, a single striped flower bulb was traded for the price of a house."
+    why: "Rare flame-striped tulips, caused by a plant virus, set off a frenzy of contracts for bulbs still in the ground."
+    payoff: "Part 2: the week the buyers stopped, and history's most famous flower-market crash (a story, never investment advice)."
+    format: two
+  - topic: "Why fingers wrinkle in water"
+    hook: "Pruney bath fingers aren't waterlogged; your nerves make those ridges on purpose."
+    why: "Nerves narrow blood vessels under wet fingertips, pulling the skin into grooves that may improve grip on wet things."
+    payoff: "Soak long enough and your hands switch into rain-tread mode."
+    format: single
+  - topic: "Bone is living tissue that constantly rebuilds itself"
+    hook: "The bone holding you up today isn't the same bone you had ten years ago."
+    why: "Special cells keep breaking down old bone and building new bone, repairing tiny cracks."
+    payoff: "Inside you is a living scaffold that quietly renovates itself."
+    format: single
+  - topic: "Why ice floats, and why that keeps lakes alive"
+    hook: "Almost every solid sinks in its own liquid; if ice did too, lakes would freeze solid."
+    why: "Freezing water forms an open crystal pattern with extra space, so ice is lighter than liquid water."
+    payoff: "That one quirk lays an insulating lid over winter lakes so life survives underneath."
+    format: single
+  - topic: "How popcorn pops"
+    hook: "Inside every popcorn kernel is a tiny pressure cooker waiting to flip inside out."
+    why: "A tough hull traps a little water; heated, it turns to steam and puffs the starch until the hull bursts."
+    payoff: "That pop isn't the shell cracking; it's steam escaping like a tiny cork."
+    format: single
+  - topic: "You can hear whether poured water is hot or cold"
+    hook: "Close your eyes: your ears can tell if pouring water is hot or cold."
+    why: "Hot and cold water flow and bubble differently, which changes the sound of the pour."
+    payoff: "Without ever studying physics, your brain learned to hear temperature."
+    format: single
+  - topic: "Tardigrades survived exposure to outer space"
+    hook: "A tiny eight-legged creature from damp moss survived the vacuum of space."
+    why: "When dried out, tardigrades curl into a dormant state that can survive extreme cold, dryness and radiation."
+    payoff: "Add a drop of water and this microscopic survivor wakes up and walks away."
+    format: single
+  - topic: "The Endurance expedition: every crew member survived the Antarctic ice"
+    hook: "Pack ice crushed their wooden ship, yet all twenty-eight men survived."
+    why: "Stranded on drifting sea ice with no radio, the crew camped, sailed lifeboats through stormy seas and crossed mountains to get rescue."
+    payoff: "Part 2: the lifeboat journey and the mountain crossing that brought rescue for everyone."
+    format: two
+  - topic: "1977: the discovery of life around deep-sea hydrothermal vents"
+    hook: "Scientists thought nothing could live without sunlight, until a tiny sub reached the dark seafloor."
+    why: "Explorers found hot volcanic vents surrounded by giant tube worms living on chemical energy instead of sunlight."
+    payoff: "That dive changed biology, and showed where life might hide on icy moons."
+    format: single
+  - topic: "The sailing stones of Death Valley"
+    hook: "Heavy rocks carve long tracks across a dry desert, and nobody saw them move for decades."
+    why: "Time-lapse cameras finally showed thin sheets of ice, pushed by light wind, shoving the rocks across wet mud."
+    payoff: "Nature's desert magic trick needs just water, frost and a breeze."
+    format: single
+  - topic: "The mysterious low hum some people hear in quiet towns"
+    hook: "In some quiet towns, a few people hear a low hum at night that most microphones miss."
+    why: "Only some residents hear it, and researchers have looked at machinery, the ground, the ocean and the inner ear."
+    payoff: "Part 2: what investigators found, and why some hums are still a mystery."
+    format: two
+tiktok:
+  - topic: "Why the earliest sunset isn't on the shortest day"
+    hook: "The shortest day of the year doesn't have the earliest sunset. Here's why."
+    why: "Earth's tilt and slightly oval orbit shift solar noon, so the earliest sunset, shortest day and latest sunrise fall on different dates."
+    payoff: "Your calendar and the Sun are quietly out of step every December."
+  - topic: "How aeroplanes keep ice off their wings"
+    hook: "Planes fly through clouds of water colder than freezing. Here's why their wings don't turn into ice."
+    why: "Supercooled droplets freeze on contact, so planes use warm air from the engines, inflatable boots or de-icing fluid."
+    payoff: "Every winter flight is quietly fighting ice the whole way."
+  - topic: "Why fresh snow makes everything go quiet"
+    hook: "After fresh snow, the whole neighbourhood goes silent. It's not your imagination."
+    why: "Fresh snow is full of tiny air pockets that soak up sound like studio foam; icy crust the next day reflects it instead."
+    payoff: "The same snow can make the world quieter one night and louder the next morning."
+  - topic: "Why the year seems to fly by faster as you get older"
+    hook: "If this year felt like it vanished in seconds, your brain did that on purpose."
+    why: "The brain judges past time partly by how many new memories it stored; routine months leave few and feel short."
+    payoff: "New experiences are the closest thing to slowing time down."
+  - topic: "How frost draws fern patterns on windows"
+    hook: "Frost paints tiny fern forests on cold windows. Here's how ice draws them."
+    why: "Ice crystals start at tiny scratches and specks on the glass and branch out where water vapour reaches them fastest."
+    payoff: "Every frosty window is a map of the fastest way for ice to grow."

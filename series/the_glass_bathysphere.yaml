@@ -1,0 +1,74 @@
+# Story bible: brainstormed with Gemini (Dec 2026) and adapted to the channel's rules. Set two miles
+# underwater on purpose: no crowds can appear, one human lead keeps the face consistent, and the deep
+# sea gives one real wonder per episode.
+title: "The Glass Bathysphere"
+weekly: true
+voice: female
+short_name: "THE GLASS BATHYSPHERE"
+logline: >
+  Sora Lind is mapping an uncharted ocean trench alone, two miles down in a tiny glass-domed diving
+  sphere, with only Kip, her little round drone, for company. Then something knocks three times on her
+  glass, and a glowing brass compass appears on the outside ledge, pointing down into a crack that is
+  on no map. Every episode she survives one real wonder or danger of the deep sea, answers one small
+  question, and finds a bigger one.
+mysteries: >
+  A one-week, 7-episode story; never solve these early. (1) Who knocked and left the compass? Truth
+  (episode 5): nobody living; it is the automatic beacon of an abandoned deep-sea listening station
+  built by Captain Dario's father, who vanished down here. (2) The station's glowing maps of currents
+  and quakes dated years ahead. Truth (episode 5): its instruments were built to forecast the trench's
+  movements, and they are still running. (3) The compass is not leading her to treasure. Truth
+  (episode 6): it is an emergency beacon warning that a huge underwater landslide is about to seal the
+  crack. Finale (episode 7): Sora and Kip restart the station's buoy, send the warning to Dario's ship
+  and ride a warm vent current out before the canyon closes. Final twist: as she surfaces, three knocks
+  sound again, this time from inside the sphere.
+narration: >
+  First person, present tense, as Sora's dive log. Each episode opens on the shock itself; the depth or
+  time comes just after it, never as the first words. Calm, curious, quietly funny, honest fear. Kip
+  never speaks; he beeps, blinks and tilts his lens, and Sora reads his reactions. Captain Dario's
+  words come over the radio, briefly quoted.
+characters:
+  sora: >
+    Sora Lind, a 28-year-old woman deep-sea explorer with fair skin, a short windswept dark-blonde bob,
+    warm hazel eyes and a bright tangerine insulated dive jumpsuit with dark charcoal shoulder patches
+  kip: >
+    Kip, a compact round yellow-and-white underwater drone robot the size of a watermelon, with one
+    glowing cyan camera lens and two stubby thruster fins
+  dario: >
+    Captain Dario, a weathered olive-skinned man in his fifties with a trimmed salt-and-pepper beard, a
+    navy knit fisherman's sweater and a faded yellow headset around his neck (on the ship above; heard
+    on the radio, seen from episode 5)
+ref_characters: ["sora", "kip"]
+reference_scene: >
+  Character line-up inside a warm amber-lit submarine cockpit: Sora sits facing the camera, upper body,
+  clear view of her face, blonde bob and tangerine jumpsuit, with Kip the round drone floating beside
+  her shoulder; plain dark blue water behind the glass
+aliases:
+  sora: ["sora", "explorer", " she ", " her ", "my hand", "my face"]
+  kip: ["kip", "drone", "robot"]
+  dario: ["dario", "captain"]
+world: >
+  World: a vast dark underwater canyon two miles below the Pacific, lit only by a small glass-domed
+  diving sphere's spotlights, drifting marine snow, glowing deep-sea creatures and a cyan volcanic crack.
+setting: >
+  The Abyssal Lantern Trench: towering black basalt walls, a glowing cyan volcanic fissure in the floor,
+  hot water vents, and, hidden in the fissure, a round glass listening station with amber lamps still
+  humming. Sora's sphere: a cramped brass cockpit with plain unmarked gauges, a curved glass dome and an
+  outside metal ledge.
+style: >
+  3D animated film style, deep bioluminescent cyan ocean shadows contrasted with warm amber submarine
+  cabin glow, cinematic underwater dust particles, vertical 9:16 composition
+rules:
+  - Every episode is 80 to 110 words and uses exactly ONE real, well-established fact about the deep sea, light, sound, pressure, currents or sea life, woven into the story.
+  - Never invent numbers or claim fake science. If unsure, keep the fact general.
+  - Answer at most one small question per episode and open a bigger one. Never solve a main mystery before its planned episode.
+  - Keep it family-friendly. No gore. Nobody dies on screen. Eerie and exciting, never horror.
+  - No writing, letters or numbers on any gauge, map, compass or screen in the pictures.
+  - It is an original story; never reference existing films, books or characters.
+episodes:
+  - "COLD OPEN: 'Two miles down, something just knocked three times on my glass.' STORY: Sora is alone in her glass sphere mapping an uncharted trench; three slow knocks; Kip's beam finds a glowing brass compass on the outside ledge, its needle pointing down into a glowing crack. FACT: below about a thousand metres no sunlight reaches, so the only light in the deep comes from animals that make their own. CLIFFHANGER: the thrusters switch on by themselves."
+  - "COLD OPEN: 'My sphere is steering itself.' STORY: the radio to Captain Dario's ship above fills with static as the compass pulls the sphere toward the glowing crack; Kip records a deep, rhythmic sound. FACT: sound travels about four times faster through water than through air. CLIFFHANGER: the rhythm is the same three knocks, coming from inside the crack."
+  - "COLD OPEN: 'The water outside is hot enough to cook, and it still isn't boiling.' STORY: inside the crack, hot vents shimmer; Sora's spotlight finds a round glass station half buried in black sand, its amber lamps still on. FACT: at the bottom of the sea, water far hotter than boiling stays liquid because of the crushing pressure. CLIFFHANGER: a lamp inside the empty station switches off as she watches."
+  - "COLD OPEN: 'Kip just went inside. Alone.' STORY: Kip glides through a flooded tube into the station and sends back pictures of glowing maps of currents painted across the dome, and marine snow drifting through the beam. FACT: marine snow, a slow rain of tiny particles from above, is food for much of the life in the deep. CLIFFHANGER: the maps show the trench as it will look, not as it is."
+  - "COLD OPEN: 'The man who built this place vanished down here.' STORY: Sora docks in the dry airlock and finds the station's builder's diving helmet with Dario's family emblem; Dario, on the radio, goes silent, then admits it was his father's station; its instruments were built to forecast the trench's movements and they are still running. FACT: water pressure rises by about one atmosphere for every ten metres you go down. CLIFFHANGER (reveal): the knocks and the compass were the station's own automatic beacon, calling for help."
+  - "COLD OPEN: 'The compass was never leading me to treasure.' STORY: the trench floor shudders; Kip's scans show the canyon wall above sliding; the beacon was warning that a huge underwater landslide is about to seal the crack forever, with Sora inside. FACT: underwater landslides can push enough water to start a tsunami. CLIFFHANGER (gut punch): the sphere's thrusters will not start."
+  - "FINALE COLD OPEN: 'I have one minute before this canyon closes.' STORY: Sora and Kip restart the station's old warning buoy; it fires the alarm up to Dario's ship and its blast of bubbles frees the sphere; they ride a warm vent current up and out as the canyon closes below; Dario's voice cheers on the radio. FACT: deep ocean currents carry water around the whole planet on a journey that takes centuries. TWIST: as blue daylight appears above, three slow knocks sound again, this time from inside the sphere."
