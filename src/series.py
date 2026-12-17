@@ -37,7 +37,7 @@ Return JSON only:
 {{"title": "2-4 word title", "short_name": "TITLE IN CAPS",
   "logline": "3-4 sentences",
   "mysteries": "the season's mysteries and exactly which episode answers each",
-  "narration": "first person present tense; how each episode opens (a time, day or count marker) and the voice",
+  "narration": "first person present tense; how each episode opens (the shock itself first; any time, day or count marker comes after it, never as the opening words) and the voice",
   "characters": {{"key": "full visual description: age, skin, hair, eyes, exact outfit colours (for an illustrator)"}},
   "ref_characters": ["hero key", "companion key"],
   "reference_scene": "a full-body line-up of the hero and companion facing the camera, clear faces, simple background",

@@ -551,8 +551,9 @@ def _ai_parts(idea: dict, spans: list[tuple[float, float]], cfg: dict, job: Path
     limit = int(cfg.get("scratch", {}).get("max_pictures", 16))
     have = sum(1 for _, shot, _ in plan if laptop.has_clip(str(shot.get("scene", "")))
                or laptop.has_picture(str(shot.get("scene", ""))))
-    if len(plan) > limit and have < len(plan):  # keeps the daily free picture allowance in budget
-        plan = _merge(plan, limit)              # (laptop clips and pictures cost nothing, so no merging then)
+    if len(plan) - have > limit:                # keeps the daily picture allowance in budget
+        plan = _merge(plan, limit)              # (laptop clips and pictures cost nothing, so they don't count)
+    laptop.save_timeline(job, plan)
     seed0 = (sum(map(ord, idea.get("topic", ""))) % 5000) * 7 + seed_shift
     images: list[Path | None] = []
     clips: list[Path | None] = []
@@ -678,7 +679,8 @@ Return the same JSON with only the scenes changed.
 {script}"""
 
 
-def fix_shots(script: dict, problems: list[str], cfg: dict) -> dict:
+def fix_shots(script: dict, problems: list[str], cfg: dict, only=()) -> dict:
+    """only = scenes the check rejected: the other shots keep their scene (and so their laptop clip)."""
     try:
         better = llm.ask_json(FIX_SHOTS.format(problems="\n".join(f"- {p}" for p in problems),
                                                script=json.dumps({"sentences": script["sentences"]}, ensure_ascii=False)),
@@ -687,11 +689,25 @@ def fix_shots(script: dict, problems: list[str], cfg: dict) -> dict:
         if len(sents) == len(script["sentences"]):
             out = dict(script)
             out["sentences"] = [dict(o, shots=n.get("shots") or o.get("shots")) for o, n in zip(script["sentences"], sents)]
-            log("Shot scenes rewritten to match the words")
+            done = 0
+            for o, n in zip(script["sentences"], out["sentences"]) if only else ():
+                old, new = o.get("shots") or [], n.get("shots") or []
+                if len(old) == len(new) and all(isinstance(x, dict) for x in old + new):
+                    n["shots"] = [y if x.get("scene") in only else x for x, y in zip(old, new)]
+                    done += sum(1 for x in old if x.get("scene") in only)
+                else:
+                    n["shots"] = old or new
+            log(f"{done} rejected shot scenes rewritten" if only else "Shot scenes rewritten to match the words")
             return out
     except Exception as e:  # noqa: BLE001
         log(f"Shot rewrite skipped: {e}")
     return script
+
+
+def _rejected(idea: dict, short: dict) -> list[str]:
+    """The scenes the check rejected that are still in the script (none = rewrite them all)."""
+    now = {str(x.get("scene", "")) for s in idea.get("sentences") or [] for x in (s.get("shots") or []) if isinstance(x, dict)}
+    return [x for x in short.get("bad_scenes") or [] if x in now]
 
 
 def remake(short: dict, problems: list[str], cfg: dict, workdir: Path, attempt: int) -> dict:
@@ -701,6 +717,6 @@ def remake(short: dict, problems: list[str], cfg: dict, workdir: Path, attempt: 
     if script_problem(problems):
         idea = fix_script(idea, problems, cfg)
     if any(k in str(p) for p in problems for k in ("don't match", "visual_match", "red flag")):
-        idea = fix_shots(idea, problems, cfg)       # new, literal scenes (also means fresh pictures, not the same clips)
+        idea = fix_shots(idea, problems, cfg, _rejected(idea, short))       # new, literal scenes (also means fresh pictures, not the same clips)
     return build(idea, r.get("ep"), cfg, workdir, avoid=r.get("used", []), suffix=f"-r{attempt}",
                  seed_shift=int(r.get("seed_shift", 0)) + 1000 * attempt)

@@ -20,8 +20,8 @@ mysteries: >
   both ways in time; Ivy talks to Tomas on the night Halcyon sank and together they light the lamp in
   time. Final twist: a new, unknown voice comes on the radio and says Ivy's name.
 narration: >
-  First person, present tense, as Ivy's night log. Each episode starts with the time, usually "3:07
-  a.m." (or the time of that night's event). Warm, dry humour, honest fear, curious and brave. The radio
+  First person, present tense, as Ivy's night log. Each episode opens on the shock itself; the time,
+  usually "3:07 a.m." (or the time of that night's event), comes just after it, never as the first words. Warm, dry humour, honest fear, curious and brave. The radio
   messages are in Ivy's own voice: write them in quotation marks and keep them short and eerie. Morse
   the cat never speaks; Ivy reads his reactions. Other people's words are reported or briefly quoted.
 characters:
@@ -45,7 +45,7 @@ reference_scene: >
 aliases:
   ivy: ["ivy", "keeper", " she ", " her "]
   morse: ["morse", " cat "]
-  callum: ["callum", "fisherman"]
+  callum: ["callum", "fisherman", "stranger"]
   tomas: ["tomas", "grandfather", "grandpa"]
 world: >
   World: a small rocky island in the stormy North Atlantic, with a tall white-and-red lighthouse, a
@@ -67,7 +67,7 @@ episodes:
   - "COLD OPEN: '3:07 a.m. The radio just spoke. In my voice.' STORY: Ivy's first night as keeper on Gannet Rock, where her grandfather vanished; the unplugged old radio crackles and her own voice says: 'Don't light the lamp tomorrow night.' FACT: a Fresnel lens's rings of glass bend light into one beam that can be seen far out at sea. CLIFFHANGER: the voice adds the nickname only her grandfather ever called her."
   - "COLD OPEN: 'The radio isn't even plugged in.' STORY: Morse the cat hisses at the dark; out in the fog a ship seems to float above the water, then fades. FACT: a mirage called a Fata Morgana can make ships look like they hover above the horizon. CLIFFHANGER: the radio: 'Tomorrow, the wave comes at 4:12.'"
   - "COLD OPEN: '4:11 a.m.' STORY: she ties everything down, the sea goes strangely quiet, then the wave hits at exactly 4:12. FACT: rogue waves can be more than twice as tall as the waves around them. CLIFFHANGER: afterwards the locked lamp-room door stands open and her grandfather's log lies there, its last line: '3:07'."
-  - "COLD OPEN: 'Grandpa heard it too.' STORY: the sea below glows blue; bare wet footprints lead to her door; at dawn Callum, a fisherman in a green jacket, arrives offering help. FACT: tiny bioluminescent plankton glow blue when the water around them is disturbed. CLIFFHANGER (big reveal): he calls her grandfather 'Tom', the name only family used."
-  - "COLD OPEN: '3:07. The voice is shaking: If you're hearing this, I failed.' STORY: lightning storms around the island, Morse vanishes, she finds him in a hidden cellar beside a second identical radio. FACT: ball lightning, a rare glowing sphere seen in storms, is real but still not fully understood. CLIFFHANGER (reveal): on its tape, tonight's message, in her own voice. She sends them herself. Tomorrow."
-  - "COLD OPEN: 'I'm the one warning me. But about what?' STORY: low tide uncovers a ship's bell marked Halcyon; Callum admits it was his father's ship, lost 40 years ago in a storm; torn log pages show Tomas took Halcyon's last call. FACT: tides happen because the Moon's gravity pulls on Earth's oceans. CLIFFHANGER (gut punch): the pages are dated tomorrow, forty years ago, and the same storm is coming."
-  - "FINALE COLD OPEN: '3:07 a.m. The storm is here.' STORY: she records her warning; it plays back in Tomas's voice; the signal runs both ways in time; together, forty years apart, they light the lamp before the wave; the ghost ship's lights go out and Callum's phone rings. FACT: lightning heats the air hotter than the surface of the Sun. TWIST: as the storm clears, all the radios switch on and a new voice none of them knows says: 'Ivy?'"
+  - "COLD OPEN: 'Wet, glowing footprints just walked up to my door.' STORY: the sea below glows blue; bare wet footprints lead to her door; at dawn Callum, a fisherman in a green jacket, arrives offering help. FACT: tiny bioluminescent plankton glow blue when the water around them is disturbed. CLIFFHANGER (big reveal): he calls her grandfather 'Tom', the name only family used."
+  - "COLD OPEN: 'My own voice is begging me: If you're hearing this, I failed.' STORY: lightning storms around the island, Morse vanishes, she finds him in a hidden cellar beside a second identical radio. FACT: ball lightning, a rare glowing sphere seen in storms, is real but still not fully understood. CLIFFHANGER (reveal): on its tape, tonight's message, in her own voice. She sends them herself. Tomorrow."
+  - "COLD OPEN: 'The sea just gave back a bell from a ship that vanished.' STORY: low tide uncovers a ship's bell marked Halcyon; Callum admits it was his father's ship, lost 40 years ago in a storm; torn log pages show Tomas took Halcyon's last call. FACT: tides happen because the Moon's gravity pulls on Earth's oceans. CLIFFHANGER (gut punch): the pages are dated tomorrow, forty years ago, and the same storm is coming."
+  - "FINALE COLD OPEN: 'The wave from forty years ago is coming back tonight.' STORY: she records her warning; it plays back in Tomas's voice; the signal runs both ways in time; together, forty years apart, they light the lamp before the wave; the ghost ship's lights go out and Callum's phone rings. FACT: lightning heats the air hotter than the surface of the Sun. TWIST: as the storm clears, all the radios switch on and a new voice none of them knows says: 'Ivy?'"

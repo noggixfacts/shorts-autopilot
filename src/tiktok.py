@@ -176,6 +176,9 @@ def remake(short: dict, problems: list[str], cfg: dict, workdir: Path, attempt: 
     idea = r["idea"]
     if scratch.script_problem(problems):
         idea = scratch.fix_script(idea, problems, cfg, keep=", over one minute long", length="185-220")
+    bad = scratch._rejected(idea, short)
+    if bad:          # new pictures for exactly the shots the check rejected
+        idea = scratch.fix_shots(idea, problems, cfg, bad)
     new = scratch.build(idea, None, _cfg(cfg), workdir, suffix=f"-tiktok-r{attempt}",
                         seed_shift=int(r.get("seed_shift", 0)) + 1000 * attempt)
     return _finish(new)

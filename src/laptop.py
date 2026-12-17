@@ -11,6 +11,40 @@ from pathlib import Path
 from .common import log, run
 
 _FETCHED: bool | None = None
+# Clips the quality check rejected in this run. Before 17 Dec 2026 a repair rebuilt the video from the very
+# same clips (35 of 36), so a TikTok with stray crowds failed, was "repaired" unchanged and then passed.
+_REJECTED: set[str] = set()
+
+
+def reject(scenes) -> None:
+    """Don't use the laptop's clip or picture for these shot scenes again in this run: draw them afresh."""
+    _REJECTED.update(key(s) for s in scenes or [])
+
+
+def save_timeline(job: Path, plan: list) -> None:
+    """Which shot is on screen when (plan = [(seconds, shot, words)]), so the quality check can name the
+    shots behind the frames it rejects."""
+    import json
+    t, rows = 0.0, []
+    for seconds, shot, _ in plan:
+        rows.append({"start": round(t, 3), "end": round(t + seconds, 3), "scene": str(shot.get("scene", ""))})
+        t += seconds
+    (job / "shots.json").write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
+
+
+def scenes_at(video: Path, times: list[float]) -> list[str]:
+    """The shot scenes on screen at these moments of a freshly built video ([] if unknown)."""
+    import json
+    try:
+        rows = json.loads((Path(video).parent / "shots.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    out = []
+    for t in times:
+        r = next((x for x in rows if x["start"] <= t < x["end"]), rows[-1] if rows else None)
+        if r and r["scene"] and r["scene"] not in out:
+            out.append(r["scene"])
+    return out
 
 
 def key(scene: str) -> str:
@@ -30,7 +64,7 @@ def _fetch() -> bool:
 
 def has_clip(scene: str) -> bool:
     try:
-        if not scene or not _fetch():
+        if not scene or key(scene) in _REJECTED or not _fetch():
             return False
         return any(subprocess.run(["git", "cat-file", "-e", f"origin/laptop:clips/{key(scene)}.{ext}"],
                                   capture_output=True).returncode == 0 for ext in ("mp4", "webp"))
@@ -40,7 +74,7 @@ def has_clip(scene: str) -> bool:
 
 def has_picture(scene: str) -> bool:
     try:
-        if not scene or not _fetch():
+        if not scene or key(scene) in _REJECTED or not _fetch():
             return False
         return subprocess.run(["git", "cat-file", "-e", f"origin/laptop:pictures/{key(scene)}.png"],
                               capture_output=True).returncode == 0
@@ -52,7 +86,7 @@ def picture_for(scene: str, out: Path) -> Path | None:
     """The laptop's picture for this shot (Z-Image Turbo, drawn overnight, no daily allowance), or None.
     Used before Cloudflare/Pollinations, which stay as the backup."""
     try:
-        if not scene or not _fetch():
+        if not scene or key(scene) in _REJECTED or not _fetch():
             return None
         data = subprocess.run(["git", "show", f"origin/laptop:pictures/{key(scene)}.png"], capture_output=True)
         if data.returncode != 0 or len(data.stdout) < 20000:
@@ -81,7 +115,7 @@ def too_still(clip: Path) -> bool:
 def clip_for(scene: str, job: Path) -> Path | None:
     """The laptop's clip for this shot, copied into the job folder, or None."""
     try:
-        if not scene or not _fetch():
+        if not scene or key(scene) in _REJECTED or not _fetch():
             return None
         for ext in ("mp4", "webp"):      # the laptop pushes animated WebP; mp4 also accepted
             data = subprocess.run(["git", "show", f"origin/laptop:clips/{key(scene)}.{ext}"], capture_output=True)

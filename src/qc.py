@@ -14,7 +14,7 @@ import re
 import subprocess
 from pathlib import Path
 
-from . import llm
+from . import laptop, llm
 from .common import duration, log
 
 JUDGE = """You are the strict final editor of the short-video channel "{channel}".
@@ -67,9 +67,12 @@ def _has_audio(path: Path) -> bool:
     return bool(out.stdout.strip())
 
 
-def _frames(path: Path, total: float, n: int = 5) -> list[bytes]:
+def _frame_times(total: float, n: int) -> list[float]:
+    return [0.6] + [total * k / (n - 1) for k in range(1, n - 1)] + [max(total - 1.0, 0.0)]
+
+
+def _frames(path: Path, times: list[float]) -> list[bytes]:
     out = []
-    times = [0.6] + [total * k / (n - 1) for k in range(1, n - 1)] + [max(total - 1.0, 0.0)]
     for t in times:
         r = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", str(path), "-frames:v", "1",
                             "-vf", "scale=432:-2", "-q:v", "4", "-f", "image2", "-c:v", "mjpeg", "pipe:1"],
@@ -190,17 +193,33 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
 
     if q.get("ai_review", True):
         try:
-            frames = _frames(path, total, 12)
-            if frames:
-                j = llm.ask_json(JUDGE.format(channel=cfg["channel"].get("name", ""), kind=short.get("kind", ""),
-                                              title=short.get("title", ""), caption=short.get("caption", ""),
-                                              cast=_cast(short, cfg), n=len(frames)),
-                                 cfg, temperature=0.2, images=frames)
+            times = _frame_times(total, 12 if total <= 60 else 20)     # a minute-long video has ~36 shots
+            frames = _frames(path, times)
+            fr, j = [], {}
+            for ask in range(2 if frames else 0):
+                try:
+                    ans = llm.ask_json(JUDGE.format(channel=cfg["channel"].get("name", ""), kind=short.get("kind", ""),
+                                                  title=short.get("title", ""), caption=short.get("caption", ""),
+                                                  cast=_cast(short, cfg), n=len(frames)),
+                                     cfg, temperature=0.2, images=frames)
+                except Exception as e:  # noqa: BLE001
+                    if not j:
+                        raise
+                    log(f"Second AI review failed ({str(e)[:120]}); using the first answer")
+                    break
+                j = ans
                 if isinstance(j, list):    # some models wrap the answer in a list
                     j = next((x for x in j if isinstance(x, dict) and "hook" in x),
                              j[0] if j and isinstance(j[0], dict) else {})
-                scores = {k: int(j.get(k, 0) or 0) for k in ("hook", "visual_match", "polish", "accuracy")}
                 fr = [f for f in (j.get("frames") or []) if isinstance(f, dict) and "match" in f]
+                if len(fr) >= max(3, len(frames) - 2):
+                    break
+                log("AI review came back without its frame-by-frame check" + ("; asking again" if not ask else ""))
+            if frames:
+                if len(fr) < max(3, len(frames) - 2) and short.get("had_red_flags"):
+                    # 16 Dec 2026: a repaired TikTok full of stray people passed on a bare "6, 6, 6, 6"
+                    problems.append("AI review: earlier red flags not re-checked frame by frame (visual_match)")
+                scores = {k: int(j.get(k, 0) or 0) for k in ("hook", "visual_match", "polish", "accuracy")}
                 if len(fr) >= max(3, len(frames) - 2):
                     # the frame-by-frame check decides: a nice-looking video with unrelated pictures fails
                     share = sum(1 for f in fr if f.get("match") in (True, "true", "yes")) / len(fr)
@@ -212,6 +231,14 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
                 flags = [str(x) for x in (j.get("red_flags") or []) if str(x).strip()]
                 if flags:   # never posted: the remake rewrites those scenes (fresh pictures and clips)
                     problems.append("AI review red flag (visual_match): " + "; ".join(flags[:3]))
+                    short["had_red_flags"] = True
+                # which shots were behind the bad frames: a remake draws those again instead of reusing their clips
+                nums = {int(x) for f in flags for m in re.findall(r"(?i)\bframes?\s*(\d+(?:(?:\s*,\s*|\s*-\s*|\s+)(?:and\s+|&\s*)?\d+)*)", f)
+                        for x in re.findall(r"\d+", m)}
+                if len(fr) == len(frames) == len(times):
+                    nums |= {i + 1 for i, f in enumerate(fr) if f.get("match") not in (True, "true", "yes")}
+                if len(frames) == len(times):
+                    short["bad_scenes"] = laptop.scenes_at(path, [times[k - 1] for k in sorted(nums) if 1 <= k <= len(times)])
                 need = int(q.get("min_score", 6))
                 low = [f"{k} {v}/10" for k, v in scores.items() if v < need]
                 log(f"AI review: {scores} verdict={j.get('verdict')} problems={j.get('problems')}")
@@ -221,6 +248,8 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
                                     + (f" ({reasons})" if reasons else ""))
         except Exception as e:      # never block posting just because the reviewer is unavailable
             log(f"AI review skipped: {e}")
+            if short.get("had_red_flags"):      # but a video that already failed on its pictures is not waved through
+                problems.append("AI review: earlier red flags could not be re-checked (visual_match)")
 
     ok = not problems
     log(f"Quality check {'passed' if ok else 'FAILED'}: {short.get('title', '')}"

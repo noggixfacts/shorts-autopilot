@@ -45,8 +45,13 @@ Rules (these follow how the most-followed short-form series are written):
 - Follow the narration style, mysteries and rules in the bible exactly. Replace {{next}} with {next}.
 - 85 to 110 words in total, 8 to 11 short spoken sentences. Stick to this episode's planned beat;
   never use events, characters or answers planned for later episodes.
-- COLD OPEN, sentence 1 (first 2 seconds): starts with the time marker the bible's narration asks for and drops the viewer straight
-  into the action or a shock line, under 12 words. {open_rule}
+- COLD OPEN, sentence 1 (first 2 seconds): the impossible or dangerous thing happening to the hero RIGHT NOW,
+  in plain words a stranger with no backstory understands at once, under 12 words ("My dead radio just said my
+  name.", not "3:07 a.m. Grandpa heard it too."). Never open on a time, date or place: a time marker from the
+  bible comes later in sentence 1 or in sentence 2. {open_rule}
+- FIRST SHOT: the most startling picture of the whole episode, already in mid-action, with the hero's shocked
+  face or the impossible thing filling the frame. Never scenery, a building, a lamp, a clock, a gauge or an
+  object that needs explaining.
 - {recap_rule}
 - Escalate fast: every sentence raises the stakes or the mystery. Put ONE clear reversal (good news
   turns bad, or a discovery changes the picture) around the middle. No filler, no scenery chatter.
@@ -76,7 +81,9 @@ Rules (these follow how the most-followed short-form series are written):
   lead character is in at least half of all shots, and the outside of the main building or place
   (e.g. the lighthouse seen from outside) is in at most 2 shots per episode. Each character appears
   at most once per shot (never two copies of the lead), animals stay clearly animals, and no other
-  people appear unless the scene names them.
+  people appear unless the scene names them. Always call a character by name in the scene and list the key in
+  "characters" (never "the stranger", "the man" or "someone"). At most 2 shots show two people together; show a
+  conversation as separate close-ups, one person per shot.
   Characters are always DOING the action in the words (running, kneeling, fixing, shielding
   their face), never just standing and posing. {shot_rules}
   Every shot will become a moving AI video clip: describe motion that can happen in about 3 seconds
@@ -144,22 +151,33 @@ def clean_scene(scene: str) -> str:
     return re.sub(r"\s{2,}", " ", s).strip()
 
 
-def _image_prompt(b: dict, scene: str, chars: list[str], camera: str = "", line: str = "") -> str:
+def _first_name(b: dict, c: str) -> str:
+    return str(b["characters"][c]).split(",")[0].split(" a ")[0].strip()
+
+
+def _image_prompt(b: dict, scene: str, chars: list[str], camera: str = "", line: str = "", sides=()) -> str:
     """One picture prompt. The base (dome, rover, panels) is NOT added to every shot any more,
     because that made every picture look the same; the scene says where the shot is.
     The spoken line is deliberately NOT put in the prompt: quoted words get drawn as garbled text."""
-    who = " ".join(f"Character: {b['characters'][c].strip()}." for c in chars if c in b["characters"])
+    who = " ".join(f"Character: {' '.join(re.sub(r'[(]appears[^)]*[)]', '', str(b['characters'][c])).split())}."
+                   for c in chars if c in b["characters"])
     if who:
         refs = " and ".join(str(b["characters"][c]).split(",")[0].split(" a ")[0] for c in _ref_chars(b)) or "the characters"
         cast = (f"{who} Only these characters appear, each exactly once; no other people. Use the reference picture only "
                 f"for how {refs} look; compose a completely new shot with the camera angle, pose, "
                 "place and background described in the scene.")
+        for i, c in enumerate(sides, 1):     # extra reference pictures (input_image_1...), one per side character
+            nm = _first_name(b, c)
+            cast += (f" Image {i} shows {nm}, a completely different person from anyone in image 0: copy {nm}'s face, "
+                     f"hair and clothes only from image {i} and never mix the two.")
     else:   # no reference is sent for these, so the model must not invent people
         # positive wording: listing "people, children, creatures" (even after "no") makes FLUX draw them
         cast = "An empty, deserted, uninhabited place; the scene is only the setting and its objects."
     cam = f"Camera: {camera} shot. " if camera else ""
     said = ""
     world = (str(b.get("world") or "World: the planet Mars, rust-red rocky desert, thin butterscotch sky.")).strip() + " "
+    if b.get("world") and not re.search(r"(?i)wide|top-down", camera):
+        world = ""      # naming the landmark in every prompt drew the lighthouse into every close-up (17 Dec 2026)
     return (f"{b['style'].strip()}. {world}{cam}Scene: {clean_scene(scene)} {said}{cast} "
             "Keep each character's design exactly consistent. Every character and creature is an original design, "
             "never an existing cartoon, film, game or brand character or mascot. "
@@ -256,7 +274,7 @@ def _cf_affordable(model: str, cfg: dict) -> bool:
     return _spend_today()["cf_neurons"] + _cf_cost(model, cfg) <= cap
 
 
-def _cloudflare(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes | None:
+def _cloudflare(prompt: str, seed: int, cfg: dict, ref: bytes | list[bytes] | None) -> bytes | None:
     """Cloudflare Workers AI (free daily allowance). FLUX.2 klein takes a reference picture,
     which keeps the characters looking the same; FLUX.1 schnell is the backup."""
     global CF_OUT
@@ -284,8 +302,8 @@ def _cloudflare(prompt: str, seed: int, cfg: dict, ref: bytes | None) -> bytes |
                 if "flux-2" in model:    # multipart form, optional reference images
                     files = {"prompt": (None, p[:2000]), "width": (None, str(w)), "height": (None, str(h)),
                              "seed": (None, str(seed + 17 * attempt))}
-                    if ref:
-                        files["input_image_0"] = ("ref.png", ref, "image/png")
+                    for k, pic in enumerate((ref if isinstance(ref, list) else [ref]) if ref else []):
+                        files[f"input_image_{k}"] = (f"ref{k}.png", pic, "image/png")     # up to 4
                     r = requests.post(url, headers=head, files=files, timeout=180)
                 else:                    # square output (no seed option); the centre is cropped to 9:16 later
                     r = requests.post(url, headers=head, timeout=180,
@@ -377,7 +395,7 @@ def image_segment(img: Path, seconds: float, out: Path, cfg: dict, index: int) -
     return out
 
 
-def make_picture(prompt: str, seed: int, cfg: dict, ref: bytes | None, empty_prompt: str = "") -> bytes | None:
+def make_picture(prompt: str, seed: int, cfg: dict, ref: bytes | list[bytes] | None, empty_prompt: str = "") -> bytes | None:
     sc = cfg.get("story", {})
     models = sc.get("image_models", ["gemini-2.5-flash-image"])
     if ref is None:        # no character to keep consistent: Pollinations' Z-Image first (sharpest free model)
@@ -450,6 +468,38 @@ def character_reference(b: dict, cfg: dict) -> bytes | None:
     return pic
 
 
+def _illustrated(d: dict) -> bool:
+    """Enough pictures planned: one per sentence leaves each on screen for 4 seconds or more."""
+    sents = [s for s in d.get("sentences") or [] if isinstance(s, dict)]
+    return len(sents) >= 6 and sum(len(s.get("shots") or []) for s in sents) >= 1.4 * len(sents)
+
+
+def side_reference(b: dict, c: str, cfg: dict) -> bytes | None:
+    """A saved portrait of a side character (not in the main reference picture), drawn once and reused, so he
+    looks the same in every shot. Without it, shots of Ivy with Callum showed a stranger in a bow tie and a
+    boy in Ivy's raincoat, and episode 4 was held (17 Dec 2026)."""
+    path = f"series/art/{slug(b['title'])}-{slug(c)}.png"
+    p = ROOT / path
+    if p.exists() and _is_image(p.read_bytes()):
+        return p.read_bytes()
+    looks = " ".join(re.sub(r"[(]appears[^)]*[)]", "", str(b["characters"][c])).split())
+    pic = make_picture(f"{str(b['style']).strip()}. Full-body character portrait of one single character standing and "
+                       f"facing the camera, clear view of the face and outfit, plain grey background. Character: {looks}. "
+                       "Exactly one figure, nobody else. An original design, never an existing cartoon, film or game "
+                       "character. Clearly stylised 3D animation, never photorealistic. No text or letters anywhere.",
+                       4300 + sum(map(ord, c)), cfg, None)
+    if pic:
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_bytes(pic)
+        try:
+            from . import host
+            host.save_file(p, path, "Save series side-character reference [skip ci]")
+            log(f"Saved a reference picture for {c}")
+        except Exception as e:  # noqa: BLE001
+            log(f"Side-character reference not saved to the repo: {e}")
+    return pic
+
+
 def make(cfg: dict, state: State, workdir: Path) -> dict:
     from . import series
     series.rotate_if_done(cfg, state)
@@ -488,7 +538,7 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
         ep = state.data["planned"].pop("episode")["ep"]
         log("Using the planned episode script (its shots were animated on the laptop)")
     else:
-        ep = writers.best_of(prompt, cfg, lambda d: len(d.get("sentences") or []) >= 6, label="episode")
+        ep = writers.best_of(prompt, cfg, _illustrated, label="episode")
     ep.pop("_improve", None)
     log(f"Story: {b['title']} episode {n}: {ep.get('episode_title', '')}")
     if workdir is None:          # script only (practice "scripttest" mode)
@@ -528,8 +578,18 @@ def draw_shot(b: dict, n: int, shot: dict, line: str, cfg: dict, ref: bytes | No
     aliases = _aliases(b)
     chars = shot_cast(b, n, shot)
     use_ref = ref if any(c in _ref_chars(b) for c in chars) else None   # never for side-character-only shots
-    if use_ref:   # a described character who isn't in the reference blends into the lead
-        chars = [c for c in chars if c in _ref_chars(b)]
+    sides: list[str] = []
+    if use_ref:   # a described character who isn't in the reference blends into the lead, and one left out of
+        # the description is drawn as a random stranger: give each side character his own reference picture
+        pics = []
+        for c in [c for c in chars if c not in _ref_chars(b)][:2]:
+            pic = side_reference(b, c, cfg)
+            if pic:
+                sides.append(c)
+                pics.append(pic)
+        chars = [c for c in chars if c in _ref_chars(b) or c in sides]
+        if pics:
+            use_ref = [use_ref, *pics]
     scene = str(shot.get("scene", ""))
     empty = ""
     if use_ref:   # backup picture for this shot: the place and objects only, nobody in it
@@ -540,7 +600,7 @@ def draw_shot(b: dict, n: int, shot: dict, line: str, cfg: dict, ref: bytes | No
                     bare = re.sub(rf"(?i)\b{re.escape(nm.strip())}('s)?\b", "", bare)
         empty = _image_prompt(b, "Only the setting and objects, no figures: " + bare, [],
                               str(shot.get("camera", "")), line)
-    return make_picture(_image_prompt(b, scene, chars, str(shot.get("camera", "")), line),
+    return make_picture(_image_prompt(b, scene, chars, str(shot.get("camera", "")), line, sides),
                         seed, cfg, use_ref, empty_prompt=empty)
 
 
@@ -594,6 +654,7 @@ def build(b: dict, n: int, ep: dict, cfg: dict, workdir: Path, seed_shift: int =
             counts, total_w = [1] * len(shots), len(shots)
         for shot, c in zip(shots, counts):
             plan.append(((bnd - a) * c / total_w, shot, str(shot.get("words") or s["text"])))
+    laptop.save_timeline(job, plan)
     images: list[Path | None] = []
     clips: list[Path | None] = []
     for i, (_, shot, line) in enumerate(plan):

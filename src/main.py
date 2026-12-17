@@ -12,15 +12,18 @@ import argparse
 import datetime as dt
 import os
 import shutil
+import time
 import traceback
 from pathlib import Path
 
 import requests
 
-from . import clip, compile, host, publish, qc, scratch, story, tiktok
+from . import clip, compile, host, laptop, publish, qc, scratch, story, tiktok
 from .common import ROOT, State, load_config, log
 
 OUT = ROOT / "out"
+STARTED = time.time()
+LAST_REPAIR_MIN = 45      # GitHub stops the run after 75 minutes and a repair of a minute-long video takes ~20
 
 
 def post_text(short: dict, cfg: dict, platform: str | None = None) -> str:
@@ -123,12 +126,17 @@ def quality_pass(s: dict, cfg: dict, work: Path, tries: int) -> tuple[dict, bool
     for attempt in range(1, tries + 1):
         if passed:
             break
+        if time.time() - STARTED > LAST_REPAIR_MIN * 60:
+            log("No time left for another repair in this run; keeping the video as a draft")
+            break
+        laptop.reject(s.get("bad_scenes"))        # never rebuild it from the clips that just failed
         log(f"Repairing '{s['title']}' (attempt {attempt}): {problems}")
         try:
             mod = story if s.get("kind") == "story" else tiktok if s.get("kind") == "tiktok" else scratch
             new = mod.remake(s, problems, cfg, work, attempt)
             if s.get("held_item"):
                 new["held_item"] = s["held_item"]
+            new["had_red_flags"] = bool(s.get("had_red_flags"))
             s = new
         except Exception as e:
             log(f"Repair attempt failed: {e}")
@@ -339,7 +347,9 @@ def main() -> int:
         try:
             log(f"Retrying a held video: {item.get('title', '')}")
             kind = (item.get("recipe") or {}).get("kind", "scratch")
-            old = {"kind": kind, "title": item.get("title", ""), "recipe": item["recipe"]}
+            old = {"kind": kind, "title": item.get("title", ""), "recipe": item["recipe"],
+                   "bad_scenes": item.get("bad_scenes") or []}
+            laptop.reject(old["bad_scenes"])
             mod = tiktok if kind == "tiktok" else scratch
             s = mod.remake(old, item.get("problems", []), cfg, work, int(item.get("tries", 0)) + 3)
             s["held_item"] = item
@@ -414,7 +424,7 @@ def main() -> int:
                 line += "\n  held as draft: " + "; ".join(problems)
                 item = s.get("held_item") or {"title": s["title"], "tries": 0}
                 if s.get("kind") in ("scratch", "tiktok"):   # keep the script; the next run rebuilds it
-                    item.update(recipe=s["recipe"], problems=problems,
+                    item.update(recipe=s["recipe"], problems=problems, bad_scenes=s.get("bad_scenes") or [],
                                 date=dt.datetime.utcnow().isoformat(timespec="minutes"),
                                 tries=int(item.get("tries", 0)) + (1 if s.get("held_item") else 0))
                     if item["tries"] < 3:
