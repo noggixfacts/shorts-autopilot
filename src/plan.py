@@ -52,6 +52,16 @@ def motion_prompt(style: str, scene: str, cam: str, who: list[str] | None = None
             f"Smooth and cinematic, no text.")
 
 
+def veo_prompt(style: str, scene: str, cam: str, frames: int, cast: list[str] | None = None) -> str:
+    """A self-contained prompt for Google Veo (Gemini app or Flow), for Hamid to paste by hand. The laptop
+    lists these each night in D:\\NoggixStudio\\inbox; a clip saved there replaces the laptop's own clip."""
+    secs = max(4, min(8, round(frames / 16 + 1)))
+    who = (" Characters (draw them exactly like this): " + " | ".join(cast) + ". Nobody else appears."
+           if cast else " An empty place with no people or animals unless the scene names them.")
+    return (f"{style}. {scene}.{who} Camera: {cam}. Vertical 9:16 video, {secs} seconds, cinematic and "
+            f"smooth, every character an original design. No text, no captions, no logos, no speech, no music.")
+
+
 def shots_for(idea: dict, cfg: dict) -> list[dict]:
     style = scratch._style(cfg, idea.get("topic", ""))
     out = []
@@ -66,7 +76,8 @@ def shots_for(idea: dict, cfg: dict) -> list[dict]:
                         "motion": motion_prompt(style.split('.')[0], sh["scene"], cam,
                                                 ["the people already in the picture"] if PEOPLE.search(sh["scene"])
                                                 else None),
-                        "frames": _frames(words), "seed": 4100 + len(out)})
+                        "frames": _frames(words), "seed": 4100 + len(out),
+                        "veo": veo_prompt(style, sh["scene"], cam, _frames(words))})
     return out
 
 
@@ -113,9 +124,12 @@ def _plan_episode(cfg: dict, state: State, planned: dict, today: str, report: li
         if k not in frames:
             continue
         cam = CAMERA_MOVES.get(str(shot.get("camera", "")), "gentle camera motion")
+        cast = [" ".join(str(b["characters"].get(c, c)).split()) for c in story.shot_cast(b, pl["n"], shot)]
         shots.append({"key": k, "words": line, "image": frames[k], "frames": _frames(line), "seed": 6100 + i,
                       "motion": motion_prompt(style, story.clean_scene(shot["scene"]), cam,
-                                              story.shot_names(b, pl["n"], shot))})
+                                              story.shot_names(b, pl["n"], shot)),
+                      "veo": veo_prompt(str(b.get("style", style)), story.clean_scene(shot["scene"]), cam,
+                                        _frames(line), cast)})
     return {"name": "episode", "shots": shots} if shots else None
 
 

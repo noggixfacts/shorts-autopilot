@@ -188,7 +188,8 @@ def segment(clip: Path, frames: int, out: Path, cfg: dict, index: int, last: boo
         base = (f"split[f][r];[r]reverse,setpts=PTS-STARTPTS[rv];[f][rv]concat=n=2:v=1,"
                 f"split[a][b];[b]reverse,setpts=PTS-STARTPTS[bb];[a][bb]concat=n=2:v=1,setpts={slow:.4f}*PTS")
     n = frames
-    vf = (f"{base},minterpolate=fps={fps}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,"
+    # a Veo clip from the inbox may be widescreen: take the centre 9:16 first (a vertical clip is unchanged)
+    vf = (f"crop='min(iw,ih*9/16)':'min(ih,iw*16/9)',{base},minterpolate=fps={fps}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,"
           f"scale={int(W * 1.12)}:{int(H * 1.12)}:flags=lanczos,"
           f"crop={W}:{H}:x='(iw-{W})/2*(1-n/{n})':y='(ih-{H})/2*(1-n/{n})',"
           f"unsharp=5:5:0.5:5:5:0.0,setsar=1,{LOOK},tpad=stop_mode=clone:stop_duration={need + 1:.2f}")
