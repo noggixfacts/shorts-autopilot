@@ -576,6 +576,40 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-17T02:22",
+      "kind": "story",
+      "title": "Signal from Tomorrow Part 4: Only family called him that.",
+      "topic": "Signal from Tomorrow ep 4",
+      "file": "20261217-0205-signal-from-tomorrow-ep004-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b2347554de1011d29eec677",
+        "youtube": "ok:6b234756f2e4ce8c6e54083b",
+        "instagram": "ok:6b23475695d4c490d9e62cf9"
+      },
+      "voice": "Gemini gemini-3.1-flash-tts-preview (Kore)",
+      "quality": [
+        "AI review red flag (visual_match): frame 8: extra person (man in bowtie) not in cast list; frame 10: extra person (boy in yellow raincoat) not in cast list; frame 11: extra person (man in bowtie) not in cast list",
+        "AI review: verdict hold (The video introduces multiple characters (a man in a bowtie and a young boy) who are not in the provided cast list.; Character consistency is broken as the man in frames 8 and 11 does not match the description of Callum or Tomas.)"
+      ]
+    },
+    {
+      "date": "2026-12-17T02:22",
+      "kind": "scratch",
+      "title": "The Deadly Cactus Water Myth (Part 1)",
+      "topic": "The Real Science of Desert Survival",
+      "file": "20261217-0217-the-real-science-of-desert-survival-r1.mp4",
+      "results": {
+        "tiktok": "ok:6b2347564de1011d29eec67c",
+        "youtube": "ok:6b23475795d4c490d9e62cfa",
+        "instagram": "ok:6b23475795d4c490d9e62cfc"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "AI review red flag (visual_match): frame 8: unrelated cartoon character that does not fit the topic of desert survival; frame 10: beetle has a body with the wrong head/leg placement due to AI melting; frame 11: beetle has a garbled mouth/tongue structure",
+        "AI review: verdict hold (Frame 8 contains an unrelated cartoon character; AI anatomical glitches on the beetles in frames 10, 11, and 12)"
+      ]
     }
   ],
   "story": {
@@ -609,225 +643,6 @@
     }
   },
   "held": [
-    {
-      "title": "Cactus Water: The Deadly Survival Myth (Part 1)",
-      "tries": 0,
-      "recipe": {
-        "kind": "scratch",
-        "idea": {
-          "hook_text": "Never Drink Cactus Water",
-          "sentences": [
-            {
-              "text": "Drinking cactus water can actually make you sicker.",
-              "shots": [
-                {
-                  "words": "Drinking cactus water",
-                  "scene": "First-person view of hands bringing a sliced green cactus pad up to drink liquid from it",
-                  "camera": "close-up",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "can actually make you sicker.",
-                  "scene": "A silhouette of a person sitting on desert sand holding their stomach in distress next to a sliced cactus",
-                  "camera": "wide",
-                  "fx": []
-                }
-              ],
-              "visual": "dry desert ground"
-            },
-            {
-              "text": "Movies often show travelers cutting cacti for quick hydration.",
-              "shots": [
-                {
-                  "words": "Movies often show travelers",
-                  "scene": "A silhouette of a traveler wearing a backpack standing beside a tall green desert cactus",
-                  "camera": "medium",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "cutting cacti for quick hydration.",
-                  "scene": "A hand holding a metal knife slicing into a green cactus pad, revealing green moist plant pulp inside",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "slicing cactus pad"
-            },
-            {
-              "text": "In reality, most cactus sap contains bitter toxic compounds.",
-              "shots": [
-                {
-                  "words": "In reality, most cactus sap contains",
-                  "scene": "Milky green plant sap dripping down the fresh cut surface of a sliced green cactus",
-                  "camera": "macro",
-                  "fx": []
-                },
-                {
-                  "words": "bitter toxic compounds.",
-                  "scene": "Macro view of cloudy, yellowish sap bubbling out from the cut edge of a green cactus pad",
-                  "camera": "extreme close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "cactus sap dripping"
-            },
-            {
-              "text": "Drinking it triggers severe vomiting, accelerating dangerous dehydration.",
-              "shots": [
-                {
-                  "words": "Drinking it triggers severe vomiting,",
-                  "scene": "First-person view of hands dropping a cut cactus pad onto hot desert sand while leaning over",
-                  "camera": "low angle",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "accelerating dangerous dehydration.",
-                  "scene": "A simple visual metaphor of an hourglass sitting on hot cracked desert soil with its sand quickly running out",
-                  "camera": "extreme wide",
-                  "fx": []
-                }
-              ],
-              "visual": "desert heatwave"
-            },
-            {
-              "text": "Yet deep in the sand, one insect gets water differently.",
-              "shots": [
-                {
-                  "words": "Yet deep in the sand,",
-                  "scene": "Vast golden sand dunes stretching deep across a sunny desert landscape",
-                  "camera": "wide",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "one insect gets water differently.",
-                  "scene": "A small shiny black darkling beetle crawling across smooth desert sand",
-                  "camera": "medium",
-                  "fx": []
-                }
-              ],
-              "visual": "desert sand dune"
-            },
-            {
-              "text": "In the Namib Desert, a beetle harvests ocean mist.",
-              "shots": [
-                {
-                  "words": "In the Namib Desert,",
-                  "scene": "Massive barren sand dunes of a coastal desert under a bright sky",
-                  "camera": "extreme wide",
-                  "fx": []
-                },
-                {
-                  "words": "a beetle harvests ocean mist.",
-                  "scene": "A tiny black darkling beetle standing on a sandy crest facing incoming white ocean mist",
-                  "camera": "close-up",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "beetle on dune ridge"
-            },
-            {
-              "text": "At dawn, it tilts its body directly into sea fog.",
-              "shots": [
-                {
-                  "words": "At dawn, it tilts its body",
-                  "scene": "A black darkling beetle tilting its rear body high up into the air on top of a sandy dune",
-                  "camera": "low angle",
-                  "fx": []
-                },
-                {
-                  "words": "directly into sea fog.",
-                  "scene": "Thick white ocean fog rolling across the curves of desert sand dunes at dawn",
-                  "camera": "wide",
-                  "fx": []
-                }
-              ],
-              "visual": "mist over desert dunes"
-            },
-            {
-              "text": "Special bumps on its shell trap tiny droplets of drinking water.",
-              "shots": [
-                {
-                  "words": "Special bumps on its shell",
-                  "scene": "Extreme close-up of tiny smooth bumps on the black shell of a beetle",
-                  "camera": "extreme close-up",
-                  "fx": []
-                },
-                {
-                  "words": "trap tiny droplets of drinking water.",
-                  "scene": "Tiny clear liquid water droplets gathering on the black shell bumps of a beetle",
-                  "camera": "macro",
-                  "fx": []
-                }
-              ],
-              "visual": "water condensing on beetle"
-            },
-            {
-              "text": "Follow for part two.",
-              "shots": [
-                {
-                  "words": "Follow for part two.",
-                  "scene": "A silhouette of a small beetle walking across a sand dune toward the rising sun",
-                  "camera": "wide",
-                  "fx": []
-                }
-              ],
-              "visual": "beetle at sunrise"
-            }
-          ],
-          "title": "Cactus Water: The Deadly Survival Myth",
-          "caption": "Hollywood lied about desert survival. Which movie survival trick do you secretly think is fake?",
-          "hashtags": [
-            "desertsurvival",
-            "sciencefacts",
-            "biomimicry",
-            "naturewonders"
-          ],
-          "platform_hashtags": {
-            "tiktok": [
-              "#desertlife",
-              "#biology",
-              "#scifireality",
-              "#sciencetok"
-            ],
-            "youtube": [
-              "#sciencefacts",
-              "#nature"
-            ],
-            "instagram": [
-              "#ecology",
-              "#naturefacts",
-              "#scienceexplained",
-              "#survivalfacts"
-            ]
-          },
-          "topic": "The Real Science of Desert Survival",
-          "hook_checked": true
-        },
-        "ep": {
-          "name": "Desert Survival Deception",
-          "part": 1,
-          "of": 2
-        },
-        "used": [],
-        "seed_shift": 3000
-      },
-      "problems": [
-        "voice speeds up at the end (2.4 -> 3.1 words/s)",
-        "AI review red flag (visual_match): frame 3: severely deformed hand with unnatural finger structure and missing joints; frame 10: the white substance looks like physical foam or clay rather than fog, creating a confusing visual",
-        "AI review: verdict hold (The hand in frame 3 is a major AI artifact that looks disturbing and unprofessional.; The visual style is inconsistent; while most frames look like claymation, frame 10 looks like shaving cream on sand, failing to clearly represent fog.)"
-      ],
-      "date": "2026-12-16T20:12"
-    },
     {
       "title": "Earth Hole: Why You'd Never Survive",
       "tries": 1,
@@ -1027,23 +842,236 @@
         "AI review: polish 5/10 (The final frame's caption is incomplete ('REACHES ONLY SEVEN'), missing units like miles or kilometers.; Frame 4 is a generic filler image of a sphere that doesn't relate to the topic.; Frame 6 shows a generic Earth while talking about a 'fatal' event, lacking visual impact.)"
       ],
       "date": "2026-12-16T20:12"
+    },
+    {
+      "title": "Cactus Water: The Deadly Survival Myth (Part 1)",
+      "tries": 1,
+      "recipe": {
+        "kind": "scratch",
+        "idea": {
+          "hook_text": "Cactus Water Is A Trap",
+          "sentences": [
+            {
+              "text": "Think cactus water will save your life?",
+              "shots": [
+                {
+                  "words": "Think cactus water",
+                  "scene": "First-person perspective of hands squeezing clear liquid from a sliced green prickly pear cactus pad",
+                  "camera": "close-up",
+                  "fx": []
+                },
+                {
+                  "words": "will save your life?",
+                  "scene": "A single faceless figure seen from behind standing safely beside a glowing freshwater pool in the desert",
+                  "camera": "wide",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "prickly pear cactus in desert"
+            },
+            {
+              "text": "Most desert cacti contain toxic, bitter alkaloids.",
+              "shots": [
+                {
+                  "words": "Most desert cacti contain",
+                  "scene": "A row of spiky green desert cacti standing in dry cracked soil",
+                  "camera": "medium",
+                  "fx": []
+                },
+                {
+                  "words": "toxic, bitter alkaloids.",
+                  "scene": "Macro view of thick greenish-yellow sap bubbling with toxic foam on a sliced cactus pad",
+                  "camera": "macro",
+                  "fx": []
+                }
+              ],
+              "visual": "yellowish cactus sap"
+            },
+            {
+              "text": "Drinking this fluid often triggers severe stomach distress.",
+              "shots": [
+                {
+                  "words": "Drinking this fluid",
+                  "scene": "First-person perspective of hands bringing a cup filled with milky cactus liquid up toward the camera",
+                  "camera": "medium",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "often triggers severe distress.",
+                  "scene": "A single faceless figure seen from behind kneeling on hot desert sand while clutching their stomach in pain",
+                  "camera": "wide",
+                  "fx": []
+                }
+              ],
+              "visual": "abandoned desert gear"
+            },
+            {
+              "text": "Vomiting actually accelerates your dangerous dehydration.",
+              "shots": [
+                {
+                  "words": "Vomiting actually accelerates",
+                  "scene": "A single faceless figure seen from behind leaning forward on knees coughing over dry desert earth",
+                  "camera": "low angle",
+                  "fx": []
+                },
+                {
+                  "words": "your dangerous dehydration.",
+                  "scene": "An hourglass sitting on dry sand with its top glass empty and dry cracks spreading underneath",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "hourglass in sand"
+            },
+            {
+              "text": "But one desert resident has a better strategy.",
+              "shots": [
+                {
+                  "words": "But one desert resident",
+                  "scene": "A small shiny black beetle crawling across a ripple in bright orange sand",
+                  "camera": "medium",
+                  "fx": []
+                },
+                {
+                  "words": "has a better strategy.",
+                  "scene": "The black beetle standing atop a sand ridge facing into cool incoming fog clouds",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "beetle on sand ripple"
+            },
+            {
+              "text": "The Namib beetle survives by harvesting translucent ocean fog.",
+              "shots": [
+                {
+                  "words": "The Namib beetle survives",
+                  "scene": "A shiny black beetle walking steadily across vast high desert sand dunes",
+                  "camera": "extreme wide",
+                  "fx": []
+                },
+                {
+                  "words": "by harvesting translucent ocean fog.",
+                  "scene": "Translucent white sea mist rolling over the crest of a massive orange desert dune",
+                  "camera": "wide",
+                  "fx": []
+                }
+              ],
+              "visual": "translucent desert mist"
+            },
+            {
+              "text": "At dawn, it tilts its body to catch moisture.",
+              "shots": [
+                {
+                  "words": "At dawn, it tilts",
+                  "scene": "Golden morning sunlight hitting the black beetle as it tilts its body forward on a sand dune",
+                  "camera": "wide",
+                  "fx": []
+                },
+                {
+                  "words": "its body to catch moisture.",
+                  "scene": "The black beetle standing upside down on its head with its back legs raised to trap fog mist",
+                  "camera": "low angle",
+                  "fx": []
+                }
+              ],
+              "visual": "beetle head-standing"
+            },
+            {
+              "text": "Special bumps on its shell condense mist into droplets.",
+              "shots": [
+                {
+                  "words": "Special bumps on its shell",
+                  "scene": "Extreme macro close-up of tiny smooth bumps on the black shell of the beetle",
+                  "camera": "extreme close-up",
+                  "fx": []
+                },
+                {
+                  "words": "condense mist into droplets.",
+                  "scene": "Macro view of airborne mist gathering into clear sparkling water droplets on the beetle bumpy shell",
+                  "camera": "macro",
+                  "fx": []
+                }
+              ],
+              "visual": "water beads on shell"
+            },
+            {
+              "text": "Follow to see how nature solves the water crisis.",
+              "shots": [
+                {
+                  "words": "Follow to see how nature solves the water crisis.",
+                  "scene": "A single clear water droplet sliding down off the beetle back straight into its mouth",
+                  "camera": "wide",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "beetle walking into sun"
+            }
+          ],
+          "title": "The Deadly Cactus Water Myth",
+          "caption": "Hollywood survival tricks could cost you your life. Here is how nature actually finds water in the desert.",
+          "hashtags": [
+            "survivaltips",
+            "naturefacts",
+            "biomimicry",
+            "desertlife"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "#survivaltok",
+              "#naturefacts",
+              "#science",
+              "#learnontiktok"
+            ],
+            "youtube": [
+              "#sciencefacts",
+              "#nature"
+            ],
+            "instagram": [
+              "#wildlifephotography",
+              "#scienceexplained",
+              "#naturelovers"
+            ]
+          },
+          "topic": "The Real Science of Desert Survival",
+          "hook_checked": true
+        },
+        "ep": {
+          "name": "Desert Survival Deception",
+          "part": 1,
+          "of": 2
+        },
+        "used": [],
+        "seed_shift": 7000
+      },
+      "problems": [
+        "AI review red flag (visual_match): frame 8: unrelated cartoon character that does not fit the topic of desert survival; frame 10: beetle has a body with the wrong head/leg placement due to AI melting; frame 11: beetle has a garbled mouth/tongue structure",
+        "AI review: verdict hold (Frame 8 contains an unrelated cartoon character; AI anatomical glitches on the beetles in frames 10, 11, and 12)"
+      ],
+      "date": "2026-12-17T02:22"
     }
   ],
   "last_run": {
-    "time": "2026-12-16T21:41",
-    "mode": "tiktok",
+    "time": "2026-12-17T02:22",
+    "mode": "story",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-16 21:37 UTC",
-      "• Multiverse Physics: How Parallel Universes Work (tiktok)\n  posted: tiktok\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-2113-the-theoretical-physics-of-the-multivers-tiktok-r1.mp4",
-      "• Multiverse Theory: Are Other Versions of You Real? (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-2106-the-theoretical-physics-of-the-multivers-r4.mp4",
-      "Paid pictures today: Cloudflare ~77,800 neurons (~$0.75), Pollinations ~$0.25"
+      "Shorts Autopilot run 2026-12-17 02:21 UTC",
+      "• Signal from Tomorrow Part 4: Only family called him that. (story)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.1-flash-tts-preview (Kore)\n  held as draft: AI review red flag (visual_match): frame 8: extra person (man in bowtie) not in cast list; frame 10: extra person (boy in yellow raincoat) not in cast list; frame 11: extra person (man in bowtie) not in cast list; AI review: verdict hold (The video introduces multiple characters (a man in a bowtie and a young boy) who are not in the provided cast list.; Character consistency is broken as the man in frames 8 and 11 does not match the description of Callum or Tomas.)\n  this episode will be remade next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-0205-signal-from-tomorrow-ep004-r2.mp4",
+      "• The Deadly Cactus Water Myth (Part 1) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review red flag (visual_match): frame 8: unrelated cartoon character that does not fit the topic of desert survival; frame 10: beetle has a body with the wrong head/leg placement due to AI melting; frame 11: beetle has a garbled mouth/tongue structure; AI review: verdict hold (Frame 8 contains an unrelated cartoon character; AI anatomical glitches on the beetles in frames 10, 11, and 12)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-0217-the-real-science-of-desert-survival-r1.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.13"
     ],
     "insights": [
-      "instagram: 15 posts, reactions 20, comments 0, engagementRate 90.51, views 1124, shares 2, saves 5, totalTimeWatched 133.26, averageTimeWatched 132.93, reach 988",
-      "tiktok: 22 posts, reactions 92, comments 0, engagementRate 106.3, views 4785, shares 0, reach 3830, totalTimeWatched 682.03, averageTimeWatched 171.54",
-      "youtube: 12 posts, reactions 3, comments 0, engagementRate 38.09, views 98",
+      "instagram: 16 posts, reactions 20, comments 0, engagementRate 90.51, views 1124, shares 2, saves 5, totalTimeWatched 133.26, averageTimeWatched 132.93, reach 988",
+      "tiktok: 24 posts, reactions 92, comments 0, engagementRate 106.3, views 4785, shares 0, reach 3830, totalTimeWatched 682.03, averageTimeWatched 171.54",
+      "youtube: 12 posts, reactions 3, comments 0, engagementRate 38.09, views 106",
       "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
       "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
       "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
@@ -1051,78 +1079,77 @@
       "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
     ],
     "log": [
-      "[20:45:18] Using the planned TikTok script",
-      "[20:45:18] TikTok video: Multiverse Physics: How Parallel Universes Work (trend: The Theoretical Physics of the Multiverse (Avengers Doomsday / Quantum Physics), 216 words)",
-      "[20:45:46] Voice: laptop Qwen3-TTS (Aiden), word timings matched 100% of the script",
-      "[20:45:46] Voice pauses tightened: 7 cut, 1.5s shorter",
-      "[20:49:23] Laptop clip 32 is almost still; animating its first frame instead",
-      "[20:58:58] Depth model loaded",
-      "[20:59:50] Laptop AI video clips used for 35 of 36 shots",
-      "[20:59:50] Standalone pictures: 36 drawn for 36 shots, animated",
-      "[20:59:54] Music: wonder (The script inspires profound scientific awe and mind-bending curiosity about the nature of reality and parallel universes.)",
-      "[21:04:00] Retrying a held video: Multiverse Theory: Are Other Versions of You Real? (Part 2)",
-      "[21:06:32] Shot scenes rewritten to match the words",
-      "[21:06:42] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[21:06:45] Gemini voice: word timings matched 97% of the script",
-      "[21:06:45] Voice pace evened: last quarter 2.6 -> 1.8 words/s (opening 1.7)",
-      "[21:06:45] Voice pauses tightened: 4 cut, 1.0s shorter",
-      "[21:06:46] Pollinations zimage: today's spending cap reached",
-      "[21:06:46] Pollinations flux: today's spending cap reached",
-      "[21:06:49] Pollinations zimage: today's spending cap reached",
-      "[21:06:49] Pollinations flux: today's spending cap reached",
-      "[21:06:51] Pollinations zimage: today's spending cap reached",
-      "[21:06:51] Pollinations flux: today's spending cap reached",
-      "[21:06:56] Pollinations zimage: today's spending cap reached",
-      "[21:06:56] Pollinations flux: today's spending cap reached",
-      "[21:07:00] Pollinations zimage: today's spending cap reached",
-      "[21:07:00] Pollinations flux: today's spending cap reached",
-      "[21:07:04] Pollinations zimage: today's spending cap reached",
-      "[21:07:04] Pollinations flux: today's spending cap reached",
-      "[21:07:08] Pollinations zimage: today's spending cap reached",
-      "[21:07:08] Pollinations flux: today's spending cap reached",
-      "[21:07:11] Pollinations zimage: today's spending cap reached",
-      "[21:07:11] Pollinations flux: today's spending cap reached",
-      "[21:07:15] Pollinations zimage: today's spending cap reached",
-      "[21:07:15] Pollinations flux: today's spending cap reached",
-      "[21:07:19] Pollinations zimage: today's spending cap reached",
-      "[21:07:19] Pollinations flux: today's spending cap reached",
-      "[21:07:23] Pollinations zimage: today's spending cap reached",
-      "[21:07:23] Pollinations flux: today's spending cap reached",
-      "[21:07:26] Pollinations zimage: today's spending cap reached",
-      "[21:07:26] Pollinations flux: today's spending cap reached",
-      "[21:07:31] Pollinations zimage: today's spending cap reached",
-      "[21:07:31] Pollinations flux: today's spending cap reached",
-      "[21:07:33] Pollinations zimage: today's spending cap reached",
-      "[21:07:33] Pollinations flux: today's spending cap reached",
-      "[21:08:48] Standalone pictures: 14 drawn for 14 shots, animated",
-      "[21:08:48] Music: mystery (same as Part 1)",
-      "[21:10:45] Speech check: 2.0 words/s (end 2.2), 1 missing, 2 extra words",
-      "[21:12:39] AI review: {'hook': 8, 'visual_match': 8, 'polish': 7, 'accuracy': 9} verdict=hold problems=['Frame 5 contains garbled AI-generated mathematical symbols and syntax on the blackboard.', 'Frame 8 features duplicate character models drawn on both sides of the central jar object.']",
-      "[21:12:39] Quality check FAILED: Multiverse Physics: How Parallel Universes Work -> ['AI review red flag (visual_match): frame 5: garbled letters or fake words drawn in the picture on the chalkboard; frame 8: the same main character twice in one picture', 'AI review: verdict hold (Frame 5 contains garbled AI-generated mathematical symbols and syntax on the blackboard.; Frame 8 features duplicate character models drawn on both sides of the central jar object.)']",
-      "[21:12:39] Repairing 'Multiverse Physics: How Parallel Universes Work' (attempt 1): ['AI review red flag (visual_match): frame 5: garbled letters or fake words drawn in the picture on the chalkboard; frame 8: the same main character twice in one picture', 'AI review: verdict hold (Frame 5 contains garbled AI-generated mathematical symbols and syntax on the blackboard.; Frame 8 features duplicate character models drawn on both sides of the central jar object.)']",
-      "[21:13:28] Script repair skipped: 'list' object has no attribute 'get'",
-      "[21:13:36] Voice: laptop Qwen3-TTS (Aiden), word timings matched 100% of the script",
-      "[21:13:36] Voice pauses tightened: 7 cut, 1.5s shorter",
-      "[21:17:14] Laptop clip 32 is almost still; animating its first frame instead",
-      "[21:27:45] Laptop AI video clips used for 35 of 36 shots",
-      "[21:27:45] Standalone pictures: 36 drawn for 36 shots, animated",
-      "[21:28:15] Music: wonder (The video explores profound scientific concepts and the awe-inspiring nature of parallel universes, matching the narrator's sense of wonder.)",
-      "[21:32:33] Speech check: 2.0 words/s (end 2.2), 1 missing, 2 extra words",
-      "[21:34:12] AI review: {'hook': 6, 'visual_match': 6, 'polish': 6, 'accuracy': 6} verdict=post problems=[]",
-      "[21:34:12] Quality check passed: Multiverse Physics: How Parallel Universes Work",
-      "[21:34:18] Speech check: 1.8 words/s (end 2.0), 2 missing, 2 extra words",
-      "[21:37:58] AI review: {'hook': 9, 'visual_match': 10, 'polish': 9, 'accuracy': 10} verdict=post problems=[]",
-      "[21:37:58] Quality check passed: Multiverse Theory: Are Other Versions of You Real? (Part 2)",
-      "[21:40:53] 20261216-2113-the-theoretical-physics-of-the-multivers-tiktok-r1.mp4: 83 MB is too big to host; re-encoded at 3005 kbps",
-      "[21:41:13] Posting: Multiverse Physics: How Parallel Universes Work",
-      "[21:41:14] Buffer channels found: tiktok, instagram, youtube",
-      "[21:41:25]   tiktok: posted (6b23057a95c98ae7d4a07737)",
-      "[21:41:25] Posting: Multiverse Theory: Are Other Versions of You Real? (Part 2)",
-      "[21:41:36]   tiktok: posted (6b230585d3b1d000f9e54339)",
-      "[21:41:37]   youtube: posted (6b230590255e67d267634361)",
-      "[21:41:48]   instagram: posted (6b230591607d38ae5a483aa8)",
-      "[21:41:48] Shorts Autopilot run 2026-12-16 21:37 UTC\n• Multiverse Physics: How Parallel Universes Work (tiktok)\n  posted: tiktok\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-2113-the-theoretical-physics-of-the-multivers-tiktok-r1.mp4\n• Multiverse Theory: Are Other Versions of You Real? (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261216-2106-the-theore",
-      "[21:41:49] Insights: 49 posts tracked; views by platform {'instagram': 1124.0, 'tiktok': 4785.0, 'youtube': 98.0}; YouTube {'subscribers': 4, 'views': 101, 'videos': 11}"
+      "[01:37:31] Using the planned episode script (its shots were animated on the laptop)",
+      "[01:37:31] Story: Signal from Tomorrow episode 4: The Glowing Shore",
+      "[01:38:01] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[01:38:05] Gemini voice: word timings matched 95% of the script",
+      "[01:38:05] Voice pauses tightened: 8 cut, 1.6s shorter",
+      "[01:44:30] Laptop AI video clips used for 20 of 20 episode shots",
+      "[01:44:30] Story motion: 20 of 20 shots with parallax and effects",
+      "[01:44:30] Story pictures: 20 drawn for 20 shots (10 sentences)",
+      "[01:45:37] Music: eerie (The spooky, unsettling story features strange phenomena like a dead radio warning in the narrator's own voice and mysterious footprints.)",
+      "[01:47:12] Retrying a held video: Cactus Water: The Deadly Survival Myth (Part 1)",
+      "[01:47:41] Script repaired (72 words). Hook: Think cactus water will save your life?",
+      "[01:48:59] Shot scenes rewritten to match the words",
+      "[01:49:08] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:49:11] Gemini voice: word timings matched 99% of the script",
+      "[01:49:11] Voice pace evened: last quarter 2.9 -> 2.2 words/s (opening 2.1)",
+      "[01:49:11] Voice pauses tightened: 6 cut, 0.9s shorter",
+      "[01:50:25] Depth model loaded",
+      "[01:51:33] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[01:51:38] Music: tension (The script highlights life-threatening danger and physical suffering from toxic alkaloids, building suspense toward a cliffhanger ending.)",
+      "[01:53:11] Speech check: 2.2 words/s (end 2.4), 2 missing, 1 extra words",
+      "[01:55:22] AI review: {'hook': 6, 'visual_match': 5, 'polish': 8, 'accuracy': 10} verdict=hold problems=[\"pictures don't match: 'HE KNEW GRANDPA'S SECRET NAME' shows A lighthouse in the distance and a close-up of a lit oil lantern.; 'FOR THREE NIGHTS,' shows A split screen with a lighthouse island on top and a vintage radio on a desk below.\", 'Unknown characters appear in frames 8, 10, and 11 that are not part of the recurring cast description.', 'Several frames (1, 2, 5, 11) do not visually match the specific text on screen.']",
+      "[01:55:22] Quality check FAILED: Signal from Tomorrow Part 4: Only family called him that. -> ['AI review red flag (visual_match): frame 8: extra person (man with bowtie) not in the cast list; frame 10: extra person in a yellow raincoat not in the cast list; frame 11: extra person (man in brown sweater) not in the cast list', \"AI review: visual_match 5/10 (pictures don't match: 'HE KNEW GRANDPA'S SECRET NAME' shows A lighthouse in the distance and a close-up of a lit oil lantern.; 'FOR THREE NIGHTS,' shows A split screen with a lighthouse island on top and a vintage radio on a desk below.; Unk",
+      "[01:55:22] Repairing 'Signal from Tomorrow Part 4: Only family called him that.' (attempt 1): ['AI review red flag (visual_match): frame 8: extra person (man with bowtie) not in the cast list; frame 10: extra person in a yellow raincoat not in the cast list; frame 11: extra person (man in brown sweater) not in the cast list', \"AI review: visual_match 5/10 (pictures don't match: 'HE KNEW GRANDPA'S SECRET NAME' shows A lighthouse in the distance and a close-up of a lit oil lantern.; 'FOR THREE NIGHTS,' shows A split screen with a lighthouse island on top and a vintage radio on a desk below.; Unk",
+      "[01:55:33] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[01:55:37] Gemini voice: trimmed extra speech ('3 .07' at the start, 0 words at the end)",
+      "[01:55:37] Gemini voice: word timings matched 92% of the script",
+      "[01:55:37] Voice pauses tightened: 7 cut, 1.2s shorter",
+      "[02:01:48] Laptop AI video clips used for 20 of 20 episode shots",
+      "[02:01:48] Story motion: 20 of 20 shots with parallax and effects",
+      "[02:01:48] Story pictures: 20 drawn for 20 shots (10 sentences)",
+      "[02:03:10] Music: eerie (The unsettling supernatural elements like a dead radio speaking in the narrator's own voice and midnight wet footprints demand a strange, spooky tone.)",
+      "[02:04:47] Speech check: 2.4 words/s (end 2.5), 5 missing, 3 extra words",
+      "[02:05:09] AI review: {'hook': 7, 'visual_match': 5, 'polish': 6, 'accuracy': 10} verdict=hold problems=[\"pictures don't match: 'HE KNEW GRANDPA'S SECRET NAME 3:07 A.M.' shows A lighthouse at night with a lantern in the foreground.; 'GLOWING BLUE WHENEVER' shows Ivy standing at a door that is glowing with yellow/white light.\", \"Major character inconsistency: the man in frames 8 and 11 does not match Callum's description (bearded, beanie, fishing jacket).\", 'Frame 10 contains a duplicate of the main character Ivy.', \"Visual mismatch in frame 5: text says 'glowing blue' but the light is yellow.\"",
+      "[02:05:09] Quality check FAILED: Signal from Tomorrow Part 4: Only family called him that. -> ['AI review red flag (visual_match): frame 8: character inconsistency; the man is clean-shaven and wearing a bowtie, which does not match the description of Callum (bearded fisherman in a beanie).; frame 10: the same main character (Ivy) appears twice in one picture.; frame 11: character inconsistency; the man is again shown as a clean-shaven man in a brown coat/bowtie instead of Callum.', \"AI review: visual_match 5/10 (pictures don't match: 'HE KNEW GRANDPA'S SECRET NAME 3:07 A.M.' shows A lighthouse",
+      "[02:05:09] Repairing 'Signal from Tomorrow Part 4: Only family called him that.' (attempt 2): ['AI review red flag (visual_match): frame 8: character inconsistency; the man is clean-shaven and wearing a bowtie, which does not match the description of Callum (bearded fisherman in a beanie).; frame 10: the same main character (Ivy) appears twice in one picture.; frame 11: character inconsistency; the man is again shown as a clean-shaven man in a brown coat/bowtie instead of Callum.', \"AI review: visual_match 5/10 (pictures don't match: 'HE KNEW GRANDPA'S SECRET NAME 3:07 A.M.' shows A lighthouse",
+      "[02:05:09] Gemini voice gemini-3.8-flash-tts: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing deta",
+      "[02:05:28] Voice: Gemini gemini-3.1-flash-tts-preview (Kore)",
+      "[02:05:31] Gemini voice: word timings matched 99% of the script",
+      "[02:05:31] Voice pauses tightened: 14 cut, 5.2s shorter",
+      "[02:12:30] Laptop AI video clips used for 20 of 20 episode shots",
+      "[02:12:30] Story motion: 20 of 20 shots with parallax and effects",
+      "[02:12:30] Story pictures: 20 drawn for 20 shots (10 sentences)",
+      "[02:12:36] Music: tension (The survival-mystery plot and the narrator's tightening fear require a suspenseful atmosphere that builds toward the unresolved cliffhanger.)",
+      "[02:14:34] Speech check: 1.9 words/s (end 2.2), 0 missing, 0 extra words",
+      "[02:14:57] AI review: {'hook': 8, 'visual_match': 6, 'polish': 9, 'accuracy': 10} verdict=hold problems=['The video introduces multiple characters (a man in a bowtie and a young boy) who are not in the provided cast list.', 'Character consistency is broken as the man in frames 8 and 11 does not match the description of Callum or Tomas.']",
+      "[02:14:57] Quality check FAILED: Signal from Tomorrow Part 4: Only family called him that. -> ['AI review red flag (visual_match): frame 8: extra person (man in bowtie) not in cast list; frame 10: extra person (boy in yellow raincoat) not in cast list; frame 11: extra person (man in bowtie) not in cast list', 'AI review: verdict hold (The video introduces multiple characters (a man in a bowtie and a young boy) who are not in the provided cast list.; Character consistency is broken as the man in frames 8 and 11 does not match the description of Callum or Tomas.)']",
+      "[02:15:02] Speech check: 2.1 words/s (end 2.3), 0 missing, 0 extra words",
+      "[02:16:55] AI review: {'hook': 6, 'visual_match': 5, 'polish': 5, 'accuracy': 6} verdict=hold problems=['Frame 10 contains AI-generated gibberish text.', 'Frames 4 and 7 feature visuals unrelated to their captions.']",
+      "[02:16:55] Quality check FAILED: The Deadly Cactus Water Myth (Part 1) -> [\"AI review red flag (visual_match): frame 10: garbled text label 'FiaJit' generated in the scene\", 'AI review: visual_match 5/10, polish 5/10 (Frame 10 contains AI-generated gibberish text.; Frames 4 and 7 feature visuals unrelated to their captions.)']",
+      "[02:16:55] Repairing 'The Deadly Cactus Water Myth (Part 1)' (attempt 1): [\"AI review red flag (visual_match): frame 10: garbled text label 'FiaJit' generated in the scene\", 'AI review: visual_match 5/10, polish 5/10 (Frame 10 contains AI-generated gibberish text.; Frames 4 and 7 feature visuals unrelated to their captions.)']",
+      "[02:17:36] Shot scenes rewritten to match the words",
+      "[02:17:44] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[02:17:47] Gemini voice: word timings matched 97% of the script",
+      "[02:17:47] Voice pace evened: last quarter 2.9 -> 2.3 words/s (opening 2.2)",
+      "[02:17:47] Voice pauses tightened: 3 cut, 0.8s shorter",
+      "[02:20:04] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[02:20:08] Music: tension (The script emphasizes the life-threatening danger of the cactus myth and concludes with a cliffhanger about survival.)",
+      "[02:21:34] Speech check: 2.2 words/s (end 2.4), 6 missing, 0 extra words",
+      "[02:21:53] AI review: {'hook': 8, 'visual_match': 6, 'polish': 7, 'accuracy': 9} verdict=hold problems=['Frame 8 contains an unrelated cartoon character', 'AI anatomical glitches on the beetles in frames 10, 11, and 12']",
+      "[02:21:53] Quality check FAILED: The Deadly Cactus Water Myth (Part 1) -> ['AI review red flag (visual_match): frame 8: unrelated cartoon character that does not fit the topic of desert survival; frame 10: beetle has a body with the wrong head/leg placement due to AI melting; frame 11: beetle has a garbled mouth/tongue structure', 'AI review: verdict hold (Frame 8 contains an unrelated cartoon character; AI anatomical glitches on the beetles in frames 10, 11, and 12)']",
+      "[02:22:12] Posting: Signal from Tomorrow Part 4: Only family called him that.",
+      "[02:22:13] Buffer channels found: tiktok, instagram, youtube",
+      "[02:22:13]   tiktok: drafted (6b2347554de1011d29eec677)",
+      "[02:22:14]   youtube: drafted (6b234756f2e4ce8c6e54083b)",
+      "[02:22:14]   instagram: drafted (6b23475695d4c490d9e62cf9)",
+      "[02:22:14] Posting: The Deadly Cactus Water Myth (Part 1)",
+      "[02:22:14]   tiktok: drafted (6b2347564de1011d29eec67c)",
+      "[02:22:15]   youtube: drafted (6b23475795d4c490d9e62cfa)",
+      "[02:22:15]   instagram: drafted (6b23475795d4c490d9e62cfc)",
+      "[02:22:15] Shorts Autopilot run 2026-12-17 02:21 UTC\n• Signal from Tomorrow Part 4: Only family called him that. (story)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.1-flash-tts-preview (Kore)\n  held as draft: AI review red flag (visual_match): frame 8: extra person (man in bowtie) not in cast list; frame 10: extra person (boy in yellow raincoat) not in cast list; frame 11: extra person (man in bowtie) not in cast list; AI review: verdict hold (The video introduces multiple characters (a man in a bowtie and a young boy) who are not in the provided cast list.; Character consis",
+      "[02:22:16] Insights: 52 posts tracked; views by platform {'tiktok': 4785.0, 'instagram': 1124.0, 'youtube': 106.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 11}"
     ]
   },
   "standalone_count": 13,
@@ -1462,300 +1489,11 @@
     }
   },
   "spend": {
-    "date": "2026-12-16",
-    "cf_neurons": 77800,
-    "poll_usd": 0.25
+    "date": "2026-12-17",
+    "cf_neurons": 0,
+    "poll_usd": 0.128
   },
-  "planned": {
-    "episode": {
-      "n": 4,
-      "ep": {
-        "episode_title": "The Glowing Shore",
-        "sol": 3,
-        "hook_text": "He knew Grandpa's secret name",
-        "sentences": [
-          {
-            "text": "3:07 a.m. Grandpa heard it too.",
-            "shots": [
-              {
-                "words": "3:07 a.m.",
-                "scene": "A brass oil lantern flickers beside the massive concentric rings of the glass Fresnel lens in the lantern room.",
-                "camera": "close-up",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "Grandpa heard it too.",
-                "scene": "Ivy turns sharply toward the sea window, her copper-red hair loose and eyes wide with sudden realization.",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "For three nights, my dead radio warned me in my own voice.",
-            "shots": [
-              {
-                "words": "For three nights, my dead radio",
-                "scene": "An antique brass shortwave radio sits cold on the wooden desk, its heavy black power plug dangling loose against the wall.",
-                "camera": "insert",
-                "characters": [],
-                "fx": []
-              },
-              {
-                "words": "warned me in my own voice.",
-                "scene": "Ivy touches her throat in disbelief, leaning over the silent radio casing inside the stone cottage.",
-                "camera": "medium",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Outside, the crashing waves suddenly blaze electric blue.",
-            "shots": [
-              {
-                "words": "Outside, the crashing waves",
-                "scene": "Towering black ocean rollers smash into the jagged dark rocks of Gannet Rock under a starry sky.",
-                "camera": "wide",
-                "characters": [],
-                "fx": [
-                  "stars",
-                  "storm"
-                ]
-              },
-              {
-                "words": "suddenly blaze electric blue.",
-                "scene": "Surging whitewater bursts into luminous electric cyan and sparkling turquoise as waves impact the cliff face.",
-                "camera": "extreme wide",
-                "characters": [],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Bioluminescent plankton flash glowing blue whenever turbulent water disturbs them.",
-            "shots": [
-              {
-                "words": "Bioluminescent plankton flash glowing blue",
-                "scene": "Microscopic blue lights sparkle intensely within agitated seawater churning against smooth wet stones.",
-                "camera": "extreme close-up",
-                "characters": [],
-                "fx": []
-              },
-              {
-                "words": "whenever turbulent water disturbs them.",
-                "scene": "Ivy pushes open the heavy outer door, clutching her yellow oilskin coat against the wind while gazing down at the glowing surf.",
-                "camera": "medium",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "storm"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "In that eerie light, wet bare footprints lead straight to my door.",
-            "shots": [
-              {
-                "words": "In that eerie light, wet bare footprints",
-                "scene": "Wet humanoid footprints glow faint blue on the cold flagstone path, leaving luminescent sea residue in the dark.",
-                "camera": "top-down",
-                "characters": [],
-                "fx": []
-              },
-              {
-                "words": "lead straight to my door.",
-                "scene": "Ivy aims a heavy brass flashlight at the damp ground, tracing the glowing steps that terminate at her cottage threshold.",
-                "camera": "over-the-shoulder",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Morse hisses at the cold threshold, arching his scruffy back.",
-            "shots": [
-              {
-                "words": "Morse hisses at the cold threshold,",
-                "scene": "Morse the tuxedo cat crouches low near the entrance, baring his teeth with ears pinned back and amber eyes dilated.",
-                "camera": "close-up",
-                "characters": [
-                  "morse"
-                ],
-                "fx": []
-              },
-              {
-                "words": "arching his scruffy back.",
-                "scene": "Ivy kneels beside Morse on the stone floor, resting a protective hand on the cat's bristling fur.",
-                "camera": "low angle",
-                "characters": [
-                  "ivy",
-                  "morse"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "At sunrise, a bearded fisherman in a green jacket docks at the rocks.",
-            "shots": [
-              {
-                "words": "At sunrise,",
-                "scene": "Pale orange dawn light creeps across the cold North Atlantic swell behind the outline of the lighthouse tower.",
-                "camera": "wide",
-                "characters": [],
-                "fx": []
-              },
-              {
-                "words": "a bearded fisherman in a green jacket",
-                "scene": "Callum, a broad-shouldered man with a grey beanie and dark green jacket, loops a thick mooring line onto an iron ring.",
-                "camera": "medium",
-                "characters": [
-                  "callum"
-                ],
-                "fx": []
-              },
-              {
-                "words": "docks at the rocks.",
-                "scene": "Ivy watches from the cliff path as Callum steps out of his battered wooden fishing skiff onto the broken jetty stones.",
-                "camera": "wide",
-                "characters": [
-                  "ivy",
-                  "callum"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "He offers help, then asks if old Tom ever returned.",
-            "shots": [
-              {
-                "words": "He offers help,",
-                "scene": "Callum raises a calloused hand in greeting, his weathered face creasing into a friendly, reassuring smile.",
-                "camera": "close-up",
-                "characters": [
-                  "callum"
-                ],
-                "fx": []
-              },
-              {
-                "words": "then asks if old Tom ever returned.",
-                "scene": "Callum looks up at Ivy, gesturing casually toward the cottage door behind her.",
-                "camera": "over-the-shoulder",
-                "characters": [
-                  "callum",
-                  "ivy"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Only our family ever called my grandfather Tom.",
-            "shots": [
-              {
-                "words": "Only our family",
-                "scene": "Ivy's jaw tightens and her green eyes go completely still with shock.",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              },
-              {
-                "words": "ever called my grandfather Tom.",
-                "scene": "Ivy pulls her oilskin coat shut, subtly stepping back across the threshold away from the smiling stranger.",
-                "camera": "medium",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Follow for part 5.",
-            "shots": [
-              {
-                "words": "Follow for part 5.",
-                "scene": "Ivy looks down toward the jetty with tense suspicion as morning sea mist swirls past her red hair.",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              }
-            ]
-          }
-        ],
-        "fact": "Tiny bioluminescent plankton emit an electric blue light when physical motion or turbulent water disturbs them.",
-        "recap": "Ivy sees the sea glow blue with bioluminescence and spots glowing bare footprints leading to her cottage. At dawn, a fisherman arrives offering help but casually mentions a private family nickname.",
-        "title": "Only family called him that.",
-        "caption": "He smiled and offered to help, but how does he know that name? Would you trust a stranger on an isolated island?",
-        "hashtags": [
-          "lighthousestories",
-          "bioluminescence",
-          "mysteryseries",
-          "coastalmysteries"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "storytime",
-            "mysterytok",
-            "sciencetok",
-            "creepyfacts"
-          ],
-          "youtube": [
-            "lighthousestory",
-            "oceanmystery"
-          ],
-          "instagram": [
-            "shortstories",
-            "oceanlore",
-            "coastalvibes",
-            "spookystories"
-          ]
-        }
-      },
-      "series": "signal-from-tomorrow",
-      "date": "2026-12-16T09:26",
-      "frames": {
-        "c374bfedb86244": "20261216-plan-c374bfedb86244.png",
-        "b8240d1c3527b8": "20261216-plan-b8240d1c3527b8.png",
-        "716695ff84ccda": "20261216-plan-716695ff84ccda.png",
-        "82d2bf465b4d42": "20261216-plan-82d2bf465b4d42.png",
-        "71f4f75b20769a": "20261216-plan-71f4f75b20769a.png",
-        "aeef8951fa5c78": "20261216-plan-aeef8951fa5c78.png",
-        "e53089f1dc4a09": "20261216-plan-e53089f1dc4a09.png",
-        "3b6be6849ea6bb": "20261216-plan-3b6be6849ea6bb.png",
-        "20ab44a3d9f3ad": "20261216-plan-20ab44a3d9f3ad.png",
-        "97c4af7e98a839": "20261216-plan-97c4af7e98a839.png",
-        "497d87e66da062": "20261216-plan-497d87e66da062.png",
-        "6a49caf0e3d679": "20261216-plan-6a49caf0e3d679.png",
-        "615995ac2672dd": "20261216-plan-615995ac2672dd.png",
-        "92e50d4caf1d72": "20261216-plan-92e50d4caf1d72.png",
-        "6cbe8339806a64": "20261216-plan-6cbe8339806a64.png",
-        "79a33ce02808b8": "20261216-plan-79a33ce02808b8.png",
-        "380dc2f091c7e2": "20261216-plan-380dc2f091c7e2.png",
-        "4de0575928116e": "20261216-plan-4de0575928116e.png",
-        "5ad4d4df12779f": "20261216-plan-5ad4d4df12779f.png",
-        "cda9cbf3892ee2": "20261216-plan-cda9cbf3892ee2.png"
-      }
-    }
-  },
+  "planned": {},
   "laptop_job": {
     "date": "2026-12-16T09:26",
     "width": 544,
