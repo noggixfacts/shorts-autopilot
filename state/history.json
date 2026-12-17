@@ -289,7 +289,8 @@
       "voice": "laptop Qwen3-TTS (Aiden)",
       "quality": [
         "AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'CAUSE IS THE' shows A close-up smiling shot of the animated boy against a blue sky.; 'PUSHES AIR DOWN' shows Stylized red cartoon microscopic cells or bubbles with faces.; Prominent AI gibberish text 'FREET' rendered onto the map graphic in frame 5; Multiple mismatched and generic visuals (random smiling face in frame 3, cartoon red blood cells/bubbles for atmospheric pressure in frame 4, phone showing unrelated street scene in frame 7))"
-      ]
+      ],
+      "drafts_removed": true
     },
     {
       "date": "2026-12-12T21:42",
@@ -371,7 +372,8 @@
       "voice": "Gemini gemini-3.8-flash-tts (Kore)",
       "quality": [
         "AI review: verdict hold (Frame 2 introduces an unknown extra male character not defined in the series cast guidelines.; Frame 8 has duplicate call-to-action text overlapping ('FOLLOW FOR PART 3' banner over 'FOLLOW FOR PART' subtitle).)"
-      ]
+      ],
+      "drafts_removed": true
     },
     {
       "date": "2026-12-14T18:30",
@@ -481,7 +483,8 @@
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": [
         "voice speeds up at the end (1.6 -> 3.0 words/s)"
-      ]
+      ],
+      "drafts_removed": true
     },
     {
       "date": "2026-12-16T19:17",
@@ -498,7 +501,8 @@
       "quality": [
         "voice speeds up at the end (2.6 -> 3.2 words/s)",
         "AI review: visual_match 2/10, polish 5/10, accuracy 4/10 (pictures don't match: 'YOU CAN'T FALL THROUGH EARTH' shows A cracked metallic sphere; 'THAN THE DEEPEST' shows A submarine underwater; Severe visual mismatch: the majority of the images are generic AI-generated scenes that do not illustrate the specific claims or words on screen.; The narrative flow is disjointed and the imagery feels random.)"
-      ]
+      ],
+      "drafts_removed": true
     },
     {
       "date": "2026-12-16T19:17",
@@ -515,7 +519,8 @@
       "quality": [
         "voice speeds up at the end (2.0 -> 3.1 words/s)",
         "AI review: visual_match 3/10 (pictures don't match: 'ANOTHER VERSION OF YOU EXISTS' shows Two hands resting on a wooden table; 'ANOTHER VERSION OF' shows An older man with glasses wearing a suit; The first two frames use generic imagery that doesn't match the specific claims of the text.; The final four frames use the exact same generic galaxy image, ignoring the changing captions.)"
-      ]
+      ],
+      "drafts_removed": true
     },
     {
       "date": "2026-12-16T20:12",
@@ -533,7 +538,8 @@
         "voice speeds up at the end (2.4 -> 3.1 words/s)",
         "AI review red flag (visual_match): frame 3: severely deformed hand with unnatural finger structure and missing joints; frame 10: the white substance looks like physical foam or clay rather than fog, creating a confusing visual",
         "AI review: verdict hold (The hand in frame 3 is a major AI artifact that looks disturbing and unprofessional.; The visual style is inconsistent; while most frames look like claymation, frame 10 looks like shaving cream on sand, failing to clearly represent fog.)"
-      ]
+      ],
+      "drafts_removed": true
     },
     {
       "date": "2026-12-16T20:12",
@@ -1058,98 +1064,22 @@
     }
   ],
   "last_run": {
-    "time": "2026-12-17T02:22",
-    "mode": "story",
-    "dry_run": false,
+    "mode": "insights",
+    "report": [],
     "errors": [],
-    "report": [
-      "Shorts Autopilot run 2026-12-17 02:21 UTC",
-      "• Signal from Tomorrow Part 4: Only family called him that. (story)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.1-flash-tts-preview (Kore)\n  held as draft: AI review red flag (visual_match): frame 8: extra person (man in bowtie) not in cast list; frame 10: extra person (boy in yellow raincoat) not in cast list; frame 11: extra person (man in bowtie) not in cast list; AI review: verdict hold (The video introduces multiple characters (a man in a bowtie and a young boy) who are not in the provided cast list.; Character consistency is broken as the man in frames 8 and 11 does not match the description of Callum or Tomas.)\n  this episode will be remade next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-0205-signal-from-tomorrow-ep004-r2.mp4",
-      "• The Deadly Cactus Water Myth (Part 1) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review red flag (visual_match): frame 8: unrelated cartoon character that does not fit the topic of desert survival; frame 10: beetle has a body with the wrong head/leg placement due to AI melting; frame 11: beetle has a garbled mouth/tongue structure; AI review: verdict hold (Frame 8 contains an unrelated cartoon character; AI anatomical glitches on the beetles in frames 10, 11, and 12)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-0217-the-real-science-of-desert-survival-r1.mp4",
-      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.13"
-    ],
-    "insights": [
-      "instagram: 16 posts, reactions 20, comments 0, engagementRate 90.51, views 1124, shares 2, saves 5, totalTimeWatched 133.26, averageTimeWatched 132.93, reach 988",
-      "tiktok: 24 posts, reactions 92, comments 0, engagementRate 106.3, views 4785, shares 0, reach 3830, totalTimeWatched 682.03, averageTimeWatched 171.54",
-      "youtube: 12 posts, reactions 3, comments 0, engagementRate 38.09, views 106",
-      "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
-      "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
-      "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
-      "top: tiktok 455 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
-      "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic"
-    ],
     "log": [
-      "[01:37:31] Using the planned episode script (its shots were animated on the laptop)",
-      "[01:37:31] Story: Signal from Tomorrow episode 4: The Glowing Shore",
-      "[01:38:01] Voice: Gemini gemini-3.8-flash-tts (Kore)",
-      "[01:38:05] Gemini voice: word timings matched 95% of the script",
-      "[01:38:05] Voice pauses tightened: 8 cut, 1.6s shorter",
-      "[01:44:30] Laptop AI video clips used for 20 of 20 episode shots",
-      "[01:44:30] Story motion: 20 of 20 shots with parallax and effects",
-      "[01:44:30] Story pictures: 20 drawn for 20 shots (10 sentences)",
-      "[01:45:37] Music: eerie (The spooky, unsettling story features strange phenomena like a dead radio warning in the narrator's own voice and mysterious footprints.)",
-      "[01:47:12] Retrying a held video: Cactus Water: The Deadly Survival Myth (Part 1)",
-      "[01:47:41] Script repaired (72 words). Hook: Think cactus water will save your life?",
-      "[01:48:59] Shot scenes rewritten to match the words",
-      "[01:49:08] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[01:49:11] Gemini voice: word timings matched 99% of the script",
-      "[01:49:11] Voice pace evened: last quarter 2.9 -> 2.2 words/s (opening 2.1)",
-      "[01:49:11] Voice pauses tightened: 6 cut, 0.9s shorter",
-      "[01:50:25] Depth model loaded",
-      "[01:51:33] Standalone pictures: 16 drawn for 16 shots, animated",
-      "[01:51:38] Music: tension (The script highlights life-threatening danger and physical suffering from toxic alkaloids, building suspense toward a cliffhanger ending.)",
-      "[01:53:11] Speech check: 2.2 words/s (end 2.4), 2 missing, 1 extra words",
-      "[01:55:22] AI review: {'hook': 6, 'visual_match': 5, 'polish': 8, 'accuracy': 10} verdict=hold problems=[\"pictures don't match: 'HE KNEW GRANDPA'S SECRET NAME' shows A lighthouse in the distance and a close-up of a lit oil lantern.; 'FOR THREE NIGHTS,' shows A split screen with a lighthouse island on top and a vintage radio on a desk below.\", 'Unknown characters appear in frames 8, 10, and 11 that are not part of the recurring cast description.', 'Several frames (1, 2, 5, 11) do not visually match the specific text on screen.']",
-      "[01:55:22] Quality check FAILED: Signal from Tomorrow Part 4: Only family called him that. -> ['AI review red flag (visual_match): frame 8: extra person (man with bowtie) not in the cast list; frame 10: extra person in a yellow raincoat not in the cast list; frame 11: extra person (man in brown sweater) not in the cast list', \"AI review: visual_match 5/10 (pictures don't match: 'HE KNEW GRANDPA'S SECRET NAME' shows A lighthouse in the distance and a close-up of a lit oil lantern.; 'FOR THREE NIGHTS,' shows A split screen with a lighthouse island on top and a vintage radio on a desk below.; Unk",
-      "[01:55:22] Repairing 'Signal from Tomorrow Part 4: Only family called him that.' (attempt 1): ['AI review red flag (visual_match): frame 8: extra person (man with bowtie) not in the cast list; frame 10: extra person in a yellow raincoat not in the cast list; frame 11: extra person (man in brown sweater) not in the cast list', \"AI review: visual_match 5/10 (pictures don't match: 'HE KNEW GRANDPA'S SECRET NAME' shows A lighthouse in the distance and a close-up of a lit oil lantern.; 'FOR THREE NIGHTS,' shows A split screen with a lighthouse island on top and a vintage radio on a desk below.; Unk",
-      "[01:55:33] Voice: Gemini gemini-3.8-flash-tts (Kore)",
-      "[01:55:37] Gemini voice: trimmed extra speech ('3 .07' at the start, 0 words at the end)",
-      "[01:55:37] Gemini voice: word timings matched 92% of the script",
-      "[01:55:37] Voice pauses tightened: 7 cut, 1.2s shorter",
-      "[02:01:48] Laptop AI video clips used for 20 of 20 episode shots",
-      "[02:01:48] Story motion: 20 of 20 shots with parallax and effects",
-      "[02:01:48] Story pictures: 20 drawn for 20 shots (10 sentences)",
-      "[02:03:10] Music: eerie (The unsettling supernatural elements like a dead radio speaking in the narrator's own voice and midnight wet footprints demand a strange, spooky tone.)",
-      "[02:04:47] Speech check: 2.4 words/s (end 2.5), 5 missing, 3 extra words",
-      "[02:05:09] AI review: {'hook': 7, 'visual_match': 5, 'polish': 6, 'accuracy': 10} verdict=hold problems=[\"pictures don't match: 'HE KNEW GRANDPA'S SECRET NAME 3:07 A.M.' shows A lighthouse at night with a lantern in the foreground.; 'GLOWING BLUE WHENEVER' shows Ivy standing at a door that is glowing with yellow/white light.\", \"Major character inconsistency: the man in frames 8 and 11 does not match Callum's description (bearded, beanie, fishing jacket).\", 'Frame 10 contains a duplicate of the main character Ivy.', \"Visual mismatch in frame 5: text says 'glowing blue' but the light is yellow.\"",
-      "[02:05:09] Quality check FAILED: Signal from Tomorrow Part 4: Only family called him that. -> ['AI review red flag (visual_match): frame 8: character inconsistency; the man is clean-shaven and wearing a bowtie, which does not match the description of Callum (bearded fisherman in a beanie).; frame 10: the same main character (Ivy) appears twice in one picture.; frame 11: character inconsistency; the man is again shown as a clean-shaven man in a brown coat/bowtie instead of Callum.', \"AI review: visual_match 5/10 (pictures don't match: 'HE KNEW GRANDPA'S SECRET NAME 3:07 A.M.' shows A lighthouse",
-      "[02:05:09] Repairing 'Signal from Tomorrow Part 4: Only family called him that.' (attempt 2): ['AI review red flag (visual_match): frame 8: character inconsistency; the man is clean-shaven and wearing a bowtie, which does not match the description of Callum (bearded fisherman in a beanie).; frame 10: the same main character (Ivy) appears twice in one picture.; frame 11: character inconsistency; the man is again shown as a clean-shaven man in a brown coat/bowtie instead of Callum.', \"AI review: visual_match 5/10 (pictures don't match: 'HE KNEW GRANDPA'S SECRET NAME 3:07 A.M.' shows A lighthouse",
-      "[02:05:09] Gemini voice gemini-3.8-flash-tts: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing deta",
-      "[02:05:28] Voice: Gemini gemini-3.1-flash-tts-preview (Kore)",
-      "[02:05:31] Gemini voice: word timings matched 99% of the script",
-      "[02:05:31] Voice pauses tightened: 14 cut, 5.2s shorter",
-      "[02:12:30] Laptop AI video clips used for 20 of 20 episode shots",
-      "[02:12:30] Story motion: 20 of 20 shots with parallax and effects",
-      "[02:12:30] Story pictures: 20 drawn for 20 shots (10 sentences)",
-      "[02:12:36] Music: tension (The survival-mystery plot and the narrator's tightening fear require a suspenseful atmosphere that builds toward the unresolved cliffhanger.)",
-      "[02:14:34] Speech check: 1.9 words/s (end 2.2), 0 missing, 0 extra words",
-      "[02:14:57] AI review: {'hook': 8, 'visual_match': 6, 'polish': 9, 'accuracy': 10} verdict=hold problems=['The video introduces multiple characters (a man in a bowtie and a young boy) who are not in the provided cast list.', 'Character consistency is broken as the man in frames 8 and 11 does not match the description of Callum or Tomas.']",
-      "[02:14:57] Quality check FAILED: Signal from Tomorrow Part 4: Only family called him that. -> ['AI review red flag (visual_match): frame 8: extra person (man in bowtie) not in cast list; frame 10: extra person (boy in yellow raincoat) not in cast list; frame 11: extra person (man in bowtie) not in cast list', 'AI review: verdict hold (The video introduces multiple characters (a man in a bowtie and a young boy) who are not in the provided cast list.; Character consistency is broken as the man in frames 8 and 11 does not match the description of Callum or Tomas.)']",
-      "[02:15:02] Speech check: 2.1 words/s (end 2.3), 0 missing, 0 extra words",
-      "[02:16:55] AI review: {'hook': 6, 'visual_match': 5, 'polish': 5, 'accuracy': 6} verdict=hold problems=['Frame 10 contains AI-generated gibberish text.', 'Frames 4 and 7 feature visuals unrelated to their captions.']",
-      "[02:16:55] Quality check FAILED: The Deadly Cactus Water Myth (Part 1) -> [\"AI review red flag (visual_match): frame 10: garbled text label 'FiaJit' generated in the scene\", 'AI review: visual_match 5/10, polish 5/10 (Frame 10 contains AI-generated gibberish text.; Frames 4 and 7 feature visuals unrelated to their captions.)']",
-      "[02:16:55] Repairing 'The Deadly Cactus Water Myth (Part 1)' (attempt 1): [\"AI review red flag (visual_match): frame 10: garbled text label 'FiaJit' generated in the scene\", 'AI review: visual_match 5/10, polish 5/10 (Frame 10 contains AI-generated gibberish text.; Frames 4 and 7 feature visuals unrelated to their captions.)']",
-      "[02:17:36] Shot scenes rewritten to match the words",
-      "[02:17:44] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[02:17:47] Gemini voice: word timings matched 97% of the script",
-      "[02:17:47] Voice pace evened: last quarter 2.9 -> 2.3 words/s (opening 2.2)",
-      "[02:17:47] Voice pauses tightened: 3 cut, 0.8s shorter",
-      "[02:20:04] Standalone pictures: 16 drawn for 16 shots, animated",
-      "[02:20:08] Music: tension (The script emphasizes the life-threatening danger of the cactus myth and concludes with a cliffhanger about survival.)",
-      "[02:21:34] Speech check: 2.2 words/s (end 2.4), 6 missing, 0 extra words",
-      "[02:21:53] AI review: {'hook': 8, 'visual_match': 6, 'polish': 7, 'accuracy': 9} verdict=hold problems=['Frame 8 contains an unrelated cartoon character', 'AI anatomical glitches on the beetles in frames 10, 11, and 12']",
-      "[02:21:53] Quality check FAILED: The Deadly Cactus Water Myth (Part 1) -> ['AI review red flag (visual_match): frame 8: unrelated cartoon character that does not fit the topic of desert survival; frame 10: beetle has a body with the wrong head/leg placement due to AI melting; frame 11: beetle has a garbled mouth/tongue structure', 'AI review: verdict hold (Frame 8 contains an unrelated cartoon character; AI anatomical glitches on the beetles in frames 10, 11, and 12)']",
-      "[02:22:12] Posting: Signal from Tomorrow Part 4: Only family called him that.",
-      "[02:22:13] Buffer channels found: tiktok, instagram, youtube",
-      "[02:22:13]   tiktok: drafted (6b2347554de1011d29eec677)",
-      "[02:22:14]   youtube: drafted (6b234756f2e4ce8c6e54083b)",
-      "[02:22:14]   instagram: drafted (6b23475695d4c490d9e62cf9)",
-      "[02:22:14] Posting: The Deadly Cactus Water Myth (Part 1)",
-      "[02:22:14]   tiktok: drafted (6b2347564de1011d29eec67c)",
-      "[02:22:15]   youtube: drafted (6b23475795d4c490d9e62cfa)",
-      "[02:22:15]   instagram: drafted (6b23475795d4c490d9e62cfc)",
-      "[02:22:15] Shorts Autopilot run 2026-12-17 02:21 UTC\n• Signal from Tomorrow Part 4: Only family called him that. (story)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.1-flash-tts-preview (Kore)\n  held as draft: AI review red flag (visual_match): frame 8: extra person (man in bowtie) not in cast list; frame 10: extra person (boy in yellow raincoat) not in cast list; frame 11: extra person (man in bowtie) not in cast list; AI review: verdict hold (The video introduces multiple characters (a man in a bowtie and a young boy) who are not in the provided cast list.; Character consis",
-      "[02:22:16] Insights: 52 posts tracked; views by platform {'tiktok': 4785.0, 'instagram': 1124.0, 'youtube': 106.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 11}"
+      "[05:39:23] Insights: 52 posts tracked; views by platform {'tiktok': 4785.0, 'instagram': 1124.0, 'youtube': 106.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 10}",
+      "[05:39:23] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[05:39:23] NOT PUBLISHED by Buffer: youtube 2026-12-16T01:54 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[05:39:23] NOT PUBLISHED by Buffer: youtube 2026-12-15T18:12 Why your car brakes before you blink. Share with someone who -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[05:39:23] NOT PUBLISHED by Buffer: youtube 2026-12-13T02:34 The radio spoke my name in my own voice. Would you answer th -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[05:39:24] instagram: 16 posts, reactions 20, comments 0, engagementRate 90.51, views 1124, shares 2, saves 5, totalTimeWatched 133.26, averageTimeWatched 132.93, reach 988\ntiktok: 24 posts, reactions 92, comments 0, engagementRate 106.3, views 4785, shares 0, reach 3830, totalTimeWatched 682.03, averageTimeWatched 171.54\nyoutube: 12 posts, reactions 3, comments 0, engagementRate 38.09, views 106\ntop: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. \ntop: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0\ntop: tiktok 517 views - In 183",
+      "[05:39:24] Old draft already gone (Heat Wave Physics: The Invisible Weight): Buffer error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}]",
+      "[05:39:24] Old draft already gone (Signal from Tomorrow Part 2: Why is the ): Buffer error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}]",
+      "[05:39:24] Old draft already gone (Multiverse Theory: Are Other Versions of): Buffer error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}]",
+      "[05:39:25] Old draft already gone (Earth Hole: Why You'd Never Survive): Buffer error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}]",
+      "[05:39:25] Old draft already gone (Multiverse Theory: Are Other Versions of): Buffer error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}]",
+      "[05:39:25] Old draft already gone (Cactus Water: The Deadly Survival Myth (): Buffer error: [{'message': 'Post not found', 'path': ['post'], 'extensions': {'code': 'NOT_FOUND'}}]"
     ]
   },
   "standalone_count": 13,
