@@ -27,7 +27,8 @@
     "Hole Through Earth Physics",
     "The Real Science of Desert Survival",
     "The Theoretical Physics of the Multiverse",
-    "Sinkholes"
+    "Sinkholes",
+    "Signal from Tomorrow ep 4"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -604,7 +605,8 @@
       "quality": [
         "AI review red flag (visual_match): frame 8: extra person (man in bowtie) not in cast list; frame 10: extra person (boy in yellow raincoat) not in cast list; frame 11: extra person (man in bowtie) not in cast list",
         "AI review: verdict hold (The video introduces multiple characters (a man in a bowtie and a young boy) who are not in the provided cast list.; Character consistency is broken as the man in frames 8 and 11 does not match the description of Callum or Tomas.)"
-      ]
+      ],
+      "drafts_removed": true
     },
     {
       "date": "2026-12-17T02:22",
@@ -639,7 +641,8 @@
       "quality": [
         "AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves)",
         "AI review: verdict hold (Frame 3 depicts iconic Mario character gloves/hands.; Frame 9 is missing burnt-in caption text.)"
-      ]
+      ],
+      "drafts_removed": true
     },
     {
       "date": "2026-12-17T21:12",
@@ -666,6 +669,36 @@
       },
       "voice": "standard voice en-US-ChristopherNeural",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-18T02:27",
+      "kind": "story",
+      "title": "Signal from Tomorrow Part 4: He called my grandfather Tom",
+      "topic": "Signal from Tomorrow ep 4",
+      "file": "20261218-0214-signal-from-tomorrow-ep004-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b2499e6c0c7ba1de16f2d58",
+        "youtube": "ok:6b2499f04487d8c969180027",
+        "instagram": "ok:6b2499f151188606e60a9eb2"
+      },
+      "voice": "standard voice en-US-AvaNeural",
+      "quality": "passed"
+    },
+    {
+      "date": "2026-12-18T02:27",
+      "kind": "scratch",
+      "title": "Can You Fall Through Earth?",
+      "topic": "Hole Through Earth Physics",
+      "file": "20261218-0151-hole-through-earth-physics-r5.mp4",
+      "results": {
+        "tiktok": "ok:6b2499fcfe56bf747ce1331b",
+        "youtube": "ok:6b2499fc9ad967ec1ee7602e",
+        "instagram": "ok:6b2499fd4487d8c96918024d"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'GRAVITATIONAL FORCES CANCEL' shows A clear glass sphere floating in mid-air in a room.; '' shows Planet Earth seen from space.; Frame 3 duplicates the main orange character twice in the same scene.; Frame 9 contains garbled AI text ('Superhelet') burned into the image render.)"
+      ]
     }
   ],
   "story": {
@@ -680,8 +713,8 @@
       ]
     },
     "signal-from-tomorrow": {
-      "episode": 3,
-      "sol": 2,
+      "episode": 4,
+      "sol": 4,
       "recaps": [
         [
           1,
@@ -694,357 +727,112 @@
         [
           3,
           "Ivy survives a rogue wave that destroys the jetty at 4:12 a.m., warned by her own voice on the unplugged radio. The locked lamp-room door stands open afterward, revealing her grandfather's log with its final entry timestamped 3:07."
+        ],
+        [
+          4,
+          "Ivy finds glowing bare footprints leading to her door at 3:07 a.m. while the sea blazes with bioluminescence. Down at the jetty, fisherman Callum arrives and shocks her by calling her missing grandfather 'Tom' — a secret name only family used."
         ]
       ]
     }
   },
-  "held": [
-    {
-      "title": "Earth Hole: Why You'd Never Survive",
-      "tries": 2,
-      "recipe": {
-        "kind": "scratch",
-        "idea": {
-          "topic": "Hole Through Earth Physics",
-          "hook_text": "Can You Fall Through Earth?",
-          "sentences": [
-            {
-              "text": "Could you actually fall through the Earth?",
-              "shots": [
-                {
-                  "words": "Could you actually fall through the Earth",
-                  "scene": "A clean 3D cutaway model of planet Earth floating in space, showing a straight vertical tunnel bored from pole to pole",
-                  "camera": "wide",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "earth cutaway tunnel diagram"
-            },
-            {
-              "text": "If you jumped into a shaft, gravity would rapidly accelerate you.",
-              "shots": [
-                {
-                  "words": "If you jumped into a shaft",
-                  "scene": "A first-person view looking down over a pair of gloved hands leaning over the edge of a massive circular stone shaft",
-                  "camera": "medium",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "gravity would rapidly accelerate you",
-                  "scene": "A first-person view looking downward past two boots as dark textured rock walls blur and rush upward at high speed",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "vertical tunnel descent"
-            },
-            {
-              "text": "At the planet's core, gravitational forces cancel out to zero.",
-              "shots": [
-                {
-                  "words": "At the planet's core",
-                  "scene": "A glowing orange cross-section view of Earth's molten core surrounding an open central chamber",
-                  "camera": "wide",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "gravitational forces cancel out to zero",
-                  "scene": "A single smooth metallic sphere floating weightlessly and motionlessly in zero gravity inside a subterranean chamber",
-                  "camera": "close-up",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "zero gravity core chamber"
-            },
-            {
-              "text": "However, Earth's constant rotation creates a fatal problem.",
-              "shots": [
-                {
-                  "words": "However, Earth's constant rotation creates a fatal problem",
-                  "scene": "Planet Earth spinning continuously on its axis against a vast black starfield without any graphics or markers",
-                  "camera": "wide",
-                  "fx": [
-                    "stars"
-                  ]
-                }
-              ],
-              "visual": "spinning earth in space"
-            },
-            {
-              "text": "Because the ground moves, you drift sideways as you fall.",
-              "shots": [
-                {
-                  "words": "Because the ground moves",
-                  "scene": "A top-down view of Earth rotating counterclockwise with visible cloud patterns",
-                  "camera": "top-down",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "you drift sideways as you fall",
-                  "scene": "A first-person view looking down a vertical rock shaft while visibly drifting sideways toward the jagged stone wall",
-                  "camera": "medium",
-                  "fx": [
-                    "smoke"
-                  ]
-                }
-              ],
-              "visual": "sideways falling trajectory"
-            },
-            {
-              "text": "This Coriolis effect slams you directly into the stone wall.",
-              "shots": [
-                {
-                  "words": "This Coriolis effect slams you directly into the stone wall",
-                  "scene": "A single metallic probe colliding forcefully into a dark granite cavern wall, scattering rock chips and dust",
-                  "camera": "close-up",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "wall collision impact"
-            },
-            {
-              "text": "Brutal heat and crushing atmospheric pressure would end you first.",
-              "shots": [
-                {
-                  "words": "Brutal heat and crushing atmospheric pressure",
-                  "scene": "Superheated geothermal steam and glowing orange heatwaves surging through a narrow rocky chasm",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                },
-                {
-                  "words": "would end you first",
-                  "scene": "A thick steel container buckling and collapsing inward under immense atmospheric pressure and geothermal heat",
-                  "camera": "macro",
-                  "fx": [
-                    "sparks"
-                  ]
-                }
-              ],
-              "visual": "extreme geothermal pressure"
-            },
-            {
-              "text": "That is why humanity's deepest borehole reaches only seven miles.",
-              "shots": [
-                {
-                  "words": "That is why humanity's deepest borehole",
-                  "scene": "A massive industrial drilling rig operating over a heavy steel wellhead covered in ice and mud",
-                  "camera": "low angle",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "reaches only seven miles",
-                  "scene": "A diagrammatic cross-section showing a thin drill shaft barely scratching the very outer crust of Earth",
-                  "camera": "close-up",
-                  "fx": [
-                    "flicker"
-                  ]
-                }
-              ],
-              "visual": "superdeep borehole wellhead"
-            }
-          ],
-          "title": "Can You Fall Through Earth?",
-          "caption": "Why digging a hole straight through Earth is physically impossible.",
-          "hashtags": [
-            "physics",
-            "earth",
-            "gravity",
-            "sciencefacts",
-            "whatif"
-          ],
-          "platform_hashtags": {
-            "tiktok": [
-              "physicsfacts",
-              "whatif",
-              "sciencetok",
-              "learnontiktok"
-            ],
-            "youtube": [
-              "physics",
-              "science"
-            ],
-            "instagram": [
-              "physicsfun",
-              "earthscience",
-              "sciencefacts",
-              "spacelovers"
-            ]
-          },
-          "hook_checked": true
-        },
-        "ep": null,
-        "used": [],
-        "seed_shift": 9000
-      },
-      "problems": [
-        "AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves)",
-        "AI review: verdict hold (Frame 3 depicts iconic Mario character gloves/hands.; Frame 9 is missing burnt-in caption text.)"
-      ],
-      "date": "2026-12-17T17:35",
-      "bad_scenes": [
-        "A first-person view looking down over a pair of gloved hands leaning over the edge of a massive circular stone shaft"
-      ]
-    }
-  ],
+  "held": [],
   "last_run": {
-    "time": "2026-12-17T21:12",
-    "mode": "tiktok",
+    "time": "2026-12-18T02:27",
+    "mode": "story",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-17 21:08 UTC",
-      "• Sinkholes: Why the earth swallows homes (tiktok)\n  posted: tiktok\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-2045-sinkholes-tiktok.mp4",
-      "• The Deadly Cactus Water Myth (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-ChristopherNeural\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-2056-the-real-science-of-desert-survival-r4.mp4",
-      "Paid pictures today: Cloudflare ~23,000 neurons (~$0.14), Pollinations ~$0.25",
-      "3 replaced drafts removed from Buffer"
+      "Shorts Autopilot run 2026-12-18 02:26 UTC",
+      "• Signal from Tomorrow Part 4: He called my grandfather Tom (story)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-AvaNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261218-0214-signal-from-tomorrow-ep004-r2.mp4",
+      "• Can You Fall Through Earth? (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'GRAVITATIONAL FORCES CANCEL' shows A clear glass sphere floating in mid-air in a room.; '' shows Planet Earth seen from space.; Frame 3 duplicates the main orange character twice in the same scene.; Frame 9 contains garbled AI text ('Superhelet') burned into the image render.)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261218-0151-hole-through-earth-physics-r5.mp4",
+      "Paid pictures today: Cloudflare ~43,200 neurons (~$0.37), Pollinations ~$0.17",
+      "6 replaced drafts removed from Buffer"
     ],
     "insights": [
-      "instagram: 16 posts, reactions 20, comments 0, engagementRate 90.5, views 1249, shares 2, saves 5, totalTimeWatched 147.5, averageTimeWatched 136.99, reach 1106",
-      "tiktok: 24 posts, reactions 102, comments 0, engagementRate 111.06, views 5219, shares 0, reach 4383, totalTimeWatched 771.5, averageTimeWatched 194.08",
+      "instagram: 17 posts, reactions 20, comments 0, engagementRate 90.5, views 1249, shares 2, saves 5, totalTimeWatched 147.5, averageTimeWatched 136.99, reach 1106",
+      "tiktok: 26 posts, reactions 102, comments 0, engagementRate 111.06, views 5219, shares 0, reach 4383, totalTimeWatched 771.5, averageTimeWatched 194.08",
       "youtube: 13 posts, reactions 3, comments 0, engagementRate 38.09, views 106",
       "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
       "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
       "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
       "top: tiktok 455 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
       "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic",
+      "NOT PUBLISHED: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
       "NOT PUBLISHED: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
       "NOT PUBLISHED: youtube 2026-12-17T17:35 Why your car brakes before you blink. Share with s (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
       "NOT PUBLISHED: youtube 2026-12-16T21:41 Could an alternate version of you be living right  (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
       "NOT PUBLISHED: youtube 2026-12-16T01:54 In 1957, one student calculated that reality split (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)"
     ],
     "log": [
-      "[20:43:05] Using the planned TikTok script",
-      "[20:43:05] TikTok video: Sinkholes: Why the earth swallows homes (trend: Sinkholes, 210 words)",
-      "[20:45:44] Hook text: 'In places with limestone bedrock, the ground beneath you can be hollow.' was weak (it is 12 words long (max 6)); now 'The ground beneath you is dissolving'",
-      "[20:45:59] Voice: laptop Qwen3-TTS (Aiden), word timings matched 98% of the script",
-      "[20:45:59] Voice pauses tightened: 8 cut, 0.9s shorter",
-      "[20:46:00] Pollinations zimage: today's spending cap reached",
-      "[20:46:00] Pollinations flux: today's spending cap reached",
-      "[20:46:04] Pollinations zimage: today's spending cap reached",
-      "[20:46:04] Pollinations flux: today's spending cap reached",
-      "[20:46:10] Pollinations zimage: today's spending cap reached",
-      "[20:46:10] Pollinations flux: today's spending cap reached",
-      "[20:46:15] Pollinations zimage: today's spending cap reached",
-      "[20:46:15] Pollinations flux: today's spending cap reached",
-      "[20:46:18] Pollinations zimage: today's spending cap reached",
-      "[20:46:18] Pollinations flux: today's spending cap reached",
-      "[20:46:28] Pollinations zimage: today's spending cap reached",
-      "[20:46:28] Pollinations flux: today's spending cap reached",
-      "[20:46:31] Pollinations zimage: today's spending cap reached",
-      "[20:46:31] Pollinations flux: today's spending cap reached",
-      "[20:46:34] Pollinations zimage: today's spending cap reached",
-      "[20:46:34] Pollinations flux: today's spending cap reached",
-      "[20:46:38] Pollinations zimage: today's spending cap reached",
-      "[20:46:38] Pollinations flux: today's spending cap reached",
-      "[20:46:39] Pollinations zimage: today's spending cap reached",
-      "[20:46:39] Pollinations flux: today's spending cap reached",
-      "[20:46:42] Pollinations zimage: today's spending cap reached",
-      "[20:46:42] Pollinations flux: today's spending cap reached",
-      "[20:46:44] Pollinations zimage: today's spending cap reached",
-      "[20:46:44] Pollinations flux: today's spending cap reached",
-      "[20:46:50] Pollinations zimage: today's spending cap reached",
-      "[20:46:50] Pollinations flux: today's spending cap reached",
-      "[20:46:52] Pollinations zimage: today's spending cap reached",
-      "[20:46:52] Pollinations flux: today's spending cap reached",
-      "[20:46:57] Pollinations zimage: today's spending cap reached",
-      "[20:46:57] Pollinations flux: today's spending cap reached",
-      "[20:47:00] Pollinations zimage: today's spending cap reached",
-      "[20:47:00] Pollinations flux: today's spending cap reached",
-      "[20:47:03] Pollinations zimage: today's spending cap reached",
-      "[20:47:03] Pollinations flux: today's spending cap reached",
-      "[20:47:07] Pollinations zimage: today's spending cap reached",
-      "[20:47:07] Pollinations flux: today's spending cap reached",
-      "[20:47:10] Pollinations zimage: today's spending cap reached",
-      "[20:47:10] Pollinations flux: today's spending cap reached",
-      "[20:47:15] Pollinations zimage: today's spending cap reached",
-      "[20:47:15] Pollinations flux: today's spending cap reached",
-      "[20:47:18] Pollinations zimage: today's spending cap reached",
-      "[20:47:18] Pollinations flux: today's spending cap reached",
-      "[20:47:23] Pollinations zimage: today's spending cap reached",
-      "[20:47:23] Pollinations flux: today's spending cap reached",
-      "[20:47:28] Depth model loaded",
-      "[20:50:08] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[20:50:14] Music: tension (The script focuses on the hidden, terrifying danger of sudden ground collapse threatening homes, demanding suspenseful and high-stakes music.)",
-      "[20:55:03] Retrying a held video: Cactus Water: The Deadly Survival Myth (Part 1)",
-      "[20:55:44] Script repaired (85 words). Hook: Never drink water from a wild desert cactus.",
-      "[20:56:17] Shot scenes rewritten to match the words",
-      "[20:56:39] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[20:56:48] Gemini voice read its cues aloud (slow); using the standard voice",
-      "[20:56:48] Voice: standard voice en-US-ChristopherNeural",
-      "[20:56:56] Voice pauses tightened: 10 cut, 5.9s shorter",
-      "[20:56:56] Pollinations zimage: today's spending cap reached",
-      "[20:56:56] Pollinations flux: today's spending cap reached",
-      "[20:56:59] Pollinations zimage: today's spending cap reached",
-      "[20:56:59] Pollinations flux: today's spending cap reached",
-      "[20:57:02] Pollinations zimage: today's spending cap reached",
-      "[20:57:02] Pollinations flux: today's spending cap reached",
-      "[20:57:04] Pollinations zimage: today's spending cap reached",
-      "[20:57:04] Pollinations flux: today's spending cap reached",
-      "[20:57:06] Pollinations zimage: today's spending cap reached",
-      "[20:57:06] Pollinations flux: today's spending cap reached",
-      "[20:57:08] Pollinations zimage: today's spending cap reached",
-      "[20:57:08] Pollinations flux: today's spending cap reached",
-      "[20:57:12] Pollinations zimage: today's spending cap reached",
-      "[20:57:12] Pollinations flux: today's spending cap reached",
-      "[20:57:15] Pollinations zimage: today's spending cap reached",
-      "[20:57:15] Pollinations flux: today's spending cap reached",
-      "[20:57:17] Pollinations zimage: today's spending cap reached",
-      "[20:57:17] Pollinations flux: today's spending cap reached",
-      "[20:57:20] Pollinations zimage: today's spending cap reached",
-      "[20:57:20] Pollinations flux: today's spending cap reached",
-      "[20:57:23] Pollinations zimage: today's spending cap reached",
-      "[20:57:23] Pollinations flux: today's spending cap reached",
-      "[20:57:25] Pollinations zimage: today's spending cap reached",
-      "[20:57:25] Pollinations flux: today's spending cap reached",
-      "[20:57:28] Pollinations zimage: today's spending cap reached",
-      "[20:57:28] Pollinations flux: today's spending cap reached",
-      "[20:57:30] Pollinations zimage: today's spending cap reached",
-      "[20:57:30] Pollinations flux: today's spending cap reached",
-      "[20:57:34] Pollinations zimage: today's spending cap reached",
-      "[20:57:34] Pollinations flux: today's spending cap reached",
-      "[20:57:36] Pollinations zimage: today's spending cap reached",
-      "[20:57:36] Pollinations flux: today's spending cap reached",
-      "[20:58:56] Standalone pictures: 16 drawn for 16 shots, animated",
-      "[21:02:52] Music: tension (The script focuses on the fatal dangers of dehydration and toxic poisoning in a survival situation, leading into a suspenseful cliffhanger.)",
-      "[21:04:50] Speech check: 2.4 words/s (end 2.3), 5 missing, 3 extra words",
-      "[21:07:28] AI review: {'hook': 7, 'visual_match': 6, 'polish': 7, 'accuracy': 6} verdict=post problems=['A few late frames drift into abstract or sci-fi visuals instead of geological phenomena.']",
-      "[21:07:28] Quality check passed: Sinkholes: Why the earth swallows homes",
-      "[21:07:35] Speech check: 2.7 words/s (end 3.0), 2 missing, 0 extra words",
-      "[21:08:33] AI review: {'hook': 6, 'visual_match': 7, 'polish': 7, 'accuracy': 7} verdict=post problems=[]",
-      "[21:08:33] Quality check passed: The Deadly Cactus Water Myth (Part 1)",
-      "[21:11:58] 20261217-2045-sinkholes-tiktok.mp4: 70 MB is too big to host; re-encoded at 3645 kbps",
-      "[21:12:19] Posting: Sinkholes: Why the earth swallows homes",
-      "[21:12:19] Buffer channels found: tiktok, instagram, youtube",
-      "[21:12:30]   tiktok: posted (6b2450334487d8c969fe9603)",
-      "[21:12:30] Posting: The Deadly Cactus Water Myth (Part 1)",
-      "[21:12:40]   tiktok: posted (6b24503efe56bf747cc853c5)",
-      "[21:12:42]   youtube: posted (6b2450481944729d8889a5f2)",
-      "[21:12:52]   instagram: posted (6b24504a4487d8c969fea3e3)",
-      "[21:12:52] Shorts Autopilot run 2026-12-17 21:08 UTC\n• Sinkholes: Why the earth swallows homes (tiktok)\n  posted: tiktok\n  voice: laptop Qwen3-TTS (Aiden)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-2045-sinkholes-tiktok.mp4\n• The Deadly Cactus Water Myth (Part 1) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-ChristopherNeural\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261217-2056-the-real-science-of-desert-survival-r4.mp4\nPaid pictures today: Cloudfla",
-      "[21:12:53] Insights: 53 posts tracked; views by platform {'youtube': 106.0, 'tiktok': 5219.0, 'instagram': 1249.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 12}",
-      "[21:12:53] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[21:12:53] NOT PUBLISHED by Buffer: youtube 2026-12-17T17:35 Why your car brakes before you blink. Share with someone who -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[21:12:53] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[21:12:53] NOT PUBLISHED by Buffer: youtube 2026-12-16T01:54 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[21:12:55] Upkeep: 3 replaced drafts removed from Buffer"
+      "[01:38:59] Using the planned episode script (its shots were animated on the laptop)",
+      "[01:38:59] Story: Signal from Tomorrow episode 4: Blue Footprints at Dawn",
+      "[01:39:26] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[01:39:30] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[01:39:30] Gemini voice: word timings matched 96% of the script",
+      "[01:39:31] Voice pauses tightened: 7 cut, 1.4s shorter",
+      "[01:40:06] Depth model loaded",
+      "[01:41:16] Story motion: 19 of 19 shots with parallax and effects",
+      "[01:41:16] Story pictures: 19 drawn for 19 shots (9 sentences)",
+      "[01:44:16] Music: tension (The narrative centers on immediate danger, survival anxiety, and an unresolved suspenseful cliffhanger.)",
+      "[01:45:45] Retrying a held video: Earth Hole: Why You'd Never Survive",
+      "[01:48:03] Script repaired (76 words). Hook: Could you actually fall through the Earth?",
+      "[01:51:04] Shot scenes rewritten to match the words",
+      "[01:51:17] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:51:19] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[01:51:19] Gemini voice: word timings matched 100% of the script",
+      "[01:51:20] Voice pace evened: last quarter 2.6 -> 2.4 words/s (opening 2.3)",
+      "[01:51:20] Voice pauses tightened: 1 cut, 0.2s shorter",
+      "[01:53:15] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[01:56:26] Music: tension (The script centers on the fatal dangers, crushing forces, and brutal physics of attempting to fall through the planet, driven by suspense and dramatic stakes.)",
+      "[01:57:54] Speech check: 2.6 words/s (end 2.6), 2 missing, 0 extra words",
+      "[02:01:44] AI review minor flags (not blocking): frame 1: extra/unrelated boy character used instead of main character Ivy; frame 8: garbled letters drawn on the glowing plaque",
+      "[02:01:44] AI review: {'hook': 6, 'visual_match': 7, 'polish': 5, 'accuracy': 10} verdict=hold problems=[\"Frame 1 shows a small boy character rather than the story's main character Ivy.\", \"Callum's character model shifts dramatically between Frame 9 and Frame 10.\", 'Frame 8 contains garbled AI text on the glowing plaque.', 'Frame 12 features a stray cartoon mascot standing on the ocean water.']",
+      "[02:01:44] Quality check FAILED: Signal from Tomorrow Part 4: He called my grandfather Tom -> ['AI review red flag (visual_match): frame 9 and 10: character Callum changes visual appearance completely (grey realistic beard vs golden bulbous red-nosed cartoon beard); frame 12: recognizable cartoon mascot figure standing on the ocean water', \"AI review: polish 5/10 (Frame 1 shows a small boy character rather than the story's main character Ivy.; Callum's character model shifts dramatically between Frame 9 and Frame 10.; Frame 8 contains garbled AI text on the glowing plaque.)\"]",
+      "[02:01:44] Repairing 'Signal from Tomorrow Part 4: He called my grandfather Tom' (attempt 1): ['AI review red flag (visual_match): frame 9 and 10: character Callum changes visual appearance completely (grey realistic beard vs golden bulbous red-nosed cartoon beard); frame 12: recognizable cartoon mascot figure standing on the ocean water', \"AI review: polish 5/10 (Frame 1 shows a small boy character rather than the story's main character Ivy.; Callum's character model shifts dramatically between Frame 9 and Frame 10.; Frame 8 contains garbled AI text on the glowing plaque.)\"]",
+      "[02:02:06] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[02:02:11] Gemini voice read its cues aloud (hope, short, slow); using the standard voice",
+      "[02:02:11] Voice: standard voice en-US-AvaNeural",
+      "[02:02:19] Voice pauses tightened: 12 cut, 2.2s shorter",
+      "[02:04:40] Story motion: 19 of 19 shots with parallax and effects",
+      "[02:04:40] Story pictures: 19 drawn for 19 shots (9 sentences)",
+      "[02:05:54] Music: eerie (The narrative features spooky, unexplained phenomena like glowing footprints, strange radio warnings, and an unsettling atmosphere.)",
+      "[02:07:18] Speech check: 2.9 words/s (end 2.5), 1 missing, 0 extra words",
+      "[02:13:48] AI review: {'hook': 8, 'visual_match': 6, 'polish': 7, 'accuracy': 10} verdict=hold problems=[\"pictures don't match: 'GLOWING FOOTPRINTS AT MY DOOR / TO MY DOOR' shows A wide shot of a lighthouse on a rocky island at night.; 'BELOW BURNS BLUE' shows A close-up of Ivy's face in the rain; her eyes are green and hair is red.\", \"Frame 11 shows a character that appears to be a mix of Ivy and Callum (Ivy's hair on Callum's body).\", \"Frame 8 contains a typo in the caption ('DAWN' instead of 'DOWN').\", 'Frames 2 and 3 are generic shots that do not illustrate the specific actions or objects ",
+      "[02:13:48] Quality check FAILED: Signal from Tomorrow Part 4: He called my grandfather Tom -> [\"AI review red flag (visual_match): frame 11: character inconsistency or melting (Ivy's long red hair is visible on a body wearing Callum's signature green jacket and grey beanie)\", \"AI review: verdict hold (pictures don't match: 'GLOWING FOOTPRINTS AT MY DOOR / TO MY DOOR' shows A wide shot of a lighthouse on a rocky island at night.; 'BELOW BURNS BLUE' shows A close-up of Ivy's face in the rain; her eyes are green and hair is red.; Frame 11 shows a character that appears to be a mix of Ivy and Call",
+      "[02:13:48] Repairing 'Signal from Tomorrow Part 4: He called my grandfather Tom' (attempt 2): [\"AI review red flag (visual_match): frame 11: character inconsistency or melting (Ivy's long red hair is visible on a body wearing Callum's signature green jacket and grey beanie)\", \"AI review: verdict hold (pictures don't match: 'GLOWING FOOTPRINTS AT MY DOOR / TO MY DOOR' shows A wide shot of a lighthouse on a rocky island at night.; 'BELOW BURNS BLUE' shows A close-up of Ivy's face in the rain; her eyes are green and hair is red.; Frame 11 shows a character that appears to be a mix of Ivy and Call",
+      "[02:14:44] Script repaired (95 words). Hook: Would you open your door for glowing blue footprints?",
+      "[02:15:07] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[02:15:12] Gemini voice read its cues aloud (hope, short, slow); using the standard voice",
+      "[02:15:12] Voice: standard voice en-US-AvaNeural",
+      "[02:15:15] Voice pauses tightened: 12 cut, 2.2s shorter",
+      "[02:17:30] Story motion: 19 of 19 shots with parallax and effects",
+      "[02:17:30] Story pictures: 19 drawn for 19 shots (9 sentences)",
+      "[02:18:15] Music: eerie (The unsettling events like an unplugged radio speaking in the narrator's own voice and glowing footprints stopping at the door create a deeply strange and creepy atmosphere.)",
+      "[02:19:42] Speech check: 2.9 words/s (end 2.8), 1 missing, 0 extra words",
+      "[02:24:41] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 10} verdict=post problems=[]",
+      "[02:24:41] Quality check passed: Signal from Tomorrow Part 4: He called my grandfather Tom",
+      "[02:24:46] Speech check: 2.3 words/s (end 2.4), 0 missing, 0 extra words",
+      "[02:26:22] AI review minor flags (not blocking): frame 3: the same main character twice in one picture; frame 9: garbled letters or fake words drawn in the picture ('Superhelet')",
+      "[02:26:22] AI review: {'hook': 8, 'visual_match': 5, 'polish': 5, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'GRAVITATIONAL FORCES CANCEL' shows A clear glass sphere floating in mid-air in a room.; '' shows Planet Earth seen from space.\", 'Frame 3 duplicates the main orange character twice in the same scene.', \"Frame 9 contains garbled AI text ('Superhelet') burned into the image render.\", 'Frame 10 shows an irrelevant burning shipping container that does not match the topic.']",
+      "[02:26:22] Quality check FAILED: Can You Fall Through Earth? -> [\"AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'GRAVITATIONAL FORCES CANCEL' shows A clear glass sphere floating in mid-air in a room.; '' shows Planet Earth seen from space.; Frame 3 duplicates the main orange character twice in the same scene.; Frame 9 contains garbled AI text ('Superhelet') burned into the image render.)\"]",
+      "[02:26:22] No time left for another repair in this run; keeping the video as a draft",
+      "[02:26:45] Posting: Signal from Tomorrow Part 4: He called my grandfather Tom",
+      "[02:26:45] Buffer channels found: tiktok, instagram, youtube",
+      "[02:26:56]   tiktok: posted (6b2499e6c0c7ba1de16f2d58)",
+      "[02:26:57]   youtube: posted (6b2499f04487d8c969180027)",
+      "[02:27:07]   instagram: posted (6b2499f151188606e60a9eb2)",
+      "[02:27:07] Posting: Can You Fall Through Earth?",
+      "[02:27:08]   tiktok: drafted (6b2499fcfe56bf747ce1331b)",
+      "[02:27:09]   youtube: drafted (6b2499fc9ad967ec1ee7602e)",
+      "[02:27:09]   instagram: drafted (6b2499fd4487d8c96918024d)",
+      "[02:27:09] Shorts Autopilot run 2026-12-18 02:26 UTC\n• Signal from Tomorrow Part 4: He called my grandfather Tom (story)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-AvaNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261218-0214-signal-from-tomorrow-ep004-r2.mp4\n• Can You Fall Through Earth? (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'GRAVITATIONAL FORCES CANCEL' shows A clear glass sphere floating in mid-air ",
+      "[02:27:10] Insights: 56 posts tracked; views by platform {'tiktok': 5219.0, 'instagram': 1249.0, 'youtube': 106.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 12}",
+      "[02:27:10] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[02:27:10] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[02:27:10] NOT PUBLISHED by Buffer: youtube 2026-12-17T17:35 Why your car brakes before you blink. Share with someone who -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[02:27:10] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[02:27:10] NOT PUBLISHED by Buffer: youtube 2026-12-16T01:54 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[02:27:13] Upkeep: 6 replaced drafts removed from Buffer"
     ]
   },
   "standalone_count": 13,
@@ -1386,289 +1174,11 @@
     }
   },
   "spend": {
-    "date": "2026-12-17",
-    "cf_neurons": 23000,
-    "poll_usd": 0.25
+    "date": "2026-12-18",
+    "cf_neurons": 43200,
+    "poll_usd": 0.172
   },
-  "planned": {
-    "episode": {
-      "n": 4,
-      "ep": {
-        "episode_title": "Blue Footprints at Dawn",
-        "sol": 4,
-        "hook_text": "Glowing footprints at my door",
-        "sentences": [
-          {
-            "text": "Wet, glowing footprints just walked up to my door.",
-            "shots": [
-              {
-                "words": "Wet, glowing footprints just",
-                "scene": "Stone cottage threshold at night, bare wet footprints glowing faint blue appear one by one on dark flagstones, each step fading behind the next, mist curling low",
-                "camera": "low angle",
-                "characters": [],
-                "fx": []
-              },
-              {
-                "words": "walked up to my door.",
-                "scene": "Same threshold, the last glowing footprint stops inches from a weathered wooden door, faint light spills from a crack beneath it, the prints pulse once then dim",
-                "camera": "extreme close-up",
-                "characters": [],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "3:07 a.m. and the sea below burns blue.",
-            "shots": [
-              {
-                "words": "3:07 a.m. and the sea",
-                "scene": "Cliff edge view straight down, black Atlantic churns fifty feet below, every breaking wave explodes in electric blue light, ribbons of neon foam racing across the surface",
-                "camera": "extreme wide",
-                "characters": [],
-                "fx": [
-                  "stars"
-                ]
-              },
-              {
-                "words": "below burns blue.",
-                "scene": "Ivy's face illuminated from below by the glowing sea, green eyes wide, rain dripping from copper hair under her yellow oilskin hood, breath visible in cold air",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "storm"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Every night at 3:07, my radio warns me in my own voice.",
-            "shots": [
-              {
-                "words": "Every night at 3:07, my radio",
-                "scene": "Brass shortwave radio on a wooden table in the keeper's cottage, dial glowing warm amber, unplugged cord coiled beside it, speaker mesh dark",
-                "camera": "insert",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "warns me in my own voice.",
-                "scene": "Ivy's hand hovers over the silent radio, Morse the tuxedo cat sits beside it, amber eyes fixed on the speaker, one white paw raised as if to bat at invisible sound",
-                "camera": "over-the-shoulder",
-                "characters": [
-                  "ivy",
-                  "morse"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Tiny plankton light up when waves disturb them, painting the water neon.",
-            "shots": [
-              {
-                "words": "Tiny plankton light up",
-                "scene": "Underwater close-up, millions of microscopic organisms flash blue-green as a current passes, each burst a tiny star going out in milliseconds, darkness between flashes",
-                "camera": "extreme close-up",
-                "characters": [],
-                "fx": []
-              },
-              {
-                "words": "when waves disturb them,",
-                "scene": "Surface view, a wave crest curls and crashes, the entire tunnel of water glows brilliant blue from within, light spraying outward with every droplet",
-                "camera": "wide",
-                "characters": [],
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "painting the water neon.",
-                "scene": "Ivy's boots on wet rock at cliff edge, the sea stretches to horizon glowing in patches like a shattered neon sign, her yellow oilskin sleeve reflects the light",
-                "camera": "medium",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Morse arches his back, hissing at nothing I can see.",
-            "shots": [
-              {
-                "words": "Morse arches his back,",
-                "scene": "Cottage floor, the small tuxedo cat's spine curves high, fur bristling along his ridge, white chest puffed, tail bottled straight up, claws extended on stone",
-                "camera": "low angle",
-                "characters": [
-                  "morse"
-                ],
-                "fx": []
-              },
-              {
-                "words": "hissing at nothing I can see.",
-                "scene": "Ivy's perspective looking down at Morse, empty doorway behind him, the glowing footprints already faded, only damp flagstones remain, cat's amber eyes locked on empty air",
-                "camera": "top-down",
-                "characters": [
-                  "ivy",
-                  "morse"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "The prints stop at my threshold, bare feet, human size.",
-            "shots": [
-              {
-                "words": "The prints stop at my threshold,",
-                "scene": "Cottage doorway at dawn, pale light reveals the final glowing footprint perfectly centered on the sill, toes pointed inward, heel deep in the stone",
-                "camera": "extreme close-up",
-                "characters": [],
-                "fx": []
-              },
-              {
-                "words": "bare feet, human size.",
-                "scene": "Ivy crouches beside the print, her boot beside it for scale, the print matches her own foot length, she presses two fingers to the damp stone, it's warm",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Dawn brings Callum in a green jacket, smelling of salt and diesel.",
-            "shots": [
-              {
-                "words": "Dawn brings Callum in a green jacket,",
-                "scene": "Jetty ruins at first light, a small fishing boat bobs against broken pilings, Callum steps ashore in dark green jacket and grey beanie, broad shoulders hunched against wind",
-                "camera": "wide",
-                "characters": [
-                  "callum"
-                ],
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "smelling of salt and diesel.",
-                "scene": "Close on Callum's weathered hands gripping a rope, oil stains under fingernails, sea spray drying on his beard, he sniffs the air and looks up at the lighthouse",
-                "camera": "extreme close-up",
-                "characters": [
-                  "callum"
-                ],
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "He grins, calls my grandfather Tom, the name only family ever used.",
-            "shots": [
-              {
-                "words": "He grins, calls my grandfather Tom,",
-                "scene": "Callum stands at cottage door, wet boots on flagstones, wide grin crinkling eyes, one hand raised in greeting, morning light catches gold in his beard",
-                "camera": "medium",
-                "characters": [
-                  "callum"
-                ],
-                "fx": []
-              },
-              {
-                "words": "the name only family ever used.",
-                "scene": "Ivy's face in the doorway behind him, oilskin hood down, copper hair loose, green eyes frozen, hand clutching doorframe, the word Tom hangs between them like a hook",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": []
-              },
-              {
-                "words": "",
-                "scene": "The brass radio on the table behind them, silent, unplugged, its dial catching a sliver of dawn light, Morse sits atop it staring at Callum's back",
-                "camera": "insert",
-                "characters": [
-                  "morse"
-                ],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Follow for part 5.",
-            "shots": [
-              {
-                "words": "Follow for part 5.",
-                "scene": "The lighthouse beam sweeps across the frame from left to right, cutting through morning mist, the white-and-red tower stands tall against a pale sky, beam fades to black",
-                "camera": "extreme wide",
-                "characters": [],
-                "fx": [
-                  "stars"
-                ]
-              }
-            ]
-          }
-        ],
-        "fact": "Dinoflagellate plankton emit blue bioluminescence when mechanically agitated by waves or movement, a defense mechanism called the burglar alarm effect.",
-        "recap": "Ivy finds glowing bare footprints leading to her door at 3:07 a.m. while the sea blazes with bioluminescent plankton. At dawn, fisherman Callum arrives and shocks her by calling her missing grandfather 'Tom' — a name only family used.",
-        "title": "He called my grandfather Tom",
-        "caption": "Callum just used a name only family knows. How does he know it? 🤔",
-        "hashtags": [
-          "SignalFromTomorrow",
-          "LighthouseMystery",
-          "Bioluminescence",
-          "TimeSignal"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "storytime",
-            "mysterytok",
-            "sciencetok",
-            "lighthouse"
-          ],
-          "youtube": [
-            "shortstory",
-            "mysteryseries"
-          ],
-          "instagram": [
-            "microfiction",
-            "serializedstory",
-            "oceanfacts",
-            "creepycozy"
-          ]
-        }
-      },
-      "series": "signal-from-tomorrow",
-      "date": "2026-12-17T09:21",
-      "frames": {
-        "543c8a78b51561": "20261217-plan-543c8a78b51561.png",
-        "80bae47caaa847": "20261217-plan-80bae47caaa847.png",
-        "6550aeae7b0ab6": "20261217-plan-6550aeae7b0ab6.png",
-        "a230c9bfeef4b3": "20261217-plan-a230c9bfeef4b3.png",
-        "73bb09e2372c91": "20261217-plan-73bb09e2372c91.png",
-        "a19c41e82fc447": "20261217-plan-a19c41e82fc447.png",
-        "ded5f5c91738ae": "20261217-plan-ded5f5c91738ae.png",
-        "94b1ff16e9767e": "20261217-plan-94b1ff16e9767e.png",
-        "c886a747b27c84": "20261217-plan-c886a747b27c84.png",
-        "dd95c1d6241e42": "20261217-plan-dd95c1d6241e42.png",
-        "5a973c92931568": "20261217-plan-5a973c92931568.png",
-        "827a23d34d0585": "20261217-plan-827a23d34d0585.png",
-        "618c11c9c586e1": "20261217-plan-618c11c9c586e1.png",
-        "ce6c7fcbf94d9b": "20261217-plan-ce6c7fcbf94d9b.png",
-        "7f4d8be05ff281": "20261217-plan-7f4d8be05ff281.png",
-        "3397d315656798": "20261217-plan-3397d315656798.png",
-        "f7c5bba928d52b": "20261217-plan-f7c5bba928d52b.png",
-        "369894573e3351": "20261217-plan-369894573e3351.png",
-        "70aec0ece32e6a": "20261217-plan-70aec0ece32e6a.png"
-      }
-    }
-  },
+  "planned": {},
   "laptop_job": {
     "date": "2026-12-17T09:21",
     "width": 544,
