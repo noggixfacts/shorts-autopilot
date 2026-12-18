@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 18 Dec 2026 09:55 UTC, written automatically after every run.
+Updated 18 Dec 2026 17:57 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -15,6 +15,7 @@ Updated 18 Dec 2026 09:55 UTC, written automatically after every run.
 
 ## Last 48 hours
 
+- **Held**: Namib Beetle Drinks Water From Air (Part 2) (12-18 17:56). voice speeds up at the end (2.4 -> 3.1 words/s)
 - **Held**: Can You Fall Through Earth? (12-18 02:27). AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'GRAVITATIONAL FORCES CANCEL' shows A clear glass sphere floating in mid-air in a room.; '' sho
 - **Posted**: Signal from Tomorrow Part 4: He called my grandfather Tom (12-18 02:27). Not published on youtube
 - **Posted**: The Deadly Cactus Water Myth (Part 1) (12-17 21:12). Not published on youtube
@@ -28,7 +29,6 @@ Updated 18 Dec 2026 09:55 UTC, written automatically after every run.
 - **Held**: Cactus Water: The Deadly Survival Myth (Part 1) (12-16 20:12). voice speeds up at the end (2.4 -> 3.1 words/s)
 - **Held**: Multiverse Theory: Are Other Versions of You Real? (Part 2) (12-16 19:17). voice speeds up at the end (2.0 -> 3.1 words/s)
 - **Held**: Earth Hole: Why You'd Never Survive (12-16 19:17). voice speeds up at the end (2.6 -> 3.2 words/s)
-- **Held**: Multiverse Theory: Are Other Versions of You Real? (Part 2) (12-16 17:43). voice speeds up at the end (1.6 -> 3.0 words/s)
 
 ## Best videos (views, all platforms)
 
@@ -40,4 +40,4 @@ Updated 18 Dec 2026 09:55 UTC, written automatically after every run.
 
 ## Upkeep this run
 
-- YouTube retry 2: Car Safety Tech: 3 Millisecond Miracles
+- YouTube retry 1: Parallel Universes: Did Physics Prove They Exist? (Part 1)
