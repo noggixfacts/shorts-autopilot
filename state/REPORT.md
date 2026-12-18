@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 18 Dec 2026 17:57 UTC, written automatically after every run.
+Updated 18 Dec 2026 21:33 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -8,13 +8,15 @@ Updated 18 Dec 2026 17:57 UTC, written automatically after every run.
 
 ## Growth
 
-- **Tiktok**: 5,219 views (+0 in a day, +4,570 in a week), 102 likes (+79 in a week)
-- **Instagram**: 1,516 views (+267 in a day, +1,427 in a week), 21 likes (+12 in a week)
+- **Tiktok**: 5,630 views (+411 in a day, +4,981 in a week), 102 likes (+79 in a week)
+- **Instagram**: 1,574 views (+325 in a day, +1,485 in a week), 22 likes (+13 in a week)
 - **Youtube**: 106 views (+0 in a day, +58 in a week), 3 likes (+0 in a week)
 - YouTube subscribers: 4
 
 ## Last 48 hours
 
+- **Held**: Namib Beetle Drinks Water From Air (Part 2) (12-18 21:33). voice speeds up at the end (2.4 -> 3.1 words/s)
+- **Posted**: Why Earliest Sunset Isn't Shortest Day (12-18 21:33)
 - **Held**: Namib Beetle Drinks Water From Air (Part 2) (12-18 17:56). voice speeds up at the end (2.4 -> 3.1 words/s)
 - **Held**: Can You Fall Through Earth? (12-18 02:27). AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'GRAVITATIONAL FORCES CANCEL' shows A clear glass sphere floating in mid-air in a room.; '' sho
 - **Posted**: Signal from Tomorrow Part 4: He called my grandfather Tom (12-18 02:27). Not published on youtube
@@ -25,19 +27,15 @@ Updated 18 Dec 2026 17:57 UTC, written automatically after every run.
 - **Held**: Signal from Tomorrow Part 4: Only family called him that. (12-17 02:22). AI review red flag (visual_match): frame 8: extra person (man in bowtie) not in cast list; frame 10: extra person (boy in yellow raincoat) not in cast list; fra
 - **Posted**: Multiverse Theory: Are Other Versions of You Real? (Part 2) (12-16 21:41). Not published on youtube
 - **Posted**: Multiverse Physics: How Parallel Universes Work (12-16 21:41)
-- **Held**: Can You Fall Through Earth? (12-16 20:12). AI review: polish 5/10 (The final frame's caption is incomplete ('REACHES ONLY SEVEN'), missing units like miles or kilometers.; Frame 4 is a generic filler ima
-- **Held**: Cactus Water: The Deadly Survival Myth (Part 1) (12-16 20:12). voice speeds up at the end (2.4 -> 3.1 words/s)
-- **Held**: Multiverse Theory: Are Other Versions of You Real? (Part 2) (12-16 19:17). voice speeds up at the end (2.0 -> 3.1 words/s)
-- **Held**: Earth Hole: Why You'd Never Survive (12-16 19:17). voice speeds up at the end (2.6 -> 3.2 words/s)
 
 ## Best videos (views, all platforms)
 
 - 661: [In 1833, seventy thousand meteors fell every hour. Today, those same c](https://www.instagram.com/reel/Dg1P162hko_/)
-- 656: [Shooting stars look peaceful, but physics calls them a 130,000 mph atm](https://www.instagram.com/reel/Dg0ZqLRoX5s/)
+- 657: [Shooting stars look peaceful, but physics calls them a 130,000 mph atm](https://www.instagram.com/reel/Dg0ZqLRoX5s/)
 - 554: [How a small anchor actually stops a 200,000-ton cargo ship. Did you th](https://www.tiktok.com/@noggix.facts/video/7718536089601871111?utm_campaign=tt4d_open_api&utm_source=7103819247981182978)
 - 479: [Strasbourg's 1518 'cure' was to let them dance even more. Could stress](https://www.instagram.com/reel/DgxytQ5xpl2/)
-- 368: [Why does real chocolate snap? It's all about the microscopic crystals.](https://www.tiktok.com/@noggix.facts/video/7718118899023121716?utm_campaign=tt4d_open_api&utm_source=7103819247981182978)
+- 453: [Hollywood survival tricks could cost you your life. Here is how nature](https://www.instagram.com/reel/DhEHc5CsxUo/)
 
 ## Upkeep this run
 
-- YouTube retry 1: Parallel Universes: Did Physics Prove They Exist? (Part 1)
+- 3 replaced drafts removed from Buffer
