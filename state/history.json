@@ -28,7 +28,8 @@
     "The Real Science of Desert Survival",
     "The Theoretical Physics of the Multiverse",
     "Sinkholes",
-    "Signal from Tomorrow ep 4"
+    "Signal from Tomorrow ep 4",
+    "Earliest Sunset vs Shortest Day"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -716,6 +717,37 @@
       "voice": "laptop Qwen3-TTS (Aiden)",
       "quality": [
         "voice speeds up at the end (2.4 -> 3.1 words/s)"
+      ],
+      "drafts_removed": true
+    },
+    {
+      "date": "2026-12-18T21:33",
+      "kind": "tiktok",
+      "title": "Why Earliest Sunset Isn't Shortest Day",
+      "topic": "Earliest Sunset vs Shortest Day",
+      "file": "20261218-2059-earliest-sunset-vs-shortest-day-tiktok-r1.mp4",
+      "results": {
+        "tiktok": "ok:6b25a68454df89886e6466a3"
+      },
+      "voice": "standard voice en-US-ChristopherNeural",
+      "quality": "passed"
+    },
+    {
+      "date": "2026-12-18T21:33",
+      "kind": "scratch",
+      "title": "Namib Beetle Drinks Water From Air (Part 2)",
+      "topic": "The Real Science of Desert Survival",
+      "file": "20261218-2121-the-real-science-of-desert-survival-r1.mp4",
+      "results": {
+        "tiktok": "ok:6b25a68f1b94594abeb67753",
+        "youtube": "ok:6b25a68fbbeddcdd504df667",
+        "instagram": "ok:6b25a690a59049041a61c2f8"
+      },
+      "voice": "laptop Qwen3-TTS (Aiden)",
+      "quality": [
+        "voice speeds up at the end (2.4 -> 3.1 words/s)",
+        "AI review red flag (visual_match): frame 9: a recognisable existing cartoon character or mascot style that is unrelated to the topic",
+        "AI review: verdict hold (Frame 9 features a generic cartoon character that is completely unrelated to the topic of 'villages' or desert survival.; AI artifacts like fingerprint patterns appear on objects in frames 5, 10, and 11.)"
       ]
     }
   ],
@@ -756,7 +788,7 @@
   "held": [
     {
       "title": "Namib Beetle Drinks Water From Air (Part 2)",
-      "tries": 0,
+      "tries": 1,
       "recipe": {
         "kind": "scratch",
         "idea": {
@@ -947,86 +979,198 @@
           "music": "tension"
         },
         "used": [],
-        "seed_shift": 3000
+        "seed_shift": 7000
       },
       "problems": [
-        "voice speeds up at the end (2.4 -> 3.1 words/s)"
+        "voice speeds up at the end (2.4 -> 3.1 words/s)",
+        "AI review red flag (visual_match): frame 9: a recognisable existing cartoon character or mascot style that is unrelated to the topic",
+        "AI review: verdict hold (Frame 9 features a generic cartoon character that is completely unrelated to the topic of 'villages' or desert survival.; AI artifacts like fingerprint patterns appear on objects in frames 5, 10, and 11.)"
       ],
-      "bad_scenes": [],
-      "date": "2026-12-18T17:56"
+      "bad_scenes": [
+        "Water trickling from the net pipe into a clean storage bucket",
+        "The black beetle standing firm facing into desert wind gusts on a dune crest",
+        "An empty metal canteen lying discarded on dry, sun-baked cracked earth"
+      ],
+      "date": "2026-12-18T21:33"
     }
   ],
   "last_run": {
-    "time": "2026-12-18T17:57",
-    "mode": "auto",
+    "time": "2026-12-18T21:33",
+    "mode": "tiktok",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-18 17:56 UTC",
-      "• Namib Beetle Drinks Water From Air (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  held as draft: voice speeds up at the end (2.4 -> 3.1 words/s)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261218-1748-the-real-science-of-desert-survival-r2.mp4",
-      "Paid pictures today: Cloudflare ~64,000 neurons (~$0.59), Pollinations ~$0.23",
-      "YouTube retry 1: Parallel Universes: Did Physics Prove They Exist? (Part 1)"
+      "Shorts Autopilot run 2026-12-18 21:29 UTC",
+      "• Why Earliest Sunset Isn't Shortest Day (tiktok)\n  posted: tiktok\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261218-2059-earliest-sunset-vs-shortest-day-tiktok-r1.mp4",
+      "• Namib Beetle Drinks Water From Air (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  held as draft: voice speeds up at the end (2.4 -> 3.1 words/s); AI review red flag (visual_match): frame 9: a recognisable existing cartoon character or mascot style that is unrelated to the topic; AI review: verdict hold (Frame 9 features a generic cartoon character that is completely unrelated to the topic of 'villages' or desert survival.; AI artifacts like fingerprint patterns appear on objects in frames 5, 10, and 11.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261218-2121-the-real-science-of-desert-survival-r1.mp4",
+      "Paid pictures today: Cloudflare ~74,000 neurons (~$0.70), Pollinations ~$0.25",
+      "3 replaced drafts removed from Buffer"
     ],
     "insights": [
-      "instagram: 18 posts, reactions 21, comments 0, engagementRate 90.97, views 1516, shares 2, saves 5, totalTimeWatched 179.64, averageTimeWatched 151.08, reach 1335",
-      "tiktok: 27 posts, reactions 102, comments 0, engagementRate 111.06, views 5219, shares 0, reach 4383, totalTimeWatched 771.5, averageTimeWatched 194.08",
+      "instagram: 18 posts, reactions 22, comments 0, engagementRate 91.38, views 1574, shares 2, saves 5, totalTimeWatched 185.52, averageTimeWatched 151.27, reach 1386",
+      "tiktok: 27 posts, reactions 102, comments 0, engagementRate 111.02, views 5630, shares 0, reach 4890, totalTimeWatched 824.73, averageTimeWatched 213.5",
       "youtube: 14 posts, reactions 3, comments 0, engagementRate 38.09, views 106",
       "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
-      "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
+      "top: tiktok 534 views - Shooting stars look peaceful, but physics calls them a 130,0",
       "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
       "top: tiktok 455 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
       "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic",
+      "NOT PUBLISHED: youtube 2026-12-18T17:56 In 1957, one student calculated that reality split (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
       "NOT PUBLISHED: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
       "NOT PUBLISHED: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
-      "NOT PUBLISHED: youtube 2026-12-16T21:41 Could an alternate version of you be living right  (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
-      "NOT PUBLISHED: youtube 2026-12-16T01:54 In 1957, one student calculated that reality split (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)"
+      "NOT PUBLISHED: youtube 2026-12-16T21:41 Could an alternate version of you be living right  (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)"
     ],
     "log": [
-      "[17:17:04] Two-parter: making Part 2 of Desert Survival Deception",
-      "[17:19:32] Hook text: 'Drinking Water From Thin Air' was weak (it only restates the topic like a label, with no claim, number, contradiction or question); now 'This bug never searches for water'",
-      "[17:19:50] Voice: laptop Qwen3-TTS (Aiden), word timings matched 98% of the script",
-      "[17:19:50] Voice pauses tightened: 2 cut, 0.3s shorter",
-      "[17:23:42] Laptop AI video clips used for 17 of 17 shots",
-      "[17:23:42] Standalone pictures: 17 drawn for 17 shots, animated",
-      "[17:23:43] Music: tension (same as Part 1)",
-      "[17:24:42] Speech check: 2.5 words/s (end 3.1), 2 missing, 2 extra words",
-      "[17:36:54] AI review minor flags (not blocking): frame 3: inappropriate/suggestive AI artifact resembling skin folds or body parts; frame 12: garbled letters or fake words drawn in the picture ('LOD')",
-      "[17:36:54] AI review: {'hook': 7, 'visual_match': 5, 'polish': 5, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'SURROUNDED BY WAXY' shows Flesh-toned rounded shapes resembling skin folds or buttocks with blue liquid flowing between them.; 'UNTIL GRAVITY PULLS' shows A floating blue water drop above a small clay vessel with a screen in the background.\", 'Frame 3 shows a bizarre AI rendering artifact resembling body parts.', \"Frame 12 contains garbled AI text ('LOD') embedded in the image scene.\", 'Multiple frames fail to accurately match the narrative captions.']",
-      "[17:36:54] Quality check FAILED: Namib Beetle Drinks Water From Air (Part 2) -> ['voice speeds up at the end (2.4 -> 3.1 words/s)', \"AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'SURROUNDED BY WAXY' shows Flesh-toned rounded shapes resembling skin folds or buttocks with blue liquid flowing between them.; 'UNTIL GRAVITY PULLS' shows A floating blue water drop above a small clay vessel with a screen in the background.; Frame 3 shows a bizarre AI rendering artifact resembling body parts.; Frame 12 contains garbled AI text ('LOD') embedded in the image scene.)\"]",
-      "[17:36:54] Repairing 'Namib Beetle Drinks Water From Air (Part 2)' (attempt 1): ['voice speeds up at the end (2.4 -> 3.1 words/s)', \"AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'SURROUNDED BY WAXY' shows Flesh-toned rounded shapes resembling skin folds or buttocks with blue liquid flowing between them.; 'UNTIL GRAVITY PULLS' shows A floating blue water drop above a small clay vessel with a screen in the background.; Frame 3 shows a bizarre AI rendering artifact resembling body parts.; Frame 12 contains garbled AI text ('LOD') embedded in the image scene.)\"]",
-      "[17:39:07] 4 rejected shot scenes rewritten",
-      "[17:39:09] Voice: laptop Qwen3-TTS (Aiden), word timings matched 98% of the script",
-      "[17:39:09] Voice pauses tightened: 2 cut, 0.3s shorter",
-      "[17:40:55] Depth model loaded",
-      "[17:42:32] Laptop AI video clips used for 13 of 17 shots",
-      "[17:42:32] Standalone pictures: 17 drawn for 17 shots, animated",
-      "[17:42:33] Music: tension (same as Part 1)",
-      "[17:43:34] Speech check: 2.5 words/s (end 3.1), 2 missing, 2 extra words",
-      "[17:46:00] AI review minor flags (not blocking): frame 11: garbled letters drawn inside the compass face; frame 12: body missing head",
-      "[17:46:00] AI review: {'hook': 6, 'visual_match': 5, 'polish': 5, 'accuracy': 6} verdict=hold problems=['Frame 12 depicts an anatomically broken headless hiker figure.', 'Frame 11 contains garbled text on the compass dial.', 'Frame 3 uses an abstract character unrelated to the beetle narration.']",
-      "[17:46:00] Quality check FAILED: Namib Beetle Drinks Water From Air (Part 2) -> ['voice speeds up at the end (2.4 -> 3.1 words/s)', 'AI review: visual_match 5/10, polish 5/10 (Frame 12 depicts an anatomically broken headless hiker figure.; Frame 11 contains garbled text on the compass dial.; Frame 3 uses an abstract character unrelated to the beetle narration.)']",
-      "[17:46:00] Repairing 'Namib Beetle Drinks Water From Air (Part 2)' (attempt 2): ['voice speeds up at the end (2.4 -> 3.1 words/s)', 'AI review: visual_match 5/10, polish 5/10 (Frame 12 depicts an anatomically broken headless hiker figure.; Frame 11 contains garbled text on the compass dial.; Frame 3 uses an abstract character unrelated to the beetle narration.)']",
-      "[17:48:59] 3 rejected shot scenes rewritten",
-      "[17:49:02] Voice: laptop Qwen3-TTS (Aiden), word timings matched 98% of the script",
-      "[17:49:02] Voice pauses tightened: 2 cut, 0.3s shorter",
-      "[17:52:21] Laptop AI video clips used for 12 of 17 shots",
-      "[17:52:21] Standalone pictures: 17 drawn for 17 shots, animated",
-      "[17:52:21] Music: tension (same as Part 1)",
-      "[17:53:27] Speech check: 2.5 words/s (end 3.1), 2 missing, 2 extra words",
-      "[17:56:38] AI review: {'hook': 7, 'visual_match': 7, 'polish': 7, 'accuracy': 7} verdict=post problems=[]",
-      "[17:56:38] Quality check FAILED: Namib Beetle Drinks Water From Air (Part 2) -> ['voice speeds up at the end (2.4 -> 3.1 words/s)']",
-      "[17:56:52] Posting: Namib Beetle Drinks Water From Air (Part 2)",
-      "[17:56:52] Buffer channels found: tiktok, instagram, youtube",
-      "[17:56:53]   tiktok: drafted (6b2573e56fd6c774bcbd0591)",
-      "[17:56:53]   youtube: drafted (6b2573e544cf8408dad73932)",
-      "[17:56:54]   instagram: drafted (6b2573e681f4f96425dcbe34)",
-      "[17:56:54] Shorts Autopilot run 2026-12-18 17:56 UTC\n• Namib Beetle Drinks Water From Air (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  held as draft: voice speeds up at the end (2.4 -> 3.1 words/s)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261218-1748-the-real-science-of-desert-survival-r2.mp4\nPaid pictures today: Cloudflare ~64,000 neurons (~$0.59), Pollinations ~$0.23",
-      "[17:56:55] Insights: 59 posts tracked; views by platform {'youtube': 106.0, 'tiktok': 5219.0, 'instagram': 1516.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 13}",
-      "[17:56:55] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[17:56:55] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[17:56:55] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[17:56:55] NOT PUBLISHED by Buffer: youtube 2026-12-16T01:54 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[17:57:00] Upkeep: YouTube retry 1: Parallel Universes: Did Physics Prove They Exist? (Part 1)"
+      "[20:41:45] Pollinations zimage: today's spending cap reached",
+      "[20:41:45] Pollinations flux: today's spending cap reached",
+      "[20:41:48] Pollinations zimage: today's spending cap reached",
+      "[20:41:48] Pollinations flux: today's spending cap reached",
+      "[20:41:50] Pollinations zimage: today's spending cap reached",
+      "[20:41:50] Pollinations flux: today's spending cap reached",
+      "[20:41:53] Pollinations zimage: today's spending cap reached",
+      "[20:41:53] Pollinations flux: today's spending cap reached",
+      "[20:41:56] Pollinations zimage: today's spending cap reached",
+      "[20:41:56] Pollinations flux: today's spending cap reached",
+      "[20:41:59] Pollinations zimage: today's spending cap reached",
+      "[20:41:59] Pollinations flux: today's spending cap reached",
+      "[20:42:03] Pollinations zimage: today's spending cap reached",
+      "[20:42:03] Pollinations flux: today's spending cap reached",
+      "[20:42:05] Pollinations zimage: today's spending cap reached",
+      "[20:42:05] Pollinations flux: today's spending cap reached",
+      "[20:42:08] Pollinations zimage: today's spending cap reached",
+      "[20:42:08] Pollinations flux: today's spending cap reached",
+      "[20:42:11] Pollinations zimage: today's spending cap reached",
+      "[20:42:11] Pollinations flux: today's spending cap reached",
+      "[20:42:13] Pollinations zimage: today's spending cap reached",
+      "[20:42:13] Pollinations flux: today's spending cap reached",
+      "[20:42:16] Pollinations zimage: today's spending cap reached",
+      "[20:42:16] Pollinations flux: today's spending cap reached",
+      "[20:42:19] Pollinations zimage: today's spending cap reached",
+      "[20:42:19] Pollinations flux: today's spending cap reached",
+      "[20:42:21] Pollinations zimage: today's spending cap reached",
+      "[20:42:21] Pollinations flux: today's spending cap reached",
+      "[20:42:25] Pollinations zimage: today's spending cap reached",
+      "[20:42:25] Pollinations flux: today's spending cap reached",
+      "[20:42:28] Pollinations zimage: today's spending cap reached",
+      "[20:42:28] Pollinations flux: today's spending cap reached",
+      "[20:42:30] Depth model loaded",
+      "[20:44:48] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[20:45:21] Music: wonder (The script explores the fascinating celestial mechanics of solstices with awe and curiosity about the workings of the solar system.)",
+      "[20:48:48] Retrying a held video: Namib Beetle Drinks Water From Air (Part 2)",
+      "[20:48:52] Voice: laptop Qwen3-TTS (Aiden), word timings matched 98% of the script",
+      "[20:48:53] Voice pauses tightened: 2 cut, 0.3s shorter",
+      "[20:49:19] Pollinations zimage: today's spending cap reached",
+      "[20:49:19] Pollinations flux: today's spending cap reached",
+      "[20:49:34] Pollinations zimage: today's spending cap reached",
+      "[20:49:34] Pollinations flux: today's spending cap reached",
+      "[20:50:16] Pollinations zimage: today's spending cap reached",
+      "[20:50:16] Pollinations flux: today's spending cap reached",
+      "[20:50:21] Pollinations zimage: today's spending cap reached",
+      "[20:50:21] Pollinations flux: today's spending cap reached",
+      "[20:50:23] Pollinations zimage: today's spending cap reached",
+      "[20:50:23] Pollinations flux: today's spending cap reached",
+      "[20:53:17] Laptop AI video clips used for 12 of 17 shots",
+      "[20:53:17] Standalone pictures: 17 drawn for 17 shots, animated",
+      "[20:53:18] Music: tension (same as Part 1)",
+      "[20:55:11] Speech check: 3.1 words/s (end 3.2), 1 missing, 0 extra words",
+      "[20:58:14] AI review: {'hook': 6, 'visual_match': 4, 'polish': 5, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'EXACTLY WHY YOUR' shows A close-up of an animated character's face looking up.; 'SOLSTICE ARRIVES COMMON' shows An extreme close-up of the same character's wide eyes.\", \"Several frames completely fail to illustrate the concepts being explained (e.g. cracked ice for Earth's tilt, dark cellar staircase for daylight duration, abstract ribbon for equation of time).\", 'Repeated near-identical compositions across consecutive frames (frames 2-3, 4-5, 11-12).', 'Severe art st",
+      "[20:58:14] Quality check FAILED: Why Earliest Sunset Isn't Shortest Day -> [\"AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'EXACTLY WHY YOUR' shows A close-up of an animated character's face looking up.; 'SOLSTICE ARRIVES COMMON' shows An extreme close-up of the same character's wide eyes.; Several frames completely fail to illustrate the concepts being explained (e.g. cracked ice for Earth's tilt, dark cellar staircase for daylight duration, abstract ribbon for equation of time).; Repeated near-identical compositions across consecutive frames (frames 2-3, 4-5, 11-12).)\"]",
+      "[20:58:14] Repairing 'Why Earliest Sunset Isn't Shortest Day' (attempt 1): [\"AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'EXACTLY WHY YOUR' shows A close-up of an animated character's face looking up.; 'SOLSTICE ARRIVES COMMON' shows An extreme close-up of the same character's wide eyes.; Several frames completely fail to illustrate the concepts being explained (e.g. cracked ice for Earth's tilt, dark cellar staircase for daylight duration, abstract ribbon for equation of time).; Repeated near-identical compositions across consecutive frames (frames 2-3, 4-5, 11-12).)\"]",
+      "[20:59:36] 8 rejected shot scenes rewritten",
+      "[20:59:55] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[21:00:07] Gemini voice read its cues aloud (slow); using the standard voice",
+      "[21:00:07] Voice: standard voice en-US-ChristopherNeural",
+      "[21:00:08] Voice pauses tightened: 18 cut, 11.0s shorter",
+      "[21:00:08] Pollinations zimage: today's spending cap reached",
+      "[21:00:08] Pollinations flux: today's spending cap reached",
+      "[21:00:12] Pollinations zimage: today's spending cap reached",
+      "[21:00:12] Pollinations flux: today's spending cap reached",
+      "[21:00:16] Pollinations zimage: today's spending cap reached",
+      "[21:00:16] Pollinations flux: today's spending cap reached",
+      "[21:00:21] Pollinations zimage: today's spending cap reached",
+      "[21:00:21] Pollinations flux: today's spending cap reached",
+      "[21:00:23] Pollinations zimage: today's spending cap reached",
+      "[21:00:23] Pollinations flux: today's spending cap reached",
+      "[21:00:26] Pollinations zimage: today's spending cap reached",
+      "[21:00:26] Pollinations flux: today's spending cap reached",
+      "[21:00:28] Pollinations zimage: today's spending cap reached",
+      "[21:00:28] Pollinations flux: today's spending cap reached",
+      "[21:00:32] Pollinations zimage: today's spending cap reached",
+      "[21:00:32] Pollinations flux: today's spending cap reached",
+      "[21:00:35] Pollinations zimage: today's spending cap reached",
+      "[21:00:35] Pollinations flux: today's spending cap reached",
+      "[21:00:40] Pollinations zimage: today's spending cap reached",
+      "[21:00:40] Pollinations flux: today's spending cap reached",
+      "[21:00:42] Pollinations zimage: today's spending cap reached",
+      "[21:00:42] Pollinations flux: today's spending cap reached",
+      "[21:00:45] Pollinations zimage: today's spending cap reached",
+      "[21:00:45] Pollinations flux: today's spending cap reached",
+      "[21:00:50] Pollinations zimage: today's spending cap reached",
+      "[21:00:50] Pollinations flux: today's spending cap reached",
+      "[21:00:53] Pollinations zimage: today's spending cap reached",
+      "[21:00:53] Pollinations flux: today's spending cap reached",
+      "[21:00:56] Pollinations zimage: today's spending cap reached",
+      "[21:00:56] Pollinations flux: today's spending cap reached",
+      "[21:01:00] Pollinations zimage: today's spending cap reached",
+      "[21:01:00] Pollinations flux: today's spending cap reached",
+      "[21:01:03] Pollinations zimage: today's spending cap reached",
+      "[21:01:03] Pollinations flux: today's spending cap reached",
+      "[21:01:07] Pollinations zimage: today's spending cap reached",
+      "[21:01:07] Pollinations flux: today's spending cap reached",
+      "[21:01:10] Pollinations zimage: today's spending cap reached",
+      "[21:01:10] Pollinations flux: today's spending cap reached",
+      "[21:01:15] Pollinations zimage: today's spending cap reached",
+      "[21:01:15] Pollinations flux: today's spending cap reached",
+      "[21:01:18] Pollinations zimage: today's spending cap reached",
+      "[21:01:18] Pollinations flux: today's spending cap reached",
+      "[21:01:22] Pollinations zimage: today's spending cap reached",
+      "[21:01:22] Pollinations flux: today's spending cap reached",
+      "[21:03:41] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[21:05:19] Music: wonder (The script reveals the fascinating astronomical mechanics behind solar time, perfectly matching the awe and curiosity of science-driven wonder.)",
+      "[21:08:54] Speech check: 3.1 words/s (end 3.2), 1 missing, 0 extra words",
+      "[21:21:03] AI review: {'hook': 7, 'visual_match': 7, 'polish': 8, 'accuracy': 9} verdict=post problems=[]",
+      "[21:21:03] Quality check passed: Why Earliest Sunset Isn't Shortest Day",
+      "[21:21:10] Speech check: 2.5 words/s (end 3.1), 2 missing, 2 extra words",
+      "[21:21:45] AI review minor flags (not blocking): frame 5: garbled/fake symbols etched into the rock on the left side; frame 7: garbled/fake symbols and text-like markings on the board held by the engineer; frame 10: the beetle's shell has very clear human fingerprint patterns (AI artifact)",
+      "[21:21:45] AI review: {'hook': 8, 'visual_match': 10, 'polish': 7, 'accuracy': 10} verdict=hold problems=['Garbled fake text/symbols in frames 5 and 7', 'Distracting AI artifact (fingerprints) on the beetle in frame 10']",
+      "[21:21:45] Quality check FAILED: Namib Beetle Drinks Water From Air (Part 2) -> ['voice speeds up at the end (2.4 -> 3.1 words/s)']",
+      "[21:21:45] Repairing 'Namib Beetle Drinks Water From Air (Part 2)' (attempt 1): ['voice speeds up at the end (2.4 -> 3.1 words/s)']",
+      "[21:21:50] Voice: laptop Qwen3-TTS (Aiden), word timings matched 98% of the script",
+      "[21:21:50] Voice pauses tightened: 2 cut, 0.3s shorter",
+      "[21:22:16] Pollinations zimage: today's spending cap reached",
+      "[21:22:16] Pollinations flux: today's spending cap reached",
+      "[21:22:31] Pollinations zimage: today's spending cap reached",
+      "[21:22:31] Pollinations flux: today's spending cap reached",
+      "[21:22:49] Pollinations zimage: today's spending cap reached",
+      "[21:22:49] Pollinations flux: today's spending cap reached",
+      "[21:23:12] Pollinations zimage: today's spending cap reached",
+      "[21:23:12] Pollinations flux: today's spending cap reached",
+      "[21:23:15] Pollinations zimage: today's spending cap reached",
+      "[21:23:15] Pollinations flux: today's spending cap reached",
+      "[21:23:19] Pollinations zimage: today's spending cap reached",
+      "[21:23:19] Pollinations flux: today's spending cap reached",
+      "[21:26:00] Laptop AI video clips used for 11 of 17 shots",
+      "[21:26:00] Standalone pictures: 17 drawn for 17 shots, animated",
+      "[21:26:00] Music: tension (same as Part 1)",
+      "[21:27:49] Speech check: 2.5 words/s (end 3.1), 2 missing, 2 extra words",
+      "[21:29:47] AI review minor flags (not blocking): frame 10: garbled fingerprint-like patterns on the beetle's back; frame 11: garbled symbols/patterns on the canteen",
+      "[21:29:47] AI review: {'hook': 7, 'visual_match': 6, 'polish': 7, 'accuracy': 9} verdict=hold problems=[\"Frame 9 features a generic cartoon character that is completely unrelated to the topic of 'villages' or desert survival.\", 'AI artifacts like fingerprint patterns appear on objects in frames 5, 10, and 11.']",
+      "[21:29:47] Quality check FAILED: Namib Beetle Drinks Water From Air (Part 2) -> ['voice speeds up at the end (2.4 -> 3.1 words/s)', 'AI review red flag (visual_match): frame 9: a recognisable existing cartoon character or mascot style that is unrelated to the topic', \"AI review: verdict hold (Frame 9 features a generic cartoon character that is completely unrelated to the topic of 'villages' or desert survival.; AI artifacts like fingerprint patterns appear on objects in frames 5, 10, and 11.)\"]",
+      "[21:32:28] 20261218-2059-earliest-sunset-vs-shortest-day-tiktok-r1.mp4: 50 MB is too big to host; re-encoded at 5147 kbps",
+      "[21:32:51] Posting: Why Earliest Sunset Isn't Shortest Day",
+      "[21:32:52] Buffer channels found: tiktok, instagram, youtube",
+      "[21:33:03]   tiktok: posted (6b25a68454df89886e6466a3)",
+      "[21:33:03] Posting: Namib Beetle Drinks Water From Air (Part 2)",
+      "[21:33:03]   tiktok: drafted (6b25a68f1b94594abeb67753)",
+      "[21:33:03]   youtube: drafted (6b25a68fbbeddcdd504df667)",
+      "[21:33:04]   instagram: drafted (6b25a690a59049041a61c2f8)",
+      "[21:33:04] Shorts Autopilot run 2026-12-18 21:29 UTC\n• Why Earliest Sunset Isn't Shortest Day (tiktok)\n  posted: tiktok\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261218-2059-earliest-sunset-vs-shortest-day-tiktok-r1.mp4\n• Namib Beetle Drinks Water From Air (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  held as draft: voice speeds up at the end (2.4 -> 3.1 words/s); AI review red flag (visual_match): frame 9: a recognisable existing cartoon character or mascot style that ",
+      "[21:33:05] Insights: 59 posts tracked; views by platform {'youtube': 106.0, 'tiktok': 5630.0, 'instagram': 1574.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 13}",
+      "[21:33:05] NOT PUBLISHED by Buffer: youtube 2026-12-18T17:56 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[21:33:05] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[21:33:05] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[21:33:05] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[21:33:09] Upkeep: 3 replaced drafts removed from Buffer"
     ]
   },
   "standalone_count": 14,
@@ -1373,367 +1517,10 @@
   },
   "spend": {
     "date": "2026-12-18",
-    "cf_neurons": 64000,
-    "poll_usd": 0.232
+    "cf_neurons": 74000,
+    "poll_usd": 0.25
   },
   "planned": {
-    "tiktok": {
-      "idea": {
-        "topic": "Earliest Sunset vs Shortest Day",
-        "trend": "Solstice science misconception debunked",
-        "hook_text": "Shortest day not earliest sunset",
-        "sentences": [
-          {
-            "text": "The shortest day does not have the earliest sunset.",
-            "shots": [
-              {
-                "words": "The shortest day",
-                "scene": "A dim winter landscape, bare trees, low sun skimming the horizon",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "does not have the earliest sunset",
-                "scene": "A vibrant sunset exploding color over a silent city skyline",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "winter solstice sunset comparison"
-          },
-          {
-            "text": "You will see exactly why your evenings start brightening weeks before the solstice arrives.",
-            "shots": [
-              {
-                "words": "You will see exactly why your evenings start brightening",
-                "scene": "Eyes opening wide, pupil dilating, transition to a brightening twilight sky",
-                "camera": "extreme close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "weeks before the solstice arrives",
-                "scene": "Calendar pages flipping rapidly from early December toward late December",
-                "camera": "top-down",
-                "fx": []
-              }
-            ],
-            "visual": "twilight brightening calendar pages"
-          },
-          {
-            "text": "Common sense says the earliest sunset and latest sunrise hug the shortest day.",
-            "shots": [
-              {
-                "words": "Common sense says the earliest sunset and latest sunrise",
-                "scene": "Two suns on opposite horizons, one setting early, one rising late, squeezing a short arc",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "hug the shortest day",
-                "scene": "The short day arc compressed, looking fragile between the two suns",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "sun path diagram winter"
-          },
-          {
-            "text": "Reality splits them across three separate dates.",
-            "shots": [
-              {
-                "words": "Reality splits them across three separate dates",
-                "scene": "Three distinct markers on a timeline stretching across snowy ground, separating widely",
-                "camera": "low angle",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "timeline split three dates"
-          },
-          {
-            "text": "The earliest sunset hits around early December at mid latitudes.",
-            "shots": [
-              {
-                "words": "The earliest sunset hits around early December",
-                "scene": "Sun dipping below horizon behind a frosted window pane",
-                "camera": "medium",
-                "fx": [
-                  "frost"
-                ]
-              },
-              {
-                "words": "at mid latitudes",
-                "scene": "Globe rotating to highlight a glowing band around the middle",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "early december sunset mid latitudes"
-          },
-          {
-            "text": "The latest sunrise waits until early January to show its face.",
-            "shots": [
-              {
-                "words": "The latest sunrise waits until early January",
-                "scene": "Dark pre-dawn landscape, bare trees silhouetted against deep blue",
-                "camera": "wide",
-                "fx": [
-                  "stars"
-                ]
-              },
-              {
-                "words": "to show its face",
-                "scene": "Pale sun cresting the horizon over deeper snow cover",
-                "camera": "low angle",
-                "fx": []
-              }
-            ],
-            "visual": "late january sunrise winter"
-          },
-          {
-            "text": "The actual shortest day sits stuck in the middle on the solstice.",
-            "shots": [
-              {
-                "words": "The actual shortest day sits stuck in the middle",
-                "scene": "A short ice rod trapped between two longer rods on a frozen surface",
-                "camera": "close-up",
-                "fx": [
-                  "ice"
-                ]
-              },
-              {
-                "words": "on the solstice",
-                "scene": "The middle rod marked by a single holly leaf",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "winter solstice shortest day symbol"
-          },
-          {
-            "text": "Earth's tilt and elliptical orbit together shove solar noon later each December morning.",
-            "shots": [
-              {
-                "words": "Earth's tilt and elliptical orbit together shove solar noon",
-                "scene": "Tilted globe and elliptical orbit path merging, pushing a noon marker forward",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "later each December morning",
-                "scene": "Calendar pages turning to December, frost forming on the noon marker",
-                "camera": "top-down",
-                "fx": [
-                  "frost"
-                ]
-              }
-            ],
-            "visual": "forces pushing sun noon"
-          },
-          {
-            "text": "Their combined effect, the equation of time, shifts the true sun relative to our clocks.",
-            "shots": [
-              {
-                "words": "Their combined effect, the equation of time,",
-                "scene": "Two wave patterns merging into a single equation of time curve",
-                "camera": "close-up",
-                "fx": [
-                  "glow"
-                ]
-              },
-              {
-                "words": "shifts the true sun relative to our clocks.",
-                "scene": "True sun and clock sun separating on a celestial sphere",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "equation of time shift"
-          },
-          {
-            "text": "This shifting noon is the thief that steals evening light from the solstice.",
-            "shots": [
-              {
-                "words": "This shifting noon is the thief",
-                "scene": "A shadowy figure labeled 'shifting noon' snatching a glow from a solstice marker",
-                "camera": "wide",
-                "fx": [
-                  "smoke"
-                ]
-              },
-              {
-                "words": "that steals evening light from the solstice.",
-                "scene": "Evening twilight fading earlier on a timeline, solstice date highlighted",
-                "camera": "low angle",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "evening light stolen shadow"
-          },
-          {
-            "text": "In December the true sun crosses the meridian before clock noon.",
-            "shots": [
-              {
-                "words": "In December the true sun crosses the meridian",
-                "scene": "Real sun crossing a meridian line high in the sky",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "before clock noon.",
-                "scene": "Clock showing noon, but sun already past the meridian",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "watch noon sun meridian lag"
-          },
-          {
-            "text": "By the solstice the gap narrows, so watch noon arrives after the sun peaks.",
-            "shots": [
-              {
-                "words": "By the solstice the gap narrows,",
-                "scene": "Equation of time curve approaching zero at solstice date",
-                "camera": "top-down",
-                "fx": []
-              },
-              {
-                "words": "so watch noon arrives after the sun peaks.",
-                "scene": "Wristwatch noon, sun at its highest point already descending",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "solstice gap narrows"
-          },
-          {
-            "text": "The daily shift accumulates, pushing sunset later despite shrinking days.",
-            "shots": [
-              {
-                "words": "The daily shift accumulates,",
-                "scene": "Sand timer filling with golden sand, each grain a day",
-                "camera": "macro",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "pushing sunset later despite shrinking days.",
-                "scene": "Sunset horizon shifting westward on a timeline while daylight bar shrinks",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "accumulating time lag sunset shift"
-          },
-          {
-            "text": "Meanwhile total daylight keeps shrinking until the very solstice.",
-            "shots": [
-              {
-                "words": "Meanwhile total daylight keeps shrinking",
-                "scene": "Daylight bar descending steadily downward",
-                "camera": "top-down",
-                "fx": []
-              },
-              {
-                "words": "until the very solstice",
-                "scene": "Bar hitting bottom beside a single burning candle",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "daylight hours shrinking winter"
-          },
-          {
-            "text": "Your wall calendar and the actual sky run on different clocks.",
-            "shots": [
-              {
-                "words": "Your wall calendar and the actual sky",
-                "scene": "Split view: paper calendar page versus vast open starry sky",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "run on different clocks",
-                "scene": "Two clock faces side by side, hands spinning at different speeds",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "calendar vs sky different time"
-          },
-          {
-            "text": "The earliest sunset is history while the shortest day is still future.",
-            "shots": [
-              {
-                "words": "The earliest sunset is history",
-                "scene": "Faded photo of a sunset crumbling into dust",
-                "camera": "close-up",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "while the shortest day is still future",
-                "scene": "A heavy frosted door sealed shut, crystals growing on the handle",
-                "camera": "medium",
-                "fx": [
-                  "frost"
-                ]
-              }
-            ],
-            "visual": "past sunset future solstice door"
-          },
-          {
-            "text": "Have you noticed the evening glow lingering longer even as the news declares the darkest day?",
-            "shots": [
-              {
-                "words": "Have you noticed the evening glow lingering longer",
-                "scene": "Silhouette at a window watching prolonged twilight colors",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "even as the news declares the darkest day",
-                "scene": "Phone screen glowing with unreadable headline, ignored by the watcher",
-                "camera": "extreme close-up",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "person watching twilight phone screen"
-          }
-        ],
-        "title": "Why Earliest Sunset Isn't Shortest Day",
-        "caption": "Why does the sun set earliest weeks before the shortest day? The answer involves a wobble and a race against time. Have you noticed the evenings getting brighter already?",
-        "hashtags": [
-          "#SolsticeScience",
-          "#SunsetFacts",
-          "#EarthOrbit",
-          "#LearnOnTikTok"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "#Solstice",
-            "#Sunset",
-            "#EarthScience",
-            "#DidYouKnow",
-            "#LearnOnTikTok"
-          ]
-        }
-      },
-      "date": "2026-12-18T09:19"
-    },
     "episode": {
       "n": 5,
       "ep": {
