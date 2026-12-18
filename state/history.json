@@ -455,11 +455,13 @@
       "file": "20261216-0145-the-theoretical-physics-of-the-multivers.mp4",
       "results": {
         "tiktok": "ok:6b21ef63ff6a692064618519",
-        "youtube": "ok:6b21ef6e11a78920f85b7f6e",
+        "youtube": "ok:6b2573ea44cf8408dad73a50",
         "instagram": "ok:6b21ef6f39263067903511a1"
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
-      "quality": "passed"
+      "quality": "passed",
+      "yt_retry": "2026-12-18T17:56",
+      "yt_tries": 1
     },
     {
       "date": "2026-12-16T05:36",
@@ -699,6 +701,22 @@
       "quality": [
         "AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'GRAVITATIONAL FORCES CANCEL' shows A clear glass sphere floating in mid-air in a room.; '' shows Planet Earth seen from space.; Frame 3 duplicates the main orange character twice in the same scene.; Frame 9 contains garbled AI text ('Superhelet') burned into the image render.)"
       ]
+    },
+    {
+      "date": "2026-12-18T17:56",
+      "kind": "scratch",
+      "title": "Namib Beetle Drinks Water From Air (Part 2)",
+      "topic": "The Real Science of Desert Survival",
+      "file": "20261218-1748-the-real-science-of-desert-survival-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b2573e56fd6c774bcbd0591",
+        "youtube": "ok:6b2573e544cf8408dad73932",
+        "instagram": "ok:6b2573e681f4f96425dcbe34"
+      },
+      "voice": "laptop Qwen3-TTS (Aiden)",
+      "quality": [
+        "voice speeds up at the end (2.4 -> 3.1 words/s)"
+      ]
     }
   ],
   "story": {
@@ -735,58 +753,283 @@
       ]
     }
   },
-  "held": [],
+  "held": [
+    {
+      "title": "Namib Beetle Drinks Water From Air (Part 2)",
+      "tries": 0,
+      "recipe": {
+        "kind": "scratch",
+        "idea": {
+          "hook_text": "This bug never searches for water",
+          "sentences": [
+            {
+              "text": "This beetle drinks water straight from thin air.",
+              "shots": [
+                {
+                  "words": "This beetle drinks water",
+                  "scene": "A Namib beetle standing head-down on a desert sand dune",
+                  "camera": "medium",
+                  "fx": [
+                    "dust"
+                  ]
+                },
+                {
+                  "words": "straight from thin air.",
+                  "scene": "Morning sea mist washing over the beetle's dark shell",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "beetle desert fog"
+            },
+            {
+              "text": "Its back has microscopic peaks that attract water, surrounded by waxy channels that repel it.",
+              "shots": [
+                {
+                  "words": "Its back has microscopic peaks",
+                  "scene": "Microscopic bumps covering the beetle's hardened shell catching morning light",
+                  "camera": "macro",
+                  "fx": []
+                },
+                {
+                  "words": "that attract water, surrounded",
+                  "scene": "Moisture droplets gathering and clinging to the micro-bump tips",
+                  "camera": "extreme close-up",
+                  "fx": []
+                },
+                {
+                  "words": "by waxy channels that repel it.",
+                  "scene": "Smooth waxy troughs between the bumps repelling moisture as droplets bead up",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "hydrophobic surface water"
+            },
+            {
+              "text": "Dense fog condenses into heavy beads until gravity pulls them loose.",
+              "shots": [
+                {
+                  "words": "Dense fog condenses into",
+                  "scene": "Ocean fog rolling over sand dunes and swarming the beetle",
+                  "camera": "wide",
+                  "fx": []
+                },
+                {
+                  "words": "heavy beads until",
+                  "scene": "A large water droplet swelling on top of a shell bump",
+                  "camera": "extreme close-up",
+                  "fx": []
+                },
+                {
+                  "words": "gravity pulls them loose.",
+                  "scene": "The heavy water droplet releasing from the bump and beginning to roll downward",
+                  "camera": "macro",
+                  "fx": []
+                }
+              ],
+              "visual": "water bead rolling"
+            },
+            {
+              "text": "The droplets roll down slick channels straight into its mouth.",
+              "shots": [
+                {
+                  "words": "The droplets roll down slick channels",
+                  "scene": "Water droplets sliding rapidly along smooth grooves down the tilted beetle shell",
+                  "camera": "close-up",
+                  "fx": []
+                },
+                {
+                  "words": "straight into its mouth.",
+                  "scene": "Droplets funneling into the beetle's waiting mouthparts",
+                  "camera": "extreme close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "beetle drinking water"
+            },
+            {
+              "text": "Engineers now copy this geometry to create power-free fog nets for drought-stricken villages.",
+              "shots": [
+                {
+                  "words": "Engineers now copy this geometry",
+                  "scene": "An engineer examining a textured biomimetic sheet under laboratory light",
+                  "camera": "medium",
+                  "fx": []
+                },
+                {
+                  "words": "to create power-free fog nets",
+                  "scene": "A large woven mesh net trapping thick fog in a dry mountain valley",
+                  "camera": "wide",
+                  "fx": []
+                },
+                {
+                  "words": "for drought-stricken villages.",
+                  "scene": "Water trickling from the net pipe into a clean storage bucket",
+                  "camera": "close-up",
+                  "fx": []
+                }
+              ],
+              "visual": "fog collector net"
+            },
+            {
+              "text": "Nature never searches for water; it forces the passing wind to surrender it.",
+              "shots": [
+                {
+                  "words": "Nature never searches for water;",
+                  "scene": "Golden desert sand dunes stretching toward the horizon as mist clears",
+                  "camera": "extreme wide",
+                  "fx": []
+                },
+                {
+                  "words": "it forces the passing wind to surrender it.",
+                  "scene": "The black beetle standing firm facing into desert wind gusts on a dune crest",
+                  "camera": "low angle",
+                  "fx": [
+                    "dust"
+                  ]
+                }
+              ],
+              "visual": "desert wind dunes"
+            },
+            {
+              "text": "What other survival myth do you still believe would save you?",
+              "shots": [
+                {
+                  "words": "What other survival myth",
+                  "scene": "An empty metal canteen lying discarded on dry, sun-baked cracked earth",
+                  "camera": "top-down",
+                  "fx": []
+                },
+                {
+                  "words": "do you still believe would save you?",
+                  "scene": "A first-person view of two hands holding up an empty canteen toward a distant desert heat mirage",
+                  "camera": "wide",
+                  "fx": []
+                }
+              ],
+              "visual": "desert heat mirage"
+            }
+          ],
+          "title": "Namib Beetle Drinks Water From Air",
+          "caption": "Nature solved drought millions of years ago with zero electricity. Would you survive a week in the Namib?",
+          "hashtags": [
+            "biomimicry",
+            "desertbiology",
+            "engineeringnature",
+            "survivalscience"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "#desertlife",
+              "#biology",
+              "#scifireality",
+              "#sciencetok"
+            ],
+            "youtube": [
+              "#sciencefacts",
+              "#nature"
+            ],
+            "instagram": [
+              "#ecology",
+              "#naturefacts",
+              "#scienceexplained",
+              "#survivalfacts"
+            ]
+          },
+          "topic": "The Real Science of Desert Survival",
+          "hook_checked": true
+        },
+        "ep": {
+          "name": "Desert Survival Deception",
+          "part": 2,
+          "of": 2,
+          "music": "tension"
+        },
+        "used": [],
+        "seed_shift": 3000
+      },
+      "problems": [
+        "voice speeds up at the end (2.4 -> 3.1 words/s)"
+      ],
+      "bad_scenes": [],
+      "date": "2026-12-18T17:56"
+    }
+  ],
   "last_run": {
-    "time": "2026-12-18T09:55",
-    "mode": "plan",
+    "time": "2026-12-18T17:57",
+    "mode": "auto",
     "dry_run": false,
     "errors": [],
     "report": [
-      "standalone (part2): Namib Beetle Drinks Water From Air",
-      "tiktok: Why Earliest Sunset Isn't Shortest Day",
-      "episode 5: The Second Radio",
-      "laptop job: 69 shots",
-      "YouTube retry 2: Car Safety Tech: 3 Millisecond Miracles"
+      "Shorts Autopilot run 2026-12-18 17:56 UTC",
+      "• Namib Beetle Drinks Water From Air (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  held as draft: voice speeds up at the end (2.4 -> 3.1 words/s)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261218-1748-the-real-science-of-desert-survival-r2.mp4",
+      "Paid pictures today: Cloudflare ~64,000 neurons (~$0.59), Pollinations ~$0.23",
+      "YouTube retry 1: Parallel Universes: Did Physics Prove They Exist? (Part 1)"
+    ],
+    "insights": [
+      "instagram: 18 posts, reactions 21, comments 0, engagementRate 90.97, views 1516, shares 2, saves 5, totalTimeWatched 179.64, averageTimeWatched 151.08, reach 1335",
+      "tiktok: 27 posts, reactions 102, comments 0, engagementRate 111.06, views 5219, shares 0, reach 4383, totalTimeWatched 771.5, averageTimeWatched 194.08",
+      "youtube: 14 posts, reactions 3, comments 0, engagementRate 38.09, views 106",
+      "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
+      "top: tiktok 533 views - Shooting stars look peaceful, but physics calls them a 130,0",
+      "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
+      "top: tiktok 455 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
+      "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic",
+      "NOT PUBLISHED: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
+      "NOT PUBLISHED: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
+      "NOT PUBLISHED: youtube 2026-12-16T21:41 Could an alternate version of you be living right  (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
+      "NOT PUBLISHED: youtube 2026-12-16T01:54 In 1957, one student calculated that reality split (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)"
     ],
     "log": [
-      "[09:19:17] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:19:17] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30",
-      "[09:20:30] Gemini daily quota used up on the first key; switching to the backup key",
-      "[09:21:44] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[09:21:44] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[09:23:29] AI answer from groq",
-      "[09:23:29] Trends on YouTube Shorts (today's real trend data): ['Why a helicopter can stay airborne even if the pilot sits on the rotor seat', 'How heavy would a planet‑sized snake be? A quick mass‑calculation challenge', 'Why a 60‑ton tank doesn’t sink in mud – the hidden physics of ground pressure', 'The world’s toughest animal: how tardigrades survive space, radiation and dehydration', 'What everyday objects look like in ultra‑slow motion – hidden details revealed', 'The chemistry behind a salt‑lemon‑green‑chilli explosion – why the reaction fizzles and glows', 'How a samurai katana cuts – ",
-      "[09:23:29] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:25:58] AI answer from groq",
-      "[09:25:58] Trends on TikTok (today's real trend data): ['Amazon.com – the evolution of e‑commerce', 'Christmas songs – origins of the world’s most‑played holiday hits', 'Dune (2021 film) – scientific concepts behind the desert planet Arrakis', 'Avengers: Secret Wars – how comic book events shape real‑world publishing trends', 'Z‑Library – the hidden history of digital libraries and open‑access movements', 'Kerch Bridge – engineering feats behind the world’s longest over‑water road bridge', 'Sicario (film) – real‑world drug‑trade tactics that inspired the movie’s action sequences', 'List of Mar",
-      "[09:25:58] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:27:51] AI answer from gemma",
-      "[09:27:51] Trends on Instagram Reels (today's real trend data): ['Harvest Now, Decrypt Later (Quantum Cryptography)', 'The Evolution of Domain Names (.xyz, .xxx)', \"The History of Digital Libraries (Z-Library, Anna's Archive)\", 'Ansel Adams and the Science of Light', 'Ah Meng: The Pig that Became a National Icon', 'The Logistics Revolution of Amazon', 'The Chemistry of Brewing (XXXX Beer)']",
-      "[09:30:36] AI answer from groq",
-      "[09:30:36] Cross-platform picks: Tardigrades – the world’s toughest animal that can survive space, radiation and dehydration (YT 9/TT 8/IG 8); Planet‑sized snake – how heavy would a snake that wraps around a planet really be? (YT 9/TT 9/IG 7); Kerch Bridge – engineering feats behind the world’s longest over‑water road bridge (YT 7/TT 9/IG 8); Dune (2021) – real science behind the desert planet Arrakis and its giant sandworms (YT 8/TT 9/IG 7); Amazon.com – the evolution of e‑commerce from a garage startup to drone delivery (YT 7/TT 9/IG 7); Quantum cryptography – how ‘Harvest Now, Decrypt Later",
-      "[09:30:36] Topic queue: used \"Why the earliest sunset isn't on the shortest day\"",
-      "[09:31:11] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Expecting property name enclosed in double quotes: line 225 column 102 (char 7994))",
-      "[09:38:29] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
-      "[09:38:29] Writers' room: only openrouter answered; using its TikTok",
-      "[09:46:41] AI answer from openrouter",
-      "[09:46:41] TikTok fact-check: fix ['The equation of time forces clock noon to race ahead of the true sun. (In December, the true sun crosses the meridian before clock noon; equation of time is negative.)', 'By the solstice your watch reads noon before the sun crosses the meridian. (At solstice, watch reads noon after the sun has already crossed the meridian.)', \"Earth's tilt pulls noon one way while the elliptical orbit yanks it the other. (Oversimplified; at winter solstice the obliquity component is near zero, and both effects combine into the single equation of time.)\", 'But the combined wo",
-      "[09:46:54] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 256 column 20 (char 7878))",
-      "[09:53:31] AI answer from groq",
-      "[09:53:31] Writers' room judge unavailable (int() argument must be a string, a bytes-like object or a real number, not 'NoneType'); using the first draft",
-      "[09:53:31] Story: Signal from Tomorrow episode 5: The Second Radio",
-      "[09:55:02] Planned episode 5: 19 first frames drawn for the laptop",
-      "[09:55:02] Planned: standalone (part2): Namib Beetle Drinks Water From Air; tiktok: Why Earliest Sunset Isn't Shortest Day; episode 5: The Second Radio; laptop job: 69 shots",
-      "[09:55:05] Insights: 58 posts tracked; views by platform {'tiktok': 5219.0, 'instagram': 1516.0, 'youtube': 106.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 12}",
-      "[09:55:05] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[09:55:05] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[09:55:05] NOT PUBLISHED by Buffer: youtube 2026-12-17T17:35 Why your car brakes before you blink. Share with someone who -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[09:55:05] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[09:55:05] NOT PUBLISHED by Buffer: youtube 2026-12-16T01:54 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[09:55:07] Buffer channels found: tiktok, instagram, youtube",
-      "[09:55:10] Upkeep: YouTube retry 2: Car Safety Tech: 3 Millisecond Miracles"
+      "[17:17:04] Two-parter: making Part 2 of Desert Survival Deception",
+      "[17:19:32] Hook text: 'Drinking Water From Thin Air' was weak (it only restates the topic like a label, with no claim, number, contradiction or question); now 'This bug never searches for water'",
+      "[17:19:50] Voice: laptop Qwen3-TTS (Aiden), word timings matched 98% of the script",
+      "[17:19:50] Voice pauses tightened: 2 cut, 0.3s shorter",
+      "[17:23:42] Laptop AI video clips used for 17 of 17 shots",
+      "[17:23:42] Standalone pictures: 17 drawn for 17 shots, animated",
+      "[17:23:43] Music: tension (same as Part 1)",
+      "[17:24:42] Speech check: 2.5 words/s (end 3.1), 2 missing, 2 extra words",
+      "[17:36:54] AI review minor flags (not blocking): frame 3: inappropriate/suggestive AI artifact resembling skin folds or body parts; frame 12: garbled letters or fake words drawn in the picture ('LOD')",
+      "[17:36:54] AI review: {'hook': 7, 'visual_match': 5, 'polish': 5, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'SURROUNDED BY WAXY' shows Flesh-toned rounded shapes resembling skin folds or buttocks with blue liquid flowing between them.; 'UNTIL GRAVITY PULLS' shows A floating blue water drop above a small clay vessel with a screen in the background.\", 'Frame 3 shows a bizarre AI rendering artifact resembling body parts.', \"Frame 12 contains garbled AI text ('LOD') embedded in the image scene.\", 'Multiple frames fail to accurately match the narrative captions.']",
+      "[17:36:54] Quality check FAILED: Namib Beetle Drinks Water From Air (Part 2) -> ['voice speeds up at the end (2.4 -> 3.1 words/s)', \"AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'SURROUNDED BY WAXY' shows Flesh-toned rounded shapes resembling skin folds or buttocks with blue liquid flowing between them.; 'UNTIL GRAVITY PULLS' shows A floating blue water drop above a small clay vessel with a screen in the background.; Frame 3 shows a bizarre AI rendering artifact resembling body parts.; Frame 12 contains garbled AI text ('LOD') embedded in the image scene.)\"]",
+      "[17:36:54] Repairing 'Namib Beetle Drinks Water From Air (Part 2)' (attempt 1): ['voice speeds up at the end (2.4 -> 3.1 words/s)', \"AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'SURROUNDED BY WAXY' shows Flesh-toned rounded shapes resembling skin folds or buttocks with blue liquid flowing between them.; 'UNTIL GRAVITY PULLS' shows A floating blue water drop above a small clay vessel with a screen in the background.; Frame 3 shows a bizarre AI rendering artifact resembling body parts.; Frame 12 contains garbled AI text ('LOD') embedded in the image scene.)\"]",
+      "[17:39:07] 4 rejected shot scenes rewritten",
+      "[17:39:09] Voice: laptop Qwen3-TTS (Aiden), word timings matched 98% of the script",
+      "[17:39:09] Voice pauses tightened: 2 cut, 0.3s shorter",
+      "[17:40:55] Depth model loaded",
+      "[17:42:32] Laptop AI video clips used for 13 of 17 shots",
+      "[17:42:32] Standalone pictures: 17 drawn for 17 shots, animated",
+      "[17:42:33] Music: tension (same as Part 1)",
+      "[17:43:34] Speech check: 2.5 words/s (end 3.1), 2 missing, 2 extra words",
+      "[17:46:00] AI review minor flags (not blocking): frame 11: garbled letters drawn inside the compass face; frame 12: body missing head",
+      "[17:46:00] AI review: {'hook': 6, 'visual_match': 5, 'polish': 5, 'accuracy': 6} verdict=hold problems=['Frame 12 depicts an anatomically broken headless hiker figure.', 'Frame 11 contains garbled text on the compass dial.', 'Frame 3 uses an abstract character unrelated to the beetle narration.']",
+      "[17:46:00] Quality check FAILED: Namib Beetle Drinks Water From Air (Part 2) -> ['voice speeds up at the end (2.4 -> 3.1 words/s)', 'AI review: visual_match 5/10, polish 5/10 (Frame 12 depicts an anatomically broken headless hiker figure.; Frame 11 contains garbled text on the compass dial.; Frame 3 uses an abstract character unrelated to the beetle narration.)']",
+      "[17:46:00] Repairing 'Namib Beetle Drinks Water From Air (Part 2)' (attempt 2): ['voice speeds up at the end (2.4 -> 3.1 words/s)', 'AI review: visual_match 5/10, polish 5/10 (Frame 12 depicts an anatomically broken headless hiker figure.; Frame 11 contains garbled text on the compass dial.; Frame 3 uses an abstract character unrelated to the beetle narration.)']",
+      "[17:48:59] 3 rejected shot scenes rewritten",
+      "[17:49:02] Voice: laptop Qwen3-TTS (Aiden), word timings matched 98% of the script",
+      "[17:49:02] Voice pauses tightened: 2 cut, 0.3s shorter",
+      "[17:52:21] Laptop AI video clips used for 12 of 17 shots",
+      "[17:52:21] Standalone pictures: 17 drawn for 17 shots, animated",
+      "[17:52:21] Music: tension (same as Part 1)",
+      "[17:53:27] Speech check: 2.5 words/s (end 3.1), 2 missing, 2 extra words",
+      "[17:56:38] AI review: {'hook': 7, 'visual_match': 7, 'polish': 7, 'accuracy': 7} verdict=post problems=[]",
+      "[17:56:38] Quality check FAILED: Namib Beetle Drinks Water From Air (Part 2) -> ['voice speeds up at the end (2.4 -> 3.1 words/s)']",
+      "[17:56:52] Posting: Namib Beetle Drinks Water From Air (Part 2)",
+      "[17:56:52] Buffer channels found: tiktok, instagram, youtube",
+      "[17:56:53]   tiktok: drafted (6b2573e56fd6c774bcbd0591)",
+      "[17:56:53]   youtube: drafted (6b2573e544cf8408dad73932)",
+      "[17:56:54]   instagram: drafted (6b2573e681f4f96425dcbe34)",
+      "[17:56:54] Shorts Autopilot run 2026-12-18 17:56 UTC\n• Namib Beetle Drinks Water From Air (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  held as draft: voice speeds up at the end (2.4 -> 3.1 words/s)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261218-1748-the-real-science-of-desert-survival-r2.mp4\nPaid pictures today: Cloudflare ~64,000 neurons (~$0.59), Pollinations ~$0.23",
+      "[17:56:55] Insights: 59 posts tracked; views by platform {'youtube': 106.0, 'tiktok': 5219.0, 'instagram': 1516.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 13}",
+      "[17:56:55] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[17:56:55] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[17:56:55] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[17:56:55] NOT PUBLISHED by Buffer: youtube 2026-12-16T01:54 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[17:57:00] Upkeep: YouTube retry 1: Parallel Universes: Did Physics Prove They Exist? (Part 1)"
     ]
   },
-  "standalone_count": 13,
+  "standalone_count": 14,
   "trends": {
     "date": "2026-12-18",
     "common": [
@@ -1131,7 +1374,7 @@
   "spend": {
     "date": "2026-12-18",
     "cf_neurons": 64000,
-    "poll_usd": 0.196
+    "poll_usd": 0.232
   },
   "planned": {
     "tiktok": {
@@ -2457,194 +2700,6 @@
         "text": "The shortest day does not have the earliest sunset. You will see exactly why your evenings start brightening weeks before the solstice arrives. Common sense says the earliest sunset and latest sunrise hug the shortest day. Reality splits them across three separate dates. The earliest sunset hits around early December at mid latitudes. The latest sunrise waits until early January to show its face. The actual shortest day sits stuck in the middle on the solstice. Earth's tilt and elliptical orbit together shove solar noon later each December morning. Their combined effect, the equation of time, shifts the true sun relative to our clocks. This shifting noon is the thief that steals evening light from the solstice. In December the true sun crosses the meridian before clock noon. By the solstice the gap narrows, so watch noon arrives after the sun peaks. The daily shift accumulates, pushing sunset later despite shrinking days. Meanwhile total daylight keeps shrinking until the very solstice. Your wall calendar and the actual sky run on different clocks. The earliest sunset is history while the shortest day is still future. Have you noticed the evening glow lingering longer even as the news declares the darkest day?"
       }
     ]
-  },
-  "part2_pending": {
-    "idea": {
-      "hook_text": "Drinking Water From Thin Air",
-      "sentences": [
-        {
-          "text": "This beetle drinks water straight from thin air.",
-          "shots": [
-            {
-              "words": "This beetle drinks water",
-              "scene": "A Namib beetle standing head-down on a desert sand dune",
-              "camera": "medium",
-              "fx": [
-                "dust"
-              ]
-            },
-            {
-              "words": "straight from thin air.",
-              "scene": "Morning sea mist washing over the beetle's dark shell",
-              "camera": "close-up",
-              "fx": []
-            }
-          ],
-          "visual": "beetle desert fog"
-        },
-        {
-          "text": "Its back has microscopic peaks that attract water, surrounded by waxy channels that repel it.",
-          "shots": [
-            {
-              "words": "Its back has microscopic peaks",
-              "scene": "Microscopic bumps covering the beetle's hardened shell catching morning light",
-              "camera": "macro",
-              "fx": []
-            },
-            {
-              "words": "that attract water, surrounded",
-              "scene": "Moisture droplets gathering and clinging to the micro-bump tips",
-              "camera": "extreme close-up",
-              "fx": []
-            },
-            {
-              "words": "by waxy channels that repel it.",
-              "scene": "Smooth waxy grooves between bumps pushing water away",
-              "camera": "close-up",
-              "fx": []
-            }
-          ],
-          "visual": "hydrophobic surface water"
-        },
-        {
-          "text": "Dense fog condenses into heavy beads until gravity pulls them loose.",
-          "shots": [
-            {
-              "words": "Dense fog condenses into",
-              "scene": "Ocean fog rolling over sand dunes and swarming the beetle",
-              "camera": "wide",
-              "fx": []
-            },
-            {
-              "words": "heavy beads until",
-              "scene": "A large water droplet swelling on top of a shell bump",
-              "camera": "extreme close-up",
-              "fx": []
-            },
-            {
-              "words": "gravity pulls them loose.",
-              "scene": "The heavy droplet breaking free from the peak",
-              "camera": "macro",
-              "fx": []
-            }
-          ],
-          "visual": "water bead rolling"
-        },
-        {
-          "text": "The droplets roll down slick channels straight into its mouth.",
-          "shots": [
-            {
-              "words": "The droplets roll down slick channels",
-              "scene": "Water droplets sliding rapidly along smooth grooves down the tilted beetle shell",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "straight into its mouth.",
-              "scene": "Droplets funneling into the beetle's waiting mouthparts",
-              "camera": "extreme close-up",
-              "fx": []
-            }
-          ],
-          "visual": "beetle drinking water"
-        },
-        {
-          "text": "Engineers now copy this geometry to create power-free fog nets for drought-stricken villages.",
-          "shots": [
-            {
-              "words": "Engineers now copy this geometry",
-              "scene": "An engineer examining a textured biomimetic sheet under laboratory light",
-              "camera": "medium",
-              "fx": []
-            },
-            {
-              "words": "to create power-free fog nets",
-              "scene": "A large woven mesh net trapping thick fog in a dry mountain valley",
-              "camera": "wide",
-              "fx": []
-            },
-            {
-              "words": "for drought-stricken villages.",
-              "scene": "Water trickling from the net pipe into a clean storage bucket",
-              "camera": "close-up",
-              "fx": []
-            }
-          ],
-          "visual": "fog collector net"
-        },
-        {
-          "text": "Nature never searches for water; it forces the passing wind to surrender it.",
-          "shots": [
-            {
-              "words": "Nature never searches for water;",
-              "scene": "Golden desert sand dunes stretching toward the horizon as mist clears",
-              "camera": "extreme wide",
-              "fx": []
-            },
-            {
-              "words": "it forces the passing wind to surrender it.",
-              "scene": "The beetle standing firm against desert wind gusts on a dune ridge",
-              "camera": "low angle",
-              "fx": [
-                "dust"
-              ]
-            }
-          ],
-          "visual": "desert wind dunes"
-        },
-        {
-          "text": "What other survival myth do you still believe would save you?",
-          "shots": [
-            {
-              "words": "What other survival myth",
-              "scene": "A vintage metal compass resting on sun-baked cracked earth",
-              "camera": "top-down",
-              "fx": []
-            },
-            {
-              "words": "do you still believe would save you?",
-              "scene": "Heat waves shimmering above an empty asphalt road vanishing into the desert",
-              "camera": "wide",
-              "fx": []
-            }
-          ],
-          "visual": "desert heat mirage"
-        }
-      ],
-      "title": "Namib Beetle Drinks Water From Air",
-      "caption": "Nature solved drought millions of years ago with zero electricity. Would you survive a week in the Namib?",
-      "hashtags": [
-        "biomimicry",
-        "desertbiology",
-        "engineeringnature",
-        "survivalscience"
-      ],
-      "platform_hashtags": {
-        "tiktok": [
-          "#desertlife",
-          "#biology",
-          "#scifireality",
-          "#sciencetok"
-        ],
-        "youtube": [
-          "#sciencefacts",
-          "#nature"
-        ],
-        "instagram": [
-          "#ecology",
-          "#naturefacts",
-          "#scienceexplained",
-          "#survivalfacts"
-        ]
-      },
-      "topic": "The Real Science of Desert Survival"
-    },
-    "ep": {
-      "name": "Desert Survival Deception",
-      "part": 2,
-      "of": 2,
-      "music": "tension"
-    }
   },
   "queue_used": [
     "Why the earliest sunset isn't on the shortest day"
