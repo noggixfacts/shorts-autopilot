@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-17T21:12Z",
+ "updated": "2026-12-18T02:27Z",
  "posts": [
+  {
+   "id": "6b2450334487d8c969fe9603",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-17T21:14",
+   "title": "The ground beneath you might be disappearing. Have you ever seen a sinkhole in person?",
+   "link": "https://tiktok.com/@noggix.facts/video/7720383840157437205",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-17T21:12"
+  },
+  {
+   "id": "6b24504a4487d8c969fea3e3",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-17T21:13",
+   "title": "Hollywood survival tricks could cost you your life. Here is how nature actually finds wate",
+   "link": "https://www.instagram.com/reel/DhEHc5CsxUo/",
+   "metrics": {},
+   "updated": "2026-12-17T21:12"
+  },
+  {
+   "id": "6b24503efe56bf747cc853c5",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-17T21:13",
+   "title": "Hollywood survival tricks could cost you your life. Here is how nature actually finds wate",
+   "link": "https://tiktok.com/@noggix.facts/video/7720383878942592274",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-17T21:12"
+  },
   {
    "id": "6b23ae46391948b0d006fb87",
    "platform": "youtube",
@@ -1323,6 +1371,46 @@
     "views": 106,
     "videos": 12
    }
+  },
+  {
+   "date": "2026-12-18",
+   "totals": {
+    "tiktok": {
+     "posts": 26,
+     "reactions": 102.0,
+     "comments": 0.0,
+     "engagementRate": 111.06,
+     "views": 5219.0,
+     "shares": 0.0,
+     "reach": 4383.0,
+     "totalTimeWatched": 771.5,
+     "averageTimeWatched": 194.08
+    },
+    "instagram": {
+     "posts": 17,
+     "reactions": 20.0,
+     "comments": 0.0,
+     "engagementRate": 90.5,
+     "views": 1249.0,
+     "shares": 2.0,
+     "saves": 5.0,
+     "totalTimeWatched": 147.5,
+     "averageTimeWatched": 136.99,
+     "reach": 1106.0
+    },
+    "youtube": {
+     "posts": 13,
+     "reactions": 3.0,
+     "comments": 0.0,
+     "engagementRate": 38.09,
+     "views": 106.0
+    }
+   },
+   "youtube_channel": {
+    "subscribers": 4,
+    "views": 106,
+    "videos": 12
+   }
   }
  ],
  "youtube_channel": {
@@ -1331,6 +1419,13 @@
   "videos": 12
  },
  "failed_posts": [
+  {
+   "id": "6b2499f04487d8c969180027",
+   "platform": "youtube",
+   "date": "2026-12-18T02:26",
+   "title": "He used a secret name. How does he know it? 😱",
+   "reason": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+  },
   {
    "id": "6b2450481944729d8889a5f2",
    "platform": "youtube",
