@@ -87,6 +87,15 @@ def _gemini(prompt: str, cfg: dict, temperature: float, images, search: bool):
             break
     if daily and daily >= len([m for m in models if f"gemini/{m}" not in _DEAD]) or \
             all(f"gemini/{m}" in _DEAD for m in models):
+        backup = os.environ.get("GEMINI_PRO_API_KEY", "").strip()
+        if backup and backup != key:
+            # Hamid's second Google project has its own free daily quota: switch to it (voice and pictures
+            # follow, as they read GEMINI_API_KEY) and give every model another chance
+            os.environ["GEMINI_API_KEY"] = backup
+            for m in models:
+                _DEAD.discard(f"gemini/{m}")
+            log("Gemini daily quota used up on the first key; switching to the backup key")
+            return _gemini(prompt, cfg, temperature, images, search)
         _GEMINI_OUT = True
         log("Gemini daily quota used up; using the other AI providers for the rest of this run")
     raise RuntimeError(f"Gemini: {last}")
