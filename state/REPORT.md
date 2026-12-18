@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 18 Dec 2026 02:27 UTC, written automatically after every run.
+Updated 18 Dec 2026 09:55 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -9,7 +9,7 @@ Updated 18 Dec 2026 02:27 UTC, written automatically after every run.
 ## Growth
 
 - **Tiktok**: 5,219 views (+0 in a day, +4,570 in a week), 102 likes (+79 in a week)
-- **Instagram**: 1,249 views (+0 in a day, +1,160 in a week), 20 likes (+11 in a week)
+- **Instagram**: 1,516 views (+267 in a day, +1,427 in a week), 21 likes (+12 in a week)
 - **Youtube**: 106 views (+0 in a day, +58 in a week), 3 likes (+0 in a week)
 - YouTube subscribers: 4
 
@@ -29,7 +29,6 @@ Updated 18 Dec 2026 02:27 UTC, written automatically after every run.
 - **Held**: Multiverse Theory: Are Other Versions of You Real? (Part 2) (12-16 19:17). voice speeds up at the end (2.0 -> 3.1 words/s)
 - **Held**: Earth Hole: Why You'd Never Survive (12-16 19:17). voice speeds up at the end (2.6 -> 3.2 words/s)
 - **Held**: Multiverse Theory: Are Other Versions of You Real? (Part 2) (12-16 17:43). voice speeds up at the end (1.6 -> 3.0 words/s)
-- **Posted**: Signal from Tomorrow Part 3: The Locked Door Stands Open (12-16 05:36)
 
 ## Best videos (views, all platforms)
 
@@ -41,4 +40,4 @@ Updated 18 Dec 2026 02:27 UTC, written automatically after every run.
 
 ## Upkeep this run
 
-- 6 replaced drafts removed from Buffer
+- YouTube retry 2: Car Safety Tech: 3 Millisecond Miracles
