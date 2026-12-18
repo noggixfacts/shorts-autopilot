@@ -1,0 +1,54 @@
+name: Kaggle video test
+# Hand-started test of free AI video on Kaggle's GPU: pushes kaggle/test/run.py as a private notebook,
+# waits for it, and saves its clips and results to the "kaggle-test" branch.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "run (push and wait) or fetch (collect an earlier run's output)"
+        default: run
+        type: choice
+        options: [run, fetch]
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Kaggle CLI
+        run: pip install -q "kaggle>=1.8"
+      - name: Push the notebook
+        if: inputs.mode == 'run'
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          mkdir -p /tmp/k && cp kaggle/test/run.py /tmp/k/
+          cat > /tmp/k/kernel-metadata.json <<'EOF'
+          {"id": "noggixfacts/noggix-video-test", "title": "noggix-video-test", "code_file": "run.py",
+           "language": "python", "kernel_type": "script", "is_private": true, "enable_gpu": true,
+           "enable_internet": true, "machine_shape": "NvidiaTeslaT4", "dataset_sources": [],
+           "competition_sources": [], "kernel_sources": []}
+          EOF
+          kaggle kernels push -p /tmp/k
+      - name: Wait for it
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          for i in $(seq 1 95); do
+            s=$(kaggle kernels status noggixfacts/noggix-video-test 2>&1 | tail -1)
+            echo "$(date -u +%H:%M) $s"
+            case "$s" in *complete*|*error*|*cancel*) break;; esac
+            sleep 60
+          done
+      - name: Collect output
+        env:
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          mkdir -p /tmp/out && kaggle kernels output noggixfacts/noggix-video-test -p /tmp/out || true
+          ls -la /tmp/out; cat /tmp/out/results.json || true
+          git config user.name "noggix-bot"; git config user.email "noggix-bot@users.noreply.github.com"
+          git checkout --orphan kaggle-test && git rm -rq --cached . && git clean -fdq -e /tmp
+          cp /tmp/out/*.json /tmp/out/*.mp4 /tmp/out/*.log . 2>/dev/null || true
+          git add -A && git commit -qm "Kaggle video test output" && git push -f origin kaggle-test
