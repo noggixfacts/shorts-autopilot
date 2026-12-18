@@ -31,7 +31,8 @@ jobs:
            "enable_internet": true, "machine_shape": "NvidiaTeslaT4", "dataset_sources": [],
            "competition_sources": [], "kernel_sources": []}
           EOF
-          kaggle kernels push -p /tmp/k
+          out=$(kaggle kernels push -p /tmp/k 2>&1); echo "$out"
+          case "$out" in *rror*|*"too new"*|*denied*) echo "::error::Kaggle refused the notebook: $out"; exit 1;; esac
       - name: Wait for it
         env:
           KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
