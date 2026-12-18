@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 17 Dec 2026 21:12 UTC, written automatically after every run.
+Updated 18 Dec 2026 02:27 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -8,13 +8,15 @@ Updated 17 Dec 2026 21:12 UTC, written automatically after every run.
 
 ## Growth
 
-- **Tiktok**: 5,219 views (+434 in a day, +5,119 in a week), 102 likes (+96 in a week)
-- **Instagram**: 1,249 views (+125 in a day, +1,216 in a week), 20 likes (+15 in a week)
-- **Youtube**: 106 views (+8 in a day, +64 in a week), 3 likes (+1 in a week)
+- **Tiktok**: 5,219 views (+0 in a day, +4,570 in a week), 102 likes (+79 in a week)
+- **Instagram**: 1,249 views (+0 in a day, +1,160 in a week), 20 likes (+11 in a week)
+- **Youtube**: 106 views (+0 in a day, +58 in a week), 3 likes (+0 in a week)
 - YouTube subscribers: 4
 
 ## Last 48 hours
 
+- **Held**: Can You Fall Through Earth? (12-18 02:27). AI review: visual_match 5/10, polish 5/10 (pictures don't match: 'GRAVITATIONAL FORCES CANCEL' shows A clear glass sphere floating in mid-air in a room.; '' sho
+- **Posted**: Signal from Tomorrow Part 4: He called my grandfather Tom (12-18 02:27). Not published on youtube
 - **Posted**: The Deadly Cactus Water Myth (Part 1) (12-17 21:12). Not published on youtube
 - **Posted**: Sinkholes: Why the earth swallows homes (12-17 21:12)
 - **Held**: Can You Fall Through Earth? (12-17 17:35). AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves)
@@ -28,8 +30,6 @@ Updated 17 Dec 2026 21:12 UTC, written automatically after every run.
 - **Held**: Earth Hole: Why You'd Never Survive (12-16 19:17). voice speeds up at the end (2.6 -> 3.2 words/s)
 - **Held**: Multiverse Theory: Are Other Versions of You Real? (Part 2) (12-16 17:43). voice speeds up at the end (1.6 -> 3.0 words/s)
 - **Posted**: Signal from Tomorrow Part 3: The Locked Door Stands Open (12-16 05:36)
-- **Posted**: Parallel Universes: Did Physics Prove They Exist? (Part 1) (12-16 01:55). Not published on youtube
-- **Posted**: Giant Squid: The Real Kraken Exists (12-15 21:37)
 
 ## Best videos (views, all platforms)
 
@@ -41,4 +41,4 @@ Updated 17 Dec 2026 21:12 UTC, written automatically after every run.
 
 ## Upkeep this run
 
-- 3 replaced drafts removed from Buffer
+- 6 replaced drafts removed from Buffer
