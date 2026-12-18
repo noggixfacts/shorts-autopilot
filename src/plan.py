@@ -154,7 +154,10 @@ def plan(cfg: dict, state: State) -> list[str]:
         report.append(f"tiktok: {planned['tiktok']['idea'].get('title', '')}")
     videos = [{"name": "standalone", "shots": shots_for(std["idea"], cfg)}]
     if planned.get("tiktok"):
-        videos.append({"name": "tiktok", "shots": shots_for(planned["tiktok"]["idea"], tiktok._cfg(cfg))})
+        tt = shots_for(planned["tiktok"]["idea"], tiktok._cfg(cfg))
+        for sh in tt:                      # the TikTok has ~30 shots: shorter clips (looped smoothly when
+            sh["frames"] = min(sh["frames"], 41)   # posted) let all three videos finish in one night
+        videos.append({"name": "tiktok", "shots": tt})
     try:
         ep_video = _plan_episode(cfg, state, planned, today, report)
     except Exception as e:  # noqa: BLE001
