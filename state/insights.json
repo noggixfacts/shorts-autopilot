@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-18T09:55Z",
+ "updated": "2026-12-18T17:56Z",
  "posts": [
+  {
+   "id": "6b2502fc56e670e556ca2019",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-18T09:55",
+   "title": "Why your car brakes before you blink. Share with someone who trusts their reflexes too muc",
+   "link": "https://www.youtube.com/shorts/Pbv1xQ7ppHw",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-18T09:56"
+  },
   {
    "id": "6b2499e6c0c7ba1de16f2d58",
    "platform": "tiktok",
@@ -1424,6 +1439,13 @@
   {
    "date": "2026-12-18",
    "totals": {
+    "youtube": {
+     "posts": 14,
+     "reactions": 3.0,
+     "comments": 0.0,
+     "engagementRate": 38.09,
+     "views": 106.0
+    },
     "tiktok": {
      "posts": 27,
      "reactions": 102.0,
@@ -1446,26 +1468,19 @@
      "totalTimeWatched": 179.64,
      "averageTimeWatched": 151.08,
      "reach": 1335.0
-    },
-    "youtube": {
-     "posts": 13,
-     "reactions": 3.0,
-     "comments": 0.0,
-     "engagementRate": 38.09,
-     "views": 106.0
     }
    },
    "youtube_channel": {
     "subscribers": 4,
     "views": 106,
-    "videos": 12
+    "videos": 13
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
   "views": 106,
-  "videos": 12
+  "videos": 13
  },
  "failed_posts": [
   {
@@ -1480,13 +1495,6 @@
    "platform": "youtube",
    "date": "2026-12-17T21:12",
    "title": "Hollywood survival tricks could cost you your life. Here is how nature actually finds wate",
-   "reason": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
-  },
-  {
-   "id": "6b241d59e535da71b75736b7",
-   "platform": "youtube",
-   "date": "2026-12-17T17:35",
-   "title": "Why your car brakes before you blink. Share with someone who trusts their reflexes too muc",
    "reason": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
   },
   {
