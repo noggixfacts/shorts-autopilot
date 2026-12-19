@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-18T21:33Z",
+ "updated": "2026-12-19T01:57Z",
  "posts": [
+  {
+   "id": "6b25a68454df89886e6466a3",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-18T21:34",
+   "title": "Why does the sun set earliest weeks before the shortest day? The answer involves a wobble ",
+   "link": "https://tiktok.com/@noggix.facts/video/7720760116735249671",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-18T21:32"
+  },
   {
    "id": "6b2502fc56e670e556ca2019",
    "platform": "youtube",
@@ -1475,6 +1494,46 @@
     "views": 106,
     "videos": 13
    }
+  },
+  {
+   "date": "2026-12-19",
+   "totals": {
+    "tiktok": {
+     "posts": 28,
+     "reactions": 102.0,
+     "comments": 0.0,
+     "engagementRate": 111.02,
+     "views": 5630.0,
+     "shares": 0.0,
+     "reach": 4890.0,
+     "totalTimeWatched": 824.73,
+     "averageTimeWatched": 213.5
+    },
+    "youtube": {
+     "posts": 14,
+     "reactions": 3.0,
+     "comments": 0.0,
+     "engagementRate": 38.09,
+     "views": 106.0
+    },
+    "instagram": {
+     "posts": 18,
+     "reactions": 22.0,
+     "comments": 0.0,
+     "engagementRate": 91.38,
+     "views": 1574.0,
+     "shares": 2.0,
+     "saves": 5.0,
+     "totalTimeWatched": 185.52,
+     "averageTimeWatched": 151.27,
+     "reach": 1386.0
+    }
+   },
+   "youtube_channel": {
+    "subscribers": 4,
+    "views": 106,
+    "videos": 13
+   }
   }
  ],
  "youtube_channel": {
@@ -1483,6 +1542,20 @@
   "videos": 13
  },
  "failed_posts": [
+  {
+   "id": "6b25e48b6bf2cf66f5e95bf4",
+   "platform": "youtube",
+   "date": "2026-12-19T01:57",
+   "title": "Nature solved drought millions of years ago with zero electricity. What animal adaptation ",
+   "reason": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+  },
+  {
+   "id": "6b25e474f769fff1151db160",
+   "platform": "youtube",
+   "date": "2026-12-19T01:57",
+   "title": "The second radio plays tonight's message — in Ivy's voice. She hasn't recorded it yet. Who",
+   "reason": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+  },
   {
    "id": "6b2573ea44cf8408dad73a50",
    "platform": "youtube",
