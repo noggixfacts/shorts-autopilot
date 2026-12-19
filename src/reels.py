@@ -1,0 +1,112 @@
+"""Posts finished reels Hamid makes himself (Gemini / Flow videos prepared by ReelPrep on the laptop).
+
+The laptop's "Prep Reels.bat" captions each video, adds the end card and pushes every reel not yet posted
+to the repo's `reels` branch (one force-pushed commit): <name>.mp4 + <name>.json (transcript, part, made).
+This mode posts the oldest one that isn't in the post log yet: an AI-written title, caption and
+per-platform hashtags from its transcript, hosted on the media branch and posted everywhere like any
+other video. One reel per run, so a batch dropped in at once goes out one a day.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import re
+import shutil
+import subprocess
+from pathlib import Path
+
+from . import host, llm, publish
+from .common import ROOT, State, log, slug
+
+BRANCH = "reels"
+
+
+def _fetch(dest: Path) -> list[Path]:
+    """Check out the reels branch's files into dest; [] if there is no branch yet."""
+    r = subprocess.run(["git", "fetch", "--depth", "1", "origin", f"+refs/heads/{BRANCH}:refs/remotes/origin/{BRANCH}"],
+                       cwd=ROOT, capture_output=True, text=True)
+    if r.returncode != 0:
+        log("Reels: no reels branch yet (nothing has been dropped in on the laptop)")
+        return []
+    dest.mkdir(parents=True, exist_ok=True)
+    tar = subprocess.run(["git", "archive", "--format=tar", f"origin/{BRANCH}"], cwd=ROOT, capture_output=True, check=True)
+    subprocess.run(["tar", "-x", "-C", str(dest)], input=tar.stdout, check=True)
+    return sorted(dest.glob("*.mp4"))
+
+
+def _meta(video: Path) -> dict:
+    try:
+        return json.loads(video.with_suffix(".json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _texts(meta: dict, name: str, cfg: dict) -> dict:
+    part = meta.get("part")
+    transcript = str(meta.get("transcript", ""))[:2500]
+    prompt = f"""You write the post text for a vertical short-video story on the channel "{cfg['channel']['name']}".
+Its voiceover says:
+\"\"\"{transcript or '(no voiceover)'}\"\"\"
+File name: {name}. {f'This is Part {part} of a multi-part story, ending on a cliffhanger.' if part else ''}
+
+Return JSON with:
+- "title": max 70 characters, a scroll-stopping hook built on the story's most surprising concrete detail{f', ending with " (Part {part})"' if part else ''}. No clickbait the video does not deliver.
+- "caption": 1-2 short sentences that tease the story without spoiling it. If the story contains a real-world fact or safety tip, include it plainly and accurately. {'End with: Part ' + str(int(part) + 1) + ' tomorrow.' if part else ''}
+- "hashtags": {{"youtube": [...], "tiktok": [...], "instagram": [...], "facebook": [...]}}, 3-5 tags each without "#", search-style and specific to this story (youtube includes "shorts"; tiktok includes "storytime").
+"""
+    try:
+        d = llm.ask_json(prompt, cfg, temperature=0.7)
+        if not isinstance(d, dict) or not d.get("title"):
+            raise ValueError("no title")
+        return d
+    except Exception as e:  # noqa: BLE001
+        log(f"Reels: AI post text failed ({e}); using the file name")
+        base = re.sub(r"\bready\b|\bpart\s*\d+\b|\d{4}-\d{2}-\d{2}(\s*\d{4})?", " ", name, flags=re.I)
+        title = re.sub(r"[\s_-]+", " ", base).strip().title()[:60] or "A Story You Need To See"
+        return {"title": title + (f" (Part {part})" if part else ""), "caption": "",
+                "hashtags": {"youtube": ["shorts", "story", "animation"], "tiktok": ["storytime", "animation"],
+                             "instagram": ["animatedshort", "story"], "facebook": ["story"]}}
+
+
+def run(cfg: dict, state: State, dry_run: bool = False) -> list[str]:
+    """Post the oldest reel not yet posted. Returns report lines."""
+    from .main import OUT, post_text        # main imports this module lazily; no import cycle at load
+    work = ROOT / "work" / "reels"
+    shutil.rmtree(work, ignore_errors=True)
+    videos = _fetch(work)
+    done = {p.get("reel") for p in state.data.get("posts", []) if p.get("kind") == "reel"}
+    todo = [v for v in videos if v.name not in done]
+    todo.sort(key=lambda v: (str(_meta(v).get("made", "")), v.name))
+    if not todo:
+        log(f"Reels: nothing new to post ({len(videos)} on the branch, all posted)")
+        return ["Reels: nothing new to post"]
+    video = todo[0]
+    meta = _meta(video)
+    d = _texts(meta, video.stem, cfg)
+    rcfg = cfg.get("reels", {})
+    short = {"kind": "reel", "title": str(d["title"])[:100], "caption": str(d.get("caption", "")),
+             "platform_hashtags": d.get("hashtags") or {}, "hashtags": [],
+             # AI video from Gemini/Flow can look realistic; the platforms ask for an AI label then
+             "ai_images": bool(rcfg.get("label_ai", True))}
+    pcfg = dict(cfg, label_cartoon_ai=bool(rcfg.get("label_ai", True)))
+    short["text"] = post_text(short, pcfg)
+    short["texts"] = {p: post_text(short, pcfg, p) for p in cfg["platforms"]}
+    OUT.mkdir(exist_ok=True)
+    dst = OUT / f"{dt.datetime.utcnow():%Y%m%d}-reel-{slug(short['title'])}.mp4"
+    shutil.copy2(video, dst)
+    log(f"Reels: posting {video.name} as \"{short['title']}\" ({len(todo) - 1} more waiting)")
+    if dry_run:
+        return [f"• (dry run) reel {video.name}: {short['title']}\n  {short['texts'].get('tiktok', '')[:200]}"]
+    url = host.publish([dst], cfg)[dst.name]
+    results = publish.post_everywhere(short, url, pcfg)
+    state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": "reel", "reel": video.name,
+                    "title": short["title"], "topic": short["title"], "file": dst.name, "results": results,
+                    "quality": "passed"})
+    ok = [p for p, r in results.items() if r.startswith("ok")]
+    bad = [p for p, r in results.items() if not r.startswith("ok")]
+    line = f"• {short['title']} (Gemini reel)\n  posted: {', '.join(ok) or 'none'}"
+    if bad:
+        line += f" | failed: {', '.join(bad)}"
+    if len(todo) > 1:
+        line += f"\n  {len(todo) - 1} more reel(s) waiting for the next days"
+    return [f"{line}\n  {url}"]

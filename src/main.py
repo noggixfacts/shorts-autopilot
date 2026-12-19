@@ -148,7 +148,7 @@ def quality_pass(s: dict, cfg: dict, work: Path, tries: int) -> tuple[dict, bool
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest", "insights", "plan"])
+    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest", "insights", "plan", "reels"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test", action="store_true",
                     help="practice run: quality-check and host the videos, but never post")
@@ -169,6 +169,22 @@ def main() -> int:
             url = host.publish([pic], cfg)[pic.name]
             log(f"Image test picture: {url}")
         return 0 if pic else 1
+
+    if args.mode == "reels":          # post one finished reel Hamid made in Gemini/Flow (laptop ReelPrep -> reels branch)
+        from . import reels
+        from .common import STATE_FILE
+        report = [f"Reels run {dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC"]
+        try:
+            report += reels.run(cfg, state, args.dry_run)
+        except Exception as e:  # noqa: BLE001
+            report.append(f"Reels: FAILED - {e}")
+            log(traceback.format_exc())
+        log("\n".join(report))
+        notify(report)
+        if not args.dry_run:
+            state.save()
+            host.save_file(STATE_FILE, "state/history.json", "Update history [skip ci]")
+        return 0
 
     if args.mode == "insights":       # only refresh the cross-platform numbers (no video, no AI calls)
         from . import insights

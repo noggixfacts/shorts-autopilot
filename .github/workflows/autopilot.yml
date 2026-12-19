@@ -8,6 +8,7 @@ on:
     - cron: "41 16 * * *"   # posts ~5pm London / noon New York
     - cron: "41 0 * * *"    # posts ~7:40pm New York / 11:40am Melbourne
     - cron: "11 20 * * *"   # TikTok-only 1-minute trend video, ~3:10pm New York / 7:10am Melbourne
+    - cron: "41 7 * * *"    # Gemini/Flow reel from the laptop's ReelPrep: one a day at ~6:41pm Sydney (summer)
     - cron: "31 8 * * *"    # plan (7:31pm Melbourne, after Gemini resets): next standalone, TikTok and episode, all animated by the laptop from 9pm
                             # Melbourne (9:31am summer / 8:31am winter); its clips are ready long before the 16:41 run
   push:
@@ -18,7 +19,7 @@ on:
         description: "What to make"
         type: choice
         default: auto
-        options: [auto, scratch, clip, story, tiktok, imagetest, motiontest, scripttest, llmtest, plan]
+        options: [auto, reels, scratch, clip, story, tiktok, imagetest, motiontest, scripttest, llmtest, plan]
       dry_run:
         description: "Make videos only (don't post)"
         type: boolean
@@ -109,6 +110,7 @@ jobs:
           if [ "${{ github.event.schedule }}" = "41 0 * * *" ]; then MODE=story; fi
           if [ "${{ github.event.schedule }}" = "11 20 * * *" ]; then MODE=tiktok; fi
           if [ "${{ github.event.schedule }}" = "31 8 * * *" ]; then MODE=plan; fi
+          if [ "${{ github.event.schedule }}" = "41 7 * * *" ]; then MODE=reels; fi
           if [ "${{ github.ref_name }}" = "test-run" ]; then MODE=$(cat .test-mode 2>/dev/null || echo story); ARGS_DRY="--dry-run --test"; fi
           ARGS="--mode $MODE"
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
