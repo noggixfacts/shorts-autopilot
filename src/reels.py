@@ -114,6 +114,10 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
     videos = _fetch(work)
     done = {p.get("reel") for p in state.data.get("posts", []) if p.get("kind") == "reel"}
     todo = [v for v in videos if v.name not in done and kind_of(v) == kind]
+    newest: dict[str, Path] = {}      # a remade video (same source file) replaces the older version
+    for v in sorted(todo, key=lambda x: str(_meta(x).get("made", ""))):
+        newest[str(_meta(v).get("source") or v.name)] = v
+    todo = list(newest.values())
     todo.sort(key=lambda v: (str(_meta(v).get("made", "")), v.name))
     if not todo:
         log(f"Reels: no {kind} reel waiting ({len(videos)} on the branch)")
