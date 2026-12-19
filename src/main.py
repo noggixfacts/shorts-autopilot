@@ -33,7 +33,7 @@ def facts_for(cfg: dict, video: dict) -> tuple[dict, dict, str]:
 
 def run_video(cfg: dict, vid: str, dry: bool, data_only: bool, state: State) -> None:
     video = dict(cfg["videos"][vid], id=vid)
-    today = dt.datetime.utcnow()
+    today = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
     if today.isoweekday() not in video.get("days", [1, 2, 3, 4, 5, 6, 7]):
         log(f"{vid}: not scheduled today (UTC weekday {today.isoweekday()})")
         return

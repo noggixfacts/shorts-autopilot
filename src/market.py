@@ -39,7 +39,7 @@ def _day(ts: float) -> str:
 
 
 def _closed(rows: list[dict]) -> list[dict]:
-    today = dt.datetime.utcnow().strftime("%Y-%m-%d")
+    today = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%d")
     rows = sorted({r["t"]: r for r in rows if r["t"] < today}.values(), key=lambda r: r["t"])
     return rows
 
@@ -47,7 +47,7 @@ def _closed(rows: list[dict]) -> list[dict]:
 # ---------------------------------------------------------------- crypto
 def _coinbase(sym: str, days: int) -> list[dict]:
     rows = []
-    end = dt.datetime.utcnow()
+    end = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
     while len(rows) < days:                     # 300 candles per request
         start = end - dt.timedelta(days=299)
         r = _get(f"https://api.exchange.coinbase.com/products/{sym}-USD/candles",

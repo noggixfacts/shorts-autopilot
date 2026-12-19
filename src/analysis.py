@@ -167,7 +167,7 @@ def analyse(asset: dict, rows: list[dict], source: str) -> dict:
                      + (f"; the next level below is {nxt}" if nxt else ""))
     f["watch"] = watch
     # gold trades Monday-Friday: over the weekend the latest candle is Friday's
-    f["stale"] = f["kind"] != "crypto" and (dt.datetime.utcnow().date() - dt.date.fromisoformat(y["t"])).days > 1
+    f["stale"] = f["kind"] != "crypto" and (dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).date() - dt.date.fromisoformat(y["t"])).days > 1
     f["_rows"] = rows
     return f
 

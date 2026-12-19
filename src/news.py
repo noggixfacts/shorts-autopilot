@@ -11,6 +11,9 @@ import requests
 
 from .common import log
 
+# listings, price-prediction bait and market-data pages are not news
+JUNK = re.compile(r"price prediction|predictions? market|live chart|market ?cap|price at \w+ \d|price today|"
+                  r"price, |\(\w+\) - \$|bold claim|to the moon|\bhow to buy\b|\bbest .* to buy\b", re.I)
 UA = {"User-Agent": "Mozilla/5.0 (market-recap-autopilot; news)"}
 CRYPTO_FEEDS = ["https://www.coindesk.com/arc/outboundfeeds/rss/", "https://cointelegraph.com/rss",
                 "https://decrypt.co/feed"]
@@ -51,7 +54,7 @@ def headlines(asset: dict, hours: int = 36, limit: int = 10) -> list[dict]:
         for it in _items(url):
             if it["time"] < since:
                 continue
-            if "news.google" not in url and not any(re.search(rf"\b{re.escape(w)}\b", it["title"].lower()) for w in words):
+            if not any(re.search(rf"\b{re.escape(w)}\b", it["title"].lower()) for w in words) or JUNK.search(it["title"]):
                 continue
             key = re.sub(r"[^a-z0-9]", "", it["title"].lower())[:60]
             if key in seen:

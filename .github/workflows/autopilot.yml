@@ -68,7 +68,7 @@ jobs:
           ARGS="--video $VIDEO"
           if [ "$MODE" = "test" ]; then ARGS="$ARGS --dry-run"; fi
           if [ "$MODE" = "data" ]; then ARGS="$ARGS --data-only"; fi
-          if [ "${{ github.ref_name }}" = "market-starter-test" ]; then ARGS="--video all --dry-run"; fi
+          if [ "${{ github.ref_name }}" = "market-starter-test" ]; then ARGS="--video all --data-only"; fi
           python -m src.main $ARGS 2>&1 | tee out-log.txt
       - name: Keep test results on the test branch
         if: always() && github.ref_name == 'market-starter-test'

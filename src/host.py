@@ -49,7 +49,7 @@ def _fit(p, max_mb: int = MAX_MB) -> None:
 def publish(paths: list[Path], cfg: dict) -> dict[str, str]:
     repo = env("GITHUB_REPOSITORY")
     keep = int(cfg.get("hosting", {}).get("keep_days", 14))
-    cutoff = (dt.datetime.utcnow() - dt.timedelta(days=keep)).strftime("%Y%m%d")
+    cutoff = (dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.timedelta(days=keep)).strftime("%Y%m%d")
 
     # Keep recent files already on the media branch.
     tree = []

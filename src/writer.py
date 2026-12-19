@@ -27,6 +27,9 @@ TODAY'S CHECKED FACTS (the only numbers you may use):
 YESTERDAY'S HEADLINES (the only news you may mention):
 {news}
 
+TIMING: the candles are for {day} (UTC). The viewer watches this the next day, so that day is "yesterday"
+(or say the weekday). Never call it "today". Headlines may be from after that day: say "since then" if so.
+
 Write a {min_words} to {max_words} word voiceover script (about {seconds} seconds) as JSON.
 Structure:
 1. HOOK (sentence 1, under 12 words): the single most striking fact of the day, with its number
@@ -107,7 +110,7 @@ def write(cfg: dict, video: dict, facts: list[dict], news: dict[str, list[dict]]
     prompt = PROMPT.format(channel=ch["name"], video_name=video["name"], topic=video.get("topic", "markets"),
                            facts=facts_text, news=news_text, min_words=video["min_words"], max_words=video["max_words"],
                            seconds=round(video["max_words"] / 2.4), closing=closing, extra=video.get("extra", ""),
-                           scenes=SCENES)
+                           scenes=SCENES, day=facts[0]["day"])
     allowed = facts_text + "\n" + news_text
     feedback = ""
     for attempt in range(3):
