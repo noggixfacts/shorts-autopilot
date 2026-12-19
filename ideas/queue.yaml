@@ -5,6 +5,34 @@
 # until: (optional) last day an idea is still timely.
 # format: single = one video, two = a two-parter (Part 1 ends on a cliffhanger).
 fact:
+# Dec 20: these angles are breaking out right now on small channels (vidIQ outliers); our own takes, our own facts.
+- topic: Why milk boils over the moment you look away
+  hook: Water just bubbles, but milk climbs out of the pot like it's escaping.
+  why: Milk proteins and fat form a skin on top that traps steam; the bubbles pile up under it and lift the foam.
+  payoff: Stir it or lay a wooden spoon across the pot and the skin breaks before the foam can climb.
+  format: single
+- topic: Why we throw salt on icy steps
+  hook: Salt doesn't melt ice by heating it; it tricks the ice into melting.
+  why: Salt dissolves into the thin film of water on ice and lowers its freezing point, so ice keeps melting below 0 C.
+  payoff: Below about minus 10 C ordinary salt barely works, which is why very cold cities switch to other chemicals.
+  format: single
+- topic: What really happens when a mosquito bites you
+  hook: A mosquito bite isn't one needle; it's six tiny tools working inside your skin.
+  why: Only females bite; their mouthparts include blades that saw, a tube that hunts for a blood vessel, and one that
+    pumps in saliva so your blood won't clot.
+  payoff: The itch is your immune system reacting to that saliva, not the hole itself.
+  format: single
+- topic: Why your rice cooker knows the exact moment rice is done
+  hook: Your rice cooker has no timer for "done"; it just waits for the water to vanish.
+  why: While water remains the pot can't get much hotter than 100 C; once it's absorbed the temperature jumps and a
+    magnet or sensor trips the switch.
+  payoff: It's a thermometer that cooks dinner by noticing when boiling stops.
+  format: single
+- topic: Why leftovers spoil faster on the counter than in the fridge
+  hook: The bacteria on your leftovers can double every 20 minutes on a warm counter.
+  why: Most food-spoiling and food-poisoning bacteria grow fastest between about 5 and 60 C; cold slows them to a crawl.
+  payoff: That's why food safety advice says get leftovers into the fridge within two hours.
+  format: single
 - topic: Why your stomach doesn't digest itself
   hook: Your stomach holds acid strong enough to eat through metal, yet it never melts itself.
   why: Its lining makes a thick protective mucus layer and constantly replaces its surface cells.
