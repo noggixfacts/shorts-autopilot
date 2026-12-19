@@ -30,7 +30,8 @@
     "Sinkholes",
     "Signal from Tomorrow ep 4",
     "Earliest Sunset vs Shortest Day",
-    "Signal from Tomorrow ep 5"
+    "Signal from Tomorrow ep 5",
+    "Pistol Shrimp Sonoluminescence Heat"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -779,6 +780,20 @@
       },
       "voice": "standard voice en-US-ChristopherNeural",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-19T17:27",
+      "kind": "scratch",
+      "title": "Pistol Shrimp: Bubble Hot As Sun Surface",
+      "topic": "Pistol Shrimp Sonoluminescence Heat",
+      "file": "20261219-1718-pistol-shrimp-sonoluminescence-heat-r1.mp4",
+      "results": {
+        "tiktok": "ok:6b26be4eba690c34a1e9db13",
+        "youtube": "ok:6b26be59544619e160adf7f9",
+        "instagram": "ok:6b26be5ac7a6e541bdd9d339"
+      },
+      "voice": "standard voice en-US-ChristopherNeural",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -821,65 +836,75 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-19T10:01",
-    "mode": "plan",
+    "time": "2026-12-19T17:27",
+    "mode": "auto",
     "dry_run": false,
     "errors": [],
     "report": [
-      "standalone (single): Pistol Shrimp: Bubble Hot As Sun Surface",
-      "tiktok: Airplane De-icing: How Planes Fight Ice in Mid-Air",
-      "episode 6: The Bell from Tomorrow",
-      "laptop job: 63 shots",
-      "YouTube retry 2: Parallel Universes: Did Physics Prove They Exist? (Part 1)"
+      "Shorts Autopilot run 2026-12-19 17:26 UTC",
+      "• Pistol Shrimp: Bubble Hot As Sun Surface (scratch)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261219-1718-pistol-shrimp-sonoluminescence-heat-r1.mp4",
+      "Paid pictures today: Cloudflare ~36,800 neurons (~$0.29), Pollinations ~$0.25"
+    ],
+    "insights": [
+      "instagram: 20 posts, reactions 23, comments 0, engagementRate 92.31, views 1719, shares 2, saves 5, totalTimeWatched 199.7, averageTimeWatched 162.15, reach 1515",
+      "tiktok: 30 posts, reactions 102, comments 0, engagementRate 111.02, views 5630, shares 0, reach 4890, totalTimeWatched 824.73, averageTimeWatched 213.5",
+      "youtube: 15 posts, reactions 3, comments 0, engagementRate 38.09, views 147",
+      "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
+      "top: tiktok 534 views - Shooting stars look peaceful, but physics calls them a 130,0",
+      "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
+      "top: tiktok 455 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
+      "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic",
+      "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
+      "NOT PUBLISHED: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
+      "NOT PUBLISHED: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)"
     ],
     "log": [
-      "[09:08:04] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:08:04] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30",
-      "[09:09:18] Gemini daily quota used up on the first key; switching to the backup key",
-      "[09:10:32] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[09:10:32] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[09:12:28] AI answer from groq",
-      "[09:12:28] Trends on YouTube Shorts (today's real trend data): ['Why rockets can launch at night without being seen', 'How the Moon will break three records this Christmas', 'Why a helicopter’s pilot seat doesn’t get cut by the rotor blades', 'What really happens when you shoot at a bent pipe?', 'The incredible survival powers of tardigrades (water bears)', 'Why a 60‑ton tank doesn’t sink in mud', 'Salt + Lemon + Green Chili: a safe kitchen volcano experiment', 'How SpaceX’s reusable rockets land themselves']",
-      "[09:12:28] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:13:57] AI answer from gemma",
-      "[09:13:57] Trends on TikTok (today's real trend data): ['The Physics of Rocket Launches', 'The Science of Moon Phases', 'Harvest Now, Decrypt Later (Quantum Cryptography)', 'The Legacy of Ah Meng the Panda', 'The Engineering of Ship Groundings', 'The Art and Tech of Ansel Adams', 'The Evolution of Digital Archives', 'The Cultural History of the Ramayana']",
-      "[09:13:57] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:16:26] AI answer from gemma",
-      "[09:16:26] Trends on Instagram Reels (today's real trend data): ['The Engineering of SpaceX Rockets', 'The Science of Moon Phases', 'Harvest Now, Decrypt Later: The Future of Privacy', 'Ah Meng: The Panda that Became a Cultural Icon', 'Ansel Adams and the Art of Early Photography', 'The Meteorology of Snow Storms', 'The Epic History of the Ramayana', 'Guyana: The Land of Many Waters']",
-      "[09:20:48] AI answer from groq",
-      "[09:20:48] Cross-platform picks: SpaceX rockets – how reusable boosters launch and land (YT 9/TT 8/IG 9); Moon phases – the hidden science behind the lunar cycle (YT 8/TT 8/IG 8); Harvest‑Now‑Decrypt‑Later – the future of quantum cryptography (YT 7/TT 9/IG 9); Ah Meng the panda – Singapore’s living diplomatic icon (YT 7/TT 9/IG 9); Tardigrades – the world’s toughest animal (YT 9/TT 8/IG 8); Why massive ships get stuck – the physics of ship grounding (YT 7/TT 9/IG 8)",
-      "[09:25:53] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
-      "[09:26:55] AI answer from groq",
-      "[09:26:55] Writers' room: 2 standalone drafts (groq, openrouter); judge picked openrouter (scores {1: 48.0, 2: 63.0}): Draft 2 has a stronger, specific hook, fully accurate science, clear escalation and a satisfying payoff that encourages viewers to stay and share.",
-      "[09:29:23] AI answer from gemma",
-      "[09:29:23] Editor pass applied (90 words). Hook: Could a tiny shrimp create a star?",
-      "[09:29:23] Topic queue: used \"The pistol shrimp's snap makes a bubble nearly as hot as the Sun's surface\"",
-      "[09:29:23] Topic queue: used \"How aeroplanes keep ice off their wings\"",
-      "[09:29:32] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Expecting ',' delimiter: line 112 column 7 (char 4113))",
-      "[09:31:41] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[09:41:14] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read)",
-      "[09:43:55] AI answer from gemma",
-      "[09:54:16] AI answer from openrouter",
-      "[09:54:16] TikTok fact-check: ok ",
-      "[09:54:24] Writers' room: groq's episode draft unusable",
-      "[09:59:32] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
-      "[09:59:32] Writers' room: only openrouter answered; using its episode",
-      "[09:59:32] Story: Signal from Tomorrow episode 6: The Bell from Tomorrow",
-      "[10:00:46] Saved a reference picture for tomas",
-      "[10:01:15] Planned episode 6: 18 first frames drawn for the laptop",
-      "[10:01:15] Planned: standalone (single): Pistol Shrimp: Bubble Hot As Sun Surface; tiktok: Airplane De-icing: How Planes Fight Ice in Mid-Air; episode 6: The Bell from Tomorrow; laptop job: 63 shots",
-      "[10:01:17] Insights: 64 posts tracked; views by platform {'instagram': 1714.0, 'tiktok': 5630.0, 'youtube': 147.0}; YouTube {'subscribers': 4, 'views': 146, 'videos': 13}",
-      "[10:01:17] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[10:01:17] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[10:01:17] NOT PUBLISHED by Buffer: youtube 2026-12-18T17:56 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[10:01:17] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[10:01:17] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[10:01:17] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[10:01:20] Buffer channels found: tiktok, instagram, youtube",
-      "[10:01:28] Upkeep: YouTube retry 2: Parallel Universes: Did Physics Prove They Exist? (Part 1)"
+      "[17:12:32] Using the planned standalone script (single): Pistol Shrimp: Bubble Hot As Sun Surface",
+      "[17:12:32] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[17:12:53] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:12:58] Gemini voice read its cues aloud (slow, slow); using the standard voice",
+      "[17:12:58] Voice: standard voice en-US-ChristopherNeural",
+      "[17:13:07] Voice pauses tightened: 11 cut, 6.2s shorter",
+      "[17:14:18] Depth model loaded",
+      "[17:15:02] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[17:15:15] Music: wonder (The script centers on scientific awe and the unbelievable natural power of a tiny creature generating temperatures nearly as hot as the sun.)",
+      "[17:16:17] Speech check: 3.1 words/s (end 3.2), 3 missing, 3 extra words",
+      "[17:18:23] AI review minor flags (not blocking): frame 10: garbled text drawn on floating sign",
+      "[17:18:23] AI review: {'hook': 6, 'visual_match': 6, 'polish': 5, 'accuracy': 6} verdict=hold problems=['Garbled nonsense text on sign in frame 10', 'Unrelated cartoon figure on beach in frame 5']",
+      "[17:18:23] Quality check FAILED: Pistol Shrimp: Bubble Hot As Sun Surface -> ['AI review: polish 5/10 (Garbled nonsense text on sign in frame 10; Unrelated cartoon figure on beach in frame 5)']",
+      "[17:18:23] Repairing 'Pistol Shrimp: Bubble Hot As Sun Surface' (attempt 1): ['AI review: polish 5/10 (Garbled nonsense text on sign in frame 10; Unrelated cartoon figure on beach in frame 5)']",
+      "[17:18:44] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:18:49] Gemini voice read its cues aloud (slow); using the standard voice",
+      "[17:18:49] Voice: standard voice en-US-ChristopherNeural",
+      "[17:18:50] Voice pauses tightened: 11 cut, 6.2s shorter",
+      "[17:19:51] Pollinations zimage: today's spending cap reached",
+      "[17:19:57] Pollinations zimage: today's spending cap reached",
+      "[17:19:57] Pollinations flux: today's spending cap reached",
+      "[17:19:59] Pollinations zimage: today's spending cap reached",
+      "[17:19:59] Pollinations flux: today's spending cap reached",
+      "[17:20:48] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[17:22:51] Music: wonder (The script focuses on scientific awe and the incredible natural phenomenon of a tiny creature generating sun-like temperatures.)",
+      "[17:23:58] Speech check: 3.1 words/s (end 3.2), 3 missing, 3 extra words",
+      "[17:26:22] AI review: {'hook': 6, 'visual_match': 6, 'polish': 6, 'accuracy': 6} verdict=post problems=[]",
+      "[17:26:22] Quality check passed: Pistol Shrimp: Bubble Hot As Sun Surface",
+      "[17:26:37] Posting: Pistol Shrimp: Bubble Hot As Sun Surface",
+      "[17:26:38] Buffer channels found: tiktok, instagram, youtube",
+      "[17:26:48]   tiktok: posted (6b26be4eba690c34a1e9db13)",
+      "[17:26:50]   youtube: posted (6b26be59544619e160adf7f9)",
+      "[17:27:00]   instagram: posted (6b26be5ac7a6e541bdd9d339)",
+      "[17:27:00] Shorts Autopilot run 2026-12-19 17:26 UTC\n• Pistol Shrimp: Bubble Hot As Sun Surface (scratch)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261219-1718-pistol-shrimp-sonoluminescence-heat-r1.mp4\nPaid pictures today: Cloudflare ~36,800 neurons (~$0.29), Pollinations ~$0.25",
+      "[17:27:01] Insights: 65 posts tracked; views by platform {'youtube': 147.0, 'instagram': 1719.0, 'tiktok': 5630.0}; YouTube {'subscribers': 4, 'views': 153, 'videos': 14}",
+      "[17:27:01] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[17:27:01] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[17:27:01] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[17:27:01] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[17:27:01] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[17:27:01] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     ]
   },
-  "standalone_count": 14,
+  "standalone_count": 15,
   "trends": {
     "date": "2026-12-19",
     "common": [
@@ -1221,220 +1246,10 @@
   },
   "spend": {
     "date": "2026-12-19",
-    "cf_neurons": 33600,
-    "poll_usd": 0.132
+    "cf_neurons": 36800,
+    "poll_usd": 0.25
   },
   "planned": {
-    "standalone": {
-      "kind": "single",
-      "idea": {
-        "topic": "Pistol Shrimp Sonoluminescence Heat",
-        "hook_text": "Shrimp creates miniature star",
-        "sentences": [
-          {
-            "text": "Could a tiny shrimp create a star?",
-            "shots": [
-              {
-                "words": "Could a tiny shrimp",
-                "scene": "A translucent pistol shrimp rests on white sand, one massive claw raised, sunlight filtering through clear blue water.",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "create a star?",
-                "scene": "The shrimp's claw snaps, and a pinpoint of blinding white light erupts in the dark water.",
-                "camera": "extreme close-up",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "pistol shrimp macro"
-          },
-          {
-            "text": "The pistol shrimp snaps its claw, tearing the water apart.",
-            "shots": [
-              {
-                "words": "The pistol shrimp snaps its claw,",
-                "scene": "The giant claw halves slam together with immense speed, creating a violent blur of motion.",
-                "camera": "close-up",
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "tearing the water apart.",
-                "scene": "A spherical void of air opens instantly where the claw tips met, expanding in slow motion.",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "shrimp claw snap"
-          },
-          {
-            "text": "This creates a vacuum bubble that collapses in a blinding flash.",
-            "shots": [
-              {
-                "words": "This creates a vacuum bubble",
-                "scene": "A perfectly round hollow cavity of air suspended in the deep blue ocean.",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "that collapses in a blinding flash.",
-                "scene": "The bubble implodes violently, triggering a brilliant white spark at the center point.",
-                "camera": "extreme close-up",
-                "fx": [
-                  "flicker",
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "sonoluminescence flash"
-          },
-          {
-            "text": "Watch the flash in slow-motion: it generates a crack louder than a gunshot.",
-            "shots": [
-              {
-                "words": "Watch the flash in slow-motion:",
-                "scene": "The white spark pulses and expands in extreme slow motion, lighting up the surrounding water.",
-                "camera": "extreme close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "it generates a crack louder than a gunshot.",
-                "scene": "A visible shockwave ripples outward, displacing sand and small shells on the seabed.",
-                "camera": "wide",
-                "fx": [
-                  "storm",
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "underwater shockwave"
-          },
-          {
-            "text": "Inside, temperatures hit 4,700 degrees Celsius—nearly as hot as the sun's surface.",
-            "shots": [
-              {
-                "words": "Inside, temperatures hit 4,700 degrees Celsius—",
-                "scene": "The center of the collapsing bubble glows with intense, white-hot plasma.",
-                "camera": "macro",
-                "fx": [
-                  "sparks",
-                  "flicker"
-                ]
-              },
-              {
-                "words": "nearly as hot as the sun's surface.",
-                "scene": "Split screen: the shrimp's plasma bubble on left, a churning solar surface on right.",
-                "camera": "medium",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "sun surface"
-          },
-          {
-            "text": "The shockwave stuns prey instantly, without using any venom.",
-            "shots": [
-              {
-                "words": "The shockwave stuns prey instantly,",
-                "scene": "A small fish swims by, the bubble flashes, and the fish freezes mid-swim, paralyzed.",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "without using any venom.",
-                "scene": "The shrimp quickly drags the motionless fish backward into its sandy burrow.",
-                "camera": "low angle",
-                "fx": []
-              }
-            ],
-            "visual": "shrimp hunting fish"
-          },
-          {
-            "text": "This lethal power fits in a claw smaller than your fingernail.",
-            "shots": [
-              {
-                "words": "This lethal power fits in a claw smaller than your fingernail.",
-                "scene": "A human fingertip rests beside the shrimp's claw for size comparison on a white surface.",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "shrimp claw finger"
-          },
-          {
-            "text": "Next time you hear ocean static, remember it's underwater gunfire.",
-            "shots": [
-              {
-                "words": "Next time you hear ocean static,",
-                "scene": "Rippling sound wave graphics spread across the dark surface of the ocean at night.",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "remember it's underwater gunfire.",
-                "scene": "Dozens of shrimp claws snap in rapid succession across a reef, creating tiny muzzle flashes.",
-                "camera": "extreme wide",
-                "fx": [
-                  "flicker",
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "coral reef shrimp"
-          },
-          {
-            "text": "What’s the strangest sound you’ve heard underwater?",
-            "shots": [
-              {
-                "words": "What’s the strangest sound you’ve heard underwater?",
-                "scene": "A scuba diver floats in a blue void, leaning in as if listening intently to the ocean.",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "scuba diver listening"
-          }
-        ],
-        "title": "Pistol Shrimp: Bubble Hot As Sun Surface",
-        "caption": "How does a shrimp make a bubble as hot as the sun? Send to someone who thinks the ocean is quiet.",
-        "hashtags": [
-          "PistolShrimp",
-          "Sonoluminescence",
-          "OceanFacts",
-          "MarineBiology",
-          "NatureScience"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "pistolshrimp",
-            "oceanfacts",
-            "sciencetok",
-            "learnontiktok"
-          ],
-          "youtube": [
-            "Shorts",
-            "MarineBiology"
-          ],
-          "instagram": [
-            "PistolShrimp",
-            "OceanLife",
-            "NatureFacts",
-            "ScienceReels"
-          ]
-        }
-      },
-      "ep": null,
-      "date": "2026-12-19T09:08"
-    },
     "tiktok": {
       "idea": {
         "topic": "Airplane De-icing",
