@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-19T01:57Z",
+ "updated": "2026-12-19T10:01Z",
  "posts": [
+  {
+   "id": "6b25e4766bf2cf66f5e9593f",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-19T02:00",
+   "title": "The second radio plays tonight's message — in Ivy's voice. She hasn't recorded it yet. Who",
+   "link": "https://www.instagram.com/reel/DhHM49xnFz1/",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 15,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 0.45,
+    "averageTimeWatched": 3.03,
+    "reach": 10
+   },
+   "updated": "2026-12-19T05:41"
+  },
+  {
+   "id": "6b25e4800f5247b3d5a64ead",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-19T01:59",
+   "title": "Nature solved drought millions of years ago with zero electricity. What animal adaptation ",
+   "link": "https://tiktok.com/@noggix.facts/video/7720828329195998485",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-19T01:57"
+  },
+  {
+   "id": "6b25e48df769fff1151db8f8",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-19T01:58",
+   "title": "Nature solved drought millions of years ago with zero electricity. What animal adaptation ",
+   "link": "https://www.instagram.com/reel/DhHM2AgBTNe/",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.95,
+    "views": 118,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 11.24,
+    "averageTimeWatched": 6.24,
+    "reach": 105
+   },
+   "updated": "2026-12-19T05:41"
+  },
+  {
+   "id": "6b25e46af769fff1151db001",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-19T01:58",
+   "title": "The second radio plays tonight's message — in Ivy's voice. She hasn't recorded it yet. Who",
+   "link": "https://tiktok.com/@noggix.facts/video/7720828246777957640",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-19T01:56"
+  },
   {
    "id": "6b25a68454df89886e6466a3",
    "platform": "tiktok",
@@ -31,9 +109,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0
+    "views": 40
    },
-   "updated": "2026-12-18T09:56"
+   "updated": "2026-12-19T07:25"
   },
   {
    "id": "6b2499e6c0c7ba1de16f2d58",
@@ -65,14 +143,14 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 61,
+    "views": 66,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 5.25,
-    "averageTimeWatched": 5.73,
-    "reach": 51
+    "totalTimeWatched": 5.57,
+    "averageTimeWatched": 5.67,
+    "reach": 55
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b2450334487d8c969fe9603",
@@ -103,15 +181,15 @@
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 0.88,
-    "views": 260,
+    "engagementRate": 0.87,
+    "views": 262,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 32.06,
-    "averageTimeWatched": 8.78,
-    "reach": 227
+    "totalTimeWatched": 32.14,
+    "averageTimeWatched": 8.72,
+    "reach": 229
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b24503efe56bf747cc853c5",
@@ -145,7 +223,7 @@
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-18T04:15"
+   "updated": "2026-12-19T07:25"
   },
   {
    "id": "6b230585d3b1d000f9e54339",
@@ -184,7 +262,7 @@
     "averageTimeWatched": 7.79,
     "reach": 112
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b23057a95c98ae7d4a07737",
@@ -223,7 +301,7 @@
     "averageTimeWatched": 8.04,
     "reach": 13
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b2223363bd148c2c9aedfb3",
@@ -257,7 +335,7 @@
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-18T04:15"
+   "updated": "2026-12-19T07:25"
   },
   {
    "id": "6b21ef63ff6a692064618519",
@@ -296,7 +374,7 @@
     "averageTimeWatched": 9.41,
     "reach": 120
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b21b30a14db818070104702",
@@ -335,7 +413,7 @@
     "averageTimeWatched": 8.09,
     "reach": 110
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b2182ec775bf43bef006e29",
@@ -374,7 +452,7 @@
     "averageTimeWatched": 10.37,
     "reach": 6
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b20a5f78f61f5c2da48cf61",
@@ -408,7 +486,7 @@
     "engagementRate": 0,
     "views": 1
    },
-   "updated": "2026-12-18T04:15"
+   "updated": "2026-12-19T07:25"
   },
   {
    "id": "6b20614295f1294aacdd3efb",
@@ -466,7 +544,7 @@
     "averageTimeWatched": 5.37,
     "reach": 121
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b2035c5877a81e6f1192baf",
@@ -481,7 +559,7 @@
     "engagementRate": 0,
     "views": 39
    },
-   "updated": "2026-12-18T04:15"
+   "updated": "2026-12-19T07:25"
   },
   {
    "id": "6b1f0b085764005428a04a26",
@@ -520,7 +598,7 @@
     "averageTimeWatched": 6.69,
     "reach": 105
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b1eda26bee0e9daaef58a11",
@@ -535,7 +613,7 @@
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-18T04:15"
+   "updated": "2026-12-19T07:25"
   },
   {
    "id": "6b1eda1ba50980c69c64de8a",
@@ -593,7 +671,7 @@
     "averageTimeWatched": 6.62,
     "reach": 107
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b1dbfc7466ad54a0790a797",
@@ -613,7 +691,7 @@
     "averageTimeWatched": 5.61,
     "reach": 117
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b1dbfba466ad54a0790a00d",
@@ -664,9 +742,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 2
+    "views": 3
    },
-   "updated": "2026-12-18T04:15"
+   "updated": "2026-12-19T07:25"
   },
   {
    "id": "6b1cb3656424bceeb2f24ac5",
@@ -686,7 +764,7 @@
     "averageTimeWatched": 8.99,
     "reach": 115
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b1cb358eb81417f37e6491e",
@@ -720,7 +798,7 @@
     "engagementRate": 0,
     "views": 9
    },
-   "updated": "2026-12-18T04:15"
+   "updated": "2026-12-19T07:25"
   },
   {
    "id": "6b1c6d602db604a508a3dee8",
@@ -759,7 +837,7 @@
     "averageTimeWatched": 7.84,
     "reach": 110
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b1c443e8f298016c6581939",
@@ -812,7 +890,7 @@
     "engagementRate": 0,
     "views": 5
    },
-   "updated": "2026-12-18T04:15"
+   "updated": "2026-12-19T07:25"
   },
   {
    "id": "6b1aee60469d3ea2d4f25223",
@@ -832,7 +910,7 @@
     "averageTimeWatched": 9.99,
     "reach": 16
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b1aee537ff66efb3694edb0",
@@ -866,7 +944,7 @@
     "engagementRate": 33.33,
     "views": 3
    },
-   "updated": "2026-12-18T04:15"
+   "updated": "2026-12-19T07:25"
   },
   {
    "id": "6b1a15931299f579c176757c",
@@ -905,7 +983,7 @@
     "averageTimeWatched": 11.15,
     "reach": 15
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b1a157b40c646cba9885942",
@@ -939,7 +1017,7 @@
     "engagementRate": 0,
     "views": 3
    },
-   "updated": "2026-12-18T04:15"
+   "updated": "2026-12-19T07:25"
   },
   {
    "id": "6b19d3a903c5bc798ebd84b7",
@@ -978,7 +1056,7 @@
     "averageTimeWatched": 19.71,
     "reach": 19
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b19d3b4658bb36a5f6a52a0",
@@ -993,7 +1071,7 @@
     "engagementRate": 0,
     "views": 2
    },
-   "updated": "2026-12-18T04:15"
+   "updated": "2026-12-19T07:25"
   },
   {
    "id": "6b1999dd5232f4ddc2aeddd7",
@@ -1076,7 +1154,7 @@
     "averageTimeWatched": 11.09,
     "reach": 22
    },
-   "updated": "2026-12-18T18:01"
+   "updated": "2026-12-19T05:41"
   },
   {
    "id": "6b165a3d85735df213a1b1eb",
@@ -1091,7 +1169,7 @@
     "engagementRate": 4.76,
     "views": 42
    },
-   "updated": "2026-12-18T04:15"
+   "updated": "2026-12-19T07:25"
   }
  ],
  "history": [
@@ -1498,8 +1576,20 @@
   {
    "date": "2026-12-19",
    "totals": {
+    "instagram": {
+     "posts": 20,
+     "reactions": 23.0,
+     "comments": 0.0,
+     "engagementRate": 92.32,
+     "views": 1714.0,
+     "shares": 2.0,
+     "saves": 5.0,
+     "totalTimeWatched": 197.61,
+     "averageTimeWatched": 160.42,
+     "reach": 1507.0
+    },
     "tiktok": {
-     "posts": 28,
+     "posts": 30,
      "reactions": 102.0,
      "comments": 0.0,
      "engagementRate": 111.02,
@@ -1514,31 +1604,19 @@
      "reactions": 3.0,
      "comments": 0.0,
      "engagementRate": 38.09,
-     "views": 106.0
-    },
-    "instagram": {
-     "posts": 18,
-     "reactions": 22.0,
-     "comments": 0.0,
-     "engagementRate": 91.38,
-     "views": 1574.0,
-     "shares": 2.0,
-     "saves": 5.0,
-     "totalTimeWatched": 185.52,
-     "averageTimeWatched": 151.27,
-     "reach": 1386.0
+     "views": 147.0
     }
    },
    "youtube_channel": {
     "subscribers": 4,
-    "views": 106,
+    "views": 146,
     "videos": 13
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 4,
-  "views": 106,
+  "views": 146,
   "videos": 13
  },
  "failed_posts": [
