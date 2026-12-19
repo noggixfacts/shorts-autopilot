@@ -7,7 +7,7 @@ on:
     # ReelPrep captions them and uploads them to the reels branch. The cloud no longer makes its own
     # standalone fact videos or series episodes (the old 16:41 standalone run is gone).
     - cron: "41 0 * * *"    # Gemini FACT reel: ~11:41am Melbourne / 7:41pm New York
-    - cron: "11 20 * * *"   # TikTok-only 1-minute trend video, ~3:10pm New York / 7:10am Melbourne
+    # - cron: "11 20 * * *" # TikTok-only 1-minute trend video: OFF since 20 Dec 2026 (Hamid's Gemini reels only)
     - cron: "41 7 * * *"    # Gemini STORY part (Part 1, Part 2...): ~6:41pm Melbourne / 2:41am New York
     - cron: "31 8 * * *"    # plan (7:31pm Melbourne, after Gemini resets): next standalone, TikTok and episode, all animated by the laptop from 9pm
                             # Melbourne (9:31am summer / 8:31am winter); its clips are ready long before the 16:41 run
