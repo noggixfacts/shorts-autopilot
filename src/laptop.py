@@ -51,8 +51,21 @@ def key(scene: str) -> str:
     return hashlib.sha1(str(scene).strip().encode()).hexdigest()[:14]
 
 
+def _enabled() -> bool:
+    """config.yaml laptop.enabled: false = never use the laptop's clips, pictures or voice (cloud only)."""
+    try:
+        import yaml
+        cfg = yaml.safe_load(Path("config.yaml").read_text(encoding="utf-8")) or {}
+        return bool((cfg.get("laptop") or {}).get("enabled", True))
+    except Exception:
+        return True
+
+
 def _fetch() -> bool:
     global _FETCHED
+    if _FETCHED is None and not _enabled():
+        _FETCHED = False
+        log("Laptop: switched off in config.yaml; everything is made in the cloud")
     if _FETCHED is None:
         r = subprocess.run(["git", "fetch", "--depth", "1", "origin", "+refs/heads/laptop:refs/remotes/origin/laptop"],
                            capture_output=True, text=True)

@@ -38,6 +38,12 @@ per_run:
 
 # true  = posts are saved as DRAFTS in Buffer (and Facebook) so you approve them.
 # false = posts go live automatically.
+
+# The laptop studio (Wan 2.2 AI video overnight). false = the cloud makes everything by itself:
+# FLUX.2 pictures animated with depth parallax, camera moves and scene effects, and the Gemini voice.
+laptop:
+  enabled: false
+
 review_mode: false
 
 # Every video is checked before posting (src/qc.py). A video that fails is saved as a
