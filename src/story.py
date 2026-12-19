@@ -43,7 +43,7 @@ makes the viewer follow for the next part.)
 
 Rules (these follow how the most-followed short-form series are written):
 - Follow the narration style, mysteries and rules in the bible exactly. Replace {{next}} with {next}.
-- 85 to 110 words in total, 8 to 11 short spoken sentences. Stick to this episode's planned beat;
+- 115 to 140 words in total, 10 to 13 short spoken sentences (about 50 to 60 seconds). Stick to this episode's planned beat;
   never use events, characters or answers planned for later episodes.
 - COLD OPEN, sentence 1 (first 2 seconds): the impossible or dangerous thing happening to the hero RIGHT NOW,
   in plain words a stranger with no backstory understands at once, under 12 words ("My dead radio just said my
@@ -54,7 +54,9 @@ Rules (these follow how the most-followed short-form series are written):
   object that needs explaining.
 - {recap_rule}
 - Escalate fast: every sentence raises the stakes or the mystery. Put ONE clear reversal (good news
-  turns bad, or a discovery changes the picture) around the middle. No filler, no scenery chatter.
+  turns bad, or a discovery changes the picture) around the middle, then a ticking clock (something
+  must happen before a time, tide, battery or air runs out) so the second half races. Include one short
+  quoted line from another character or the radio. No filler, no scenery chatter.
 - Exactly one real, well-established science fact, explained simply inside the story, never as a lecture.
 - Make viewers care: one honest feeling from the hero and one small warm or funny companion moment.
 - CLIFFHANGER: the second-to-last sentence is the cliffhanger from the planned beat (reveal, threat,
@@ -755,7 +757,7 @@ def remake(short: dict, problems: list[str], cfg: dict, workdir: Path, attempt: 
     ep = r["ep"]
     if script_problem(problems):
         ep = fix_script(ep, problems, cfg, keep=", the same plot beat, characters, sol number and continuity, "
-                                               "and the cliffhanger ending", length="85-110")
+                                               "and the cliffhanger ending", length="115-140")
     return build(b, int(r["n"]), ep, cfg, workdir, seed_shift=1000 * attempt, suffix=f"-r{attempt}")
 
 

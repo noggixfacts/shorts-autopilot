@@ -174,6 +174,8 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
     if short.get("kind") == "tiktok":       # TikTok-only videos must run over a minute (Creator Rewards)
         t = cfg.get("tiktok", {})
         lo, hi = t.get("min_seconds", 62), t.get("max_seconds", 110)
+    elif short.get("kind") == "story":      # series episodes run a little longer (Shorts and Reels allow 3 min)
+        hi = q.get("story_max_seconds", 80)
     if not lo <= total <= hi:
         problems.append(f"length {total:.0f}s (needs {lo}-{hi}s)")
     if not _has_audio(path):

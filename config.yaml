@@ -45,6 +45,7 @@ review_mode: false
 quality:
   min_seconds: 15
   max_seconds: 60
+  story_max_seconds: 80  # series episodes: 115-140 words, about 50-65 s with the end card
   ai_review: true        # Gemini looks at 5 frames and scores hook, visual match, polish, accuracy
   min_score: 6           # any score below this holds the video as a draft
   max_repairs: 2
@@ -213,7 +214,7 @@ story:
   # Workers Paid (Dec 2026): FLUX.2 klein 9b keeps the characters closer to the reference than 4b
   # (~$0.015 a picture). It is used only for shots with the character reference; 4b is its backup.
   cf_models: ["@cf/black-forest-labs/flux-2-klein-9b", "@cf/black-forest-labs/flux-2-klein-4b", "@cf/black-forest-labs/flux-1-schnell"]
-  cf_ref_only: ["flux-2-klein-9b"]
+  cf_ref_only: []            # the best model for every picture; the daily cap falls back to klein-4b
   use_gemini_images: false       # Gemini's free plan has no image quota
   max_repairs: 2                 # paid plan: a failing episode gets a second redraw (within the spend caps)
   voice:

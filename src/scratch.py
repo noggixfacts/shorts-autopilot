@@ -623,7 +623,7 @@ def _ai_parts(idea: dict, spans: list[tuple[float, float]], cfg: dict, job: Path
             except Exception as e:  # noqa: BLE001
                 log(f"Laptop clip {i} failed ({e}); animating its picture instead")
         try:
-            parts.append(motion.animate(img, frames, seg, cfg, i, motion.pick_fx(shot, line, keywords=False),
+            parts.append(motion.animate(img, frames, seg, cfg, i, motion.pick_fx(shot, line),
                                         last=(i == len(plan) - 1)))
         except Exception as e:  # noqa: BLE001
             log(f"Moving shot {i} failed ({e}); using a simple zoom")

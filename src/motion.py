@@ -23,10 +23,17 @@ import numpy as np
 from .common import log
 
 MODEL = Path(os.environ.get("DEPTH_MODEL", "~/.cache/noggix-models/depth_anything_v2_small.onnx")).expanduser()
-FX = ("dust", "storm", "stars", "flicker", "alarm", "smoke", "sparks")
+FX = ("dust", "storm", "stars", "flicker", "alarm", "smoke", "sparks", "rain", "snow", "bubbles", "mist", "glow")
 KEYWORDS = {
     "storm": ("storm", "wall of dust", "dust wall", "sandstorm", "gust", "whirlwind", "dust devil"),
-    "dust": ("dust", "sand", "wind", "outside", "outdoor", "surface", "crater", "rover", "footprint", "desert"),
+    "dust": ("dust", "sand", "crater", "rover", "desert"),
+    "rain": ("rain", "raindrop", "downpour", "thunderstorm", "puddle", "umbrella", "drizzle", "wet street"),
+    "snow": ("snow", "snowflake", "blizzard", "snowfall", "snowy"),
+    "bubbles": ("underwater", "under water", "seabed", "sea floor", "ocean floor", "deep sea", "diver", "diving",
+                "submarine", "bathysphere", "bubble", "reef", "aquarium", "fish tank", "trench"),
+    "mist": ("fog", "mist", "misty", "foggy", "haze", "hazy", "cloud bank", "frosty morning"),
+    "glow": ("glow", "glowing", "neon", "bioluminescen", "lantern", "lamp", "lighthouse", "candle", "sparkl",
+             "shimmer", "screen light", "fireplace", "fairy lights", "christmas lights"),
     "stars": ("night", "star", "space", "orbit", "milky way", "dark sky", "earth in the sky", "sky at"),
     "flicker": ("flicker", "power", "lights", "generator", "dim", "failing", "battery", "blackout", "dark hab"),
     "alarm": ("alarm", "warning", "alert", "red light", "emergency", "klaxon"),
@@ -115,7 +122,10 @@ class Particles:
             r = max(1, int(self.size * z))
             if self.streak:
                 L = self.streak * z
-                cv2.line(layer, (int(x - L), int(y - L * 0.08)), (int(x), int(y)), float(z), max(1, r // 2), cv2.LINE_AA)
+                vx, vy = float(self.wind), float(self.rise) or 0.08 * abs(float(self.wind))
+                n = math.hypot(vx, vy) or 1.0
+                cv2.line(layer, (int(x - L * vx / n), int(y - L * vy / n)), (int(x), int(y)), float(z),
+                         max(1, r // 2), cv2.LINE_AA)
             else:
                 cv2.circle(layer, (int(x), int(y)), r, float(z), -1, cv2.LINE_AA)
 
@@ -138,10 +148,25 @@ class Effects:
             self.haze = _noise(W, H, rng, int(90 * r))
         elif "dust" in self.fx:
             self.parts.append(Particles(110, W, H, rng, wind, dust_col, 0.45, 4))
+        elif "rain" in self.fx:                                        # falling streaks
+            self.parts.append(Particles(240, W, H, rng, wind * 0.35, np.array([0.95, 0.92, 0.88], np.float32), 0.32,
+                                        2, streak=34 * r, rise=1100 * r))
+        elif "snow" in self.fx:                                        # slow drifting flakes
+            self.parts.append(Particles(150, W, H, rng, wind * 0.3, np.array([1.0, 1.0, 1.0], np.float32), 0.6, 5,
+                                        rise=120 * r))
+        elif "bubbles" in self.fx:                                     # rising bubbles
+            self.parts.append(Particles(60, W, H, rng, wind * 0.05, np.array([1.0, 0.95, 0.8], np.float32), 0.4, 5,
+                                        rise=-150 * r))
         else:                                                         # a few floating motes on every shot
             self.parts.append(Particles(28, W, H, rng, wind * 0.25, np.array([0.85, 0.9, 1.0], np.float32), 0.22, 3))
         if "smoke" in self.fx:
             self.smoke = _noise(W, H, rng, int(120 * r))
+        if "mist" in self.fx:
+            self.mist = _noise(W, H, rng, int(160 * r))
+        if "glow" in self.fx:                                          # bright areas (lamps, glowing water) shimmer
+            g = cv2.cvtColor(src, cv2.COLOR_BGR2GRAY).astype(np.float32) / 255
+            self.glowm = cv2.GaussianBlur(np.clip((g - 0.55) / 0.45, 0, 1), (0, 0), 6)[:, :, None]
+            self.glown = _noise(W, H, rng, int(70 * r))
         if "sparks" in self.fx:
             g = cv2.GaussianBlur(cv2.cvtColor(src, cv2.COLOR_BGR2GRAY), (0, 0), 25)
             if depth is not None:                                     # sparks come from something near, not the sky
@@ -224,6 +249,16 @@ class Effects:
             grad = np.linspace(0.08, 0.42, self.H, dtype=np.float32)[:, None, None]
             a = grad * s
             f = f * (1 - a) + 0.62 * a
+        if "mist" in self.fx:                                          # fog drifting sideways, thicker low down
+            ox = int(t * 35 * self.r) % self.W
+            m = self.mist[: self.H, ox: ox + self.W][:, :, None]
+            grad = np.linspace(0.05, 0.3, self.H, dtype=np.float32)[:, None, None]
+            a = grad * m
+            f = f * (1 - a) + 0.8 * a
+        if "glow" in self.fx:
+            oy = int(t * 40 * self.r) % self.H
+            n = self.glown[oy: oy + self.H, : self.W][:, :, None]
+            f = f + self.glowm * (0.10 + 0.14 * n) * (0.75 + 0.25 * math.sin(2 * math.pi * 0.6 * t))
         self.layer[:] = 0
         for p in self.parts:
             p.step(dt)
@@ -272,7 +307,7 @@ def _ease(t):
 
 
 def animate(img_path: Path, frames: int, out: Path, cfg: dict, index: int, fx: list[str],
-            punch_after: float = 2.6, last: bool = False) -> Path:
+            punch_after: float = 2.0, last: bool = False) -> Path:
     v = cfg["video"]
     OW, OH, fps = v["width"], v["height"], v["fps"]
     # draw at 2/3 size (the pictures are only 768 px wide anyway) and let ffmpeg upscale: 2x faster
