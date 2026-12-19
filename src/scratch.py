@@ -336,7 +336,9 @@ def two_part_script(cfg: dict, state: State, avoid_extra: list[str] | None = Non
 
 def plan_standalone(cfg: dict, state: State) -> dict:
     """Write (not film) the next standalone the way make() would: a two-parter's Part 1 or a single video."""
-    q = topicq.next("fact", state)          # approved ideas first (ideas/queue.yaml); it decides the format
+    # the idea list (ideas/queue.yaml) on alternate days; on the others, today's live research picks a topic
+    # people are living or talking about right now
+    q = topicq.next("fact", state) if int(state.data.get("standalone_count", 0)) % 2 == 0 else None
     if q and q.get("format") == "two":
         raw = _checked_two_part(cfg, state, q)
         if raw:

@@ -26,7 +26,11 @@ def _items(kind: str) -> list[dict]:
 def next(kind: str, state) -> dict | None:  # noqa: A001
     used = set(state.data.get("queue_used") or [])
     recent = {str(t).lower() for t in state.recent_topics(200)}
+    import datetime as dt
+    today = dt.date.today().isoformat()
     for x in _items(kind):
+        if x.get("until") and str(x["until"]) < today:        # a seasonal idea whose moment has passed
+            continue
         if x["topic"] not in used and x["topic"].lower() not in recent:
             return dict(x, kind=kind)
     return None

@@ -43,15 +43,22 @@ that can win on ALL THREE. Below is this week's research for each platform, rese
 Topics we ALREADY covered (never repeat them):
 {avoid}
 
-Compare the platforms and pick the 6 best topics for us: ones trending (or rising) on more than one
-platform, or evergreen ones that match the formats and emotions working on all three, that fit our niche
-and can be told as true, verifiable, family-friendly stories with an original angle. Never pick anything
+Compare the platforms and pick the 6 best topics for us. What wins is what viewers can RELATE to:
+- At least 4 of the 6 must connect to people's daily lives or to what is happening right now: the hidden
+  science of something they did today (coffee, phone battery, sleep, cooking, traffic, cold weather,
+  shopping, scrolling), the season and upcoming days in season_and_calendar, a new technology or gadget
+  in the news, or a question many people are asking (the Reddit question lists, Google Trends, news).
+- Use news and social-media talk as a HOOK into the everyday science or tech behind it ("everyone's talking
+  about X; here's what's really happening"), never as news reporting.
+- The rest can be the strongest evergreen wonder topic with a link to the viewer's own life.
+Each must fit our niche and be told as a true, verifiable, family-friendly story with an original angle. Never pick anything
 that gives health, diet, medical, money, legal or political advice or tips, news of tragedies, or real
 private people: those break the channel's monetization rules even when they trend. For each, score its
 chances 1-10 on each platform, say the angle and the high-arousal emotion to aim for (awe, surprise,
-tension), and give 3 hashtags per platform. Also list the formats and hook styles working across all three.
+tension), say in "relatable" how it connects to the viewer's day or to this week, and give 3 hashtags
+per platform. Also list the formats and hook styles working across all three.
 Return JSON only:
-{{"common": [{{"topic": "...", "angle": "...", "emotion": "...", "format": "...", "hook": "a scroll-stopping first line",
+{{"common": [{{"topic": "...", "angle": "...", "relatable": "...", "emotion": "...", "format": "...", "hook": "a scroll-stopping first line",
    "scores": {{"youtube": 0, "tiktok": 0, "instagram": 0}}, "why": "why it works on each platform",
    "hashtags": {{"youtube": ["..."], "tiktok": ["..."], "instagram": ["..."]}}}}],
   "formats": ["..."], "hook_styles": ["..."], "platform_notes": {{"youtube": "...", "tiktok": "...", "instagram": "..."}}}}"""
@@ -132,7 +139,49 @@ def free_signals() -> dict:
                                                 for c in r.json()["data"]["children"]]
     except Exception as e:  # noqa: BLE001
         log(f"Reddit TIL unavailable: {str(e)[:80]}")
+    def rss(url, n):
+        try:
+            r = requests.get(url, headers=UA, timeout=30)
+            return [(it.findtext("title") or "").rsplit(" - ", 1)[0].strip()
+                    for it in ET.fromstring(r.content).iter("item")][:n]
+        except Exception as e:  # noqa: BLE001
+            log(f"Feed unavailable ({url[:60]}): {str(e)[:60]}")
+            return []
+    gn = "https://news.google.com/rss/headlines/section/topic/{}?hl=en-US&gl=US&ceid=US:en"
+    out["news_headlines_today"] = rss("https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en", 20)
+    out["science_news_today"] = rss(gn.format("SCIENCE"), 15)
+    out["technology_news_today"] = rss(gn.format("TECHNOLOGY"), 15)
+    for sub_, key in (("explainlikeimfive", "everyday_questions_people_ask_top_week"),
+                      ("NoStupidQuestions", "curious_questions_people_ask_top_week"),
+                      ("popular", "what_social_media_is_talking_about_today")):
+        try:
+            t_ = "week" if sub_ != "popular" else "day"
+            r = requests.get(f"https://www.reddit.com/r/{sub_}/top.json?t={t_}&limit=25", headers=UA, timeout=30)
+            out[key] = [f"{c['data']['title'][:140]} ({c['data']['score']:,} upvotes)" for c in r.json()["data"]["children"]]
+        except Exception as e:  # noqa: BLE001
+            log(f"Reddit {sub_} unavailable: {str(e)[:80]}")
+    out["season_and_calendar"] = season_context()
     log("Free trend signals: " + ", ".join(f"{k} {len(v)}" for k, v in out.items()))
+    return out
+
+
+DAYS = {(1, 1): "New Year's Day", (2, 14): "Valentine's Day", (3, 20): "March equinox", (4, 1): "April Fools' Day",
+        (4, 22): "Earth Day", (6, 21): "June solstice", (7, 20): "Moon landing anniversary", (9, 22): "September equinox",
+        (10, 31): "Halloween", (11, 11): "Remembrance Day", (12, 21): "December solstice", (12, 24): "Christmas Eve",
+        (12, 25): "Christmas Day", (12, 31): "New Year's Eve"}
+
+
+def season_context(today: dt.date | None = None) -> list[str]:
+    """What season it is for most viewers and which days are coming, so topics can match what people are living."""
+    d = today or dt.date.today()
+    north = {12: "winter", 1: "winter", 2: "winter", 3: "spring", 4: "spring", 5: "spring", 6: "summer", 7: "summer",
+             8: "summer", 9: "autumn", 10: "autumn", 11: "autumn"}[d.month]
+    south = {"winter": "summer", "summer": "winter", "spring": "autumn", "autumn": "spring"}[north]
+    out = [f"Today is {d:%A %d %B %Y}: {north} in the US, UK and Europe; {south} in Australia and the southern half."]
+    for i in range(0, 15):
+        x = d + dt.timedelta(days=i)
+        if (x.month, x.day) in DAYS:
+            out.append(f"{DAYS[(x.month, x.day)]} {'today' if i == 0 else f'in {i} days'} ({x:%d %b})")
     return out
 
 
@@ -226,7 +275,7 @@ def brief(t: dict, used: list[str] | None = None) -> str:
     lines = ["TODAY'S CROSS-PLATFORM TREND RESEARCH (each platform researched separately, then merged):"]
     for c in picks:
         s = c.get("scores", {})
-        lines.append(f'- {c["topic"]} | angle: {c.get("angle", "")} | emotion: {c.get("emotion", "")} | '
+        lines.append(f'- {c["topic"]} | angle: {c.get("angle", "")} | relatable: {c.get("relatable", "")} | emotion: {c.get("emotion", "")} | '
                      f'format: {c.get("format", "")} | hook idea: {c.get("hook", "")} | chances YT {s.get("youtube")}, '
                      f'TikTok {s.get("tiktok")}, IG {s.get("instagram")} | hashtags {json.dumps(c.get("hashtags", {}))}')
     if t.get("formats"):

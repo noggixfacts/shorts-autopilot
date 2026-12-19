@@ -11,6 +11,10 @@ channel:
   language: "English"
   # Recurring themes the AI rotates through so videos don't repeat. Add or remove freely.
   content_pillars:
+    - "the hidden science of your daily routine (morning coffee, phone, sleep, cooking, commuting, shopping, scrolling)"
+    - "what this season and the days ahead are really doing to you and the world around you"
+    - "the new technology, gadgets and AI everyone is talking about this week, explained simply"
+    - "the surprising answers to questions people ask every day"
     - "mind-blowing facts most people don't know"
     - "how the human brain and psychology trick us"
     - "strange facts about space and the universe"

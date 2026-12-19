@@ -60,7 +60,10 @@ VIRAL_RULES = """WHAT MAKES THIS GO VIRAL (follow all of it):
 - RETENTION (they must watch to the very last second): never let a sentence feel like an ending until the
   real end. Stack open loops: each answer opens a new, bigger question ("...but that wasn't the strangest
   part."). Put the most surprising image or reveal in the final 3 seconds, not the middle. No wind-down,
-  no recap, no moral at the end. Every 2-3 seconds something new must happen on screen."""
+  no recap, no moral at the end. Every 2-3 seconds something new must happen on screen.
+- Make it about the viewer: within the first 5 seconds tie the topic to something they do, see or feel in
+  their own day, this season or this week ("every time you charge your phone...", "that cold-morning fog
+  on your window..."), so the fact feels personal, not like a textbook."""
 
 JUDGE = """You are the head of a viral short-video writers' room. Several writers drafted the same video.
 Score each draft from 1 to 10 on: stop_power (would the first 2 seconds stop a scroll?), curiosity
