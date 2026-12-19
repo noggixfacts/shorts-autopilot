@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 19 Dec 2026 17:27 UTC, written automatically after every run.
+Updated 19 Dec 2026 20:58 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -8,13 +8,14 @@ Updated 19 Dec 2026 17:27 UTC, written automatically after every run.
 
 ## Growth
 
-- **Tiktok**: 5,630 views (+0 in a day, +4,180 in a week), 102 likes (+58 in a week)
+- **Tiktok**: 6,140 views (+510 in a day, +4,690 in a week), 114 likes (+70 in a week)
 - **Instagram**: 1,719 views (+145 in a day, +1,458 in a week), 23 likes (+9 in a week)
 - **Youtube**: 147 views (+41 in a day, +93 in a week), 3 likes (+0 in a week)
 - YouTube subscribers: 4
 
 ## Last 48 hours
 
+- **Posted**: Airplane De-icing: How Planes Fight Ice in Mid-Air (12-19 20:58)
 - **Posted**: Pistol Shrimp: Bubble Hot As Sun Surface (12-19 17:27). Not published on youtube
 - **Posted**: Namib Beetle Drinks Water From Air (Part 2) (12-19 01:57). Not published on youtube
 - **Posted**: Signal from Tomorrow Part 5: I'm the One Sending the Warnings (12-19 01:57). Not published on youtube
@@ -25,7 +26,6 @@ Updated 19 Dec 2026 17:27 UTC, written automatically after every run.
 - **Posted**: Signal from Tomorrow Part 4: He called my grandfather Tom (12-18 02:27). Not published on youtube
 - **Posted**: The Deadly Cactus Water Myth (Part 1) (12-17 21:12). Not published on youtube
 - **Posted**: Sinkholes: Why the earth swallows homes (12-17 21:12)
-- **Held**: Can You Fall Through Earth? (12-17 17:35). AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves)
 
 ## Best videos (views, all platforms)
 
@@ -33,4 +33,4 @@ Updated 19 Dec 2026 17:27 UTC, written automatically after every run.
 - 657: [Shooting stars look peaceful, but physics calls them a 130,000 mph atm](https://www.instagram.com/reel/Dg0ZqLRoX5s/)
 - 554: [How a small anchor actually stops a 200,000-ton cargo ship. Did you th](https://www.tiktok.com/@noggix.facts/video/7718536089601871111?utm_campaign=tt4d_open_api&utm_source=7103819247981182978)
 - 479: [Strasbourg's 1518 'cure' was to let them dance even more. Could stress](https://www.instagram.com/reel/DgxytQ5xpl2/)
-- 455: [Hollywood survival tricks could cost you your life. Here is how nature](https://www.instagram.com/reel/DhEHc5CsxUo/)
+- 457: [Hollywood survival tricks could cost you your life. Here is how nature](https://www.instagram.com/reel/DhEHc5CsxUo/)
