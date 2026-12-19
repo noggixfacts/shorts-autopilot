@@ -29,7 +29,8 @@
     "The Theoretical Physics of the Multiverse",
     "Sinkholes",
     "Signal from Tomorrow ep 4",
-    "Earliest Sunset vs Shortest Day"
+    "Earliest Sunset vs Shortest Day",
+    "Signal from Tomorrow ep 5"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -748,7 +749,36 @@
         "voice speeds up at the end (2.4 -> 3.1 words/s)",
         "AI review red flag (visual_match): frame 9: a recognisable existing cartoon character or mascot style that is unrelated to the topic",
         "AI review: verdict hold (Frame 9 features a generic cartoon character that is completely unrelated to the topic of 'villages' or desert survival.; AI artifacts like fingerprint patterns appear on objects in frames 5, 10, and 11.)"
-      ]
+      ],
+      "drafts_removed": true
+    },
+    {
+      "date": "2026-12-19T01:57",
+      "kind": "story",
+      "title": "Signal from Tomorrow Part 5: I'm the One Sending the Warnings",
+      "topic": "Signal from Tomorrow ep 5",
+      "file": "20261219-0137-signal-from-tomorrow-ep005.mp4",
+      "results": {
+        "tiktok": "ok:6b25e46af769fff1151db001",
+        "youtube": "ok:6b25e474f769fff1151db160",
+        "instagram": "ok:6b25e4766bf2cf66f5e9593f"
+      },
+      "voice": "standard voice en-US-AvaNeural",
+      "quality": "passed"
+    },
+    {
+      "date": "2026-12-19T01:57",
+      "kind": "scratch",
+      "title": "Namib Beetle Drinks Water From Air (Part 2)",
+      "topic": "The Real Science of Desert Survival",
+      "file": "20261219-0145-the-real-science-of-desert-survival-r4.mp4",
+      "results": {
+        "tiktok": "ok:6b25e4800f5247b3d5a64ead",
+        "youtube": "ok:6b25e48b6bf2cf66f5e95bf4",
+        "instagram": "ok:6b25e48df769fff1151db8f8"
+      },
+      "voice": "standard voice en-US-ChristopherNeural",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -763,8 +793,8 @@
       ]
     },
     "signal-from-tomorrow": {
-      "episode": 4,
-      "sol": 4,
+      "episode": 5,
+      "sol": 5,
       "recaps": [
         [
           1,
@@ -781,396 +811,88 @@
         [
           4,
           "Ivy finds glowing bare footprints leading to her door at 3:07 a.m. while the sea blazes with bioluminescence. Down at the jetty, fisherman Callum arrives and shocks her by calling her missing grandfather 'Tom' — a secret name only family used."
+        ],
+        [
+          5,
+          "Ivy discovers a hidden cellar containing a second identical radio playing tonight's warning in her voice — proving she herself sends the messages from the future. The tape advances to a new command: don't trust the light."
         ]
       ]
     }
   },
-  "held": [
-    {
-      "title": "Namib Beetle Drinks Water From Air (Part 2)",
-      "tries": 1,
-      "recipe": {
-        "kind": "scratch",
-        "idea": {
-          "hook_text": "This bug never searches for water",
-          "sentences": [
-            {
-              "text": "This beetle drinks water straight from thin air.",
-              "shots": [
-                {
-                  "words": "This beetle drinks water",
-                  "scene": "A Namib beetle standing head-down on a desert sand dune",
-                  "camera": "medium",
-                  "fx": [
-                    "dust"
-                  ]
-                },
-                {
-                  "words": "straight from thin air.",
-                  "scene": "Morning sea mist washing over the beetle's dark shell",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "beetle desert fog"
-            },
-            {
-              "text": "Its back has microscopic peaks that attract water, surrounded by waxy channels that repel it.",
-              "shots": [
-                {
-                  "words": "Its back has microscopic peaks",
-                  "scene": "Microscopic bumps covering the beetle's hardened shell catching morning light",
-                  "camera": "macro",
-                  "fx": []
-                },
-                {
-                  "words": "that attract water, surrounded",
-                  "scene": "Moisture droplets gathering and clinging to the micro-bump tips",
-                  "camera": "extreme close-up",
-                  "fx": []
-                },
-                {
-                  "words": "by waxy channels that repel it.",
-                  "scene": "Smooth waxy troughs between the bumps repelling moisture as droplets bead up",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "hydrophobic surface water"
-            },
-            {
-              "text": "Dense fog condenses into heavy beads until gravity pulls them loose.",
-              "shots": [
-                {
-                  "words": "Dense fog condenses into",
-                  "scene": "Ocean fog rolling over sand dunes and swarming the beetle",
-                  "camera": "wide",
-                  "fx": []
-                },
-                {
-                  "words": "heavy beads until",
-                  "scene": "A large water droplet swelling on top of a shell bump",
-                  "camera": "extreme close-up",
-                  "fx": []
-                },
-                {
-                  "words": "gravity pulls them loose.",
-                  "scene": "The heavy water droplet releasing from the bump and beginning to roll downward",
-                  "camera": "macro",
-                  "fx": []
-                }
-              ],
-              "visual": "water bead rolling"
-            },
-            {
-              "text": "The droplets roll down slick channels straight into its mouth.",
-              "shots": [
-                {
-                  "words": "The droplets roll down slick channels",
-                  "scene": "Water droplets sliding rapidly along smooth grooves down the tilted beetle shell",
-                  "camera": "close-up",
-                  "fx": []
-                },
-                {
-                  "words": "straight into its mouth.",
-                  "scene": "Droplets funneling into the beetle's waiting mouthparts",
-                  "camera": "extreme close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "beetle drinking water"
-            },
-            {
-              "text": "Engineers now copy this geometry to create power-free fog nets for drought-stricken villages.",
-              "shots": [
-                {
-                  "words": "Engineers now copy this geometry",
-                  "scene": "An engineer examining a textured biomimetic sheet under laboratory light",
-                  "camera": "medium",
-                  "fx": []
-                },
-                {
-                  "words": "to create power-free fog nets",
-                  "scene": "A large woven mesh net trapping thick fog in a dry mountain valley",
-                  "camera": "wide",
-                  "fx": []
-                },
-                {
-                  "words": "for drought-stricken villages.",
-                  "scene": "Water trickling from the net pipe into a clean storage bucket",
-                  "camera": "close-up",
-                  "fx": []
-                }
-              ],
-              "visual": "fog collector net"
-            },
-            {
-              "text": "Nature never searches for water; it forces the passing wind to surrender it.",
-              "shots": [
-                {
-                  "words": "Nature never searches for water;",
-                  "scene": "Golden desert sand dunes stretching toward the horizon as mist clears",
-                  "camera": "extreme wide",
-                  "fx": []
-                },
-                {
-                  "words": "it forces the passing wind to surrender it.",
-                  "scene": "The black beetle standing firm facing into desert wind gusts on a dune crest",
-                  "camera": "low angle",
-                  "fx": [
-                    "dust"
-                  ]
-                }
-              ],
-              "visual": "desert wind dunes"
-            },
-            {
-              "text": "What other survival myth do you still believe would save you?",
-              "shots": [
-                {
-                  "words": "What other survival myth",
-                  "scene": "An empty metal canteen lying discarded on dry, sun-baked cracked earth",
-                  "camera": "top-down",
-                  "fx": []
-                },
-                {
-                  "words": "do you still believe would save you?",
-                  "scene": "A first-person view of two hands holding up an empty canteen toward a distant desert heat mirage",
-                  "camera": "wide",
-                  "fx": []
-                }
-              ],
-              "visual": "desert heat mirage"
-            }
-          ],
-          "title": "Namib Beetle Drinks Water From Air",
-          "caption": "Nature solved drought millions of years ago with zero electricity. Would you survive a week in the Namib?",
-          "hashtags": [
-            "biomimicry",
-            "desertbiology",
-            "engineeringnature",
-            "survivalscience"
-          ],
-          "platform_hashtags": {
-            "tiktok": [
-              "#desertlife",
-              "#biology",
-              "#scifireality",
-              "#sciencetok"
-            ],
-            "youtube": [
-              "#sciencefacts",
-              "#nature"
-            ],
-            "instagram": [
-              "#ecology",
-              "#naturefacts",
-              "#scienceexplained",
-              "#survivalfacts"
-            ]
-          },
-          "topic": "The Real Science of Desert Survival",
-          "hook_checked": true
-        },
-        "ep": {
-          "name": "Desert Survival Deception",
-          "part": 2,
-          "of": 2,
-          "music": "tension"
-        },
-        "used": [],
-        "seed_shift": 7000
-      },
-      "problems": [
-        "voice speeds up at the end (2.4 -> 3.1 words/s)",
-        "AI review red flag (visual_match): frame 9: a recognisable existing cartoon character or mascot style that is unrelated to the topic",
-        "AI review: verdict hold (Frame 9 features a generic cartoon character that is completely unrelated to the topic of 'villages' or desert survival.; AI artifacts like fingerprint patterns appear on objects in frames 5, 10, and 11.)"
-      ],
-      "bad_scenes": [
-        "Water trickling from the net pipe into a clean storage bucket",
-        "The black beetle standing firm facing into desert wind gusts on a dune crest",
-        "An empty metal canteen lying discarded on dry, sun-baked cracked earth"
-      ],
-      "date": "2026-12-18T21:33"
-    }
-  ],
+  "held": [],
   "last_run": {
-    "time": "2026-12-18T21:33",
-    "mode": "tiktok",
+    "time": "2026-12-19T01:57",
+    "mode": "story",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-18 21:29 UTC",
-      "• Why Earliest Sunset Isn't Shortest Day (tiktok)\n  posted: tiktok\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261218-2059-earliest-sunset-vs-shortest-day-tiktok-r1.mp4",
-      "• Namib Beetle Drinks Water From Air (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  held as draft: voice speeds up at the end (2.4 -> 3.1 words/s); AI review red flag (visual_match): frame 9: a recognisable existing cartoon character or mascot style that is unrelated to the topic; AI review: verdict hold (Frame 9 features a generic cartoon character that is completely unrelated to the topic of 'villages' or desert survival.; AI artifacts like fingerprint patterns appear on objects in frames 5, 10, and 11.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261218-2121-the-real-science-of-desert-survival-r1.mp4",
-      "Paid pictures today: Cloudflare ~74,000 neurons (~$0.70), Pollinations ~$0.25",
+      "Shorts Autopilot run 2026-12-19 01:56 UTC",
+      "• Signal from Tomorrow Part 5: I'm the One Sending the Warnings (story)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-AvaNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261219-0137-signal-from-tomorrow-ep005.mp4",
+      "• Namib Beetle Drinks Water From Air (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-ChristopherNeural\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261219-0145-the-real-science-of-desert-survival-r4.mp4",
+      "Paid pictures today: Cloudflare ~20,800 neurons (~$0.12), Pollinations ~$0.09",
       "3 replaced drafts removed from Buffer"
     ],
     "insights": [
       "instagram: 18 posts, reactions 22, comments 0, engagementRate 91.38, views 1574, shares 2, saves 5, totalTimeWatched 185.52, averageTimeWatched 151.27, reach 1386",
-      "tiktok: 27 posts, reactions 102, comments 0, engagementRate 111.02, views 5630, shares 0, reach 4890, totalTimeWatched 824.73, averageTimeWatched 213.5",
+      "tiktok: 28 posts, reactions 102, comments 0, engagementRate 111.02, views 5630, shares 0, reach 4890, totalTimeWatched 824.73, averageTimeWatched 213.5",
       "youtube: 14 posts, reactions 3, comments 0, engagementRate 38.09, views 106",
       "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
       "top: tiktok 534 views - Shooting stars look peaceful, but physics calls them a 130,0",
       "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
       "top: tiktok 455 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
       "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
       "NOT PUBLISHED: youtube 2026-12-18T17:56 In 1957, one student calculated that reality split (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
       "NOT PUBLISHED: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
-      "NOT PUBLISHED: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
-      "NOT PUBLISHED: youtube 2026-12-16T21:41 Could an alternate version of you be living right  (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)"
+      "NOT PUBLISHED: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)"
     ],
     "log": [
-      "[20:41:45] Pollinations zimage: today's spending cap reached",
-      "[20:41:45] Pollinations flux: today's spending cap reached",
-      "[20:41:48] Pollinations zimage: today's spending cap reached",
-      "[20:41:48] Pollinations flux: today's spending cap reached",
-      "[20:41:50] Pollinations zimage: today's spending cap reached",
-      "[20:41:50] Pollinations flux: today's spending cap reached",
-      "[20:41:53] Pollinations zimage: today's spending cap reached",
-      "[20:41:53] Pollinations flux: today's spending cap reached",
-      "[20:41:56] Pollinations zimage: today's spending cap reached",
-      "[20:41:56] Pollinations flux: today's spending cap reached",
-      "[20:41:59] Pollinations zimage: today's spending cap reached",
-      "[20:41:59] Pollinations flux: today's spending cap reached",
-      "[20:42:03] Pollinations zimage: today's spending cap reached",
-      "[20:42:03] Pollinations flux: today's spending cap reached",
-      "[20:42:05] Pollinations zimage: today's spending cap reached",
-      "[20:42:05] Pollinations flux: today's spending cap reached",
-      "[20:42:08] Pollinations zimage: today's spending cap reached",
-      "[20:42:08] Pollinations flux: today's spending cap reached",
-      "[20:42:11] Pollinations zimage: today's spending cap reached",
-      "[20:42:11] Pollinations flux: today's spending cap reached",
-      "[20:42:13] Pollinations zimage: today's spending cap reached",
-      "[20:42:13] Pollinations flux: today's spending cap reached",
-      "[20:42:16] Pollinations zimage: today's spending cap reached",
-      "[20:42:16] Pollinations flux: today's spending cap reached",
-      "[20:42:19] Pollinations zimage: today's spending cap reached",
-      "[20:42:19] Pollinations flux: today's spending cap reached",
-      "[20:42:21] Pollinations zimage: today's spending cap reached",
-      "[20:42:21] Pollinations flux: today's spending cap reached",
-      "[20:42:25] Pollinations zimage: today's spending cap reached",
-      "[20:42:25] Pollinations flux: today's spending cap reached",
-      "[20:42:28] Pollinations zimage: today's spending cap reached",
-      "[20:42:28] Pollinations flux: today's spending cap reached",
-      "[20:42:30] Depth model loaded",
-      "[20:44:48] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[20:45:21] Music: wonder (The script explores the fascinating celestial mechanics of solstices with awe and curiosity about the workings of the solar system.)",
-      "[20:48:48] Retrying a held video: Namib Beetle Drinks Water From Air (Part 2)",
-      "[20:48:52] Voice: laptop Qwen3-TTS (Aiden), word timings matched 98% of the script",
-      "[20:48:53] Voice pauses tightened: 2 cut, 0.3s shorter",
-      "[20:49:19] Pollinations zimage: today's spending cap reached",
-      "[20:49:19] Pollinations flux: today's spending cap reached",
-      "[20:49:34] Pollinations zimage: today's spending cap reached",
-      "[20:49:34] Pollinations flux: today's spending cap reached",
-      "[20:50:16] Pollinations zimage: today's spending cap reached",
-      "[20:50:16] Pollinations flux: today's spending cap reached",
-      "[20:50:21] Pollinations zimage: today's spending cap reached",
-      "[20:50:21] Pollinations flux: today's spending cap reached",
-      "[20:50:23] Pollinations zimage: today's spending cap reached",
-      "[20:50:23] Pollinations flux: today's spending cap reached",
-      "[20:53:17] Laptop AI video clips used for 12 of 17 shots",
-      "[20:53:17] Standalone pictures: 17 drawn for 17 shots, animated",
-      "[20:53:18] Music: tension (same as Part 1)",
-      "[20:55:11] Speech check: 3.1 words/s (end 3.2), 1 missing, 0 extra words",
-      "[20:58:14] AI review: {'hook': 6, 'visual_match': 4, 'polish': 5, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'EXACTLY WHY YOUR' shows A close-up of an animated character's face looking up.; 'SOLSTICE ARRIVES COMMON' shows An extreme close-up of the same character's wide eyes.\", \"Several frames completely fail to illustrate the concepts being explained (e.g. cracked ice for Earth's tilt, dark cellar staircase for daylight duration, abstract ribbon for equation of time).\", 'Repeated near-identical compositions across consecutive frames (frames 2-3, 4-5, 11-12).', 'Severe art st",
-      "[20:58:14] Quality check FAILED: Why Earliest Sunset Isn't Shortest Day -> [\"AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'EXACTLY WHY YOUR' shows A close-up of an animated character's face looking up.; 'SOLSTICE ARRIVES COMMON' shows An extreme close-up of the same character's wide eyes.; Several frames completely fail to illustrate the concepts being explained (e.g. cracked ice for Earth's tilt, dark cellar staircase for daylight duration, abstract ribbon for equation of time).; Repeated near-identical compositions across consecutive frames (frames 2-3, 4-5, 11-12).)\"]",
-      "[20:58:14] Repairing 'Why Earliest Sunset Isn't Shortest Day' (attempt 1): [\"AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'EXACTLY WHY YOUR' shows A close-up of an animated character's face looking up.; 'SOLSTICE ARRIVES COMMON' shows An extreme close-up of the same character's wide eyes.; Several frames completely fail to illustrate the concepts being explained (e.g. cracked ice for Earth's tilt, dark cellar staircase for daylight duration, abstract ribbon for equation of time).; Repeated near-identical compositions across consecutive frames (frames 2-3, 4-5, 11-12).)\"]",
-      "[20:59:36] 8 rejected shot scenes rewritten",
-      "[20:59:55] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[21:00:07] Gemini voice read its cues aloud (slow); using the standard voice",
-      "[21:00:07] Voice: standard voice en-US-ChristopherNeural",
-      "[21:00:08] Voice pauses tightened: 18 cut, 11.0s shorter",
-      "[21:00:08] Pollinations zimage: today's spending cap reached",
-      "[21:00:08] Pollinations flux: today's spending cap reached",
-      "[21:00:12] Pollinations zimage: today's spending cap reached",
-      "[21:00:12] Pollinations flux: today's spending cap reached",
-      "[21:00:16] Pollinations zimage: today's spending cap reached",
-      "[21:00:16] Pollinations flux: today's spending cap reached",
-      "[21:00:21] Pollinations zimage: today's spending cap reached",
-      "[21:00:21] Pollinations flux: today's spending cap reached",
-      "[21:00:23] Pollinations zimage: today's spending cap reached",
-      "[21:00:23] Pollinations flux: today's spending cap reached",
-      "[21:00:26] Pollinations zimage: today's spending cap reached",
-      "[21:00:26] Pollinations flux: today's spending cap reached",
-      "[21:00:28] Pollinations zimage: today's spending cap reached",
-      "[21:00:28] Pollinations flux: today's spending cap reached",
-      "[21:00:32] Pollinations zimage: today's spending cap reached",
-      "[21:00:32] Pollinations flux: today's spending cap reached",
-      "[21:00:35] Pollinations zimage: today's spending cap reached",
-      "[21:00:35] Pollinations flux: today's spending cap reached",
-      "[21:00:40] Pollinations zimage: today's spending cap reached",
-      "[21:00:40] Pollinations flux: today's spending cap reached",
-      "[21:00:42] Pollinations zimage: today's spending cap reached",
-      "[21:00:42] Pollinations flux: today's spending cap reached",
-      "[21:00:45] Pollinations zimage: today's spending cap reached",
-      "[21:00:45] Pollinations flux: today's spending cap reached",
-      "[21:00:50] Pollinations zimage: today's spending cap reached",
-      "[21:00:50] Pollinations flux: today's spending cap reached",
-      "[21:00:53] Pollinations zimage: today's spending cap reached",
-      "[21:00:53] Pollinations flux: today's spending cap reached",
-      "[21:00:56] Pollinations zimage: today's spending cap reached",
-      "[21:00:56] Pollinations flux: today's spending cap reached",
-      "[21:01:00] Pollinations zimage: today's spending cap reached",
-      "[21:01:00] Pollinations flux: today's spending cap reached",
-      "[21:01:03] Pollinations zimage: today's spending cap reached",
-      "[21:01:03] Pollinations flux: today's spending cap reached",
-      "[21:01:07] Pollinations zimage: today's spending cap reached",
-      "[21:01:07] Pollinations flux: today's spending cap reached",
-      "[21:01:10] Pollinations zimage: today's spending cap reached",
-      "[21:01:10] Pollinations flux: today's spending cap reached",
-      "[21:01:15] Pollinations zimage: today's spending cap reached",
-      "[21:01:15] Pollinations flux: today's spending cap reached",
-      "[21:01:18] Pollinations zimage: today's spending cap reached",
-      "[21:01:18] Pollinations flux: today's spending cap reached",
-      "[21:01:22] Pollinations zimage: today's spending cap reached",
-      "[21:01:22] Pollinations flux: today's spending cap reached",
-      "[21:03:41] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[21:05:19] Music: wonder (The script reveals the fascinating astronomical mechanics behind solar time, perfectly matching the awe and curiosity of science-driven wonder.)",
-      "[21:08:54] Speech check: 3.1 words/s (end 3.2), 1 missing, 0 extra words",
-      "[21:21:03] AI review: {'hook': 7, 'visual_match': 7, 'polish': 8, 'accuracy': 9} verdict=post problems=[]",
-      "[21:21:03] Quality check passed: Why Earliest Sunset Isn't Shortest Day",
-      "[21:21:10] Speech check: 2.5 words/s (end 3.1), 2 missing, 2 extra words",
-      "[21:21:45] AI review minor flags (not blocking): frame 5: garbled/fake symbols etched into the rock on the left side; frame 7: garbled/fake symbols and text-like markings on the board held by the engineer; frame 10: the beetle's shell has very clear human fingerprint patterns (AI artifact)",
-      "[21:21:45] AI review: {'hook': 8, 'visual_match': 10, 'polish': 7, 'accuracy': 10} verdict=hold problems=['Garbled fake text/symbols in frames 5 and 7', 'Distracting AI artifact (fingerprints) on the beetle in frame 10']",
-      "[21:21:45] Quality check FAILED: Namib Beetle Drinks Water From Air (Part 2) -> ['voice speeds up at the end (2.4 -> 3.1 words/s)']",
-      "[21:21:45] Repairing 'Namib Beetle Drinks Water From Air (Part 2)' (attempt 1): ['voice speeds up at the end (2.4 -> 3.1 words/s)']",
-      "[21:21:50] Voice: laptop Qwen3-TTS (Aiden), word timings matched 98% of the script",
-      "[21:21:50] Voice pauses tightened: 2 cut, 0.3s shorter",
-      "[21:22:16] Pollinations zimage: today's spending cap reached",
-      "[21:22:16] Pollinations flux: today's spending cap reached",
-      "[21:22:31] Pollinations zimage: today's spending cap reached",
-      "[21:22:31] Pollinations flux: today's spending cap reached",
-      "[21:22:49] Pollinations zimage: today's spending cap reached",
-      "[21:22:49] Pollinations flux: today's spending cap reached",
-      "[21:23:12] Pollinations zimage: today's spending cap reached",
-      "[21:23:12] Pollinations flux: today's spending cap reached",
-      "[21:23:15] Pollinations zimage: today's spending cap reached",
-      "[21:23:15] Pollinations flux: today's spending cap reached",
-      "[21:23:19] Pollinations zimage: today's spending cap reached",
-      "[21:23:19] Pollinations flux: today's spending cap reached",
-      "[21:26:00] Laptop AI video clips used for 11 of 17 shots",
-      "[21:26:00] Standalone pictures: 17 drawn for 17 shots, animated",
-      "[21:26:00] Music: tension (same as Part 1)",
-      "[21:27:49] Speech check: 2.5 words/s (end 3.1), 2 missing, 2 extra words",
-      "[21:29:47] AI review minor flags (not blocking): frame 10: garbled fingerprint-like patterns on the beetle's back; frame 11: garbled symbols/patterns on the canteen",
-      "[21:29:47] AI review: {'hook': 7, 'visual_match': 6, 'polish': 7, 'accuracy': 9} verdict=hold problems=[\"Frame 9 features a generic cartoon character that is completely unrelated to the topic of 'villages' or desert survival.\", 'AI artifacts like fingerprint patterns appear on objects in frames 5, 10, and 11.']",
-      "[21:29:47] Quality check FAILED: Namib Beetle Drinks Water From Air (Part 2) -> ['voice speeds up at the end (2.4 -> 3.1 words/s)', 'AI review red flag (visual_match): frame 9: a recognisable existing cartoon character or mascot style that is unrelated to the topic', \"AI review: verdict hold (Frame 9 features a generic cartoon character that is completely unrelated to the topic of 'villages' or desert survival.; AI artifacts like fingerprint patterns appear on objects in frames 5, 10, and 11.)\"]",
-      "[21:32:28] 20261218-2059-earliest-sunset-vs-shortest-day-tiktok-r1.mp4: 50 MB is too big to host; re-encoded at 5147 kbps",
-      "[21:32:51] Posting: Why Earliest Sunset Isn't Shortest Day",
-      "[21:32:52] Buffer channels found: tiktok, instagram, youtube",
-      "[21:33:03]   tiktok: posted (6b25a68454df89886e6466a3)",
-      "[21:33:03] Posting: Namib Beetle Drinks Water From Air (Part 2)",
-      "[21:33:03]   tiktok: drafted (6b25a68f1b94594abeb67753)",
-      "[21:33:03]   youtube: drafted (6b25a68fbbeddcdd504df667)",
-      "[21:33:04]   instagram: drafted (6b25a690a59049041a61c2f8)",
-      "[21:33:04] Shorts Autopilot run 2026-12-18 21:29 UTC\n• Why Earliest Sunset Isn't Shortest Day (tiktok)\n  posted: tiktok\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261218-2059-earliest-sunset-vs-shortest-day-tiktok-r1.mp4\n• Namib Beetle Drinks Water From Air (Part 2) (scratch)\n  drafted: tiktok, youtube, instagram\n  voice: laptop Qwen3-TTS (Aiden)\n  held as draft: voice speeds up at the end (2.4 -> 3.1 words/s); AI review red flag (visual_match): frame 9: a recognisable existing cartoon character or mascot style that ",
-      "[21:33:05] Insights: 59 posts tracked; views by platform {'youtube': 106.0, 'tiktok': 5630.0, 'instagram': 1574.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 13}",
-      "[21:33:05] NOT PUBLISHED by Buffer: youtube 2026-12-18T17:56 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[21:33:05] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[21:33:05] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[21:33:05] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[21:33:09] Upkeep: 3 replaced drafts removed from Buffer"
+      "[01:37:39] Using the planned episode script (its shots were animated on the laptop)",
+      "[01:37:39] Story: Signal from Tomorrow episode 5: The Second Radio",
+      "[01:38:21] Voice: Gemini gemini-3.8-flash-tts (Kore)",
+      "[01:38:31] Gemini voice read its cues aloud (hope, short, slow); using the standard voice",
+      "[01:38:31] Voice: standard voice en-US-AvaNeural",
+      "[01:38:39] Voice pauses tightened: 12 cut, 2.4s shorter",
+      "[01:39:26] Depth model loaded",
+      "[01:41:04] Story motion: 19 of 19 shots with parallax and effects",
+      "[01:41:04] Story pictures: 19 drawn for 19 shots (10 sentences)",
+      "[01:42:48] Music: tension (The survival stakes, creeping danger, and unresolved cliffhanger demand suspenseful music that underscores the narrator's mounting fear.)",
+      "[01:44:50] Retrying a held video: Namib Beetle Drinks Water From Air (Part 2)",
+      "[01:45:19] Script repaired (76 words). Hook: Could you drink water from thin air?",
+      "[01:45:42] Shot scenes rewritten to match the words",
+      "[01:46:03] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:46:12] Gemini voice read its cues aloud (slow); using the standard voice",
+      "[01:46:12] Voice: standard voice en-US-ChristopherNeural",
+      "[01:46:17] Voice pauses tightened: 9 cut, 5.3s shorter",
+      "[01:48:39] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[01:48:40] Music: tension (same as Part 1)",
+      "[01:50:10] Speech check: 3.0 words/s (end 3.4), 3 missing, 1 extra words",
+      "[01:55:12] AI review minor flags (not blocking): frame 3: extra person (tiny orange figure) not in the cast list; frame 3: garbled symbols on the buttons; frame 9: extra person (tiny orange figure) not in the cast list",
+      "[01:55:12] AI review: {'hook': 8, 'visual_match': 6, 'polish': 7, 'accuracy': 10} verdict=hold problems=['Inconsistent character and art style in frames 3 and 9 featuring an unlisted orange humanoid figure.', 'Garbled text/symbols within the generated images in frames 3 and 9.']",
+      "[01:55:12] Quality check passed: Signal from Tomorrow Part 5: I'm the One Sending the Warnings",
+      "[01:55:17] Speech check: 3.0 words/s (end 2.8), 0 missing, 0 extra words",
+      "[01:56:39] AI review minor flags (not blocking): frame 10: chinese text drawn in the picture on a sign ('天大区')",
+      "[01:56:39] AI review: {'hook': 6, 'visual_match': 6, 'polish': 7, 'accuracy': 9} verdict=hold problems=['Frame 4 shows unrelated cute dumpling characters instead of hydrophobic grooves on a beetle shell.', 'Frame 5 shows a creature sitting in clear desert sand instead of fog rolling past.', 'Frame 10 has text drawn in the image on the sign.']",
+      "[01:56:39] Quality check passed: Namib Beetle Drinks Water From Air (Part 2)",
+      "[01:56:57] Posting: Signal from Tomorrow Part 5: I'm the One Sending the Warnings",
+      "[01:56:57] Buffer channels found: tiktok, instagram, youtube",
+      "[01:57:08]   tiktok: posted (6b25e46af769fff1151db001)",
+      "[01:57:09]   youtube: posted (6b25e474f769fff1151db160)",
+      "[01:57:20]   instagram: posted (6b25e4766bf2cf66f5e9593f)",
+      "[01:57:20] Posting: Namib Beetle Drinks Water From Air (Part 2)",
+      "[01:57:31]   tiktok: posted (6b25e4800f5247b3d5a64ead)",
+      "[01:57:32]   youtube: posted (6b25e48b6bf2cf66f5e95bf4)",
+      "[01:57:43]   instagram: posted (6b25e48df769fff1151db8f8)",
+      "[01:57:43] Shorts Autopilot run 2026-12-19 01:56 UTC\n• Signal from Tomorrow Part 5: I'm the One Sending the Warnings (story)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-AvaNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261219-0137-signal-from-tomorrow-ep005.mp4\n• Namib Beetle Drinks Water From Air (Part 2) (scratch)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-ChristopherNeural\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261219-0145-the-real-",
+      "[01:57:44] Insights: 60 posts tracked; views by platform {'tiktok': 5630.0, 'youtube': 106.0, 'instagram': 1574.0}; YouTube {'subscribers': 4, 'views': 106, 'videos': 13}",
+      "[01:57:44] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[01:57:44] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[01:57:44] NOT PUBLISHED by Buffer: youtube 2026-12-18T17:56 In 1957, one student calculated that reality splits every se -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[01:57:44] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[01:57:44] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[01:57:44] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[01:57:47] Upkeep: 3 replaced drafts removed from Buffer"
     ]
   },
   "standalone_count": 14,
@@ -1516,319 +1238,11 @@
     }
   },
   "spend": {
-    "date": "2026-12-18",
-    "cf_neurons": 74000,
-    "poll_usd": 0.25
+    "date": "2026-12-19",
+    "cf_neurons": 20800,
+    "poll_usd": 0.088
   },
-  "planned": {
-    "episode": {
-      "n": 5,
-      "ep": {
-        "episode_title": "The Second Radio",
-        "sol": 5,
-        "hook_text": "My voice begs: I failed",
-        "sentences": [
-          {
-            "text": "My own voice begs me: If you're hearing this, I failed.",
-            "shots": [
-              {
-                "words": "My own voice begs me:",
-                "scene": "Ivy's face illuminated by faint radio glow, eyes wide, rain hammering cottage window behind her",
-                "camera": "extreme close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "If you're hearing this, I failed.",
-                "scene": "Brass radio speaker mesh vibrating, tape reels turning on their own, no power cord attached",
-                "camera": "insert",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Every night at 3:07 my unplugged radio plays tomorrow's warnings in my voice.",
-            "shots": [
-              {
-                "words": "Every night at 3:07 my unplugged radio",
-                "scene": "Ivy's fingers tracing severed power cord dangling from radio back, storm light flashing across stone wall",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "plays tomorrow's warnings in my voice.",
-                "scene": "Radio dial needle swinging violently without electricity, green numerals absent, only analog glow",
-                "camera": "extreme close-up",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Lightning cages the island and a blue sphere drifts past the window — ball lightning, real but still unexplained.",
-            "shots": [
-              {
-                "words": "Lightning cages the island",
-                "scene": "Lighthouse beam slicing through white forks, cliffs glowing violet, sea boiling below",
-                "camera": "wide",
-                "characters": [],
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "and a blue sphere drifts past the window",
-                "scene": "Pale blue orb size of a grapefruit sliding silently past cottage glass, Ivy's hand pressing pane",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "ball lightning, real but still unexplained.",
-                "scene": "Sphere pulsing once, casting Ivy's shadow huge on opposite wall, then vanishing without sound",
-                "camera": "medium",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "storm"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Morse vanishes from my ankles.",
-            "shots": [
-              {
-                "words": "Morse vanishes from my ankles.",
-                "scene": "Wet stone floor where tuxedo cat stood seconds ago, only damp paw prints fading fast",
-                "camera": "low angle",
-                "characters": [],
-                "fx": [
-                  "storm"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "I follow his yowl into a cellar door I never knew existed.",
-            "shots": [
-              {
-                "words": "I follow his yowl",
-                "scene": "Ivy descending narrow stone steps, oilskin dripping, flashlight beam cutting dust-thick air",
-                "camera": "over-the-shoulder",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "into a cellar door I never knew existed.",
-                "scene": "Rusted iron latch turning under her palm, door swinging inward to reveal brick vault",
-                "camera": "medium",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "dust"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Inside sits a second brass radio, identical to mine, reel spinning.",
-            "shots": [
-              {
-                "words": "Inside sits a second brass radio,",
-                "scene": "Twin Bakelite cabinet on rough table, same chipped dial, same faded frequency markings",
-                "camera": "close-up",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "identical to mine, reel spinning.",
-                "scene": "Ivy circling it slowly, tape spools feeding each other in perfect silent loop",
-                "camera": "medium",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Its tape holds tonight's message, recorded in my voice.",
-            "shots": [
-              {
-                "words": "Its tape holds tonight's message,",
-                "scene": "Magnetic tape spooling past head, brown oxide side catching flashlight beam",
-                "camera": "extreme close-up",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "recorded in my voice.",
-                "scene": "Ivy pressing ear to speaker grille, hearing her own breath precede words she never spoke",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "I haven't said those words yet — I send them tomorrow.",
-            "shots": [
-              {
-                "words": "I haven't said those words yet",
-                "scene": "Ivy's throat working silently, fingers freezing on recorder button, storm rattling hatch above",
-                "camera": "close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "I send them tomorrow.",
-                "scene": "Her reflection in radio glass splitting as second voice layer begins beneath the first",
-                "camera": "medium",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "The reel clicks forward: Don't trust the light.",
-            "shots": [
-              {
-                "words": "The reel clicks forward:",
-                "scene": "Take-up spool jerking, new segment of tape feeding into play head with mechanical snap",
-                "camera": "insert",
-                "characters": [],
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "Don't trust the light.",
-                "scene": "Ivy's face half in lighthouse sweep, half in radio glow, pupils contracting at the words",
-                "camera": "extreme close-up",
-                "characters": [
-                  "ivy"
-                ],
-                "fx": [
-                  "storm",
-                  "flicker"
-                ]
-              }
-            ]
-          },
-          {
-            "text": "Follow for part 6.",
-            "shots": [
-              {
-                "words": "Follow for part 6.",
-                "scene": "Lighthouse beam completing full rotation, catching cellar hatch ajar, Morse's silhouette in doorway",
-                "camera": "wide",
-                "characters": [
-                  "morse"
-                ],
-                "fx": [
-                  "storm"
-                ]
-              }
-            ]
-          }
-        ],
-        "fact": "Ball lightning is a rare, unexplained atmospheric phenomenon appearing as glowing spheres during thunderstorms, documented for centuries but with no universally accepted scientific explanation.",
-        "recap": "Ivy discovers a hidden cellar containing a second identical radio playing tonight's warning in her voice — proving she herself sends the messages from the future. The tape advances to a new command: don't trust the light.",
-        "title": "I'm the One Sending the Warnings",
-        "caption": "The second radio plays tonight's message — in Ivy's voice. She hasn't recorded it yet. Who is she warning?",
-        "hashtags": [
-          "SignalFromTomorrow",
-          "BallLightning",
-          "TimeLoop",
-          "LighthouseMystery"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "storytime",
-            "mysterytok",
-            "sciencetok",
-            "lighthouse"
-          ],
-          "youtube": [
-            "shortstory",
-            "sciencemystery"
-          ],
-          "instagram": [
-            "microfiction",
-            "atmospheric",
-            "timetravel",
-            "coastal"
-          ]
-        }
-      },
-      "series": "signal-from-tomorrow",
-      "date": "2026-12-18T09:19",
-      "frames": {
-        "9c093489bfb43e": "20261218-plan-9c093489bfb43e.png",
-        "2ab6a63f66c949": "20261218-plan-2ab6a63f66c949.png",
-        "1c8e89ed1540ff": "20261218-plan-1c8e89ed1540ff.png",
-        "aa7252bac9ac15": "20261218-plan-aa7252bac9ac15.png",
-        "a7dffe6c17959f": "20261218-plan-a7dffe6c17959f.png",
-        "996fcf127929dd": "20261218-plan-996fcf127929dd.png",
-        "25198b750ec61a": "20261218-plan-25198b750ec61a.png",
-        "10bbf3097c7a64": "20261218-plan-10bbf3097c7a64.png",
-        "cb7ab878f4f9d8": "20261218-plan-cb7ab878f4f9d8.png",
-        "0bbd4242c2d1e8": "20261218-plan-0bbd4242c2d1e8.png",
-        "b8a3557f344746": "20261218-plan-b8a3557f344746.png",
-        "baf5df3a39cf46": "20261218-plan-baf5df3a39cf46.png",
-        "6192296853d5b1": "20261218-plan-6192296853d5b1.png",
-        "34a78ff5028562": "20261218-plan-34a78ff5028562.png",
-        "4eb37ea7e9791d": "20261218-plan-4eb37ea7e9791d.png",
-        "c37fbf6af39166": "20261218-plan-c37fbf6af39166.png",
-        "d7627cf92293fd": "20261218-plan-d7627cf92293fd.png",
-        "80e9597e346f2d": "20261218-plan-80e9597e346f2d.png",
-        "b5f1a47f6b08e5": "20261218-plan-b5f1a47f6b08e5.png"
-      }
-    }
-  },
+  "planned": {},
   "laptop_job": {
     "date": "2026-12-18T09:19",
     "width": 544,
