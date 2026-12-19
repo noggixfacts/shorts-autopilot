@@ -1,0 +1,126 @@
+[15:40:13] Bitcoin: 597 daily candles from Coinbase (last 2026-12-18)
+[15:40:13] News feed skipped (www.coindesk.com): 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outbou
+[15:40:39] News feed skipped (decrypt.co): HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=
+[15:40:39] Bitcoin: 73 headlines from the last 36 h
+[15:40:39] Ethereum: 597 daily candles from Coinbase (last 2026-12-18)
+[15:40:40] News feed skipped (www.coindesk.com): 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outbou
+[15:41:05] News feed skipped (decrypt.co): HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=
+[15:41:05] Ethereum: 70 headlines from the last 36 h
+[15:41:05] Solana: 597 daily candles from Coinbase (last 2026-12-18)
+[15:41:06] News feed skipped (www.coindesk.com): 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outbou
+[15:41:31] News feed skipped (decrypt.co): HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=
+[15:41:31] Solana: 69 headlines from the last 36 h
+[15:41:31] XRP: 597 daily candles from Coinbase (last 2026-12-18)
+[15:41:32] News feed skipped (www.coindesk.com): 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outbou
+[15:41:57] News feed skipped (decrypt.co): HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=
+[15:41:57] XRP: 69 headlines from the last 36 h
+[15:41:57] FACTS
+Bitcoin (BTC), daily candle for Friday 18 December (UTC), data: Coinbase
+close $45,697, +2.1% on the day (up $925.80)
+open $44,771, high $46,178, low $43,774, range $2,404 (0.8x a normal day's range), closed near the middle of its range
+7-day change: -2.6%
+30-day change: -27.4%
+20-day average: $49,203 (price is below it)
+50-day average: $60,822 (price is below it)
+200-day average: $68,995 (price is below it)
+RSI (14-day): 33, neutral
+trend: downtrend: price below the 50-day and 200-day averages, and the 20-day average is falling
+volume: 0.6x its 20-day average
+nearest support levels (below): $40,788
+nearest resistance levels (above): $51,134, $55,106
+watch: a daily close above $51,134 would break the nearest resistance; the next level above is $55,106
+watch: a daily close below $40,788 would lose the nearest support
+
+Ethereum (ETH), daily candle for Friday 18 December (UTC), data: Coinbase
+close $1,515, +5.5% on the day (up $79.30)
+open $1,436, high $1,538, low $1,413, range $125.65 (1.2x a normal day's range), closed near the high
+7-day change: +4.5%
+30-day change: -14.6%
+20-day average: $1,484 (price is above it)
+50-day average: $1,766 (price is below it)
+200-day average: $2,041 (price is below it)
+RSI (14-day): 46, neutral
+trend: downtrend: price below the 50-day and 200-day averages, and the 20-day average is falling
+since: its highest close since Thursday 3 December, 2026
+volume: 0.8x its 20-day average
+nearest support levels (below): $1,241
+nearest resistance levels (above): $1,538, $1,709
+watch: a daily close above $1,538 would break the nearest resistance; the next level above is $1,709
+watch: a daily close below $1,241 would lose the nearest support
+
+Solana (SOL), daily candle for Friday 18 December (UTC), data: Coinbase
+close $57.68, +2.9% on the day (up $1.65)
+open $56.02, high $58.45, low $54.61, range $3.84 (1.1x a normal day's range), closed near the middle of its range
+7-day change: +0.7%
+30-day change: -21.6%
+20-day average: $61.00 (price is below it)
+50-day average: $72.49 (price is below it)
+200-day average: $85.22 (price is below it)
+RSI (14-day): 38, neutral
+trend: downtrend: price below the 50-day and 200-day averages, and the 20-day average is falling
+volume: 0.9x its 20-day average
+nearest support levels (below): $52.10
+nearest resistance levels (above): $64.03, $67.37
+watch: a daily close above $64.03 would break the nearest resistance; the next level above is $67.37
+watch: a daily close below $52.10 would lose the nearest support
+
+XRP (XRP), daily candle for Friday 18 December (UTC), data: Coinbase
+close $0.7701, +1.2% on the day (up $0.0088)
+open $0.7611, high $0.7797, low $0.7474, range $0.0323 (0.8x a normal day's range), closed near the middle of its range
+7-day change: -0.5%
+30-day change: -20.3%
+20-day average: $0.8051 (price is below it)
+50-day average: $0.9548 (price is below it)
+200-day average: $1.17 (price is below it)
+RSI (14-day): 37, neutral
+trend: downtrend: price below the 50-day and 200-day averages, and the 20-day average is falling
+squeeze: the last 10 days have been unusually tight; tight ranges often end with a big move (direction unknown)
+volume: 0.6x its 20-day average
+nearest support levels (below): $0.6500
+nearest resistance levels (above): $0.8341, $0.8590
+watch: a daily close above $0.8341 would break the nearest resistance; the next level above is $0.8590
+watch: a daily close below $0.6500 would lose the nearest support
+[15:41:57] HEADLINES BTC
+- Crypto stocks hit multiyear lows as Bitcoin loses post-election gains (Crypto Briefing, 19 Dec 15:33 UTC)
+- Bitcoin’s Weekend Price Rally Above $47K Masks Mounting Christmas Selling Pressure (Bitcoin News, 19 Dec 14:38 UTC)
+- Traders Are Shorting 51 Million Shares of BlackRock's Bitcoin ETF. What's Driving the Selling? (24/7 Wall St., 19 Dec 14:33 UTC)
+- Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity's Jurrien Timmer (24/7 Wall St., 19 Dec 14:01 UTC)
+- New Decision from the US State of Texas That Will Make Things Hard for Bitcoin Miners (Cryptonews.net, 19 Dec 13:43 UTC)
+- Bitcoin Faces Continued Pressure In 2027 As Analysts Cut Price Forecasts After Difficult Year (Arise News, 19 Dec 13:42 UTC)
+[15:41:57] HEADLINES ETH
+- Ethereum Price Eyes Recovery to $2K as Weekly Inflows Return After Nearly 3 Months (Cryptonews.net, 19 Dec 15:38 UTC)
+- BOB Plans Ethereum Migration and March 20, 2027 Chain Shutdown (WEEX, 19 Dec 13:40 UTC)
+- Ethereum Price $1,561: 9% Jump Leads Saturday Crypto Rally (FinanceFeeds, 19 Dec 13:21 UTC)
+[15:41:57] HEADLINES SOL
+- Solana Breaks Above $60 as Futures Open Interest Rises by $114 Million (Kriptofoni, 19 Dec 15:36 UTC)
+- Solana Growth Story Strengthens as Technical Signals Hint at a Possible Market Bottom (Coinpedia, 19 Dec 15:12 UTC)
+- 50 SOL to HYPE - Solana to Hyperliquid Live Exchange Rate (Bleap, 19 Dec 12:00 UTC)
+[15:41:57] HEADLINES XRP
+- XRP climbs over 6% as buyers test $0.8028 resistance (Traders Union, 19 Dec 14:22 UTC)
+- XRP Price Nears $0.80 Even as ETFs Log Zero Flows on 9 of 13 Trading Days (Bitcoin News, 19 Dec 14:00 UTC)
+- Egrag Crypto outlined five projected XRP price phases, ending at $27–$33, but said the wave count is unconfirmed. (Pluang, 19 Dec 13:05 UTC)
+[15:41:57] Gold: 503 daily candles from Yahoo gold futures (GC=F) (last 2026-12-18)
+[15:41:58] Gold: 33 headlines from the last 36 h
+[15:41:58] FACTS
+Gold (XAU), daily candle for Friday 18 December (UTC), data: Yahoo gold futures (GC=F)
+close $3,678, -1.5% on the day (down $56.70)
+open $3,718, high $3,732, low $3,644, range $87.60 (0.8x a normal day's range), closed near the middle of its range
+7-day change: -3.3%
+30-day change: -10.6%
+20-day average: $3,689 (price is below it)
+50-day average: $3,894 (price is below it)
+200-day average: $4,312 (price is below it)
+RSI (14-day): 43, neutral
+trend: downtrend: price below the 50-day and 200-day averages, and the 20-day average is falling
+volume: 0.7x its 20-day average
+nearest support levels (below): $3,425
+nearest resistance levels (above): $3,880, $4,103
+watch: a daily close above $3,880 would break the nearest resistance; the next level above is $4,103
+watch: a daily close below $3,425 would lose the nearest support
+[15:41:58] HEADLINES XAU
+- US Dollar Strength Weighs on Gold; Long-Term XAU/USD Bulls Hold $5,000 View (FXLeaders, 19 Dec 11:36 UTC)
+- Gold forecast: XAU/USD remains in bearish trend despite bounce (Forex.com, 19 Dec 09:35 UTC)
+- Gold forecast: XAU/USD under pressure as dollar hits 2026 high on weak global data (Forex.com, 19 Dec 08:08 UTC)
+- Gold outlook: resilient dollar caps XAU/USD upside as Fed hikes loom (Forex.com, 19 Dec 06:53 UTC)
+- Gold 2027 outlook: can XAU/USD regain its shine? (Forex.com, 19 Dec 06:46 UTC)
+- Gold forecast ahead of FOMC as year-end seasonality kicks in (Forex.com, 19 Dec 06:36 UTC)
