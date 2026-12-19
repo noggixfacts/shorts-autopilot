@@ -148,7 +148,7 @@ def quality_pass(s: dict, cfg: dict, work: Path, tries: int) -> tuple[dict, bool
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest", "insights", "plan", "reels"])
+    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest", "insights", "plan", "reels", "factreel"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test", action="store_true",
                     help="practice run: quality-check and host the videos, but never post")
@@ -170,12 +170,12 @@ def main() -> int:
             log(f"Image test picture: {url}")
         return 0 if pic else 1
 
-    if args.mode == "reels":          # post one finished reel Hamid made in Gemini/Flow (laptop ReelPrep -> reels branch)
+    if args.mode in ("reels", "factreel"):   # post one finished Gemini/Flow reel (laptop ReelPrep -> reels branch)
         from . import reels
         from .common import STATE_FILE
         report = [f"Reels run {dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC"]
         try:
-            report += reels.run(cfg, state, args.dry_run)
+            report += reels.run(cfg, state, args.dry_run, "fact" if args.mode == "factreel" else "story")
         except Exception as e:  # noqa: BLE001
             report.append(f"Reels: FAILED - {e}")
             log(traceback.format_exc())

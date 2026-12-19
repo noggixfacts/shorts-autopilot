@@ -3,12 +3,12 @@ name: Shorts Autopilot
 on:
   schedule:
     # Times are UTC. GitHub may start runs a few minutes late.
-    # 16:41 UTC run = standalone video; 00:41 UTC run = next Stranded on Mars episode
-    # (right after Cloudflare's free image allowance resets at 00:00 UTC)
-    - cron: "41 16 * * *"   # posts ~5pm London / noon New York
-    - cron: "41 0 * * *"    # posts ~7:40pm New York / 11:40am Melbourne
+    # 20 Dec 2026: Hamid makes the daily fact video and the daily story part himself in Gemini; the laptop's
+    # ReelPrep captions them and uploads them to the reels branch. The cloud no longer makes its own
+    # standalone fact videos or series episodes (the old 16:41 standalone run is gone).
+    - cron: "41 0 * * *"    # Gemini FACT reel: ~11:41am Melbourne / 7:41pm New York
     - cron: "11 20 * * *"   # TikTok-only 1-minute trend video, ~3:10pm New York / 7:10am Melbourne
-    - cron: "41 7 * * *"    # Gemini/Flow reel from the laptop's ReelPrep: one a day at ~6:41pm Sydney (summer)
+    - cron: "41 7 * * *"    # Gemini STORY part (Part 1, Part 2...): ~6:41pm Melbourne / 2:41am New York
     - cron: "31 8 * * *"    # plan (7:31pm Melbourne, after Gemini resets): next standalone, TikTok and episode, all animated by the laptop from 9pm
                             # Melbourne (9:31am summer / 8:31am winter); its clips are ready long before the 16:41 run
   push:
@@ -19,7 +19,7 @@ on:
         description: "What to make"
         type: choice
         default: auto
-        options: [auto, reels, scratch, clip, story, tiktok, imagetest, motiontest, scripttest, llmtest, plan]
+        options: [auto, reels, factreel, scratch, clip, story, tiktok, imagetest, motiontest, scripttest, llmtest, plan]
       dry_run:
         description: "Make videos only (don't post)"
         type: boolean
@@ -107,7 +107,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           MODE="${{ github.event.inputs.mode || 'auto' }}"
-          if [ "${{ github.event.schedule }}" = "41 0 * * *" ]; then MODE=story; fi
+          if [ "${{ github.event.schedule }}" = "41 0 * * *" ]; then MODE=factreel; fi
           if [ "${{ github.event.schedule }}" = "11 20 * * *" ]; then MODE=tiktok; fi
           if [ "${{ github.event.schedule }}" = "31 8 * * *" ]; then MODE=plan; fi
           if [ "${{ github.event.schedule }}" = "41 7 * * *" ]; then MODE=reels; fi

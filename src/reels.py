@@ -5,6 +5,8 @@ to the repo's `reels` branch (one force-pushed commit): <name>.mp4 + <name>.json
 This mode posts the oldest one that isn't in the post log yet: an AI-written title, caption and
 per-platform hashtags from its transcript, hosted on the media branch and posted everywhere like any
 other video. One reel per run, so a batch dropped in at once goes out one a day.
+Two kinds (20 Dec 2026): "fact" reels (one 40-second fact video a day, no parts; posted by the
+factreel run) and "story" reels (the daily Part N of a story; posted by the reels run).
 """
 from __future__ import annotations
 
@@ -41,7 +43,16 @@ def _meta(video: Path) -> dict:
         return {}
 
 
-def _texts(meta: dict, name: str, cfg: dict) -> dict:
+def kind_of(video: Path) -> str:
+    k = str(_meta(video).get("kind") or "").lower()
+    if k in ("fact", "story"):
+        return k
+    return "fact" if "fact" in video.stem.lower() else "story"
+
+
+def _texts(meta: dict, name: str, cfg: dict, kind: str = "story") -> dict:
+    if kind == "fact":
+        return _fact_texts(meta, name, cfg)
     part = meta.get("part")
     transcript = str(meta.get("transcript", ""))[:2500]
     prompt = f"""You write the post text for a vertical short-video story on the channel "{cfg['channel']['name']}".
@@ -68,21 +79,48 @@ Return JSON with:
                              "instagram": ["animatedshort", "story"], "facebook": ["story"]}}
 
 
-def run(cfg: dict, state: State, dry_run: bool = False) -> list[str]:
+def _fact_texts(meta: dict, name: str, cfg: dict) -> dict:
+    transcript = str(meta.get("transcript", ""))[:2500]
+    prompt = f"""You write the post text for a 40-second vertical fact video on the channel "{cfg['channel']['name']}".
+Its voiceover says:
+\"\"\"{transcript or '(no voiceover)'}\"\"\"
+
+Return JSON with:
+- "title": max 70 characters, a curiosity hook built on the video's most surprising concrete detail. It must be true
+  to what the video says. No "(Part ...)".
+- "caption": 1-2 short sentences: the fact in plain words (accurate, nothing the video does not say), then a question
+  that invites a comment.
+- "hashtags": {{"youtube": [...], "tiktok": [...], "instagram": [...], "facebook": [...]}}, 3-5 tags each without "#",
+  search-style and specific to this fact (youtube includes "shorts"; tiktok includes "learnontiktok" or "sciencetok").
+"""
+    try:
+        d = llm.ask_json(prompt, cfg, temperature=0.7)
+        if not isinstance(d, dict) or not d.get("title"):
+            raise ValueError("no title")
+        return d
+    except Exception as e:  # noqa: BLE001
+        log(f"Reels: AI post text failed ({e}); using a plain title")
+        first = re.split(r"(?<=[.!?])\s+", transcript.strip())[0] if transcript.strip() else ""
+        return {"title": (first[:70] or "A Fact You Didn't Know"), "caption": "",
+                "hashtags": {"youtube": ["shorts", "facts", "didyouknow"], "tiktok": ["learnontiktok", "facts"],
+                             "instagram": ["facts", "didyouknow"], "facebook": ["facts"]}}
+
+
+def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> list[str]:
     """Post the oldest reel not yet posted. Returns report lines."""
     from .main import OUT, post_text        # main imports this module lazily; no import cycle at load
     work = ROOT / "work" / "reels"
     shutil.rmtree(work, ignore_errors=True)
     videos = _fetch(work)
     done = {p.get("reel") for p in state.data.get("posts", []) if p.get("kind") == "reel"}
-    todo = [v for v in videos if v.name not in done]
+    todo = [v for v in videos if v.name not in done and kind_of(v) == kind]
     todo.sort(key=lambda v: (str(_meta(v).get("made", "")), v.name))
     if not todo:
-        log(f"Reels: nothing new to post ({len(videos)} on the branch, all posted)")
-        return ["Reels: nothing new to post"]
+        log(f"Reels: no {kind} reel waiting ({len(videos)} on the branch)")
+        return [f"Reels: no {kind} reel waiting to be posted"]
     video = todo[0]
     meta = _meta(video)
-    d = _texts(meta, video.stem, cfg)
+    d = _texts(meta, video.stem, cfg, kind)
     rcfg = cfg.get("reels", {})
     short = {"kind": "reel", "title": str(d["title"])[:100], "caption": str(d.get("caption", "")),
              "platform_hashtags": d.get("hashtags") or {}, "hashtags": [],
@@ -99,14 +137,14 @@ def run(cfg: dict, state: State, dry_run: bool = False) -> list[str]:
         return [f"• (dry run) reel {video.name}: {short['title']}\n  {short['texts'].get('tiktok', '')[:200]}"]
     url = host.publish([dst], cfg)[dst.name]
     results = publish.post_everywhere(short, url, pcfg)
-    state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": "reel", "reel": video.name,
+    state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": "reel", "reel": video.name, "reel_kind": kind,
                     "title": short["title"], "topic": short["title"], "file": dst.name, "results": results,
                     "quality": "passed"})
     ok = [p for p, r in results.items() if r.startswith("ok")]
     bad = [p for p, r in results.items() if not r.startswith("ok")]
-    line = f"• {short['title']} (Gemini reel)\n  posted: {', '.join(ok) or 'none'}"
+    line = f"• {short['title']} (Gemini {kind} reel)\n  posted: {', '.join(ok) or 'none'}"
     if bad:
         line += f" | failed: {', '.join(bad)}"
     if len(todo) > 1:
-        line += f"\n  {len(todo) - 1} more reel(s) waiting for the next days"
+        line += f"\n  {len(todo) - 1} more {kind} reel(s) waiting for the next days"
     return [f"{line}\n  {url}"]
