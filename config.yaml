@@ -1,0 +1,142 @@
+# ===================== Market recap autopilot: settings =====================
+# Change the channel name, the assets and the voice here. Everything else works as it is.
+
+channel:
+  name: "The Daily Candle"                     # shown on every video (top right) and used by the writer
+  closing_line: "Not financial advice. Follow for tomorrow's recap."   # the last spoken sentence, always
+  caption_footer: "Information only, not financial advice. Data: public market feeds."
+
+# Every asset the videos can talk about. kind: crypto or gold. news_query: what Google News is searched for.
+assets:
+  BTC: {name: Bitcoin, kind: crypto, coingecko_id: bitcoin, news_query: "bitcoin price", news_words: [bitcoin, btc]}
+  ETH: {name: Ethereum, kind: crypto, coingecko_id: ethereum, news_query: "ethereum price", news_words: [ethereum, eth, ether]}
+  SOL: {name: Solana, kind: crypto, coingecko_id: solana, news_query: "solana price", news_words: [solana, sol]}
+  XRP: {name: XRP, kind: crypto, coingecko_id: ripple, news_query: "XRP price", news_words: [xrp, ripple]}
+  XAU: {name: Gold, symbol: XAU, kind: gold, news_query: "gold price XAUUSD", news_words: [gold, xau, bullion]}
+
+# The daily videos. days: UTC weekdays to run (1 = Monday ... 7 = Sunday).
+# Gold trades Monday-Friday, so its recap runs Tuesday-Saturday (each covers the day before).
+videos:
+  crypto:
+    name: "Daily crypto recap: Bitcoin in depth, plus Ethereum, Solana and XRP"
+    topic: "crypto"
+    lead: BTC
+    assets: [BTC, ETH, SOL, XRP]
+    board_title: "CRYPTO BOARD"
+    min_words: 140
+    max_words: 175
+    days: [1, 2, 3, 4, 5, 6, 7]
+    extra: "Spend most of the video on Bitcoin; give the other coins one quick 'board' sentence and mention one of them again only if it broke a level or moved more than 5%."
+  gold:
+    name: "Daily gold (XAUUSD) recap"
+    topic: "gold and the US dollar"
+    lead: XAU
+    assets: [XAU]
+    min_words: 120
+    max_words: 160
+    days: [2, 3, 4, 5, 6]
+    extra: "Gold is priced in US dollars: when a headline is about the dollar, interest rates, inflation or the Fed, explain in one sentence how it usually affects gold."
+
+news_hours: 36           # headlines from the last 36 hours
+
+# true = every video goes to Buffer as a DRAFT for you to approve first (recommended for the first week).
+# false = posts go live automatically.
+review_mode: true
+
+label_ai_generated: false   # charts + a narrator voice: no realistic AI people or places, so no AI label needed
+label_cartoon_ai: false
+
+# Where each platform is posted from: buffer = through your free Buffer account, off = don't post there
+platforms:
+  tiktok: buffer
+  youtube: buffer
+  instagram: buffer
+  facebook: "off"
+
+youtube:
+  category_id: "25"         # 25 = News & Politics (27 = Education)
+
+llm:
+  # Gemini model names change over time; the fallbacks are tried in order.
+  model: "gemini-3.8-flash"     # newest first; each model has its own free daily quota, so the chain
+  # keeps writing when one runs out (9 Dec 2026 probe: all of these answered on the free key)
+  fallback_models: ["gemini-3.7-flash", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-flash-latest", "gemini-3.5-flash", "gemini-flash-lite-latest", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]   # each has its own free daily quota (2.5 models retired Dec 2026)   # gemini-2.5-flash was retired (HTTP 404, Dec 2026)
+  # Other AI providers, tried in order when Gemini is busy or its daily quota is used up
+  # (OpenAI chat-completions format). A provider whose key secret isn't set is skipped.
+  providers:
+    - name: gemma                  # Google's free open models, same Gemini key, separate (bigger) daily quota
+      type: google
+      models: ["gemma-4-31b-it", "gemma-4-26b-a4b-it"]
+      vision_models: ["gemma-4-31b-it"]
+    - name: groq                   # optional: add a GROQ_API_KEY secret to use it
+      url: "https://api.groq.com/openai/v1/chat/completions"
+      key_env: GROQ_API_KEY       # free, no card: 1,000 requests/day per model (console.groq.com)
+      json_mode: false            # Groq's strict JSON mode rejects long scripts; the answer is parsed instead
+      max_tokens: 8192            # long scripts were cut off mid-answer
+      models: ["openai/gpt-oss-120b", "qwen/qwen3.8-27b"]
+      vision_models: ["meta-llama/llama-4-scout-17b-16e-instruct"]
+    - name: openrouter             # optional: add an OPENROUTER_API_KEY secret to use it
+      url: "https://openrouter.ai/api/v1/chat/completions"
+      key_env: OPENROUTER_API_KEY
+      json_mode: false
+      models: ["nvidia/nemotron-3-ultra-550b-a55b:free", "google/gemma-4-31b-it:free"]   # free, no card: 50 requests/day
+
+    - name: claude                 # Anthropic's Claude API: add an ANTHROPIC_API_KEY secret (Claude Console) to use it
+      type: anthropic
+      key_env: ANTHROPIC_API_KEY
+      models: ["claude-haiku-5-5", "claude-sonnet-5-5"]
+      vision_models: ["claude-haiku-5-5"]
+      first_for: ["check"]         # fact-checks go to Claude first when it is set up
+    - name: github                 # GitHub Models (free with the workflow token); answered only "OK" in Dec 2026 tests, so it may need enabling in GitHub settings
+      url: "https://models.github.ai/inference/chat/completions"
+      key_env: GITHUB_TOKEN
+      models: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
+      vision_models: ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"]
+    - name: cerebras               # optional (no longer a permanent free tier since Jul 2026): CEREBRAS_API_KEY
+      url: "https://api.cerebras.ai/v1/chat/completions"
+      key_env: CEREBRAS_API_KEY
+      models: ["gpt-oss-120b", "llama-3.3-70b"]
+    - name: mistral                # optional, free "Experiment" plan: add a MISTRAL_API_KEY secret to use it
+      url: "https://api.mistral.ai/v1/chat/completions"
+      key_env: MISTRAL_API_KEY
+      models: ["mistral-small-latest"]
+      vision_models: ["mistral-small-latest"]
+    - name: cloudflare             # Workers AI text models (same account and allowance as the pictures)
+      url: "https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT_ID}/ai/v1/chat/completions"
+      key_env: CF_API_TOKEN
+      models: ["@cf/openai/gpt-oss-120b"]
+      max_tokens: 16000            # it thinks before answering: long scripts need room or the answer comes back empty
+      vision_models: ["@cf/meta/llama-4-scout-17b-16e-instruct"]
+
+voice:
+  name: "en-US-AndrewNeural"        # free backup voice, used only if the Gemini voice fails
+  rate: "+6%"
+  gemini:
+    enabled: true
+    models: ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
+    voice: "Charon"                 # Google's "informative" voice; others: Orus (firm), Kore (firm, female)
+    speed: 1.0
+    max_pause: 0.45
+    emotion_tags: false
+    mood: "Confident and clear, a little urgency on the big move and the level that matters, calm on the what-to-watch part."
+    profile: "Alex, a sharp, trusted market reporter who explains the day's charts to everyday people."
+    scene: "A small broadcast studio before the morning market open, talking straight to the viewer."
+    performance: "Style: crisp financial news anchor, energetic but credible, never hype. Numbers spoken clearly. Pace: brisk and steady from the first line to the last. Accent: neutral American."
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  caption_font: "Anton"
+  caption_words_per_line: 3
+  caption_uppercase: true
+  music_volume: 1.0          # the music bed is already rendered quietly
+
+clips:
+  whisper_model: "base"      # speech recognition that times the captions to the voice
+
+music:
+  enabled: true
+
+hosting:
+  keep_days: 14              # how long finished videos stay on the media branch for Buffer to fetch
