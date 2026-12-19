@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 19 Dec 2026 10:01 UTC, written automatically after every run.
+Updated 19 Dec 2026 17:27 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -9,12 +9,13 @@ Updated 19 Dec 2026 10:01 UTC, written automatically after every run.
 ## Growth
 
 - **Tiktok**: 5,630 views (+0 in a day, +4,180 in a week), 102 likes (+58 in a week)
-- **Instagram**: 1,714 views (+140 in a day, +1,453 in a week), 23 likes (+9 in a week)
+- **Instagram**: 1,719 views (+145 in a day, +1,458 in a week), 23 likes (+9 in a week)
 - **Youtube**: 147 views (+41 in a day, +93 in a week), 3 likes (+0 in a week)
 - YouTube subscribers: 4
 
 ## Last 48 hours
 
+- **Posted**: Pistol Shrimp: Bubble Hot As Sun Surface (12-19 17:27). Not published on youtube
 - **Posted**: Namib Beetle Drinks Water From Air (Part 2) (12-19 01:57). Not published on youtube
 - **Posted**: Signal from Tomorrow Part 5: I'm the One Sending the Warnings (12-19 01:57). Not published on youtube
 - **Held**: Namib Beetle Drinks Water From Air (Part 2) (12-18 21:33). voice speeds up at the end (2.4 -> 3.1 words/s)
@@ -33,7 +34,3 @@ Updated 19 Dec 2026 10:01 UTC, written automatically after every run.
 - 554: [How a small anchor actually stops a 200,000-ton cargo ship. Did you th](https://www.tiktok.com/@noggix.facts/video/7718536089601871111?utm_campaign=tt4d_open_api&utm_source=7103819247981182978)
 - 479: [Strasbourg's 1518 'cure' was to let them dance even more. Could stress](https://www.instagram.com/reel/DgxytQ5xpl2/)
 - 455: [Hollywood survival tricks could cost you your life. Here is how nature](https://www.instagram.com/reel/DhEHc5CsxUo/)
-
-## Upkeep this run
-
-- YouTube retry 2: Parallel Universes: Did Physics Prove They Exist? (Part 1)
