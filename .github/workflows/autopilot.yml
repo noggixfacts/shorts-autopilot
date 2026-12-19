@@ -111,6 +111,10 @@ jobs:
           if [ "${{ github.event.schedule }}" = "11 20 * * *" ]; then MODE=tiktok; fi
           if [ "${{ github.event.schedule }}" = "31 8 * * *" ]; then MODE=plan; fi
           if [ "${{ github.event.schedule }}" = "41 7 * * *" ]; then MODE=reels; fi
+          # 20 Dec 2026 only (Hamid's request): story part at 11:41am, fact video at 6:41pm Melbourne
+          if [ "$(date -u +%F)" = "2026-12-20" ] && [ -n "${{ github.event.schedule }}" ]; then
+            if [ "$MODE" = "factreel" ]; then MODE=reels; elif [ "$MODE" = "reels" ]; then MODE=factreel; fi
+          fi
           if [ "${{ github.ref_name }}" = "test-run" ]; then MODE=$(cat .test-mode 2>/dev/null || echo story); ARGS_DRY="--dry-run --test"; fi
           ARGS="--mode $MODE"
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
