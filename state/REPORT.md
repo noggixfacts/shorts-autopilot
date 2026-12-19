@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 18 Dec 2026 21:33 UTC, written automatically after every run.
+Updated 19 Dec 2026 01:57 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -8,13 +8,15 @@ Updated 18 Dec 2026 21:33 UTC, written automatically after every run.
 
 ## Growth
 
-- **Tiktok**: 5,630 views (+411 in a day, +4,981 in a week), 102 likes (+79 in a week)
-- **Instagram**: 1,574 views (+325 in a day, +1,485 in a week), 22 likes (+13 in a week)
-- **Youtube**: 106 views (+0 in a day, +58 in a week), 3 likes (+0 in a week)
+- **Tiktok**: 5,630 views (+0 in a day, +4,180 in a week), 102 likes (+58 in a week)
+- **Instagram**: 1,574 views (+0 in a day, +1,313 in a week), 22 likes (+8 in a week)
+- **Youtube**: 106 views (+0 in a day, +52 in a week), 3 likes (+0 in a week)
 - YouTube subscribers: 4
 
 ## Last 48 hours
 
+- **Posted**: Namib Beetle Drinks Water From Air (Part 2) (12-19 01:57). Not published on youtube
+- **Posted**: Signal from Tomorrow Part 5: I'm the One Sending the Warnings (12-19 01:57). Not published on youtube
 - **Held**: Namib Beetle Drinks Water From Air (Part 2) (12-18 21:33). voice speeds up at the end (2.4 -> 3.1 words/s)
 - **Posted**: Why Earliest Sunset Isn't Shortest Day (12-18 21:33)
 - **Held**: Namib Beetle Drinks Water From Air (Part 2) (12-18 17:56). voice speeds up at the end (2.4 -> 3.1 words/s)
@@ -25,8 +27,6 @@ Updated 18 Dec 2026 21:33 UTC, written automatically after every run.
 - **Held**: Can You Fall Through Earth? (12-17 17:35). AI review red flag (visual_match): frame 3: recognisable existing game character feature (Mario's white gloves and red sleeves)
 - **Held**: The Deadly Cactus Water Myth (Part 1) (12-17 02:22). AI review red flag (visual_match): frame 8: unrelated cartoon character that does not fit the topic of desert survival; frame 10: beetle has a body with the wro
 - **Held**: Signal from Tomorrow Part 4: Only family called him that. (12-17 02:22). AI review red flag (visual_match): frame 8: extra person (man in bowtie) not in cast list; frame 10: extra person (boy in yellow raincoat) not in cast list; fra
-- **Posted**: Multiverse Theory: Are Other Versions of You Real? (Part 2) (12-16 21:41). Not published on youtube
-- **Posted**: Multiverse Physics: How Parallel Universes Work (12-16 21:41)
 
 ## Best videos (views, all platforms)
 
