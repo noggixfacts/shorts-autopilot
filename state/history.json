@@ -31,7 +31,8 @@
     "Signal from Tomorrow ep 4",
     "Earliest Sunset vs Shortest Day",
     "Signal from Tomorrow ep 5",
-    "Pistol Shrimp Sonoluminescence Heat"
+    "Pistol Shrimp Sonoluminescence Heat",
+    "Airplane De-icing"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -794,6 +795,18 @@
       },
       "voice": "standard voice en-US-ChristopherNeural",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-19T20:58",
+      "kind": "tiktok",
+      "title": "Airplane De-icing: How Planes Fight Ice in Mid-Air",
+      "topic": "Airplane De-icing",
+      "file": "20261219-2038-airplane-de-icing-tiktok.mp4",
+      "results": {
+        "tiktok": "ok:6b26efdfc7a6e541bdebf45f"
+      },
+      "voice": "standard voice en-US-ChristopherNeural",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -836,18 +849,18 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-19T17:27",
-    "mode": "auto",
+    "time": "2026-12-19T20:58",
+    "mode": "tiktok",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-19 17:26 UTC",
-      "• Pistol Shrimp: Bubble Hot As Sun Surface (scratch)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261219-1718-pistol-shrimp-sonoluminescence-heat-r1.mp4",
-      "Paid pictures today: Cloudflare ~36,800 neurons (~$0.29), Pollinations ~$0.25"
+      "Shorts Autopilot run 2026-12-19 20:51 UTC",
+      "• Airplane De-icing: How Planes Fight Ice in Mid-Air (tiktok)\n  posted: tiktok\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261219-2038-airplane-de-icing-tiktok.mp4",
+      "Paid pictures today: Cloudflare ~72,000 neurons (~$0.68), Pollinations ~$0.25"
     ],
     "insights": [
-      "instagram: 20 posts, reactions 23, comments 0, engagementRate 92.31, views 1719, shares 2, saves 5, totalTimeWatched 199.7, averageTimeWatched 162.15, reach 1515",
-      "tiktok: 30 posts, reactions 102, comments 0, engagementRate 111.02, views 5630, shares 0, reach 4890, totalTimeWatched 824.73, averageTimeWatched 213.5",
+      "instagram: 21 posts, reactions 23, comments 0, engagementRate 92.31, views 1719, shares 2, saves 5, totalTimeWatched 199.7, averageTimeWatched 162.15, reach 1515",
+      "tiktok: 31 posts, reactions 114, comments 4, engagementRate 119.75, views 6140, shares 0, reach 5285, totalTimeWatched 873.95, averageTimeWatched 227.46",
       "youtube: 15 posts, reactions 3, comments 0, engagementRate 38.09, views 147",
       "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
       "top: tiktok 534 views - Shooting stars look peaceful, but physics calls them a 130,0",
@@ -861,47 +874,77 @@
       "NOT PUBLISHED: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)"
     ],
     "log": [
-      "[17:12:32] Using the planned standalone script (single): Pistol Shrimp: Bubble Hot As Sun Surface",
-      "[17:12:32] Laptop: switched off in config.yaml; everything is made in the cloud",
-      "[17:12:53] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[17:12:58] Gemini voice read its cues aloud (slow, slow); using the standard voice",
-      "[17:12:58] Voice: standard voice en-US-ChristopherNeural",
-      "[17:13:07] Voice pauses tightened: 11 cut, 6.2s shorter",
-      "[17:14:18] Depth model loaded",
-      "[17:15:02] Standalone pictures: 16 drawn for 16 shots, animated",
-      "[17:15:15] Music: wonder (The script centers on scientific awe and the unbelievable natural power of a tiny creature generating temperatures nearly as hot as the sun.)",
-      "[17:16:17] Speech check: 3.1 words/s (end 3.2), 3 missing, 3 extra words",
-      "[17:18:23] AI review minor flags (not blocking): frame 10: garbled text drawn on floating sign",
-      "[17:18:23] AI review: {'hook': 6, 'visual_match': 6, 'polish': 5, 'accuracy': 6} verdict=hold problems=['Garbled nonsense text on sign in frame 10', 'Unrelated cartoon figure on beach in frame 5']",
-      "[17:18:23] Quality check FAILED: Pistol Shrimp: Bubble Hot As Sun Surface -> ['AI review: polish 5/10 (Garbled nonsense text on sign in frame 10; Unrelated cartoon figure on beach in frame 5)']",
-      "[17:18:23] Repairing 'Pistol Shrimp: Bubble Hot As Sun Surface' (attempt 1): ['AI review: polish 5/10 (Garbled nonsense text on sign in frame 10; Unrelated cartoon figure on beach in frame 5)']",
-      "[17:18:44] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[17:18:49] Gemini voice read its cues aloud (slow); using the standard voice",
-      "[17:18:49] Voice: standard voice en-US-ChristopherNeural",
-      "[17:18:50] Voice pauses tightened: 11 cut, 6.2s shorter",
-      "[17:19:51] Pollinations zimage: today's spending cap reached",
-      "[17:19:57] Pollinations zimage: today's spending cap reached",
-      "[17:19:57] Pollinations flux: today's spending cap reached",
-      "[17:19:59] Pollinations zimage: today's spending cap reached",
-      "[17:19:59] Pollinations flux: today's spending cap reached",
-      "[17:20:48] Standalone pictures: 16 drawn for 16 shots, animated",
-      "[17:22:51] Music: wonder (The script focuses on scientific awe and the incredible natural phenomenon of a tiny creature generating sun-like temperatures.)",
-      "[17:23:58] Speech check: 3.1 words/s (end 3.2), 3 missing, 3 extra words",
-      "[17:26:22] AI review: {'hook': 6, 'visual_match': 6, 'polish': 6, 'accuracy': 6} verdict=post problems=[]",
-      "[17:26:22] Quality check passed: Pistol Shrimp: Bubble Hot As Sun Surface",
-      "[17:26:37] Posting: Pistol Shrimp: Bubble Hot As Sun Surface",
-      "[17:26:38] Buffer channels found: tiktok, instagram, youtube",
-      "[17:26:48]   tiktok: posted (6b26be4eba690c34a1e9db13)",
-      "[17:26:50]   youtube: posted (6b26be59544619e160adf7f9)",
-      "[17:27:00]   instagram: posted (6b26be5ac7a6e541bdd9d339)",
-      "[17:27:00] Shorts Autopilot run 2026-12-19 17:26 UTC\n• Pistol Shrimp: Bubble Hot As Sun Surface (scratch)\n  posted: tiktok, youtube, instagram\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261219-1718-pistol-shrimp-sonoluminescence-heat-r1.mp4\nPaid pictures today: Cloudflare ~36,800 neurons (~$0.29), Pollinations ~$0.25",
-      "[17:27:01] Insights: 65 posts tracked; views by platform {'youtube': 147.0, 'instagram': 1719.0, 'tiktok': 5630.0}; YouTube {'subscribers': 4, 'views': 153, 'videos': 14}",
-      "[17:27:01] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[17:27:01] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[17:27:01] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[17:27:01] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[17:27:01] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[17:27:01] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+      "[20:38:23] Using the planned TikTok script",
+      "[20:38:23] TikTok video: Airplane De-icing: How Planes Fight Ice in Mid-Air (trend: How aeroplanes keep ice off their wings, 227 words)",
+      "[20:38:23] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[20:38:42] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[20:38:55] Gemini voice read its cues aloud (slow); using the standard voice",
+      "[20:38:55] Voice: standard voice en-US-ChristopherNeural",
+      "[20:39:17] Voice pauses tightened: 19 cut, 12.0s shorter",
+      "[20:39:17] Pollinations zimage: today's spending cap reached",
+      "[20:39:17] Pollinations flux: today's spending cap reached",
+      "[20:39:20] Pollinations zimage: today's spending cap reached",
+      "[20:39:20] Pollinations flux: today's spending cap reached",
+      "[20:39:23] Pollinations zimage: today's spending cap reached",
+      "[20:39:23] Pollinations flux: today's spending cap reached",
+      "[20:39:27] Pollinations zimage: today's spending cap reached",
+      "[20:39:27] Pollinations flux: today's spending cap reached",
+      "[20:39:30] Pollinations zimage: today's spending cap reached",
+      "[20:39:30] Pollinations flux: today's spending cap reached",
+      "[20:39:33] Pollinations zimage: today's spending cap reached",
+      "[20:39:33] Pollinations flux: today's spending cap reached",
+      "[20:39:37] Pollinations zimage: today's spending cap reached",
+      "[20:39:37] Pollinations flux: today's spending cap reached",
+      "[20:39:40] Pollinations zimage: today's spending cap reached",
+      "[20:39:40] Pollinations flux: today's spending cap reached",
+      "[20:39:44] Pollinations zimage: today's spending cap reached",
+      "[20:39:44] Pollinations flux: today's spending cap reached",
+      "[20:39:47] Pollinations zimage: today's spending cap reached",
+      "[20:39:47] Pollinations flux: today's spending cap reached",
+      "[20:39:51] Pollinations zimage: today's spending cap reached",
+      "[20:39:51] Pollinations flux: today's spending cap reached",
+      "[20:39:54] Pollinations zimage: today's spending cap reached",
+      "[20:39:54] Pollinations flux: today's spending cap reached",
+      "[20:39:57] Pollinations zimage: today's spending cap reached",
+      "[20:39:57] Pollinations flux: today's spending cap reached",
+      "[20:40:00] Pollinations zimage: today's spending cap reached",
+      "[20:40:00] Pollinations flux: today's spending cap reached",
+      "[20:40:04] Pollinations zimage: today's spending cap reached",
+      "[20:40:04] Pollinations flux: today's spending cap reached",
+      "[20:40:07] Pollinations zimage: today's spending cap reached",
+      "[20:40:07] Pollinations flux: today's spending cap reached",
+      "[20:40:10] Pollinations zimage: today's spending cap reached",
+      "[20:40:10] Pollinations flux: today's spending cap reached",
+      "[20:40:13] Pollinations zimage: today's spending cap reached",
+      "[20:40:13] Pollinations flux: today's spending cap reached",
+      "[20:40:17] Pollinations zimage: today's spending cap reached",
+      "[20:40:17] Pollinations flux: today's spending cap reached",
+      "[20:40:20] Pollinations zimage: today's spending cap reached",
+      "[20:40:20] Pollinations flux: today's spending cap reached",
+      "[20:40:23] Pollinations zimage: today's spending cap reached",
+      "[20:40:23] Pollinations flux: today's spending cap reached",
+      "[20:40:26] Pollinations zimage: today's spending cap reached",
+      "[20:40:26] Pollinations flux: today's spending cap reached",
+      "[20:40:30] Depth model loaded",
+      "[20:42:57] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[20:43:07] Music: tension (The script centers on the high-stakes, life-or-death danger of ice accumulation threatening flight survival in mid-air.)",
+      "[20:47:03] Speech check: 3.4 words/s (end 3.5), 4 missing, 3 extra words",
+      "[20:51:27] AI review: {'hook': 6, 'visual_match': 6, 'polish': 7, 'accuracy': 6} verdict=post problems=['Frame 10 depicts organic bird feathers rather than aircraft surfaces.']",
+      "[20:51:27] Quality check passed: Airplane De-icing: How Planes Fight Ice in Mid-Air",
+      "[20:54:21] 20261219-2038-airplane-de-icing-tiktok.mp4: 53 MB is too big to host; re-encoded at 4823 kbps",
+      "[20:54:26] Hosting 20261219-2038-airplane-de-icing-tiktok.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
+      "[20:57:52] 20261219-2038-airplane-de-icing-tiktok.mp4: 42 MB is too big to host; re-encoded at 3162 kbps",
+      "[20:58:05] Posting: Airplane De-icing: How Planes Fight Ice in Mid-Air",
+      "[20:58:06] Buffer channels found: tiktok, instagram, youtube",
+      "[20:58:17]   tiktok: posted (6b26efdfc7a6e541bdebf45f)",
+      "[20:58:17] Shorts Autopilot run 2026-12-19 20:51 UTC\n• Airplane De-icing: How Planes Fight Ice in Mid-Air (tiktok)\n  posted: tiktok\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261219-2038-airplane-de-icing-tiktok.mp4\nPaid pictures today: Cloudflare ~72,000 neurons (~$0.68), Pollinations ~$0.25",
+      "[20:58:18] Insights: 67 posts tracked; views by platform {'instagram': 1719.0, 'tiktok': 6140.0, 'youtube': 147.0}; YouTube {'subscribers': 4, 'views': 153, 'videos': 14}",
+      "[20:58:18] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[20:58:18] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[20:58:18] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[20:58:18] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[20:58:18] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[20:58:18] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
     ]
   },
   "standalone_count": 15,
@@ -1246,331 +1289,10 @@
   },
   "spend": {
     "date": "2026-12-19",
-    "cf_neurons": 36800,
+    "cf_neurons": 72000,
     "poll_usd": 0.25
   },
   "planned": {
-    "tiktok": {
-      "idea": {
-        "topic": "Airplane De-icing",
-        "trend": "How aeroplanes keep ice off their wings",
-        "hook_text": "Planes fly through freezing liquid water",
-        "sentences": [
-          {
-            "text": "Your plane flies through liquid water that's colder than freezing.",
-            "shots": [
-              {
-                "words": "Your plane flies through",
-                "scene": "A commercial jet cutting through thick, heavy white clouds, cinematic lighting",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "liquid water that's colder than freezing",
-                "scene": "A single water droplet suspended in a dark blue atmospheric void, frost crystals forming around it",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "airplane clouds"
-          },
-          {
-            "text": "You're about to see the invisible war wings fight just to stay in the air.",
-            "shots": [
-              {
-                "words": "the invisible war wings fight",
-                "scene": "Close-up of a silver wing slicing through mist, wind ripples visible",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "just to stay in the air",
-                "scene": "Low angle shot of a plane soaring above a sea of clouds",
-                "camera": "low angle",
-                "fx": []
-              }
-            ],
-            "visual": "plane wing"
-          },
-          {
-            "text": "At high altitudes, water droplets enter a state called supercooling.",
-            "shots": [
-              {
-                "words": "At high altitudes, water droplets",
-                "scene": "Microscopic view of perfectly spherical water droplets floating in a cold void",
-                "camera": "macro",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "water droplets macro"
-          },
-          {
-            "text": "This means the water stays liquid even though it's well below zero.",
-            "shots": [
-              {
-                "words": "the water stays liquid",
-                "scene": "A droplet wobbling but not freezing in a frozen environment",
-                "camera": "extreme close-up",
-                "fx": []
-              },
-              {
-                "words": "even though it's well below zero",
-                "scene": "Ice crystals growing rapidly on a nearby frozen rock",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "ice crystals"
-          },
-          {
-            "text": "But the second these droplets touch a wing, they flash-freeze instantly.",
-            "shots": [
-              {
-                "words": "the second these droplets touch a wing",
-                "scene": "Water droplets impacting a cold metallic surface",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "they flash-freeze instantly",
-                "scene": "A wave of white frost instantly covering a metal plate",
-                "camera": "extreme close-up",
-                "fx": []
-              }
-            ],
-            "visual": "freezing metal"
-          },
-          {
-            "text": "A thin layer of ice ruins the wing's shape, destroying the lift that keeps you up.",
-            "shots": [
-              {
-                "words": "A thin layer of ice ruins the wing's shape",
-                "scene": "Rough, jagged ice buildup on the curved edge of an airplane wing",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "destroying the lift that keeps you up",
-                "scene": "Airflow lines becoming turbulent and breaking away from a frozen wing",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "iced wing"
-          },
-          {
-            "text": "To stop this, engineers bleed scorching hot air from the engines into the wing's edge.",
-            "shots": [
-              {
-                "words": "engineers bleed scorching hot air",
-                "scene": "Internal view of glowing orange heat pipes pulsing with energy",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "into the wing's edge",
-                "scene": "The leading edge of a wing glowing with a faint heat haze",
-                "camera": "medium",
-                "fx": [
-                  "smoke"
-                ]
-              }
-            ],
-            "visual": "jet engine heat"
-          },
-          {
-            "text": "This creates a thermal shield that melts ice before it can grip the metal.",
-            "shots": [
-              {
-                "words": "This creates a thermal shield",
-                "scene": "A shimmering heat wave protecting a silver surface",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "melts ice before it can grip the metal",
-                "scene": "Ice turning into water and sliding off a hot metal surface",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "melting ice"
-          },
-          {
-            "text": "But heat doesn't cover every single surface.",
-            "shots": [
-              {
-                "words": "But heat doesn't cover",
-                "scene": "A wide shot of a massive wing with different sections and panels",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "airplane wing wide"
-          },
-          {
-            "text": "Some planes use pneumatic boots, which are giant rubber balloons glued to the wing.",
-            "shots": [
-              {
-                "words": "Some planes use pneumatic boots",
-                "scene": "A black, textured rubber strip running along the front of a wing",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "giant rubber balloons glued to the wing",
-                "scene": "A detailed shot of the rubber material bonded to the aluminum skin",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "rubber wing boot"
-          },
-          {
-            "text": "When ice builds up, these boots suddenly inflate, cracking the ice into pieces.",
-            "shots": [
-              {
-                "words": "these boots suddenly inflate",
-                "scene": "The rubber strip bulging outward rapidly",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "cracking the ice into pieces",
-                "scene": "A thick layer of ice shattering into a thousand crystalline shards",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "shattering ice"
-          },
-          {
-            "text": "The wind then blasts the frozen shards away at hundreds of miles per hour.",
-            "shots": [
-              {
-                "words": "The wind then blasts the frozen shards away",
-                "scene": "Ice fragments whipping backward into a grey, stormy sky",
-                "camera": "medium",
-                "fx": [
-                  "storm"
-                ]
-              }
-            ],
-            "visual": "flying ice"
-          },
-          {
-            "text": "On the ground, crews spray neon green fluid that prevents water from sticking.",
-            "shots": [
-              {
-                "words": "On the ground, crews spray neon green fluid",
-                "scene": "A high-pressure nozzle spraying bright green liquid over a wing",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "de-icing fluid"
-          },
-          {
-            "text": "This chemical lowers the freezing point, keeping the wings clear during takeoff.",
-            "shots": [
-              {
-                "words": "This chemical lowers the freezing point",
-                "scene": "Close-up of green liquid swirling and resisting crystallization",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "keeping the wings clear during takeoff",
-                "scene": "A plane accelerating down a runway, green liquid dripping off the edges",
-                "camera": "low angle",
-                "fx": []
-              }
-            ],
-            "visual": "airplane takeoff"
-          },
-          {
-            "text": "It's a constant, high-stakes battle of thermodynamics happening while you sleep in your seat.",
-            "shots": [
-              {
-                "words": "a constant, high-stakes battle of thermodynamics",
-                "scene": "Split screen: one side glowing orange heat, one side freezing blue ice",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "happening while you sleep in your seat",
-                "scene": "A passenger sleeping peacefully against a window, clouds passing by",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "passenger sleeping"
-          },
-          {
-            "text": "Every winter flight is a silent fight against becoming a frozen glider.",
-            "shots": [
-              {
-                "words": "Every winter flight is a silent fight",
-                "scene": "A plane silhouette gliding through a crystalline, frozen atmosphere",
-                "camera": "extreme wide",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "plane silhouette"
-          },
-          {
-            "text": "You're trusting your life to a few millimeters of heat and rubber.",
-            "shots": [
-              {
-                "words": "trusting your life to a few millimeters",
-                "scene": "Extreme close-up of a rubber seal meeting a hot metal pipe",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "engineering detail"
-          },
-          {
-            "text": "Does knowing this make you feel safer or more nervous about winter flights?",
-            "shots": [
-              {
-                "words": "make you feel safer or more nervous",
-                "scene": "A passenger looking out the window with a contemplative, wide-eyed expression",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "person thinking"
-          }
-        ],
-        "title": "Airplane De-icing: How Planes Fight Ice in Mid-Air",
-        "caption": "Ever wonder why planes don't just freeze in the clouds? ✈️❄️ Does this make you nervous or feel safer?",
-        "hashtags": [
-          "#sciencefacts",
-          "#aviation",
-          "#engineering",
-          "#didyouknow"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "#learnontiktok",
-            "#sciencetok",
-            "#aviationfacts",
-            "#physics",
-            "#airplane"
-          ]
-        }
-      },
-      "date": "2026-12-19T09:08"
-    },
     "episode": {
       "n": 6,
       "ep": {
