@@ -854,6 +854,34 @@
       },
       "youtube_due": null,
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-20T10:12",
+      "kind": "reel",
+      "reel": "Fact Video 1 - 2026-12-20 2059.mp4",
+      "reel_kind": "fact",
+      "source": "Fact Video 1.mp4",
+      "keywords": [
+        "hypnic jerk explained",
+        "falling sensation when sleeping",
+        "jolt awake falling asleep"
+      ],
+      "duration": 32.1,
+      "formats": {
+        "yt_type": "short",
+        "fb_type": "reel"
+      },
+      "title": "Hypnic jerk explained: Why your brain thinks you’re falling",
+      "topic": "Hypnic jerk explained: Why your brain thinks you’re falling",
+      "file": "20261220-reel-hypnic-jerk-explained-why-your-brain-thi.mp4",
+      "results": {
+        "tiktok": "ok:6b27a9dec7a6e541bd288a0d",
+        "youtube": "ok:6b27a9e8ba690c34a138780e",
+        "instagram": "ok:6b27a9ebc7a6e541bd288fc1",
+        "facebook": "ok:6b27a9f5544619e160fc3b71"
+      },
+      "youtube_due": null,
+      "quality": "passed"
     }
   ],
   "story": {
