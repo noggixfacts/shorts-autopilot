@@ -590,11 +590,13 @@
       "file": "20261216-2106-the-theoretical-physics-of-the-multivers-r4.mp4",
       "results": {
         "tiktok": "ok:6b230585d3b1d000f9e54339",
-        "youtube": "ok:6b230590255e67d267634361",
+        "youtube": "ok:6b27a083ba690c34a134ebbb",
         "instagram": "ok:6b230591607d38ae5a483aa8"
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
-      "quality": "passed"
+      "quality": "passed",
+      "yt_retry": "2026-12-20T09:31",
+      "yt_tries": 1
     },
     {
       "date": "2026-12-17T02:22",
@@ -866,441 +868,397 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-19T20:58",
-    "mode": "tiktok",
+    "time": "2026-12-20T09:31",
+    "mode": "plan",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-19 20:51 UTC",
-      "• Airplane De-icing: How Planes Fight Ice in Mid-Air (tiktok)\n  posted: tiktok\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261219-2038-airplane-de-icing-tiktok.mp4",
-      "Paid pictures today: Cloudflare ~72,000 neurons (~$0.68), Pollinations ~$0.25"
-    ],
-    "insights": [
-      "instagram: 21 posts, reactions 23, comments 0, engagementRate 92.31, views 1719, shares 2, saves 5, totalTimeWatched 199.7, averageTimeWatched 162.15, reach 1515",
-      "tiktok: 31 posts, reactions 114, comments 4, engagementRate 119.75, views 6140, shares 0, reach 5285, totalTimeWatched 873.95, averageTimeWatched 227.46",
-      "youtube: 15 posts, reactions 3, comments 0, engagementRate 38.09, views 147",
-      "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
-      "top: tiktok 534 views - Shooting stars look peaceful, but physics calls them a 130,0",
-      "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
-      "top: tiktok 455 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
-      "top: tiktok 368 views - Why does real chocolate snap? It's all about the microscopic",
-      "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
-      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
-      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
-      "NOT PUBLISHED: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)",
-      "NOT PUBLISHED: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life (The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your sched)"
+      "standalone (two): Microplastics: The danger in your coffee cup",
+      "episode 6: The Bell from Tomorrow",
+      "laptop job: 32 shots",
+      "YouTube retry 1: Multiverse Theory: Are Other Versions of You Real? (Part 2)"
     ],
     "log": [
-      "[20:38:23] Using the planned TikTok script",
-      "[20:38:23] TikTok video: Airplane De-icing: How Planes Fight Ice in Mid-Air (trend: How aeroplanes keep ice off their wings, 227 words)",
-      "[20:38:23] Laptop: switched off in config.yaml; everything is made in the cloud",
-      "[20:38:42] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[20:38:55] Gemini voice read its cues aloud (slow); using the standard voice",
-      "[20:38:55] Voice: standard voice en-US-ChristopherNeural",
-      "[20:39:17] Voice pauses tightened: 19 cut, 12.0s shorter",
-      "[20:39:17] Pollinations zimage: today's spending cap reached",
-      "[20:39:17] Pollinations flux: today's spending cap reached",
-      "[20:39:20] Pollinations zimage: today's spending cap reached",
-      "[20:39:20] Pollinations flux: today's spending cap reached",
-      "[20:39:23] Pollinations zimage: today's spending cap reached",
-      "[20:39:23] Pollinations flux: today's spending cap reached",
-      "[20:39:27] Pollinations zimage: today's spending cap reached",
-      "[20:39:27] Pollinations flux: today's spending cap reached",
-      "[20:39:30] Pollinations zimage: today's spending cap reached",
-      "[20:39:30] Pollinations flux: today's spending cap reached",
-      "[20:39:33] Pollinations zimage: today's spending cap reached",
-      "[20:39:33] Pollinations flux: today's spending cap reached",
-      "[20:39:37] Pollinations zimage: today's spending cap reached",
-      "[20:39:37] Pollinations flux: today's spending cap reached",
-      "[20:39:40] Pollinations zimage: today's spending cap reached",
-      "[20:39:40] Pollinations flux: today's spending cap reached",
-      "[20:39:44] Pollinations zimage: today's spending cap reached",
-      "[20:39:44] Pollinations flux: today's spending cap reached",
-      "[20:39:47] Pollinations zimage: today's spending cap reached",
-      "[20:39:47] Pollinations flux: today's spending cap reached",
-      "[20:39:51] Pollinations zimage: today's spending cap reached",
-      "[20:39:51] Pollinations flux: today's spending cap reached",
-      "[20:39:54] Pollinations zimage: today's spending cap reached",
-      "[20:39:54] Pollinations flux: today's spending cap reached",
-      "[20:39:57] Pollinations zimage: today's spending cap reached",
-      "[20:39:57] Pollinations flux: today's spending cap reached",
-      "[20:40:00] Pollinations zimage: today's spending cap reached",
-      "[20:40:00] Pollinations flux: today's spending cap reached",
-      "[20:40:04] Pollinations zimage: today's spending cap reached",
-      "[20:40:04] Pollinations flux: today's spending cap reached",
-      "[20:40:07] Pollinations zimage: today's spending cap reached",
-      "[20:40:07] Pollinations flux: today's spending cap reached",
-      "[20:40:10] Pollinations zimage: today's spending cap reached",
-      "[20:40:10] Pollinations flux: today's spending cap reached",
-      "[20:40:13] Pollinations zimage: today's spending cap reached",
-      "[20:40:13] Pollinations flux: today's spending cap reached",
-      "[20:40:17] Pollinations zimage: today's spending cap reached",
-      "[20:40:17] Pollinations flux: today's spending cap reached",
-      "[20:40:20] Pollinations zimage: today's spending cap reached",
-      "[20:40:20] Pollinations flux: today's spending cap reached",
-      "[20:40:23] Pollinations zimage: today's spending cap reached",
-      "[20:40:23] Pollinations flux: today's spending cap reached",
-      "[20:40:26] Pollinations zimage: today's spending cap reached",
-      "[20:40:26] Pollinations flux: today's spending cap reached",
-      "[20:40:30] Depth model loaded",
-      "[20:42:57] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[20:43:07] Music: tension (The script centers on the high-stakes, life-or-death danger of ice accumulation threatening flight survival in mid-air.)",
-      "[20:47:03] Speech check: 3.4 words/s (end 3.5), 4 missing, 3 extra words",
-      "[20:51:27] AI review: {'hook': 6, 'visual_match': 6, 'polish': 7, 'accuracy': 6} verdict=post problems=['Frame 10 depicts organic bird feathers rather than aircraft surfaces.']",
-      "[20:51:27] Quality check passed: Airplane De-icing: How Planes Fight Ice in Mid-Air",
-      "[20:54:21] 20261219-2038-airplane-de-icing-tiktok.mp4: 53 MB is too big to host; re-encoded at 4823 kbps",
-      "[20:54:26] Hosting 20261219-2038-airplane-de-icing-tiktok.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
-      "[20:57:52] 20261219-2038-airplane-de-icing-tiktok.mp4: 42 MB is too big to host; re-encoded at 3162 kbps",
-      "[20:58:05] Posting: Airplane De-icing: How Planes Fight Ice in Mid-Air",
-      "[20:58:06] Buffer channels found: tiktok, instagram, youtube",
-      "[20:58:17]   tiktok: posted (6b26efdfc7a6e541bdebf45f)",
-      "[20:58:17] Shorts Autopilot run 2026-12-19 20:51 UTC\n• Airplane De-icing: How Planes Fight Ice in Mid-Air (tiktok)\n  posted: tiktok\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261219-2038-airplane-de-icing-tiktok.mp4\nPaid pictures today: Cloudflare ~72,000 neurons (~$0.68), Pollinations ~$0.25",
-      "[20:58:18] Insights: 67 posts tracked; views by platform {'instagram': 1719.0, 'tiktok': 6140.0, 'youtube': 147.0}; YouTube {'subscribers': 4, 'views': 153, 'videos': 14}",
-      "[20:58:18] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[20:58:18] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[20:58:18] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[20:58:18] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[20:58:18] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[20:58:18] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+      "[09:09:44] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:09:45] Reddit explainlikeimfive unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:09:45] Reddit NoStupidQuestions unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:09:45] Reddit popular unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:09:45] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30, news_headlines_today 20, science_news_today 15, technology_news_today 15, season_and_calendar 6",
+      "[09:10:59] Gemini daily quota used up on the first key; switching to the backup key",
+      "[09:12:13] Gemini daily quota used up; using the other AI providers for the rest of this run",
+      "[09:12:13] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
+      "[09:14:29] AI answer from gemma",
+      "[09:14:29] Trends on YouTube Shorts (today's real trend data): ['The Cold Supermoon Phenomenon', 'The Physics of Sandworms', 'Room-Temperature Superconductivity', 'The 4.5-Billion-Year-Old Asteroid Time Capsule', \"The Astronomy of the 'Star of Bethlehem'\", 'Tardigrade (Waterbear) Superpowers', 'The Physics of the Katana', \"The Roman Telescope's First Discoveries\"]",
+      "[09:14:29] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[09:17:21] AI answer from gemma",
+      "[09:17:21] Trends on TikTok (today's real trend data): [\"The Science of Dune's Sandworms\", 'The 4.5 Billion-Year-Old Asteroid Time Capsule', 'The Quest for the Star of Bethlehem', 'Room-Temperature Superconductivity', \"NASA's SkyFall Mars Helicopters\", 'The Mystery of the Northern Lights', 'Anti-Aging Secrets in Aged Garlic', 'The History and Value of the Birkin Bag']",
+      "[09:17:21] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[09:19:55] AI answer from gemma",
+      "[09:19:55] Trends on Instagram Reels (today's real trend data): ['The Astronomical Search for the Star of Bethlehem', 'The Secret Anti-Aging Properties of Aged Garlic', 'How Gravitational Waves Unveil Black Hole Mysteries', 'The Surprising History of Roman Telescopes', 'The Strange Social Behavior of Black Vultures', \"NASA's Daring Mars Helicopter Deployments\", \"The Real Science Behind Dune's Sandworms\", 'Decoding the Universe via 4.5-Billion-Year-Old Asteroids']",
+      "[09:22:55] AI answer from gemma",
+      "[09:22:55] Cross-platform picks: The Cold Supermoon Phenomenon (YT 10/TT 9/IG 9); Room-Temperature Superconductivity (YT 9/TT 8/IG 8); How AI 'Listens' to You (YT 8/TT 10/IG 9); The Chemistry of Plastic Cups (YT 10/TT 9/IG 9); The Seismology of Sandworms (YT 9/TT 10/IG 8); The Physics of the Katana (YT 9/TT 8/IG 8)",
+      "[09:23:05] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 258 column 13 (char 8253))",
+      "[09:23:36] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
+      "[09:25:35] Writers' room: only gemma answered; using its two-part",
+      "[09:28:08] AI answer from gemma",
+      "[09:28:08] Fact-check of 'Polymer leaching in plastic cups': fix [\"The claim 'thousands of tiny plastic shards' is an exaggeration; while microplastics are present, the quantity varies wildly by plastic type and temperature, and 'shards' implies a specific morphology not always present.\", \"The phrase 'literally become part plastic' is a factual error/hyperbole; humans are not biologically integrating plastic into their cellular structure or DNA.\", \"The claim that particles travel 'straight into your placenta and heart' oversimplifies the complex biological transport of microplastics, which is ",
+      "[09:29:40] AI answer from gemma",
+      "[09:29:40] Editor pass applied (79 words). Hook: You might be consuming thousands of microplastics in a single drink.",
+      "[09:31:42] AI answer from gemma",
+      "[09:31:42] Editor pass applied (82 words). Hook: Recent studies suggest microplastics can travel from the gut to the heart and placenta.",
+      "[09:31:42] Planned: standalone (two): Microplastics: The danger in your coffee cup; episode 6: The Bell from Tomorrow; laptop job: 32 shots",
+      "[09:31:43] Insights: 86 posts tracked; views by platform {'instagram': 1931.0, 'tiktok': 6140.0, 'facebook': 0, 'youtube': 147.0}; YouTube {'subscribers': 6, 'views': 814, 'videos': 14}",
+      "[09:31:43] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[09:31:43] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[09:31:43] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[09:31:43] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[09:31:43] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[09:31:43] NOT PUBLISHED by Buffer: youtube 2026-12-16T21:41 Could an alternate version of you be living right now? Here  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+      "[09:31:46] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[09:31:50] Upkeep: YouTube retry 1: Multiverse Theory: Are Other Versions of You Real? (Part 2)"
     ]
   },
   "standalone_count": 15,
   "trends": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "common": [
       {
-        "topic": "SpaceX rockets – how reusable boosters launch and land",
-        "angle": "Explain the physics of thrust, re‑entry, and the engineering that lets rockets land vertically, tying into today’s launch hype.",
+        "topic": "The Cold Supermoon Phenomenon",
+        "angle": "Explain the orbital mechanics of why the moon looks larger and brighter specifically during the Christmas Eve window, turning a seasonal event into a lesson on perigee.",
+        "relatable": "Christmas Eve is in 4 days; millions of people will be looking at the sky during the holidays.",
         "emotion": "awe",
-        "format": "Fast‑paced voice‑over with animated diagrams",
-        "hook": "Ever wonder how a rocket can land back on Earth like a giant drone?",
+        "format": "Visual Comparison",
+        "hook": "Stop scrolling and look at the moon this Christmas Eve, because it's about to break three records.",
         "scores": {
-          "youtube": 9,
-          "tiktok": 8,
-          "instagram": 9
-        },
-        "why": "Google Trends shows massive interest in rocket launches; visual rocket footage works on Shorts, TikTok reels and Instagram Reels, and the concept is evergreen science.",
-        "hashtags": {
-          "youtube": [
-            "#Shorts",
-            "#Space",
-            "#RocketScience"
-          ],
-          "tiktok": [
-            "#spacex",
-            "#rocketfacts",
-            "#learnontiktok"
-          ],
-          "instagram": [
-            "#SpaceX",
-            "#RocketEngineering",
-            "#ScienceReels"
-          ]
-        }
-      },
-      {
-        "topic": "Moon phases – the hidden science behind the lunar cycle",
-        "angle": "Reveal why the Moon’s shape changes, the role of Earth’s shadow, and the tidal forces that most people never notice.",
-        "emotion": "surprise",
-        "format": "Animated diagram with bold on‑screen text",
-        "hook": "The Moon’s phases hide a secret that changes everything you thought you knew.",
-        "scores": {
-          "youtube": 8,
-          "tiktok": 8,
-          "instagram": 8
-        },
-        "why": "‘Moon phase today’ is a top Google Trend; the visual cycle is perfect for quick loops on all three platforms and appeals to family‑friendly curiosity.",
-        "hashtags": {
-          "youtube": [
-            "#Shorts",
-            "#Moon",
-            "#Astronomy"
-          ],
-          "tiktok": [
-            "#moonphase",
-            "#spacefacts",
-            "#didyouknow"
-          ],
-          "instagram": [
-            "#MoonPhases",
-            "#NightSky",
-            "#Science"
-          ]
-        }
-      },
-      {
-        "topic": "Harvest‑Now‑Decrypt‑Later – the future of quantum cryptography",
-        "angle": "Show how today’s data is being stored to be cracked by future quantum computers, turning today’s security into tomorrow’s vulnerability.",
-        "emotion": "tension",
-        "format": "Whiteboard‑style digital animation with a countdown of 3 future risks",
-        "hook": "Your passwords are safe… until quantum computers get hungry.",
-        "scores": {
-          "youtube": 7,
+          "youtube": 10,
           "tiktok": 9,
           "instagram": 9
         },
-        "why": "Trending Wikipedia page gives a tech‑savvy hook; the concept is novel, visualizable with simple graphics, and fits the ‘hidden knowledge’ appetite on TikTok and Instagram while still working as a concise Shorts explainer.",
+        "why": "High seasonal urgency and visual appeal work across all three; YouTube loves the 'record-breaking' angle, TikTok loves the aesthetic, Instagram loves the 'date-specific' reminder.",
         "hashtags": {
           "youtube": [
-            "#Shorts",
-            "#Crypto",
-            "#FutureTech"
+            "#spacefacts",
+            "#supermoon",
+            "#astronomy"
           ],
           "tiktok": [
-            "#quantumcomputing",
-            "#dataprivacy",
+            "#moon",
+            "#christmas2026",
+            "#stargazing"
+          ],
+          "instagram": [
+            "#nightsky",
+            "#supermoon",
+            "#wintersolstice"
+          ]
+        }
+      },
+      {
+        "topic": "Room-Temperature Superconductivity",
+        "angle": "Translate the complex news of 'room-temperature superconductivity' into what it actually means for the viewer's phone battery and electricity bills.",
+        "relatable": "Everyone deals with overheating phones and expensive energy; this is the 'holy grail' that fixes both.",
+        "emotion": "surprise",
+        "format": "The 'Why' Explained",
+        "hook": "Scientists might have just found the 'Holy Grail' of technology, and it means your phone battery could last for weeks.",
+        "scores": {
+          "youtube": 9,
+          "tiktok": 8,
+          "instagram": 8
+        },
+        "why": "Tech breakthroughs have high retention on YouTube; TikTok enjoys the 'future-core' vibe; Instagram likes the 'life-hack' implication of better batteries.",
+        "hashtags": {
+          "youtube": [
+            "#technology",
+            "#physics",
+            "#futuretech"
+          ],
+          "tiktok": [
+            "#science",
+            "#innovation",
             "#techfacts"
           ],
           "instagram": [
-            "#QuantumTech",
-            "#Encryption",
-            "#FutureScience"
+            "#gadgets",
+            "#sciencefacts",
+            "#energy"
           ]
         }
       },
       {
-        "topic": "Ah Meng the panda – Singapore’s living diplomatic icon",
-        "angle": "Tell the true story of how a single giant panda reshaped a nation’s tourism, wildlife policy, and cultural identity.",
-        "emotion": "awe",
-        "format": "Quick‑cut visual essay with archival photos and bold captions",
-        "hook": "One panda changed a nation’s identity – meet Ah Meng.",
+        "topic": "How AI 'Listens' to You",
+        "angle": "Use the trend of AI wristbands and privacy concerns to explain the actual science of 'wake-word' pattern recognition vs. continuous recording.",
+        "relatable": "Almost everyone wears a smartwatch or carries a phone and feels like their ads are 'listening' to them.",
+        "emotion": "tension",
+        "format": "Myth vs. Reality",
+        "hook": "Is your smartwatch actually listening to your private conversations, or is the AI just better at guessing than you think?",
         "scores": {
-          "youtube": 7,
+          "youtube": 8,
+          "tiktok": 10,
+          "instagram": 9
+        },
+        "why": "Privacy and AI are massive talking points on TikTok; Instagram users engage with 'creepy' tech facts; YouTube viewers love the technical debunking.",
+        "hashtags": {
+          "youtube": [
+            "#ai",
+            "#cybersecurity",
+            "#howitworks"
+          ],
+          "tiktok": [
+            "#privacy",
+            "#smartwatch",
+            "#creepyfacts"
+          ],
+          "instagram": [
+            "#tech",
+            "#artificialintelligence",
+            "#digitalprivacy"
+          ]
+        }
+      },
+      {
+        "topic": "The Chemistry of Plastic Cups",
+        "angle": "Explain the science of polymer leaching—why heating a plastic cup releases microplastics into your drink—using the 'plastic cup' trend as a hook.",
+        "relatable": "Most people drink coffee or water from plastic cups daily, especially during winter when drinks are hot.",
+        "emotion": "surprise",
+        "format": "The 'Why' Explained",
+        "hook": "You might be drinking thousands of tiny pieces of plastic every time you use this cup.",
+        "scores": {
+          "youtube": 10,
           "tiktok": 9,
           "instagram": 9
         },
-        "why": "Animal‑centric stories perform well across all platforms; Ah Meng provides a heart‑warming, verifiable narrative that avoids any controversial angles.",
+        "why": "High-arousal 'warning' content performs exceptionally well on YouTube Shorts; TikTok loves the 'hidden truth' angle; Instagram thrives on health-adjacent science.",
         "hashtags": {
           "youtube": [
-            "#Shorts",
-            "#Panda",
-            "#AnimalHistory"
+            "#chemistry",
+            "#microplastics",
+            "#healthscience"
           ],
           "tiktok": [
-            "#AhMeng",
-            "#pandaStory",
-            "#historybuff"
+            "#didyouknow",
+            "#plastic",
+            "#sciencefacts"
           ],
           "instagram": [
-            "#PandaDiplomacy",
-            "#AnimalFacts",
-            "#CulturalHistory"
+            "#wellness",
+            "#environment",
+            "#science"
           ]
         }
       },
       {
-        "topic": "Tardigrades – the world’s toughest animal",
-        "angle": "Break down the biology that lets water bears survive vacuum, radiation, and extreme temperatures, linking to recent space‑experiment footage.",
+        "topic": "The Seismology of Sandworms",
+        "angle": "Apply real-world seismology and soil liquefaction science to determine if the giant sandworms from Dune could actually exist without collapsing.",
+        "relatable": "Dune is currently a massive cultural trend; it bridges the gap between cinema and hard science.",
         "emotion": "awe",
-        "format": "Fast‑paced voice‑over with macro footage and motion‑graphic overlays",
-        "hook": "This microscopic bear can survive the vacuum of space – meet the tardigrade.",
+        "format": "Myth vs. Reality",
+        "hook": "Could a creature the size of a skyscraper actually swim through sand, or would physics crush it instantly?",
+        "scores": {
+          "youtube": 9,
+          "tiktok": 10,
+          "instagram": 8
+        },
+        "why": "Crossover content (Movie + Science) is a viral cheat code on TikTok; YouTube loves the 'deep dive' physics; Instagram likes the visual spectacle of Dune.",
+        "hashtags": {
+          "youtube": [
+            "#dune",
+            "#seismology",
+            "#physics"
+          ],
+          "tiktok": [
+            "#moviefacts",
+            "#science",
+            "#sandworm"
+          ],
+          "instagram": [
+            "#cinemascience",
+            "#dunemovie",
+            "#geology"
+          ]
+        }
+      },
+      {
+        "topic": "The Physics of the Katana",
+        "angle": "Explain the material science of the 'differential hardening' process—how a sword can be both hard enough to hold an edge and flexible enough not to shatter.",
+        "relatable": "Connects to the universal curiosity about how tools work and the satisfying nature of 'perfect' cuts.",
+        "emotion": "tension",
+        "format": "The 'Why' Explained",
+        "hook": "The secret to the Samurai sword isn't just the steel—it's a physics trick that prevents it from snapping in half.",
         "scores": {
           "youtube": 9,
           "tiktok": 8,
           "instagram": 8
         },
-        "why": "Animal‑facts videos are among the highest‑performing Shorts; the same footage can be repurposed for TikTok and Reels, delivering a universally fascinating, family‑friendly story.",
+        "why": "Satisfying visuals of cutting/crafting are evergreen on all platforms; the 'secret' angle drives high retention.",
         "hashtags": {
           "youtube": [
-            "#Shorts",
-            "#Tardigrade",
-            "#ExtremeSurvival"
+            "#materialscience",
+            "#history",
+            "#physics"
           ],
           "tiktok": [
-            "#waterbear",
-            "#sciencefacts",
-            "#didyouknow"
+            "#samurai",
+            "#engineering",
+            "#amazingfacts"
           ],
           "instagram": [
-            "#Tardigrade",
-            "#MicroLife",
-            "#ScienceReels"
-          ]
-        }
-      },
-      {
-        "topic": "Why massive ships get stuck – the physics of ship grounding",
-        "angle": "Explain buoyancy, water displacement, and sediment mechanics that cause even 200‑meter vessels to ground, plus a quick look at rescue techniques.",
-        "emotion": "surprise",
-        "format": "Myth‑busting ‘What if?’ scenario with side‑by‑side simulation vs reality",
-        "hook": "Why do 200‑meter ships get stuck in mud like toys?",
-        "scores": {
-          "youtube": 7,
-          "tiktok": 9,
-          "instagram": 8
-        },
-        "why": "‘Ship grounding’ is a trending search; the visual contrast of massive ships vs tiny mud pockets creates a hook that works in Shorts, TikTok’s split‑screen style, and Instagram’s quick‑explainer reels.",
-        "hashtags": {
-          "youtube": [
-            "#Shorts",
-            "#ShipGrounding",
-            "#Physics"
-          ],
-          "tiktok": [
-            "#shipwreck",
-            "#buoyancy",
-            "#learnontiktok"
-          ],
-          "instagram": [
-            "#ShipScience",
-            "#MarinePhysics",
-            "#FactReels"
+            "#craftsmanship",
+            "#japaneseculture",
+            "#science"
           ]
         }
       }
     ],
     "formats": [
-      "Fast‑paced voice‑over with bold on‑screen text",
-      "Quick‑cut visual demo or experiment",
-      "Animated diagram or simple motion graphics",
-      "Split‑screen with stock footage + narration",
-      "Countdown/top‑3 list",
-      "Myth‑busting ‘What if?’ scenario"
+      "Myth vs. Reality (comparing pop culture/beliefs to hard science)",
+      "The 'Why' Explained (taking a common object and revealing its hidden physics)",
+      "Visual Comparison (scaling a phenomenon from the micro to the macro)",
+      "The 'Hidden Truth' (revealing the science behind a daily habit)"
     ],
     "hook_styles": [
-      "Question hook",
-      "Surprising statement",
-      "Myth‑busting challenge",
-      "Countdown teaser",
-      "Contrast reveal"
+      "The 'Urgency' Hook (Stop scrolling, this is happening right now...)",
+      "The 'Contradiction' Hook (You think X is happening, but actually Y...)",
+      "The 'Holy Grail' Hook (Scientists just found the one thing that changes everything...)",
+      "The 'Hidden Danger' Hook (You're doing X every day, but here is what's actually happening...)"
     ],
     "platform_notes": {
-      "youtube": "Keep runtime under 45 seconds, front‑load the hook in the first 2‑3 seconds, use vertical framing, add bold captions for sound‑off viewers, and end with a quick CTA.",
-      "tiktok": "Leverage trending sounds, use rapid cuts (≈3‑4 seconds per visual), add a text overlay that reinforces the hook, and encourage the ‘duet/stitch’ interaction for algorithm boost.",
-      "instagram": "Focus on eye‑catching first frame, use carousel‑style quick cuts if needed, keep captions concise, and add a call‑to‑save or share for higher engagement."
+      "youtube": "Focus on 'Record-Breaking' and 'Deep Physics' keywords in titles to trigger the algorithm's educational intent.",
+      "tiktok": "Prioritize high-energy transitions and 'creepy' or 'mind-blowing' hooks to stop the fast scroll.",
+      "instagram": "Use high-aesthetic visuals and 'Save for later' prompts, especially for the seasonal Supermoon and AI privacy topics."
     },
     "youtube_top": [
       {
-        "title": "Helicopter में Pilot सीट लेकर ऊपर उड़े तो पंखे से कटता क्यों नहीं? 😱 #shorts #shortsfeed",
-        "views": 4695166,
-        "views_per_day": 926417,
-        "likes": 145377,
-        "comments": 346,
-        "channel": "FACT RADAR"
-      },
-      {
         "title": "Plastic Cup Nhi, Phir Bhi Plastic Pee Rahe Ho? #shorts #factsinhindi",
-        "views": 2971544,
-        "views_per_day": 724756,
-        "likes": 64275,
-        "comments": 761,
+        "views": 3781487,
+        "views_per_day": 741291,
+        "likes": 83848,
+        "comments": 924,
         "channel": "Body Ka CCTV"
       },
       {
+        "title": "23 गजब के विज्ञान प्रयोग! देखकर दिमाग घूम जाएगा 🤯 #Shorts #ScienceExperiments #AmazingFacts #facts",
+        "views": 1454188,
+        "views_per_day": 706451,
+        "likes": 25705,
+        "comments": 27,
+        "channel": "Meanwhile Facts"
+      },
+      {
         "title": "10 weird things you didn't know about Manni L. Perez #lucia #shorts",
-        "views": 4106222,
-        "views_per_day": 707124,
-        "likes": 125268,
-        "comments": 758,
+        "views": 4216305,
+        "views_per_day": 619308,
+        "likes": 127271,
+        "comments": 777,
         "channel": "PanelCast"
       },
       {
-        "title": "What happens if you shoot at a bent pipe? 🤯",
-        "views": 1368087,
-        "views_per_day": 671518,
-        "likes": 4656,
-        "comments": 7,
-        "channel": "Boundless Curiosity"
-      },
-      {
         "title": "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
-        "views": 1773985,
-        "views_per_day": 618108,
+        "views": 2220904,
+        "views_per_day": 573701,
         "likes": 0,
-        "comments": 717,
+        "comments": 928,
         "channel": "Beyond Omniverse"
       },
       {
+        "title": "400°C की भट्टी में उबलता Crude Oil आग क्यों नहीं पकड़ता? 😱 #shorts #shortsfeed",
+        "views": 1509628,
+        "views_per_day": 527875,
+        "likes": 60328,
+        "comments": 115,
+        "channel": "ADZEN"
+      },
+      {
+        "title": "What happens if you shoot at a bent pipe? 🤯",
+        "views": 1437258,
+        "views_per_day": 473021,
+        "likes": 4994,
+        "comments": 8,
+        "channel": "Boundless Curiosity"
+      },
+      {
         "title": "what should do after snake bite #shorts #ytshorts #science #biology #facts #snake #snakebite #venom",
-        "views": 3090390,
-        "views_per_day": 534249,
-        "likes": 9363,
+        "views": 3092838,
+        "views_per_day": 455787,
+        "likes": 9371,
         "comments": 6,
         "channel": "IT'S NEXUS"
       },
       {
-        "title": "Gas Cylinder Safety: Never Make These Mistakes at Home 🔥 #shorts #facts",
-        "views": 2530624,
-        "views_per_day": 525276,
-        "likes": 0,
-        "comments": 246,
-        "channel": "Hidden Reality"
-      },
-      {
-        "title": "Samurai Sab Kuch Kaise Kaat Deta Tha? 😱 Real Physics! #shorts #hindifacts #katana",
-        "views": 1297799,
-        "views_per_day": 423500,
-        "likes": 0,
-        "comments": 11,
-        "channel": "Fact bro"
+        "title": "Real-Looking Things That Are Actually Fake 🤥",
+        "views": 1216910,
+        "views_per_day": 443679,
+        "likes": 36104,
+        "comments": 145,
+        "channel": "All Fact SR"
       }
     ],
     "tiktok": {
       "platform": "TikTok",
       "topics": [
         {
-          "topic": "The Physics of Rocket Launches",
-          "why": "High current interest in SpaceX and rocket launches allows for a 'how it works' explanation focusing on propulsion and escape velocity.",
-          "evidence": "rocket launch today, spacex launch (Google Trends)"
+          "topic": "The Science of Dune's Sandworms",
+          "why": "Perfect crossover between a trending movie franchise and real-world seismology, making complex science accessible and surprising.",
+          "evidence": "How many gigantic sandworms exist in Dune? Seismology has an answer (science_news_today)"
         },
         {
-          "topic": "The Science of Moon Phases",
-          "why": "A trending search for 'moon phase today' provides an entry point to explain the orbital mechanics and light reflection of the moon.",
-          "evidence": "moon phase today (Google Trends)"
+          "topic": "The 4.5 Billion-Year-Old Asteroid Time Capsule",
+          "why": "Space 'time capsules' are high-engagement hooks for faceless channels using cosmic visuals to explain the origin of the universe.",
+          "evidence": "\"Time capsule\" samples from 4.5-billion-year-old asteroid shed light on the early formation of the universe (science_news_today)"
         },
         {
-          "topic": "Harvest Now, Decrypt Later (Quantum Cryptography)",
-          "why": "A fascinating technological concept about how encrypted data is being stored today to be cracked by future quantum computers.",
-          "evidence": "Harvest now, decrypt later (Wikipedia)"
+          "topic": "The Quest for the Star of Bethlehem",
+          "why": "Combines history, astronomy, and a mystery, which fits the 'surprising true stories' niche perfectly.",
+          "evidence": "Astronomer searches for true biblical 'Star of Bethlehem' in study of 1.5 billion orbits (science_news_today)"
         },
         {
-          "topic": "The Legacy of Ah Meng the Panda",
-          "why": "Family-friendly animal story focusing on the history of panda diplomacy and the impact of a single animal on a nation's culture.",
-          "evidence": "Ah Meng (Wikipedia)"
+          "topic": "Room-Temperature Superconductivity",
+          "why": "A 'holy grail' of technology that sounds like science fiction but is a real scientific pursuit, explaining a massive leap in human invention.",
+          "evidence": "China Achieves ‘Room-Temperature’ Superconductivity, Sort Of (science_news_today)"
         },
         {
-          "topic": "The Engineering of Ship Groundings",
-          "why": "Explaining the physics of buoyancy and displacement to show why massive ships get stuck and how they are freed.",
-          "evidence": "ship grounding (Google Trends)"
+          "topic": "NASA's SkyFall Mars Helicopters",
+          "why": "High visual potential (video/photos) showing the engineering marvel of midair deployment on another planet.",
+          "evidence": "NASA tests SkyFall Mars helicopters in wind tunnel ahead of daring midair deployment (science_news_today)"
         },
         {
-          "topic": "The Art and Tech of Ansel Adams",
-          "why": "A look at the history of photography and the specific chemical/technical inventions used to create iconic nature landscapes.",
-          "evidence": "Ansel Adams (Wikipedia)"
+          "topic": "The Mystery of the Northern Lights",
+          "why": "Timely, visually stunning, and explains a natural phenomenon that people are currently searching for.",
+          "evidence": "Northern Lights Alert: 20 States May See Aurora This Solstice Weekend (science_news_today)"
         },
         {
-          "topic": "The Evolution of Digital Archives",
-          "why": "Using the interest in Anna's Archive to explain the history of how humanity preserves knowledge in the digital age.",
-          "evidence": "Anna's Archive (Wikipedia)"
+          "topic": "Anti-Aging Secrets in Aged Garlic",
+          "why": "A surprising fact about a common household item that relates to the human body and longevity without giving medical advice.",
+          "evidence": "Japanese scientists discover a powerful anti-aging compound in aged garlic (science_news_today)"
         },
         {
-          "topic": "The Cultural History of the Ramayana",
-          "why": "An exploration of one of the world's oldest epics and its influence on art, architecture, and storytelling across Asia.",
-          "evidence": "Ramayana (2026 film) (Wikipedia)"
+          "topic": "The History and Value of the Birkin Bag",
+          "why": "Fits the 'history of money/luxury' angle, explaining the psychology of scarcity and why a bag becomes a financial asset.",
+          "evidence": "birkin bag (GB, 500+) (google_trends_today)"
         }
       ],
       "formats": [
-        "Fast-paced 'Did You Know' visual essays",
-        "Split-screen: Satisfying stock footage on top, narrated explanation on bottom",
-        "The 'Iceberg' format (starting with a common fact and diving into a deep, surprising truth)",
-        "Whiteboard-style digital animations"
+        "Split-screen: Satisfying footage (sand/space) on bottom, narrated facts on top",
+        "The 'Science vs Fiction' comparison (Dune vs Seismology)",
+        "Fast-paced 'Did You Know' listicles with rapid stock image cuts",
+        "Deep-dive storytelling with a 'mystery' setup"
       ],
       "hooks": [
-        "You've seen the rocket launch, but do you know why it actually stays up?",
-        "There is a secret war happening with your data right now, and it's called 'Harvest Now, Decrypt Later'.",
-        "This one panda changed the history of an entire city.",
-        "Why do ships that weigh thousands of tons get stuck in the mud like toys?"
+        "Could a sandworm actually exist in real life?",
+        "Scientists just found a time capsule from the beginning of the universe.",
+        "This common kitchen ingredient might be the secret to anti-aging.",
+        "Why is this specific handbag worth more than some houses?",
+        "NASA is planning something insane for Mars."
       ],
       "hashtags": [
-        "#learnontiktok",
-        "#sciencefacts",
+        "#surprisingfacts",
         "#spacetok",
-        "#historybuff",
+        "#sciencefacts",
         "#didyouknow",
         "#educational",
-        "#techfacts"
+        "#facelesschannel",
+        "#mystery"
       ],
-      "notes": "Current trends show a strong appetite for 'hidden' knowledge and high-concept science. Avoid mentioning the specific movies or celebrities in the data; instead, use the underlying scientific or historical concepts they trigger.",
+      "notes": "Leverage the current 'Dune' hype and the Solstice weekend's Northern Lights interest for maximum algorithmic push this week.",
       "researched_with": "today's real trend data"
     }
   },
@@ -1604,10 +1562,330 @@
         "13bb5c2b4dd4ff": "20261219-plan-13bb5c2b4dd4ff.png",
         "0a215f319e9877": "20261219-plan-0a215f319e9877.png"
       }
+    },
+    "standalone": {
+      "kind": "two",
+      "idea": {
+        "hook_text": "You're drinking plastic",
+        "sentences": [
+          {
+            "text": "You might be consuming thousands of microplastics in a single drink.",
+            "shots": [
+              {
+                "words": "You might be consuming",
+                "scene": "extreme close-up of a person's lips touching the rim of a clear plastic cup",
+                "camera": "extreme close-up",
+                "fx": []
+              },
+              {
+                "words": "thousands of microplastics in a single drink",
+                "scene": "macro view of shimmering, jagged transparent micro-fragments floating in a liquid",
+                "camera": "macro",
+                "fx": []
+              }
+            ],
+            "visual": "microplastics liquid"
+          },
+          {
+            "text": "When hot coffee hits a plastic cup, a process called leaching begins.",
+            "shots": [
+              {
+                "words": "When hot coffee hits a plastic cup",
+                "scene": "steaming dark coffee pouring into a disposable plastic cup",
+                "camera": "close-up",
+                "fx": [
+                  "smoke"
+                ]
+              },
+              {
+                "words": "a process called leaching begins",
+                "scene": "the inner wall of the plastic cup slightly warping under heat",
+                "camera": "macro",
+                "fx": []
+              }
+            ],
+            "visual": "pouring coffee plastic"
+          },
+          {
+            "text": "Extreme heat can break the polymer chains that hold the plastic together.",
+            "shots": [
+              {
+                "words": "Extreme heat can break the polymer chains",
+                "scene": "abstract 3D visualization of long molecular strings snapping apart",
+                "camera": "medium",
+                "fx": [
+                  "sparks"
+                ]
+              },
+              {
+                "words": "that hold the plastic together",
+                "scene": "close-up of a plastic cup rim showing microscopic cracks",
+                "camera": "macro",
+                "fx": []
+              }
+            ],
+            "visual": "molecular bond breaking"
+          },
+          {
+            "text": "These invisible particles then drift directly into your beverage.",
+            "shots": [
+              {
+                "words": "These invisible particles",
+                "scene": "tiny clear beads drifting away from the cup wall",
+                "camera": "macro",
+                "fx": []
+              },
+              {
+                "words": "then drift directly into your beverage",
+                "scene": "wide view of coffee swirling with tiny sparkling dots",
+                "camera": "close-up",
+                "fx": []
+              }
+            ],
+            "visual": "liquid particles"
+          },
+          {
+            "text": "You can't taste, see, or smell them.",
+            "shots": [
+              {
+                "words": "You can't taste, see, or smell them",
+                "scene": "a person taking a sip with a satisfied expression",
+                "camera": "medium",
+                "fx": []
+              }
+            ],
+            "visual": "drinking coffee"
+          },
+          {
+            "text": "Research suggests these particles can enter the bloodstream and travel through the body.",
+            "shots": [
+              {
+                "words": "Research suggests these particles can enter the bloodstream",
+                "scene": "red blood cells flowing through a vein with sharp clear shards floating among them",
+                "camera": "macro",
+                "fx": []
+              },
+              {
+                "words": "and travel through the body",
+                "scene": "3D animation of blood flowing toward a human heart",
+                "camera": "wide",
+                "fx": []
+              }
+            ],
+            "visual": "bloodstream microplastics"
+          },
+          {
+            "text": "Scientists have found them in some of the most unexpected places.",
+            "shots": [
+              {
+                "words": "Scientists have found them",
+                "scene": "a scientist in a white lab coat looking through a microscope",
+                "camera": "medium",
+                "fx": []
+              },
+              {
+                "words": "in some of the most unexpected places",
+                "scene": "a glowing human silhouette with a single bright point of light in the chest",
+                "camera": "wide",
+                "fx": []
+              }
+            ],
+            "visual": "scientist microscope"
+          },
+          {
+            "text": "Follow for part two.",
+            "shots": [
+              {
+                "words": "Follow for part two",
+                "scene": "a hand holding a plastic cup against a stark black background",
+                "camera": "medium",
+                "fx": []
+              }
+            ],
+            "visual": "plastic cup"
+          }
+        ],
+        "title": "Microplastics: The danger in your coffee cup",
+        "caption": "Your morning routine might be adding something synthetic to your body. Would you still drink from this?",
+        "hashtags": [
+          "chemistry",
+          "microplastics",
+          "healthscience"
+        ],
+        "platform_hashtags": {
+          "tiktok": [
+            "sciencetok",
+            "storytime",
+            "plastic",
+            "didyouknow"
+          ],
+          "youtube": [
+            "microplastics",
+            "chemistryfacts"
+          ],
+          "instagram": [
+            "wellness",
+            "environment",
+            "sciencefacts",
+            "healthtips"
+          ]
+        },
+        "topic": "Polymer leaching in plastic cups"
+      },
+      "part2": {
+        "hook_text": "Your heart might contain plastic",
+        "sentences": [
+          {
+            "text": "Recent studies suggest microplastics can travel from the gut to the heart and placenta.",
+            "shots": [
+              {
+                "words": "Recent studies suggest microplastics",
+                "scene": "close-up of a scientific journal page with highlighted text",
+                "camera": "close-up",
+                "fx": []
+              },
+              {
+                "words": "can travel from the gut to the heart and placenta",
+                "scene": "animation of glowing particles flowing through a red blood vessel",
+                "camera": "macro",
+                "fx": []
+              }
+            ],
+            "visual": "scientific paper"
+          },
+          {
+            "text": "When heated, polymers can release nanoplastics small enough to bypass the body's natural filters.",
+            "shots": [
+              {
+                "words": "When heated, polymers",
+                "scene": "close-up of a plastic container warping under heat",
+                "camera": "close-up",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "can release nanoplastics small enough to bypass the body's natural filters",
+                "scene": "tiny particles slipping through a porous biological membrane",
+                "camera": "macro",
+                "fx": []
+              }
+            ],
+            "visual": "cell membrane"
+          },
+          {
+            "text": "This happens during common habits, like microwaving food in plastic or using disposable coffee cups.",
+            "shots": [
+              {
+                "words": "This happens during common habits,",
+                "scene": "fast montage of a person preparing a quick meal",
+                "camera": "medium",
+                "fx": []
+              },
+              {
+                "words": "like microwaving food in plastic",
+                "scene": "top-down shot of a plastic bowl spinning in a microwave",
+                "camera": "top-down",
+                "fx": []
+              },
+              {
+                "words": "or using disposable coffee cups",
+                "scene": "steam rising from a plastic coffee lid",
+                "camera": "close-up",
+                "fx": []
+              }
+            ],
+            "visual": "microwave food"
+          },
+          {
+            "text": "Even labels marked BPA-free can still release other synthetic chemicals when exposed to high temperatures.",
+            "shots": [
+              {
+                "words": "Even labels marked BPA-free",
+                "scene": "close-up of a BPA-free logo on a plastic bottle",
+                "camera": "close-up",
+                "fx": []
+              },
+              {
+                "words": "can still release other synthetic chemicals when exposed to high temperatures",
+                "scene": "hot water pouring into a plastic cup with swirling vapor",
+                "camera": "medium",
+                "fx": []
+              }
+            ],
+            "visual": "plastic label"
+          },
+          {
+            "text": "This means we are likely the first generation with microplastics distributed throughout our organs.",
+            "shots": [
+              {
+                "words": "This means we are likely the first generation",
+                "scene": "time-lapse of a crowded city sidewalk",
+                "camera": "wide",
+                "fx": []
+              },
+              {
+                "words": "with microplastics distributed throughout our organs",
+                "scene": "3D human anatomy model showing glowing points in the liver and lungs",
+                "camera": "wide",
+                "fx": []
+              }
+            ],
+            "visual": "human anatomy"
+          },
+          {
+            "text": "Do you still use plastic cups for your hot drinks?",
+            "shots": [
+              {
+                "words": "Do you still use plastic cups",
+                "scene": "person holding a plastic cup and looking at it skeptically",
+                "camera": "medium",
+                "fx": []
+              },
+              {
+                "words": "for your hot drinks?",
+                "scene": "the person placing the plastic cup into a recycling bin",
+                "camera": "close-up",
+                "fx": []
+              }
+            ],
+            "visual": "recycling bin"
+          }
+        ],
+        "title": "Plastic: Are we becoming synthetic?",
+        "caption": "The science of polymer leaching is changing how we look at our drinks. Do you still use plastic cups?",
+        "hashtags": [
+          "chemistry",
+          "microplastics",
+          "healthscience"
+        ],
+        "platform_hashtags": {
+          "tiktok": [
+            "sciencetok",
+            "storytime",
+            "plastic",
+            "healthfacts"
+          ],
+          "youtube": [
+            "microplastics",
+            "scienceexplained"
+          ],
+          "instagram": [
+            "wellness",
+            "environment",
+            "sciencefacts",
+            "ecofriendly"
+          ]
+        },
+        "topic": "Polymer leaching in plastic cups"
+      },
+      "topic": "Polymer leaching in plastic cups",
+      "name": "The Plastic Infusion",
+      "date": "2026-12-20T09:09"
     }
   },
   "laptop_job": {
-    "date": "2026-12-19T09:08",
+    "date": "2026-12-20T09:09",
     "width": 544,
     "height": 960,
     "videos": [
@@ -1615,414 +1893,130 @@
         "name": "standalone",
         "shots": [
           {
-            "key": "28050ee4edc62b",
-            "words": "Could a tiny shrimp",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A translucent pistol shrimp rests on white sand, one massive claw raised, sunlight filtering through clear blue water. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A translucent pistol shrimp rests on white sand, one massive claw raised, sunlight filtering through clear blue water.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "key": "b9892fc6207ac5",
+            "words": "You might be consuming",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: extreme close-up shot. Scene: extreme close-up of a person's lips touching the rim of a clear plastic cup The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. extreme close-up of a person's lips touching the rim of a clear plastic cup. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 45,
             "seed": 4100,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A translucent pistol shrimp rests on white sand, one massive claw raised, sunlight filtering through clear blue water.. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. extreme close-up of a person's lips touching the rim of a clear plastic cup. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "f0c4f3e7744206",
-            "words": "create a star?",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: The shrimp's claw snaps, and a pinpoint of blinding white light erupts in the dark water. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The shrimp's claw snaps, and a pinpoint of blinding white light erupts in the dark water.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 37,
-            "seed": 4101,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The shrimp's claw snaps, and a pinpoint of blinding white light erupts in the dark water.. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "57a0c439c02b32",
-            "words": "The pistol shrimp snaps its claw,",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: close-up shot. Scene: The giant claw halves slam together with immense speed, creating a violent blur of motion. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The giant claw halves slam together with immense speed, creating a violent blur of motion.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 57,
-            "seed": 4102,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The giant claw halves slam together with immense speed, creating a violent blur of motion.. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "d56e247c5de695",
-            "words": "tearing the water apart.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A spherical void of air opens instantly where the claw tips met, expanding in slow motion. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A spherical void of air opens instantly where the claw tips met, expanding in slow motion.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 45,
-            "seed": 4103,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A spherical void of air opens instantly where the claw tips met, expanding in slow motion.. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "1618fe729e85f4",
-            "words": "This creates a vacuum bubble",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A perfectly round hollow cavity of air suspended in the deep blue ocean. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A perfectly round hollow cavity of air suspended in the deep blue ocean.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 49,
-            "seed": 4104,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A perfectly round hollow cavity of air suspended in the deep blue ocean.. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "7caeafc64a5c03",
-            "words": "that collapses in a blinding flash.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: The bubble implodes violently, triggering a brilliant white spark at the center point. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The bubble implodes violently, triggering a brilliant white spark at the center point.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 57,
-            "seed": 4105,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The bubble implodes violently, triggering a brilliant white spark at the center point.. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "4f4422477a2a16",
-            "words": "Watch the flash in slow-motion:",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme close-up shot. Scene: The white spark pulses and expands in extreme slow motion, lighting up the surrounding water. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The white spark pulses and expands in extreme slow motion, lighting up the surrounding water.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 49,
-            "seed": 4106,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The white spark pulses and expands in extreme slow motion, lighting up the surrounding water.. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "35a693de85a2c3",
-            "words": "it generates a crack louder than a gunshot.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: A visible shockwave ripples outward, displacing sand and small shells on the seabed. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A visible shockwave ripples outward, displacing sand and small shells on the seabed.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
-            "frames": 69,
-            "seed": 4107,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A visible shockwave ripples outward, displacing sand and small shells on the seabed.. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "717ab58ecf6f9f",
-            "words": "Inside, temperatures hit 4,700 degrees Celsius—",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: The center of the collapsing bubble glows with intense, white-hot plasma. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The center of the collapsing bubble glows with intense, white-hot plasma.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 57,
-            "seed": 4108,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The center of the collapsing bubble glows with intense, white-hot plasma.. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "bf6ee3b960a71d",
-            "words": "nearly as hot as the sun's surface.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: side-by-side view of : the shrimp's plasma bubble on left, a churning solar surface on right. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Split screen: the shrimp's plasma bubble on left, a churning solar surface on right.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "key": "ce744ebbb30869",
+            "words": "thousands of microplastics in a single drink",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: macro shot. Scene: macro view of shimmering, jagged transparent micro-fragments floating in a liquid The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. macro view of shimmering, jagged transparent micro-fragments floating in a liquid. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 65,
-            "seed": 4109,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Split screen: the shrimp's plasma bubble on left, a churning solar surface on right.. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "seed": 4101,
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. macro view of shimmering, jagged transparent micro-fragments floating in a liquid. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "9f97c742638acb",
-            "words": "The shockwave stuns prey instantly,",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: A small fish swims by, the bubble flashes, and the fish freezes mid-swim, paralyzed. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A small fish swims by, the bubble flashes, and the fish freezes mid-swim, paralyzed.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "key": "6549b893a3166b",
+            "words": "When hot coffee hits a plastic cup",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: close-up shot. Scene: steaming dark coffee pouring into a disposable plastic cup The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. steaming dark coffee pouring into a disposable plastic cup. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4102,
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. steaming dark coffee pouring into a disposable plastic cup. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "0a1d5fd90cad0e",
+            "words": "a process called leaching begins",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: macro shot. Scene: the inner wall of the plastic cup slightly warping under heat The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. the inner wall of the plastic cup slightly warping under heat. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 49,
+            "seed": 4103,
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. the inner wall of the plastic cup slightly warping under heat. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "a5077912cbe03d",
+            "words": "Extreme heat can break the polymer chains",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: medium shot. Scene: abstract 3D visualization of long molecular strings snapping apart The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. abstract 3D visualization of long molecular strings snapping apart. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4104,
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. abstract 3D visualization of long molecular strings snapping apart. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "f478a0a9cafc46",
+            "words": "that hold the plastic together",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: macro shot. Scene: close-up of a plastic cup rim showing microscopic cracks The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. close-up of a plastic cup rim showing microscopic cracks. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 49,
+            "seed": 4105,
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. close-up of a plastic cup rim showing microscopic cracks. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "267905b5634ad6",
+            "words": "These invisible particles",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: macro shot. Scene: tiny clear beads drifting away from the cup wall The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. tiny clear beads drifting away from the cup wall. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 37,
+            "seed": 4106,
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. tiny clear beads drifting away from the cup wall. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "2caab02e5533e9",
+            "words": "then drift directly into your beverage",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: close-up shot. Scene: wide view of coffee swirling with tiny sparkling dots The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. wide view of coffee swirling with tiny sparkling dots. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 57,
+            "seed": 4107,
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. wide view of coffee swirling with tiny sparkling dots. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "46f6177f040ed0",
+            "words": "You can't taste, see, or smell them",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: medium shot. Scene: a person taking a sip with a satisfied expression The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a person taking a sip with a satisfied expression. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 65,
+            "seed": 4108,
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a person taking a sip with a satisfied expression. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "43d1859af3b7e2",
+            "words": "Research suggests these particles can enter the bloodstream",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: macro shot. Scene: red blood cells flowing through a vein with sharp clear shards floating among them The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. red blood cells flowing through a vein with sharp clear shards floating among them. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 69,
+            "seed": 4109,
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. red blood cells flowing through a vein with sharp clear shards floating among them. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "48c395062e0404",
+            "words": "and travel through the body",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: wide shot. Scene: 3D animation of blood flowing toward a human heart The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. 3D animation of blood flowing toward a human heart. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 49,
             "seed": 4110,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A small fish swims by, the bubble flashes, and the fish freezes mid-swim, paralyzed.. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. 3D animation of blood flowing toward a human heart. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "eebb403bdd6c4c",
-            "words": "without using any venom.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: low angle shot. Scene: The shrimp quickly drags the motionless fish backward into its sandy burrow. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The shrimp quickly drags the motionless fish backward into its sandy burrow.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow upward tilt. Smooth and cinematic, no text.",
+            "key": "a675a27c87b4d4",
+            "words": "Scientists have found them",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: medium shot. Scene: a scientist in a white lab coat looking through a microscope The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a scientist in a white lab coat looking through a microscope. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
             "frames": 45,
             "seed": 4111,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. The shrimp quickly drags the motionless fish backward into its sandy burrow.. An empty place with no people or animals unless the scene names them. Camera: slow upward tilt. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a scientist in a white lab coat looking through a microscope. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "5a11bc684249d4",
-            "words": "This lethal power fits in a claw smaller than your fingernail.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: macro shot. Scene: A human fingertip rests beside the shrimp's claw for size comparison on a white surface. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A human fingertip rests beside the shrimp's claw for size comparison on a white surface.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 69,
-            "seed": 4112,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A human fingertip rests beside the shrimp's claw for size comparison on a white surface.. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "531b9a4d228b6d",
-            "words": "Next time you hear ocean static,",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: wide shot. Scene: Rippling sound wave graphics spread across the dark surface of the ocean at night. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Rippling sound wave graphics spread across the dark surface of the ocean at night.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
-            "frames": 57,
-            "seed": 4113,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Rippling sound wave graphics spread across the dark surface of the ocean at night.. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "4f183af5426201",
-            "words": "remember it's underwater gunfire.",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: extreme wide shot. Scene: Dozens of shrimp claws snap in rapid succession across a reef, creating tiny muzzle flashes. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Dozens of shrimp claws snap in rapid succession across a reef, creating tiny muzzle flashes.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: sweeping aerial fly-through. Smooth and cinematic, no text.",
-            "frames": 45,
-            "seed": 4114,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Dozens of shrimp claws snap in rapid succession across a reef, creating tiny muzzle flashes.. An empty place with no people or animals unless the scene names them. Camera: sweeping aerial fly-through. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "5f6de2be88979a",
-            "words": "What’s the strangest sound you’ve heard underwater?",
-            "picture": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. Camera: medium shot. Scene: A scuba diver floats in a blue void, leaning in as if listening intently to the ocean. The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A scuba diver floats in a blue void, leaning in as if listening intently to the ocean.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "key": "7f6ebbee192ef9",
+            "words": "in some of the most unexpected places",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: wide shot. Scene: a glowing human silhouette with a single bright point of light in the chest The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a glowing human silhouette with a single bright point of light in the chest. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 65,
-            "seed": 4115,
-            "veo": "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette. A scuba diver floats in a blue void, leaning in as if listening intently to the ocean.. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          }
-        ]
-      },
-      {
-        "name": "tiktok",
-        "shots": [
-          {
-            "key": "0a55db18aacf9a",
-            "words": "Your plane flies through",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: wide shot. Scene: A commercial jet cutting through thick, heavy white clouds, cinematic lighting The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A commercial jet cutting through thick, heavy white clouds, cinematic lighting. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4100,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A commercial jet cutting through thick, heavy white clouds, cinematic lighting. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "327ed3093a160f",
-            "words": "liquid water that's colder than freezing",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: A single water droplet suspended in a dark blue atmospheric void, frost crystals forming around it The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A single water droplet suspended in a dark blue atmospheric void, frost crystals forming around it. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4101,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A single water droplet suspended in a dark blue atmospheric void, frost crystals forming around it. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "230fb40da64ab2",
-            "words": "the invisible war wings fight",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: Close-up of a silver wing slicing through mist, wind ripples visible The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Close-up of a silver wing slicing through mist, wind ripples visible. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4102,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Close-up of a silver wing slicing through mist, wind ripples visible. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "fcf263bfbc764b",
-            "words": "just to stay in the air",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: low angle shot. Scene: Low angle shot of a plane soaring above a sea of clouds The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Low angle shot of a plane soaring above a sea of clouds. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow upward tilt. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4103,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Low angle shot of a plane soaring above a sea of clouds. An empty place with no people or animals unless the scene names them. Camera: slow upward tilt. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "4bcc6945267955",
-            "words": "At high altitudes, water droplets",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: Microscopic view of perfectly spherical water droplets floating in a cold void The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Microscopic view of perfectly spherical water droplets floating in a cold void. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4104,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Microscopic view of perfectly spherical water droplets floating in a cold void. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "973caaffe92821",
-            "words": "the water stays liquid",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: extreme close-up shot. Scene: A droplet wobbling but not freezing in a frozen environment The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A droplet wobbling but not freezing in a frozen environment. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4105,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A droplet wobbling but not freezing in a frozen environment. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "7ff1448e4490aa",
-            "words": "even though it's well below zero",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: Ice crystals growing rapidly on a nearby frozen rock The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Ice crystals growing rapidly on a nearby frozen rock. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4106,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Ice crystals growing rapidly on a nearby frozen rock. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "9e3adefb4dc207",
-            "words": "the second these droplets touch a wing",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: Water droplets impacting a cold metallic surface The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Water droplets impacting a cold metallic surface. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4107,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Water droplets impacting a cold metallic surface. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "303fb96512013c",
-            "words": "they flash-freeze instantly",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: extreme close-up shot. Scene: A wave of white frost instantly covering a metal plate The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A wave of white frost instantly covering a metal plate. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 37,
-            "seed": 4108,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A wave of white frost instantly covering a metal plate. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "7a079fea6be1d0",
-            "words": "A thin layer of ice ruins the wing's shape",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: Rough, jagged ice buildup on the curved edge of an airplane wing The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Rough, jagged ice buildup on the curved edge of an airplane wing. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4109,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Rough, jagged ice buildup on the curved edge of an airplane wing. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "e2547abb585d1e",
-            "words": "destroying the lift that keeps you up",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: Airflow lines becoming turbulent and breaking away from a frozen wing The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Airflow lines becoming turbulent and breaking away from a frozen wing. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4110,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Airflow lines becoming turbulent and breaking away from a frozen wing. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "05d47942e87228",
-            "words": "engineers bleed scorching hot air",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: Internal view of glowing orange heat pipes pulsing with energy The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Internal view of glowing orange heat pipes pulsing with energy. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4111,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Internal view of glowing orange heat pipes pulsing with energy. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "929729f6542e5c",
-            "words": "into the wing's edge",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: The leading edge of a wing glowing with a faint heat haze The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. The leading edge of a wing glowing with a faint heat haze. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 41,
             "seed": 4112,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. The leading edge of a wing glowing with a faint heat haze. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a glowing human silhouette with a single bright point of light in the chest. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "bc48cc7a6cf4ea",
-            "words": "This creates a thermal shield",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: A shimmering heat wave protecting a silver surface The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A shimmering heat wave protecting a silver surface. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 41,
+            "key": "6576ba4ff6dfed",
+            "words": "Follow for part two",
+            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: medium shot. Scene: a hand holding a plastic cup against a stark black background The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
+            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a hand holding a plastic cup against a stark black background. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4113,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A shimmering heat wave protecting a silver surface. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "c404af419ab3e7",
-            "words": "melts ice before it can grip the metal",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: Ice turning into water and sliding off a hot metal surface The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Ice turning into water and sliding off a hot metal surface. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4114,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Ice turning into water and sliding off a hot metal surface. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "e19099421c050f",
-            "words": "But heat doesn't cover",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: wide shot. Scene: A wide shot of a massive wing with different sections and panels The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A wide shot of a massive wing with different sections and panels. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4115,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A wide shot of a massive wing with different sections and panels. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "bd69d4021dd9f2",
-            "words": "Some planes use pneumatic boots",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: A black, textured rubber strip running along the front of a wing The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A black, textured rubber strip running along the front of a wing. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4116,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A black, textured rubber strip running along the front of a wing. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "f86b211f506aaa",
-            "words": "giant rubber balloons glued to the wing",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: A detailed shot of the rubber material bonded to the aluminum skin The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A detailed shot of the rubber material bonded to the aluminum skin. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4117,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A detailed shot of the rubber material bonded to the aluminum skin. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "381813c81bb254",
-            "words": "these boots suddenly inflate",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: The rubber strip bulging outward rapidly The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. The rubber strip bulging outward rapidly. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4118,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. The rubber strip bulging outward rapidly. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "9127220260b17e",
-            "words": "cracking the ice into pieces",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: A thick layer of ice shattering into a thousand crystalline shards The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A thick layer of ice shattering into a thousand crystalline shards. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4119,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A thick layer of ice shattering into a thousand crystalline shards. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "5a8789ad4e90b1",
-            "words": "The wind then blasts the frozen shards away",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: Ice fragments whipping backward into a grey, stormy sky The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Ice fragments whipping backward into a grey, stormy sky. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4120,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Ice fragments whipping backward into a grey, stormy sky. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "e0049c71858cb8",
-            "words": "On the ground, crews spray neon green fluid",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: A high-pressure nozzle spraying bright green liquid over a wing The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A high-pressure nozzle spraying bright green liquid over a wing. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4121,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A high-pressure nozzle spraying bright green liquid over a wing. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "c944fe690d98a8",
-            "words": "This chemical lowers the freezing point",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: Close-up of green liquid swirling and resisting crystallization The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Close-up of green liquid swirling and resisting crystallization. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4122,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Close-up of green liquid swirling and resisting crystallization. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "a5da8a569bc4b5",
-            "words": "keeping the wings clear during takeoff",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: low angle shot. Scene: A plane accelerating down a runway, green liquid dripping off the edges The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A plane accelerating down a runway, green liquid dripping off the edges. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow upward tilt. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4123,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A plane accelerating down a runway, green liquid dripping off the edges. An empty place with no people or animals unless the scene names them. Camera: slow upward tilt. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "0a78a8dbbd5e9c",
-            "words": "a constant, high-stakes battle of thermodynamics",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: side-by-side view of : one side glowing orange heat, one side freezing blue ice The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Split screen: one side glowing orange heat, one side freezing blue ice. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4124,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Split screen: one side glowing orange heat, one side freezing blue ice. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "ad60ec0c669a0f",
-            "words": "happening while you sleep in your seat",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: medium shot. Scene: A passenger sleeping peacefully against a window, clouds passing by The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A passenger sleeping peacefully against a window, clouds passing by. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4125,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A passenger sleeping peacefully against a window, clouds passing by. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "123ab72dbd56af",
-            "words": "Every winter flight is a silent fight",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: extreme wide shot. Scene: A plane silhouette gliding through a crystalline, frozen atmosphere The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A plane silhouette gliding through a crystalline, frozen atmosphere. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: sweeping aerial fly-through. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4126,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A plane silhouette gliding through a crystalline, frozen atmosphere. An empty place with no people or animals unless the scene names them. Camera: sweeping aerial fly-through. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "75df50c9c39587",
-            "words": "trusting your life to a few millimeters",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: macro shot. Scene: Extreme close-up of a rubber seal meeting a hot metal pipe The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Extreme close-up of a rubber seal meeting a hot metal pipe. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4127,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Extreme close-up of a rubber seal meeting a hot metal pipe. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "ca931be9f907c2",
-            "words": "make you feel safer or more nervous",
-            "picture": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. Camera: close-up shot. Scene: A passenger looking out the window with a contemplative, wide-eyed expression The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A passenger looking out the window with a contemplative, wide-eyed expression. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4128,
-            "veo": "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field. A passenger looking out the window with a contemplative, wide-eyed expression. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a hand holding a plastic cup against a stark black background. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           }
         ]
       },
@@ -2201,13 +2195,8 @@
     "narration": [
       {
         "name": "standalone",
-        "key": "7a58b44aed228f",
-        "text": "Could a tiny shrimp create a star? The pistol shrimp snaps its claw, tearing the water apart. This creates a vacuum bubble that collapses in a blinding flash. Watch the flash in slow-motion: it generates a crack louder than a gunshot. Inside, temperatures hit 4,700 degrees Celsius—nearly as hot as the sun's surface. The shockwave stuns prey instantly, without using any venom. This lethal power fits in a claw smaller than your fingernail. Next time you hear ocean static, remember it's underwater gunfire. What’s the strangest sound you’ve heard underwater?"
-      },
-      {
-        "name": "tiktok",
-        "key": "1d8a21c425f029",
-        "text": "Your plane flies through liquid water that's colder than freezing. You're about to see the invisible war wings fight just to stay in the air. At high altitudes, water droplets enter a state called supercooling. This means the water stays liquid even though it's well below zero. But the second these droplets touch a wing, they flash-freeze instantly. A thin layer of ice ruins the wing's shape, destroying the lift that keeps you up. To stop this, engineers bleed scorching hot air from the engines into the wing's edge. This creates a thermal shield that melts ice before it can grip the metal. But heat doesn't cover every single surface. Some planes use pneumatic boots, which are giant rubber balloons glued to the wing. When ice builds up, these boots suddenly inflate, cracking the ice into pieces. The wind then blasts the frozen shards away at hundreds of miles per hour. On the ground, crews spray neon green fluid that prevents water from sticking. This chemical lowers the freezing point, keeping the wings clear during takeoff. It's a constant, high-stakes battle of thermodynamics happening while you sleep in your seat. Every winter flight is a silent fight against becoming a frozen glider. You're trusting your life to a few millimeters of heat and rubber. Does knowing this make you feel safer or more nervous about winter flights?"
+        "key": "a03a5497ffdfd1",
+        "text": "You might be consuming thousands of microplastics in a single drink. When hot coffee hits a plastic cup, a process called leaching begins. Extreme heat can break the polymer chains that hold the plastic together. These invisible particles then drift directly into your beverage. You can't taste, see, or smell them. Research suggests these particles can enter the bloodstream and travel through the body. Scientists have found them in some of the most unexpected places. Follow for part two."
       }
     ]
   },
