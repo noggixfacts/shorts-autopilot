@@ -807,6 +807,21 @@
       },
       "voice": "standard voice en-US-ChristopherNeural",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-20T01:32",
+      "kind": "reel",
+      "reel": "Lifeguard part 1 - 2026-12-20 0940.mp4",
+      "reel_kind": "story",
+      "title": "The Ocean Vanished at 6:14 AM, but It Wasn't Low Tide (Part 1)",
+      "topic": "The Ocean Vanished at 6:14 AM, but It Wasn't Low Tide (Part 1)",
+      "file": "20261220-reel-the-ocean-vanished-at-6-14-am-but-it-was.mp4",
+      "results": {
+        "tiktok": "ok:6b273013c7a6e541bd014a3b",
+        "youtube": "ok:6b27301dba690c34a11114a0",
+        "instagram": "ok:6b27301f544619e160d4fddc"
+      },
+      "quality": "passed"
     }
   ],
   "story": {
