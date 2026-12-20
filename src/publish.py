@@ -67,7 +67,7 @@ def post_buffer(service: str, short: dict, url: str, cfg: dict) -> str:
         meta = {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": ai}}
     elif service == "facebook":
         meta = {"facebook": {"type": short.get("fb_type") or "reel"}}
-    if service in ("instagram", "facebook") and short.get("first_comment") and cfg.get("first_comments", True):
+    if service == "instagram" and short.get("first_comment") and cfg.get("first_comments", True):   # FB Reels: no first comment
         meta[service]["firstComment"] = short["first_comment"]       # paid Buffer plans
     review = bool(cfg.get("review_mode", True))
     inp = {

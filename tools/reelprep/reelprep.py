@@ -127,7 +127,12 @@ def transcribe(path: Path, st: dict) -> list[dict]:
     if _model is None:
         print(f"   loading the speech model ({st['model']}), first time downloads it...")
         _model = WhisperModel(st["model"], device="cpu", compute_type="int8")
-    segs, _ = _model.transcribe(str(path), language="en", word_timestamps=True, beam_size=5,
+    # decode with ffmpeg ourselves (PyAV versions differ between machines and broke decoding in the cloud)
+    import numpy as np
+    pcm = subprocess.run([ffmpeg_exe(), "-v", "error", "-i", str(path), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
+    segs, _ = _model.transcribe(audio, language="en", word_timestamps=True, beam_size=5,
                                 # a punctuated example makes Whisper write "6:14 a.m." and full sentences
                                 initial_prompt="At 6:14 a.m., the ocean disappeared. Then I looked back.",
                                 vad_filter=True, vad_parameters={"min_silence_duration_ms": 300},
