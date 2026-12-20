@@ -64,7 +64,8 @@ quality:
 label_ai_generated: false   # stock footage + generic voice needs no AI label; never use realistic AI footage while this is off
 reels:                      # Gemini/Flow reels made by hand and prepared by ReelPrep on the laptop (src/reels.py)
   label_ai: true            # Veo video can look realistic: YouTube and TikTok ask for the AI label on realistic AI video
-  youtube_kind: story       # Buffer free plan = 1 YouTube post per 24h: YouTube gets the story parts (fact|story|both)
+  youtube_daily_limit: 1    # Buffer free plan = 1 YouTube post per 24h. Set to 5 on a paid plan: both reels go to YouTube right away
+  youtube_kind: story       # (free plan only) which reel gets the one YouTube post: fact|story
   youtube_time_utc: "10:15" # the daily YouTube slot (9:15pm Melbourne in summer), at least 24h after the last one
 label_cartoon_ai: false     # cartoon-style AI pictures (series + standalone) posted without the "made with AI" box;
                             # pictures are always forced to an animated look; turn on if anything ever looks realistic

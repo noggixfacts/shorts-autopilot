@@ -148,7 +148,10 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
              "ai_images": bool(rcfg.get("label_ai", True))}
     pcfg = dict(cfg, label_cartoon_ai=bool(rcfg.get("label_ai", True)))
     yt_kind = str(rcfg.get("youtube_kind", "story"))      # free Buffer: one YouTube post a day
-    if yt_kind not in ("both", kind):
+    paid = int(rcfg.get("youtube_daily_limit", 1)) > 1     # paid Buffer: 5+ a day, both reels post at once
+    if paid:
+        pass
+    elif yt_kind not in ("both", kind):
         pcfg["platforms"] = {p: ("off" if p == "youtube" else r) for p, r in cfg["platforms"].items()}
     elif cfg["platforms"].get("youtube", "off") != "off":
         short["youtube_due"] = youtube_due(state, rcfg)
