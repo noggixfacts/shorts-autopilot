@@ -826,6 +826,34 @@
       "quality": "passed",
       "removed": "2026-12-20: Hamid asked to take Part 1 down (TikTok/Instagram deleted by hand, YouTube post cancelled)",
       "source": "Lifeguard part 1.mp4"
+    },
+    {
+      "date": "2026-12-20T09:59",
+      "kind": "reel",
+      "reel": "Lifeguard part 1 - 2026-12-20 0940.mp4",
+      "reel_kind": "story",
+      "source": "Lifeguard part 1.mp4",
+      "keywords": [
+        "ocean recedes tsunami",
+        "tsunami warning signs",
+        "tsunami survival story"
+      ],
+      "duration": 32.2,
+      "formats": {
+        "yt_type": "short",
+        "fb_type": "reel"
+      },
+      "title": "Ocean recedes before tsunami – what happens next? (Part 1)",
+      "topic": "Ocean recedes before tsunami – what happens next? (Part 1)",
+      "file": "20261220-reel-ocean-recedes-before-tsunami-what-happen.mp4",
+      "results": {
+        "tiktok": "ok:6b27a6e48853afb10b21f53c",
+        "youtube": "ok:6b27a6ef8853afb10b21f73d",
+        "instagram": "ok:6b27a6f1ba690c34a136feb7",
+        "facebook": "error:Invalid post: Facebook Reels and Stories do not support a first comment. Remove the first comment or change the post type."
+      },
+      "youtube_due": null,
+      "quality": "passed"
     }
   ],
   "story": {
