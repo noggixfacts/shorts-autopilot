@@ -36,10 +36,11 @@ def _fetch(dest: Path) -> list[Path]:
     return sorted(dest.glob("*.mp4"))
 
 
-def _prep_raw(work: Path) -> None:
+def _prep_raw(work: Path, skip: set | None = None) -> None:
     """Raw Gemini videos pushed to the branch's raw/ folder (no laptop run): caption them here with the
     same ReelPrep code the laptop uses (tools/reelprep), so they become normal reels."""
     raw = sorted((work / "raw").glob("*.mp4")) if (work / "raw").exists() else []
+    raw = [v for v in raw if f"{v.stem} - cloud.mp4" not in (skip or set()) and v.name not in (skip or set())]
     if not raw:
         return
     import importlib.util
@@ -181,8 +182,9 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
     work = ROOT / "work" / "reels"
     shutil.rmtree(work, ignore_errors=True)
     videos = _fetch(work)
+    posted0 = [p for p in state.data.get("posts", []) if p.get("kind") == "reel" and not p.get("removed")]
     try:
-        _prep_raw(work)
+        _prep_raw(work, {p.get("reel") for p in posted0} | {p.get("source") for p in posted0 if p.get("source")})
         videos = sorted(work.glob("*.mp4"))
     except Exception as e:  # noqa: BLE001
         log(f"Reels: cloud captioning failed: {e}")
