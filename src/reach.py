@@ -124,6 +124,7 @@ def package(transcript: str, kind: str, part, cfg: dict, ev: dict) -> dict:
     nxt = f"Part {int(part) + 1}" if story and part else "the next part"
     prompt = f"""You package a vertical short video for maximum reach on the channel "{cfg['channel']['name']}".
 Type: {'STORY, Part ' + str(part) + ' of a multi-part suspense story' if story else 'FACT video (single video, no parts)'}.
+Length: {cfg.get('_reel_seconds', '?')} seconds ({'a vertical Short/Reel' if cfg.get('_reel_vertical', True) else 'a landscape video'}).
 Voiceover:
 \"\"\"{transcript[:2500] or '(no voiceover)'}\"\"\"
 

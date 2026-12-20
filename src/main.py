@@ -32,7 +32,7 @@ def post_text(short: dict, cfg: dict, platform: str | None = None) -> str:
     clean = lambda t: str(t).strip("# ").replace(" ", "")
     own = (short.get("platform_hashtags") or {}).get(platform or "") or short.get("hashtags", [])
     extra = rules.get("extra", cfg["channel"].get("always_hashtags", []) if not platform else [])
-    if short.get("kind") == "compilation":        # a long video: #shorts would be wrong
+    if short.get("kind") == "compilation" or short.get("yt_type") == "regularVideo":   # long video: no #shorts
         extra = [e for e in extra if str(e).lower() != "shorts"]
     tags = [t for t in dict.fromkeys(clean(t) for t in list(own) if clean(t))]
     tags = [t for t in tags if t.lower() not in {e.lower() for e in extra}]

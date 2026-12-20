@@ -58,14 +58,14 @@ def post_buffer(service: str, short: dict, url: str, cfg: dict) -> str:
     if service == "youtube":
         meta = {"youtube": {"title": short["title"][:100], "categoryId": str(cfg["youtube"]["category_id"]),
                             "privacy": "public", "madeForKids": False,
-                            "type": "video" if short.get("kind") == "compilation" else "short",
+                            "type": short.get("yt_type") or ("regularVideo" if short.get("kind") == "compilation" else "short"),
                             "isAiGenerated": ai}}
     elif service == "tiktok":
         meta = {"tiktok": {"title": short["title"][:90], "isAiGenerated": ai}}
     elif service == "instagram":
         meta = {"instagram": {"type": "reel", "shouldShareToFeed": True}}
     elif service == "facebook":
-        meta = {"facebook": {"type": "reel"}}
+        meta = {"facebook": {"type": short.get("fb_type") or "reel"}}
     if service in ("instagram", "facebook") and short.get("first_comment") and cfg.get("first_comments", True):
         meta[service]["firstComment"] = short["first_comment"]       # paid Buffer plans
     review = bool(cfg.get("review_mode", True))

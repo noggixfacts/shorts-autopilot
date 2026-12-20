@@ -106,6 +106,30 @@ Return JSON with:
                              "instagram": ["facts", "didyouknow"], "facebook": ["facts"]}}
 
 
+def _probe(video: Path) -> tuple[float, int, int]:
+    """Duration in seconds, width, height (ffprobe)."""
+    try:
+        r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                            "stream=width,height:format=duration", "-of", "json", str(video)],
+                           capture_output=True, text=True, timeout=60)
+        d = json.loads(r.stdout)
+        st = d["streams"][0]
+        return float(d["format"]["duration"]), int(st["width"]), int(st["height"])
+    except Exception:  # noqa: BLE001
+        return 0.0, 1080, 1920
+
+
+def fit_platforms(dur: float, vertical: bool, platforms: dict, rcfg: dict) -> tuple[dict, dict]:
+    """Any length works: pick each platform's format by the video's length and shape, and leave out a
+    platform only when the video is longer than it accepts. Returns (platforms, formats)."""
+    lim = {"tiktok": 600, "instagram": 900, "facebook": 1200, "youtube": 43200}
+    lim.update(rcfg.get("max_seconds") or {})
+    out = {p: ("off" if r != "off" and dur > float(lim.get(p, 1e9)) else r) for p, r in platforms.items()}
+    fmt = {"yt_type": "short" if vertical and dur <= float(rcfg.get("shorts_max_seconds", 180)) else "regularVideo",
+           "fb_type": "reel" if vertical and dur <= float(rcfg.get("facebook_reel_max_seconds", 90)) else "post"}
+    return out, fmt
+
+
 def youtube_due(state: State, rcfg: dict) -> str:
     """Buffer's free plan: one YouTube post per 24 hours. Pick the first daily slot (reels.youtube_time_utc)
     that is in the future and at least 24 hours after the last YouTube reel."""
@@ -147,10 +171,15 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
     video = todo[0]
     meta = _meta(video)
     rcfg = cfg.get("reels", {})
+    dur, vw, vh = _probe(video)
+    dur = float(meta.get("duration") or dur)
+    vertical = (meta.get("orientation") or ("vertical" if vh >= vw else "landscape")) == "vertical"
+    meta = dict(meta, duration=round(dur, 1), orientation="vertical" if vertical else "landscape")
     ev: dict = {}
     try:                                     # reach research + per-platform packaging
         ev = reach.research(str(meta.get("transcript", "")), kind, cfg)
-        d = reach.package(str(meta.get("transcript", "")), kind, meta.get("part"), cfg, ev)
+        d = reach.package(str(meta.get("transcript", "")), kind, meta.get("part"),
+                          dict(cfg, _reel_seconds=round(dur), _reel_vertical=vertical), ev)
     except Exception as e:  # noqa: BLE001
         log(f"Reels: reach packaging failed ({e}); using the simple writer")
         d = _texts(meta, video.stem, cfg, kind)
@@ -162,13 +191,15 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
              # AI video from Gemini/Flow can look realistic; the platforms ask for an AI label then
              "ai_images": bool(rcfg.get("label_ai", True))}
     pcfg = dict(cfg, label_cartoon_ai=bool(rcfg.get("label_ai", True)))
+    pcfg["platforms"], fmt = fit_platforms(dur, vertical, cfg["platforms"], rcfg)
+    short.update(fmt)
     yt_kind = str(rcfg.get("youtube_kind", "story"))      # free Buffer: one YouTube post a day
     paid = int(rcfg.get("youtube_daily_limit", 1)) > 1     # paid Buffer: 5+ a day, both reels post at once
     if paid:
         pass
     elif yt_kind not in ("both", kind):
-        pcfg["platforms"] = {p: ("off" if p == "youtube" else r) for p, r in cfg["platforms"].items()}
-    elif cfg["platforms"].get("youtube", "off") != "off":
+        pcfg["platforms"] = {p: ("off" if p == "youtube" else r) for p, r in pcfg["platforms"].items()}
+    elif pcfg["platforms"].get("youtube", "off") != "off":
         short["youtube_due"] = youtube_due(state, rcfg)
     short["text"] = post_text(short, pcfg)
     short["texts"] = {p: post_text(dict(short, caption=str(caps.get(p) or short["caption"])), pcfg, p)
@@ -178,12 +209,13 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
     shutil.copy2(video, dst)
     log(f"Reels: posting {video.name} as \"{short['title']}\" ({len(todo) - 1} more waiting)")
     if dry_run:
-        return [f"• (dry run) reel {video.name}: {short['title']} | youtube_due={short.get('youtube_due')} | platforms={pcfg['platforms']}\n"
+        return [f"• (dry run) reel {video.name}: {short['title']} | youtube_due={short.get('youtube_due')} | {dur:.0f}s {fmt} | platforms={pcfg['platforms']}\n"
                 + "\n".join(f"  [{p}] {t}" for p, t in short["texts"].items()) + f"\n  [first comment] {short['first_comment']}"]
     url = host.publish([dst], cfg)[dst.name]
     results = publish.post_everywhere(short, url, pcfg)
     state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": "reel", "reel": video.name, "reel_kind": kind,
                     "source": meta.get("source"), "keywords": ev.get("keywords"),
+                    "duration": meta.get("duration"), "formats": fmt,
                     "title": short["title"], "topic": short["title"], "file": dst.name, "results": results,
                     "youtube_due": short.get("youtube_due"),
                     "quality": "passed"})
