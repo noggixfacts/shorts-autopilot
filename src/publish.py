@@ -78,6 +78,10 @@ def post_buffer(service: str, short: dict, url: str, cfg: dict) -> str:
     }
     if review:
         inp["saveToDraft"] = True
+    elif service == "youtube" and short.get("youtube_due"):
+        # Buffer's free plan allows one YouTube post per channel per rolling 24 hours: schedule it
+        inp["mode"] = "customScheduled"
+        inp["dueAt"] = short["youtube_due"]
     res = _gql(CREATE, {"input": inp})["createPost"]
     if "post" not in res:
         raise RuntimeError(res.get("message", str(res)))

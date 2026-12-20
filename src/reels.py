@@ -106,6 +106,22 @@ Return JSON with:
                              "instagram": ["facts", "didyouknow"], "facebook": ["facts"]}}
 
 
+def youtube_due(state: State, rcfg: dict) -> str:
+    """Buffer's free plan: one YouTube post per 24 hours. Pick the first daily slot (reels.youtube_time_utc)
+    that is in the future and at least 24 hours after the last YouTube reel."""
+    last = dt.datetime(2026, 12, 20, 10, 10)          # Lifeguard Part 1, rescheduled by hand
+    for p in state.data.get("posts", []):
+        if p.get("youtube_due"):
+            last = max(last, dt.datetime.fromisoformat(p["youtube_due"].replace("Z", "")))
+    hh, mm = (int(x) for x in str(rcfg.get("youtube_time_utc", "10:15")).split(":"))
+    now = dt.datetime.utcnow()
+    earliest = max(now + dt.timedelta(minutes=10), last + dt.timedelta(hours=24, minutes=2))
+    slot = earliest.replace(hour=hh, minute=mm, second=0, microsecond=0)
+    if slot < earliest:
+        slot += dt.timedelta(days=1)
+    return slot.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> list[str]:
     """Post the oldest reel not yet posted. Returns report lines."""
     from .main import OUT, post_text        # main imports this module lazily; no import cycle at load
@@ -131,24 +147,32 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
              # AI video from Gemini/Flow can look realistic; the platforms ask for an AI label then
              "ai_images": bool(rcfg.get("label_ai", True))}
     pcfg = dict(cfg, label_cartoon_ai=bool(rcfg.get("label_ai", True)))
+    yt_kind = str(rcfg.get("youtube_kind", "story"))      # free Buffer: one YouTube post a day
+    if yt_kind not in ("both", kind):
+        pcfg["platforms"] = {p: ("off" if p == "youtube" else r) for p, r in cfg["platforms"].items()}
+    elif cfg["platforms"].get("youtube", "off") != "off":
+        short["youtube_due"] = youtube_due(state, rcfg)
     short["text"] = post_text(short, pcfg)
-    short["texts"] = {p: post_text(short, pcfg, p) for p in cfg["platforms"]}
+    short["texts"] = {p: post_text(short, pcfg, p) for p in pcfg["platforms"]}
     OUT.mkdir(exist_ok=True)
     dst = OUT / f"{dt.datetime.utcnow():%Y%m%d}-reel-{slug(short['title'])}.mp4"
     shutil.copy2(video, dst)
     log(f"Reels: posting {video.name} as \"{short['title']}\" ({len(todo) - 1} more waiting)")
     if dry_run:
-        return [f"• (dry run) reel {video.name}: {short['title']}\n  {short['texts'].get('tiktok', '')[:200]}"]
+        return [f"• (dry run) reel {video.name}: {short['title']} | youtube_due={short.get('youtube_due')} | platforms={pcfg['platforms']}\n  {short['texts'].get('tiktok', '')[:200]}"]
     url = host.publish([dst], cfg)[dst.name]
     results = publish.post_everywhere(short, url, pcfg)
     state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": "reel", "reel": video.name, "reel_kind": kind,
                     "title": short["title"], "topic": short["title"], "file": dst.name, "results": results,
+                    "youtube_due": short.get("youtube_due"),
                     "quality": "passed"})
     ok = [p for p, r in results.items() if r.startswith("ok")]
     bad = [p for p, r in results.items() if not r.startswith("ok")]
     line = f"• {short['title']} (Gemini {kind} reel)\n  posted: {', '.join(ok) or 'none'}"
     if bad:
         line += f" | failed: {', '.join(bad)}"
+    if short.get("youtube_due"):
+        line += f"\n  YouTube scheduled for {short['youtube_due']} (one YouTube post a day on Buffer's free plan)"
     if len(todo) > 1:
         line += f"\n  {len(todo) - 1} more {kind} reel(s) waiting for the next days"
     return [f"{line}\n  {url}"]
