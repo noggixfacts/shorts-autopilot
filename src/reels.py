@@ -154,7 +154,7 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
     videos = _fetch(work)
     posted = [p for p in state.data.get("posts", []) if p.get("kind") == "reel"]
     done = {p.get("reel") for p in posted}
-    done_src = {p.get("source") for p in posted if p.get("source")}
+    done_src = {p.get("source") for p in posted if p.get("source") and not p.get("removed")}
     todo = [v for v in videos if v.name not in done and kind_of(v) == kind]
     # a remake of a video that is already posted (same source file name) is not posted a second time
     for v in [v for v in todo if _meta(v).get("source") in done_src]:
