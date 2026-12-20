@@ -56,14 +56,15 @@ def post_buffer(service: str, short: dict, url: str, cfg: dict) -> str:
           or (bool(short.get("ai_images")) and bool(cfg.get("label_cartoon_ai", True))))
     meta: dict = {}
     if service == "youtube":
-        meta = {"youtube": {"title": short["title"][:100], "categoryId": str(cfg["youtube"]["category_id"]),
+        meta = {"youtube": {"title": short["title"][:100], "categoryId": str(short.get("yt_category") or cfg["youtube"]["category_id"]),
                             "privacy": "public", "madeForKids": False,
                             "type": short.get("yt_type") or ("regularVideo" if short.get("kind") == "compilation" else "short"),
                             "isAiGenerated": ai}}
     elif service == "tiktok":
         meta = {"tiktok": {"title": short["title"][:90], "isAiGenerated": ai}}
     elif service == "instagram":
-        meta = {"instagram": {"type": "reel", "shouldShareToFeed": True}}
+        # since 2 Dec 2026 Meta stops recommending realistic AI video that carries no AI label
+        meta = {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": ai}}
     elif service == "facebook":
         meta = {"facebook": {"type": short.get("fb_type") or "reel"}}
     if service in ("instagram", "facebook") and short.get("first_comment") and cfg.get("first_comments", True):

@@ -36,6 +36,35 @@ def _fetch(dest: Path) -> list[Path]:
     return sorted(dest.glob("*.mp4"))
 
 
+def _prep_raw(work: Path) -> None:
+    """Raw Gemini videos pushed to the branch's raw/ folder (no laptop run): caption them here with the
+    same ReelPrep code the laptop uses (tools/reelprep), so they become normal reels."""
+    raw = sorted((work / "raw").glob("*.mp4")) if (work / "raw").exists() else []
+    if not raw:
+        return
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("reelprep", ROOT / "tools" / "reelprep" / "reelprep.py")
+    rp = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(rp)
+    rp.WORK = work / "_prep"
+    rp.FONTS = ROOT / "assets" / "fonts"
+    rp.WORK.mkdir(parents=True, exist_ok=True)
+    st = rp.load_settings()
+    ff = shutil.which("ffmpeg") or "ffmpeg"
+    for v in raw:
+        out = work / f"{v.stem} - cloud.mp4"
+        log(f"Reels: captioning raw video {v.name} in the cloud")
+        words = rp.transcribe(v, st)
+        total = rp.render(ff, v, words, st, out)
+        pm = re.search(r"part\s*[-_ ]?\s*(\d+)", v.stem.lower())
+        fact = rp.is_fact(v.stem)
+        out.with_suffix(".json").write_text(json.dumps({
+            "kind": "fact" if fact else "story", "transcript": " ".join(w["word"] for w in words),
+            "part": None if fact else (int(pm.group(1)) if pm else None), "source": v.name,
+            "duration": round(total, 1), "orientation": "landscape" if rp.W > rp.H else "vertical",
+            "made": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M")}, indent=1), encoding="utf-8")
+
+
 def _meta(video: Path) -> dict:
     try:
         return json.loads(video.with_suffix(".json").read_text(encoding="utf-8"))
@@ -152,8 +181,13 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
     work = ROOT / "work" / "reels"
     shutil.rmtree(work, ignore_errors=True)
     videos = _fetch(work)
+    try:
+        _prep_raw(work)
+        videos = sorted(work.glob("*.mp4"))
+    except Exception as e:  # noqa: BLE001
+        log(f"Reels: cloud captioning failed: {e}")
     posted = [p for p in state.data.get("posts", []) if p.get("kind") == "reel"]
-    done = {p.get("reel") for p in posted}
+    done = {p.get("reel") for p in posted if not p.get("removed")}   # a taken-down reel may be posted again
     done_src = {p.get("source") for p in posted if p.get("source") and not p.get("removed")}
     todo = [v for v in videos if v.name not in done and kind_of(v) == kind]
     # a remake of a video that is already posted (same source file name) is not posted a second time
@@ -193,6 +227,7 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
     pcfg = dict(cfg, label_cartoon_ai=bool(rcfg.get("label_ai", True)))
     pcfg["platforms"], fmt = fit_platforms(dur, vertical, cfg["platforms"], rcfg)
     short.update(fmt)
+    short["yt_category"] = "27" if kind == "fact" else "1"     # Education / Film & Animation
     yt_kind = str(rcfg.get("youtube_kind", "story"))      # free Buffer: one YouTube post a day
     paid = int(rcfg.get("youtube_daily_limit", 1)) > 1     # paid Buffer: 5+ a day, both reels post at once
     if paid:

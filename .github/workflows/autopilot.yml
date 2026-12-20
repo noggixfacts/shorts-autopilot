@@ -6,9 +6,9 @@ on:
     # 20 Dec 2026: Hamid makes the daily fact video and the daily story part himself in Gemini; the laptop's
     # ReelPrep captions them and uploads them to the reels branch. The cloud no longer makes its own
     # standalone fact videos or series episodes (the old 16:41 standalone run is gone).
-    - cron: "41 0 * * *"    # Gemini FACT reel: ~11:41am Melbourne / 7:41pm New York
+    - cron: "41 0 * * *"    # Gemini FACT reel: ~7:41pm New York (US evening peak) / 11:41am Melbourne
     # - cron: "11 20 * * *" # TikTok-only 1-minute trend video: OFF since 20 Dec 2026 (Hamid's Gemini reels only)
-    - cron: "41 7 * * *"    # Gemini STORY part (Part 1, Part 2...): ~6:41pm Melbourne / 2:41am New York
+    - cron: "41 19 * * *"   # Gemini STORY part: ~7:41pm London / 2:41pm New York / 6:41am Melbourne (UK evening, US afternoon)
     - cron: "31 8 * * *"    # plan (7:31pm Melbourne, after Gemini resets): next standalone, TikTok and episode, all animated by the laptop from 9pm
                             # Melbourne (9:31am summer / 8:31am winter); its clips are ready long before the 16:41 run
   push:
@@ -110,11 +110,7 @@ jobs:
           if [ "${{ github.event.schedule }}" = "41 0 * * *" ]; then MODE=factreel; fi
           if [ "${{ github.event.schedule }}" = "11 20 * * *" ]; then MODE=tiktok; fi
           if [ "${{ github.event.schedule }}" = "31 8 * * *" ]; then MODE=plan; fi
-          if [ "${{ github.event.schedule }}" = "41 7 * * *" ]; then MODE=reels; fi
-          # 20 Dec 2026 only (Hamid's request): story part at 11:41am, fact video at 6:41pm Melbourne
-          if [ "$(date -u +%F)" = "2026-12-20" ] && [ -n "${{ github.event.schedule }}" ]; then
-            if [ "$MODE" = "factreel" ]; then MODE=reels; elif [ "$MODE" = "reels" ]; then MODE=factreel; fi
-          fi
+          if [ "${{ github.event.schedule }}" = "41 19 * * *" ]; then MODE=reels; fi
           if [ "${{ github.ref_name }}" = "test-run" ]; then MODE=$(cat .test-mode 2>/dev/null || echo story); ARGS_DRY="--dry-run --test"; fi
           ARGS="--mode $MODE"
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi

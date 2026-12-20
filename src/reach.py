@@ -140,13 +140,14 @@ RULES
   curiosity gap{', ending with " (Part ' + str(part) + ')"' if story and part else ''}.
 - "captions" per platform, written for that platform:
   youtube: 1-2 sentences using the main search phrases naturally (YouTube search reads this).
-  tiktok: 1-2 short sentences with 2-3 search keywords written in (TikTok search reads captions), then a question.
+  tiktok: 150-300 characters: 2-3 natural sentences with the main search keywords written in (TikTok search ranks
+    caption words above hashtags), then a question.
   instagram: a hook line, 1-2 keyword-rich sentences, then a question (Instagram search reads captions).
   facebook: 1-2 conversational sentences and a question that makes people tag a friend.
   {'Every caption ends with: ' + nxt + ' tomorrow.' if story else 'Fact captions state the fact plainly and accurately.'}
 - "hashtags" per platform, without "#", lower case, no spaces, only real tags from the research where possible,
   mixing 1 broad topic tag, 2-3 specific niche tags and 1 community tag; never #fyp #viral #foryou:
-  youtube: exactly 2 (#shorts is added for you); tiktok: 4-5 ({'include storytime' if story else 'include learnontiktok or sciencetok'});
+  youtube: exactly 2 (#shorts is added for you); tiktok: 3-4 ({'include storytime' if story else 'include learnontiktok or sciencetok'});
   instagram: 4-5 (Instagram allows 5); facebook: 2.
 - "first_comment": one short comment from the channel that starts a conversation
   ({'e.g. a guess about what happens next' if story else 'e.g. a follow-up question or a bonus detail that is true'}).
