@@ -17,7 +17,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
-from . import host, llm, publish
+from . import host, llm, publish, reach
 from .common import ROOT, State, log, slug
 
 BRANCH = "reels"
@@ -128,8 +128,14 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
     work = ROOT / "work" / "reels"
     shutil.rmtree(work, ignore_errors=True)
     videos = _fetch(work)
-    done = {p.get("reel") for p in state.data.get("posts", []) if p.get("kind") == "reel"}
+    posted = [p for p in state.data.get("posts", []) if p.get("kind") == "reel"]
+    done = {p.get("reel") for p in posted}
+    done_src = {p.get("source") for p in posted if p.get("source")}
     todo = [v for v in videos if v.name not in done and kind_of(v) == kind]
+    # a remake of a video that is already posted (same source file name) is not posted a second time
+    for v in [v for v in todo if _meta(v).get("source") in done_src]:
+        log(f"Reels: {v.name} is a remake of a reel already posted ({_meta(v).get('source')}); not reposting")
+        todo.remove(v)
     newest: dict[str, Path] = {}      # a remade video (same source file) replaces the older version
     for v in sorted(todo, key=lambda x: str(_meta(x).get("made", ""))):
         newest[str(_meta(v).get("source") or v.name)] = v
@@ -140,9 +146,18 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
         return [f"Reels: no {kind} reel waiting to be posted"]
     video = todo[0]
     meta = _meta(video)
-    d = _texts(meta, video.stem, cfg, kind)
     rcfg = cfg.get("reels", {})
-    short = {"kind": "reel", "title": str(d["title"])[:100], "caption": str(d.get("caption", "")),
+    ev: dict = {}
+    try:                                     # reach research + per-platform packaging
+        ev = reach.research(str(meta.get("transcript", "")), kind, cfg)
+        d = reach.package(str(meta.get("transcript", "")), kind, meta.get("part"), cfg, ev)
+    except Exception as e:  # noqa: BLE001
+        log(f"Reels: reach packaging failed ({e}); using the simple writer")
+        d = _texts(meta, video.stem, cfg, kind)
+    caps = d.get("captions") if isinstance(d.get("captions"), dict) else {}
+    short = {"kind": "reel", "title": str(d["title"])[:100],
+             "caption": str(d.get("caption") or caps.get("youtube") or ""),
+             "first_comment": str(d.get("first_comment") or "")[:300],
              "platform_hashtags": d.get("hashtags") or {}, "hashtags": [],
              # AI video from Gemini/Flow can look realistic; the platforms ask for an AI label then
              "ai_images": bool(rcfg.get("label_ai", True))}
@@ -156,16 +171,19 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
     elif cfg["platforms"].get("youtube", "off") != "off":
         short["youtube_due"] = youtube_due(state, rcfg)
     short["text"] = post_text(short, pcfg)
-    short["texts"] = {p: post_text(short, pcfg, p) for p in pcfg["platforms"]}
+    short["texts"] = {p: post_text(dict(short, caption=str(caps.get(p) or short["caption"])), pcfg, p)
+                      for p in pcfg["platforms"]}
     OUT.mkdir(exist_ok=True)
     dst = OUT / f"{dt.datetime.utcnow():%Y%m%d}-reel-{slug(short['title'])}.mp4"
     shutil.copy2(video, dst)
     log(f"Reels: posting {video.name} as \"{short['title']}\" ({len(todo) - 1} more waiting)")
     if dry_run:
-        return [f"• (dry run) reel {video.name}: {short['title']} | youtube_due={short.get('youtube_due')} | platforms={pcfg['platforms']}\n  {short['texts'].get('tiktok', '')[:200]}"]
+        return [f"• (dry run) reel {video.name}: {short['title']} | youtube_due={short.get('youtube_due')} | platforms={pcfg['platforms']}\n"
+                + "\n".join(f"  [{p}] {t}" for p, t in short["texts"].items()) + f"\n  [first comment] {short['first_comment']}"]
     url = host.publish([dst], cfg)[dst.name]
     results = publish.post_everywhere(short, url, pcfg)
     state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": "reel", "reel": video.name, "reel_kind": kind,
+                    "source": meta.get("source"), "keywords": ev.get("keywords"),
                     "title": short["title"], "topic": short["title"], "file": dst.name, "results": results,
                     "youtube_due": short.get("youtube_due"),
                     "quality": "passed"})
