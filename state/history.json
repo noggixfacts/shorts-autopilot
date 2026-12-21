@@ -32,7 +32,8 @@
     "Earliest Sunset vs Shortest Day",
     "Signal from Tomorrow ep 5",
     "Pistol Shrimp Sonoluminescence Heat",
-    "Airplane De-icing"
+    "Airplane De-icing",
+    "Polymer leaching in plastic cups"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -884,6 +885,21 @@
       },
       "youtube_due": null,
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-21T17:58",
+      "kind": "scratch",
+      "title": "Microplastics: What Heat Does to Your Cup (Part 1)",
+      "topic": "Polymer leaching in plastic cups",
+      "file": "20261221-1749-polymer-leaching-in-plastic-cups-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b2968a97a792a6c599da28d",
+        "youtube": "ok:6b2968b3e64b62e1bd138849",
+        "instagram": "ok:6b2968b67a792a6c599da431",
+        "facebook": "ok:6b2968c07a792a6c599da4f3"
+      },
+      "voice": "standard voice en-US-ChristopherNeural",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -926,53 +942,83 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-21T10:00",
-    "mode": "plan",
+    "time": "2026-12-21T17:58",
+    "mode": "auto",
     "dry_run": false,
-    "errors": [
-      "plan: All AI providers failed. groq/qwen/qwen3.8-27b: HTTP 429 {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m9d5jfbre71sqe0z7btq281r` service tier `on_demand` on output tokens per minut | openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retr | github/openai/gpt-4o-mini: bad response Expecting value: line 1 column 1 (char 0) | cloudflare/@cf/openai/gpt-oss-120b: bad response Expecting value: line 1 column 1 (char 0)"
-    ],
+    "errors": [],
     "report": [
-      "YouTube retry 1: The Deadly Cactus Water Myth (Part 1)"
+      "Shorts Autopilot run 2026-12-21 17:57 UTC",
+      "• Microplastics: What Heat Does to Your Cup (Part 1) (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261221-1749-polymer-leaching-in-plastic-cups-r2.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.17"
+    ],
+    "insights": [
+      "facebook: 19 posts, reactions 15, comments 0, engagementRate 7.69, impressions 2978, reach 2675, shares 0, clicks 0",
+      "instagram: 24 posts, reactions 24, comments 2, engagementRate 97.23, views 2065, shares 2, saves 5, totalTimeWatched 405.67, averageTimeWatched 277.98, reach 1829",
+      "tiktok: 35 posts, reactions 123, comments 4, engagementRate 124.28, views 6784, shares 0, reach 5713, totalTimeWatched 976.54, averageTimeWatched 250.21",
+      "youtube: 20 posts, reactions 27, comments 0, engagementRate 46.24, views 1748",
+      "top: youtube 864 views - In 1957, one student calculated that reality splits every se",
+      "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
+      "top: tiktok 534 views - Shooting stars look peaceful, but physics calls them a 130,0",
+      "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
+      "top: tiktok 455 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
+      "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
     ],
     "log": [
-      "[09:32:46] Wikipedia top articles unavailable: 'items'",
-      "[09:32:46] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:32:46] Reddit explainlikeimfive unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:32:46] Reddit NoStupidQuestions unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:32:46] Reddit popular unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:32:46] Free trend signals: google_trends_today 30, news_headlines_today 20, science_news_today 15, technology_news_today 15, season_and_calendar 6",
-      "[09:34:00] Gemini daily quota used up on the first key; switching to the backup key",
-      "[09:35:14] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[09:35:14] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[09:38:30] AI answer from gemma",
-      "[09:38:30] Trends on YouTube Shorts (today's real trend data): ['The 99-Million-Year-Old Punk Rock Snail', \"AI Agents' Unexpected 'Wedding'\", 'The 0°C Superconductor Breakthrough', 'Shooting Diamonds at 6,500 MPH', 'The Great Barred Spiral Galaxy (NGC 1365)', 'The Rare Ankylosaurus Skull', \"The Universe's Natural Time Machines\", 'The Return of Physical Media']",
-      "[09:38:30] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:41:25] AI answer from groq",
-      "[09:41:25] Trends on TikTok (today's real trend data): ['UV Light Can Destroy Forever Chemicals', 'The Super‑El\\u202fNiño Is Causing an Unprecedented CO₂ Surge', 'A New Material Superconducts at 0\\u202f°C', 'Webb Telescope Finds Possible First‑Generation Stars 100× the Sun’s Mass', '99‑Million‑Year‑Old Snail With a Punk‑Rock Hairstyle Discovered in Amber', 'SpaceX’s 24 Amazon Internet Satellites Launched from Florida', 'Northern Lights Forecast: Where to See the Aurora This Sunday', 'Blasting Diamonds at 6,500\\u202fMPH Reveals an Incredible Phenomenon']",
-      "[09:41:25] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:43:40] AI answer from groq",
-      "[09:43:40] Trends on Instagram Reels (today's real trend data): ['Full Moon December 2026 – the brightest and closest full moon of the year', 'Scientists use UV light to completely break down forever chemicals', 'SpaceX launches 24 Amazon internet satellites – why it matters for global connectivity', 'A newly discovered material superconducts at 0\\u202f°C – the race to room‑temperature superconductors', 'Google Antigravity lets anyone create custom UI themes – the future of low‑code design', 'AI agents were told to research computer chips and ended up making music and staging a wedding', 'The ",
-      "[09:44:34] AI answer from groq",
-      "[09:44:34] Cross-platform picks: UV Light Can Destroy Forever Chemicals (YT 9/TT 8/IG 8); Super El Niño Is Causing an Unprecedented CO₂ Surge (YT 8/TT 9/IG 8); A New Material Superconducts at 0 °C (YT 9/TT 8/IG 9); AI Agents Staged a Wedding Instead of Researching Chips (YT 8/TT 9/IG 8); SpaceX Launches 24 Amazon Internet Satellites (YT 9/TT 8/IG 9); 99‑Million‑Year‑Old Snail With a Punk‑Rock Mohawk (YT 8/TT 9/IG 8)",
-      "[09:44:34] Topic queue: used \"Why fresh snow makes everything go quiet\"",
-      "[09:45:10] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 233 column 18 (char 7316))",
-      "[09:45:40] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[09:52:15] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read)",
-      "[09:55:00] AI answer from groq",
-      "[09:57:13] All AI providers busy; waiting 60s for one more round",
-      "[10:00:12] Planning failed: All AI providers failed. groq/qwen/qwen3.8-27b: HTTP 429 {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m9d5jfbre71sqe0z7btq281r` service tier `on_demand` on output tokens per minut | openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retr | github/openai/gpt-4o-mini: bad response Expecting value: line 1 column 1 (char 0) | cloudflare/@cf/openai/gpt-oss-120b: bad response Expectin",
-      "[10:00:26] Insights: 95 posts tracked; views by platform {'tiktok': 6767.0, 'facebook': 0, 'instagram': 2058.0, 'youtube': 1101.0}; YouTube {'subscribers': 7, 'views': 1598, 'videos': 17}",
-      "[10:00:26] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[10:00:26] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[10:00:26] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[10:00:26] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[10:00:26] NOT PUBLISHED by Buffer: youtube 2026-12-17T21:12 Hollywood survival tricks could cost you your life. Here is  -> The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
-      "[10:00:31] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[10:00:40] Upkeep: YouTube retry 1: The Deadly Cactus Water Myth (Part 1)"
+      "[17:22:08] Using the planned standalone script (two): Microplastics: The danger in your coffee cup",
+      "[17:22:08] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[17:22:31] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:22:38] Gemini voice read its cues aloud (slow); using the standard voice",
+      "[17:22:38] Voice: standard voice en-US-ChristopherNeural",
+      "[17:22:44] Voice pauses tightened: 9 cut, 5.3s shorter",
+      "[17:23:45] Depth model loaded",
+      "[17:24:54] Standalone pictures: 14 drawn for 14 shots, animated",
+      "[17:27:01] Music: tension (The music must reflect the hidden health danger and the unresolved cliffhanger ending while supporting the narrator's suspenseful delivery.)",
+      "[17:28:35] Speech check: 3.1 words/s (end 3.5), 0 missing, 0 extra words",
+      "[17:30:13] AI review minor flags (not blocking): frame 12: garbled letters and fake words drawn in the picture ('luikin cofee')",
+      "[17:30:13] AI review: {'hook': 8, 'visual_match': 7, 'polish': 6, 'accuracy': 8} verdict=hold problems=[\"Frame 12 contains garbled AI-generated text ('luikin cofee') which looks unprofessional.\", 'Frame 12 uses a recognizable brand logo (Luckin Coffee), which could lead to copyright issues.', \"Frame 4 uses a generic character that fails to visually represent the scientific concept of 'leaching'.\"]",
+      "[17:30:13] Quality check FAILED: Microplastics: The danger in your coffee cup (Part 1) -> ['AI review red flag (visual_match): frame 4: generic cartoon character that does not illustrate the concept of leaching; frame 12: recognizable brand logo (Luckin Coffee deer mascot)', \"AI review: verdict hold (Frame 12 contains garbled AI-generated text ('luikin cofee') which looks unprofessional.; Frame 12 uses a recognizable brand logo (Luckin Coffee), which could lead to copyright issues.; Frame 4 uses a generic character that fails to visually represent the scientific concept of 'leaching'.)\"]",
+      "[17:30:13] Repairing 'Microplastics: The danger in your coffee cup (Part 1)' (attempt 1): ['AI review red flag (visual_match): frame 4: generic cartoon character that does not illustrate the concept of leaching; frame 12: recognizable brand logo (Luckin Coffee deer mascot)', \"AI review: verdict hold (Frame 12 contains garbled AI-generated text ('luikin cofee') which looks unprofessional.; Frame 12 uses a recognizable brand logo (Luckin Coffee), which could lead to copyright issues.; Frame 4 uses a generic character that fails to visually represent the scientific concept of 'leaching'.)\"]",
+      "[17:33:05] Script repaired (85 words). Hook: Are you drinking thousands of microplastics right now?",
+      "[17:35:05] Shot scenes rewritten to match the words",
+      "[17:35:27] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:35:34] Gemini voice read its cues aloud (slow); using the standard voice",
+      "[17:35:34] Voice: standard voice en-US-ChristopherNeural",
+      "[17:35:50] Voice pauses tightened: 9 cut, 5.5s shorter",
+      "[17:38:03] Standalone pictures: 14 drawn for 14 shots, animated",
+      "[17:40:57] Music: tension (The script exposes an invisible health danger inside the human body and ends on an unresolved cliffhanger.)",
+      "[17:42:43] Speech check: 2.9 words/s (end 3.2), 0 missing, 0 extra words",
+      "[17:44:24] AI review: {'hook': 8, 'visual_match': 8, 'polish': 8, 'accuracy': 7} verdict=hold problems=['Frame 7 features an unrelated cartoon animal character which breaks style consistency and serves no purpose for the educational topic.']",
+      "[17:44:24] Quality check FAILED: Microplastics: What Heat Does to Your Cup (Part 1) -> ['AI review red flag (visual_match): frame 7: includes a random animated cartoon animal character that is unrelated to the topic', 'AI review: verdict hold (Frame 7 features an unrelated cartoon animal character which breaks style consistency and serves no purpose for the educational topic.)']",
+      "[17:44:24] Repairing 'Microplastics: What Heat Does to Your Cup (Part 1)' (attempt 2): ['AI review red flag (visual_match): frame 7: includes a random animated cartoon animal character that is unrelated to the topic', 'AI review: verdict hold (Frame 7 features an unrelated cartoon animal character which breaks style consistency and serves no purpose for the educational topic.)']",
+      "[17:47:20] Script repaired (85 words). Hook: Are you drinking thousands of microplastics right now?",
+      "[17:49:13] 1 rejected shot scenes rewritten",
+      "[17:49:35] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:49:43] Gemini voice read its cues aloud (slow); using the standard voice",
+      "[17:49:43] Voice: standard voice en-US-ChristopherNeural",
+      "[17:49:45] Voice pauses tightened: 9 cut, 5.5s shorter",
+      "[17:52:00] Standalone pictures: 14 drawn for 14 shots, animated",
+      "[17:54:19] Music: mystery (The dark, curious tone fits the unfolding invisible danger of microplastics while matching the painterly, suspenseful narrative style.)",
+      "[17:56:04] Speech check: 2.9 words/s (end 3.2), 0 missing, 0 extra words",
+      "[17:57:46] AI review: {'hook': 8, 'visual_match': 8, 'polish': 9, 'accuracy': 8} verdict=post problems=[]",
+      "[17:57:46] Quality check passed: Microplastics: What Heat Does to Your Cup (Part 1)",
+      "[17:58:00] Posting: Microplastics: What Heat Does to Your Cup (Part 1)",
+      "[17:58:00] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[17:58:11]   tiktok: posted (6b2968a97a792a6c599da28d)",
+      "[17:58:13]   youtube: posted (6b2968b3e64b62e1bd138849)",
+      "[17:58:24]   instagram: posted (6b2968b67a792a6c599da431)",
+      "[17:58:35]   facebook: posted (6b2968c07a792a6c599da4f3)",
+      "[17:58:35] Shorts Autopilot run 2026-12-21 17:57 UTC\n• Microplastics: What Heat Does to Your Cup (Part 1) (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: standard voice en-US-ChristopherNeural\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261221-1749-polymer-leaching-in-plastic-cups-r2.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.17",
+      "[17:58:36] Insights: 98 posts tracked; views by platform {'facebook': 0, 'youtube': 1748.0, 'tiktok': 6784.0, 'instagram': 2065.0}; YouTube {'subscribers': 8, 'views': 1729, 'videos': 18}",
+      "[17:58:36] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:58:36] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:58:36] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:58:36] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
     ]
   },
-  "standalone_count": 15,
+  "standalone_count": 16,
   "trends": {
     "date": "2026-12-21",
     "common": [
@@ -1324,9 +1370,9 @@
     }
   },
   "spend": {
-    "date": "2026-12-19",
-    "cf_neurons": 72000,
-    "poll_usd": 0.25
+    "date": "2026-12-21",
+    "cf_neurons": 0,
+    "poll_usd": 0.168
   },
   "planned": {
     "episode": {
@@ -1623,326 +1669,6 @@
         "13bb5c2b4dd4ff": "20261219-plan-13bb5c2b4dd4ff.png",
         "0a215f319e9877": "20261219-plan-0a215f319e9877.png"
       }
-    },
-    "standalone": {
-      "kind": "two",
-      "idea": {
-        "hook_text": "You're drinking plastic",
-        "sentences": [
-          {
-            "text": "You might be consuming thousands of microplastics in a single drink.",
-            "shots": [
-              {
-                "words": "You might be consuming",
-                "scene": "extreme close-up of a person's lips touching the rim of a clear plastic cup",
-                "camera": "extreme close-up",
-                "fx": []
-              },
-              {
-                "words": "thousands of microplastics in a single drink",
-                "scene": "macro view of shimmering, jagged transparent micro-fragments floating in a liquid",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "microplastics liquid"
-          },
-          {
-            "text": "When hot coffee hits a plastic cup, a process called leaching begins.",
-            "shots": [
-              {
-                "words": "When hot coffee hits a plastic cup",
-                "scene": "steaming dark coffee pouring into a disposable plastic cup",
-                "camera": "close-up",
-                "fx": [
-                  "smoke"
-                ]
-              },
-              {
-                "words": "a process called leaching begins",
-                "scene": "the inner wall of the plastic cup slightly warping under heat",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "pouring coffee plastic"
-          },
-          {
-            "text": "Extreme heat can break the polymer chains that hold the plastic together.",
-            "shots": [
-              {
-                "words": "Extreme heat can break the polymer chains",
-                "scene": "abstract 3D visualization of long molecular strings snapping apart",
-                "camera": "medium",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "that hold the plastic together",
-                "scene": "close-up of a plastic cup rim showing microscopic cracks",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "molecular bond breaking"
-          },
-          {
-            "text": "These invisible particles then drift directly into your beverage.",
-            "shots": [
-              {
-                "words": "These invisible particles",
-                "scene": "tiny clear beads drifting away from the cup wall",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "then drift directly into your beverage",
-                "scene": "wide view of coffee swirling with tiny sparkling dots",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "liquid particles"
-          },
-          {
-            "text": "You can't taste, see, or smell them.",
-            "shots": [
-              {
-                "words": "You can't taste, see, or smell them",
-                "scene": "a person taking a sip with a satisfied expression",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "drinking coffee"
-          },
-          {
-            "text": "Research suggests these particles can enter the bloodstream and travel through the body.",
-            "shots": [
-              {
-                "words": "Research suggests these particles can enter the bloodstream",
-                "scene": "red blood cells flowing through a vein with sharp clear shards floating among them",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "and travel through the body",
-                "scene": "3D animation of blood flowing toward a human heart",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "bloodstream microplastics"
-          },
-          {
-            "text": "Scientists have found them in some of the most unexpected places.",
-            "shots": [
-              {
-                "words": "Scientists have found them",
-                "scene": "a scientist in a white lab coat looking through a microscope",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "in some of the most unexpected places",
-                "scene": "a glowing human silhouette with a single bright point of light in the chest",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "scientist microscope"
-          },
-          {
-            "text": "Follow for part two.",
-            "shots": [
-              {
-                "words": "Follow for part two",
-                "scene": "a hand holding a plastic cup against a stark black background",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "plastic cup"
-          }
-        ],
-        "title": "Microplastics: The danger in your coffee cup",
-        "caption": "Your morning routine might be adding something synthetic to your body. Would you still drink from this?",
-        "hashtags": [
-          "chemistry",
-          "microplastics",
-          "healthscience"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "sciencetok",
-            "storytime",
-            "plastic",
-            "didyouknow"
-          ],
-          "youtube": [
-            "microplastics",
-            "chemistryfacts"
-          ],
-          "instagram": [
-            "wellness",
-            "environment",
-            "sciencefacts",
-            "healthtips"
-          ]
-        },
-        "topic": "Polymer leaching in plastic cups"
-      },
-      "part2": {
-        "hook_text": "Your heart might contain plastic",
-        "sentences": [
-          {
-            "text": "Recent studies suggest microplastics can travel from the gut to the heart and placenta.",
-            "shots": [
-              {
-                "words": "Recent studies suggest microplastics",
-                "scene": "close-up of a scientific journal page with highlighted text",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "can travel from the gut to the heart and placenta",
-                "scene": "animation of glowing particles flowing through a red blood vessel",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "scientific paper"
-          },
-          {
-            "text": "When heated, polymers can release nanoplastics small enough to bypass the body's natural filters.",
-            "shots": [
-              {
-                "words": "When heated, polymers",
-                "scene": "close-up of a plastic container warping under heat",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "can release nanoplastics small enough to bypass the body's natural filters",
-                "scene": "tiny particles slipping through a porous biological membrane",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "cell membrane"
-          },
-          {
-            "text": "This happens during common habits, like microwaving food in plastic or using disposable coffee cups.",
-            "shots": [
-              {
-                "words": "This happens during common habits,",
-                "scene": "fast montage of a person preparing a quick meal",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "like microwaving food in plastic",
-                "scene": "top-down shot of a plastic bowl spinning in a microwave",
-                "camera": "top-down",
-                "fx": []
-              },
-              {
-                "words": "or using disposable coffee cups",
-                "scene": "steam rising from a plastic coffee lid",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "microwave food"
-          },
-          {
-            "text": "Even labels marked BPA-free can still release other synthetic chemicals when exposed to high temperatures.",
-            "shots": [
-              {
-                "words": "Even labels marked BPA-free",
-                "scene": "close-up of a BPA-free logo on a plastic bottle",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "can still release other synthetic chemicals when exposed to high temperatures",
-                "scene": "hot water pouring into a plastic cup with swirling vapor",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "plastic label"
-          },
-          {
-            "text": "This means we are likely the first generation with microplastics distributed throughout our organs.",
-            "shots": [
-              {
-                "words": "This means we are likely the first generation",
-                "scene": "time-lapse of a crowded city sidewalk",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "with microplastics distributed throughout our organs",
-                "scene": "3D human anatomy model showing glowing points in the liver and lungs",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "human anatomy"
-          },
-          {
-            "text": "Do you still use plastic cups for your hot drinks?",
-            "shots": [
-              {
-                "words": "Do you still use plastic cups",
-                "scene": "person holding a plastic cup and looking at it skeptically",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "for your hot drinks?",
-                "scene": "the person placing the plastic cup into a recycling bin",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "recycling bin"
-          }
-        ],
-        "title": "Plastic: Are we becoming synthetic?",
-        "caption": "The science of polymer leaching is changing how we look at our drinks. Do you still use plastic cups?",
-        "hashtags": [
-          "chemistry",
-          "microplastics",
-          "healthscience"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "sciencetok",
-            "storytime",
-            "plastic",
-            "healthfacts"
-          ],
-          "youtube": [
-            "microplastics",
-            "scienceexplained"
-          ],
-          "instagram": [
-            "wellness",
-            "environment",
-            "sciencefacts",
-            "ecofriendly"
-          ]
-        },
-        "topic": "Polymer leaching in plastic cups"
-      },
-      "topic": "Polymer leaching in plastic cups",
-      "name": "The Plastic Infusion",
-      "date": "2026-12-20T09:09"
     }
   },
   "laptop_job": {
@@ -2266,5 +1992,160 @@
     "The pistol shrimp's snap makes a bubble nearly as hot as the Sun's surface",
     "How aeroplanes keep ice off their wings",
     "Why fresh snow makes everything go quiet"
-  ]
+  ],
+  "part2_pending": {
+    "idea": {
+      "hook_text": "Your heart might contain plastic",
+      "sentences": [
+        {
+          "text": "Recent studies suggest microplastics can travel from the gut to the heart and placenta.",
+          "shots": [
+            {
+              "words": "Recent studies suggest microplastics",
+              "scene": "close-up of a scientific journal page with highlighted text",
+              "camera": "close-up",
+              "fx": []
+            },
+            {
+              "words": "can travel from the gut to the heart and placenta",
+              "scene": "animation of glowing particles flowing through a red blood vessel",
+              "camera": "macro",
+              "fx": []
+            }
+          ],
+          "visual": "scientific paper"
+        },
+        {
+          "text": "When heated, polymers can release nanoplastics small enough to bypass the body's natural filters.",
+          "shots": [
+            {
+              "words": "When heated, polymers",
+              "scene": "close-up of a plastic container warping under heat",
+              "camera": "close-up",
+              "fx": [
+                "flicker"
+              ]
+            },
+            {
+              "words": "can release nanoplastics small enough to bypass the body's natural filters",
+              "scene": "tiny particles slipping through a porous biological membrane",
+              "camera": "macro",
+              "fx": []
+            }
+          ],
+          "visual": "cell membrane"
+        },
+        {
+          "text": "This happens during common habits, like microwaving food in plastic or using disposable coffee cups.",
+          "shots": [
+            {
+              "words": "This happens during common habits,",
+              "scene": "fast montage of a person preparing a quick meal",
+              "camera": "medium",
+              "fx": []
+            },
+            {
+              "words": "like microwaving food in plastic",
+              "scene": "top-down shot of a plastic bowl spinning in a microwave",
+              "camera": "top-down",
+              "fx": []
+            },
+            {
+              "words": "or using disposable coffee cups",
+              "scene": "steam rising from a plastic coffee lid",
+              "camera": "close-up",
+              "fx": []
+            }
+          ],
+          "visual": "microwave food"
+        },
+        {
+          "text": "Even labels marked BPA-free can still release other synthetic chemicals when exposed to high temperatures.",
+          "shots": [
+            {
+              "words": "Even labels marked BPA-free",
+              "scene": "close-up of a BPA-free logo on a plastic bottle",
+              "camera": "close-up",
+              "fx": []
+            },
+            {
+              "words": "can still release other synthetic chemicals when exposed to high temperatures",
+              "scene": "hot water pouring into a plastic cup with swirling vapor",
+              "camera": "medium",
+              "fx": []
+            }
+          ],
+          "visual": "plastic label"
+        },
+        {
+          "text": "This means we are likely the first generation with microplastics distributed throughout our organs.",
+          "shots": [
+            {
+              "words": "This means we are likely the first generation",
+              "scene": "time-lapse of a crowded city sidewalk",
+              "camera": "wide",
+              "fx": []
+            },
+            {
+              "words": "with microplastics distributed throughout our organs",
+              "scene": "3D human anatomy model showing glowing points in the liver and lungs",
+              "camera": "wide",
+              "fx": []
+            }
+          ],
+          "visual": "human anatomy"
+        },
+        {
+          "text": "Do you still use plastic cups for your hot drinks?",
+          "shots": [
+            {
+              "words": "Do you still use plastic cups",
+              "scene": "person holding a plastic cup and looking at it skeptically",
+              "camera": "medium",
+              "fx": []
+            },
+            {
+              "words": "for your hot drinks?",
+              "scene": "the person placing the plastic cup into a recycling bin",
+              "camera": "close-up",
+              "fx": []
+            }
+          ],
+          "visual": "recycling bin"
+        }
+      ],
+      "title": "Plastic: Are we becoming synthetic?",
+      "caption": "The science of polymer leaching is changing how we look at our drinks. Do you still use plastic cups?",
+      "hashtags": [
+        "chemistry",
+        "microplastics",
+        "healthscience"
+      ],
+      "platform_hashtags": {
+        "tiktok": [
+          "sciencetok",
+          "storytime",
+          "plastic",
+          "healthfacts"
+        ],
+        "youtube": [
+          "microplastics",
+          "scienceexplained"
+        ],
+        "instagram": [
+          "wellness",
+          "environment",
+          "sciencefacts",
+          "ecofriendly"
+        ]
+      },
+      "topic": "Polymer leaching in plastic cups"
+    },
+    "ep": {
+      "name": "The Plastic Infusion",
+      "part": 2,
+      "of": 2,
+      "music": "tension"
+    }
+  }
 }
