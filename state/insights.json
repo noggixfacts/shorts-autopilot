@@ -1,13 +1,42 @@
 {
- "updated": "2026-12-21T17:58Z",
+ "updated": "2026-12-21T21:28Z",
  "posts": [
+  {
+   "id": "6b2968b67a792a6c599da431",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-21T17:59",
+   "title": "Hot liquid and disposable linings interact in ways science is only beginning to uncover. H",
+   "link": "https://www.instagram.com/reel/DhOEX51ODHS/",
+   "metrics": {},
+   "updated": "2026-12-21T17:58"
+  },
+  {
+   "id": "6b2968a97a792a6c599da28d",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-21T17:59",
+   "title": "Hot liquid and disposable linings interact in ways science is only beginning to uncover. H",
+   "link": "https://tiktok.com/@noggix.facts/video/7721818117017505076",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-21T17:58"
+  },
   {
    "id": "6b2968c07a792a6c599da4f3",
    "platform": "facebook",
    "channel": "Noggix Facts",
    "sent": "2026-12-21T17:58",
    "title": "Hot liquid and disposable linings interact in ways science is only beginning to uncover. H",
-   "link": "https://facebook.com/1389127560959948_122105853141583838",
+   "link": "https://www.facebook.com/reel/1734110404797463/",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -17,7 +46,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-21T17:58"
+   "updated": "2026-12-21T18:00"
   },
   {
    "id": "6b2968b3e64b62e1bd138849",
@@ -25,14 +54,14 @@
    "channel": "Noggix Facts",
    "sent": "2026-12-21T17:58",
    "title": "Hot liquid and disposable linings interact in ways science is only beginning to uncover. H",
-   "link": "https://www.youtube.com/watch?v=x6snPkb1Pis",
+   "link": "https://www.youtube.com/shorts/x6snPkb1Pis",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-21T17:58"
+   "updated": "2026-12-21T17:59"
   },
   {
    "id": "6b28f8c18220ae66faa6a9c5",
@@ -2273,6 +2302,29 @@
   {
    "date": "2026-12-21",
    "totals": {
+    "instagram": {
+     "posts": 25,
+     "reactions": 24.0,
+     "comments": 2.0,
+     "engagementRate": 97.23,
+     "views": 2065.0,
+     "shares": 2.0,
+     "saves": 5.0,
+     "totalTimeWatched": 405.67,
+     "averageTimeWatched": 277.98,
+     "reach": 1829.0
+    },
+    "tiktok": {
+     "posts": 36,
+     "reactions": 123.0,
+     "comments": 4.0,
+     "engagementRate": 124.28,
+     "views": 6784.0,
+     "shares": 0.0,
+     "reach": 5713.0,
+     "totalTimeWatched": 976.54,
+     "averageTimeWatched": 250.21
+    },
     "facebook": {
      "posts": 19,
      "reactions": 15.0,
@@ -2289,42 +2341,19 @@
      "comments": 0.0,
      "engagementRate": 46.24,
      "views": 1748.0
-    },
-    "tiktok": {
-     "posts": 35,
-     "reactions": 123.0,
-     "comments": 4.0,
-     "engagementRate": 124.28,
-     "views": 6784.0,
-     "shares": 0.0,
-     "reach": 5713.0,
-     "totalTimeWatched": 976.54,
-     "averageTimeWatched": 250.21
-    },
-    "instagram": {
-     "posts": 24,
-     "reactions": 24.0,
-     "comments": 2.0,
-     "engagementRate": 97.23,
-     "views": 2065.0,
-     "shares": 2.0,
-     "saves": 5.0,
-     "totalTimeWatched": 405.67,
-     "averageTimeWatched": 277.98,
-     "reach": 1829.0
     }
    },
    "youtube_channel": {
-    "subscribers": 8,
+    "subscribers": 9,
     "views": 1729,
-    "videos": 18
+    "videos": 19
    }
   }
  ],
  "youtube_channel": {
-  "subscribers": 8,
+  "subscribers": 9,
   "views": 1729,
-  "videos": 18
+  "videos": 19
  },
  "failed_posts": [
   {
