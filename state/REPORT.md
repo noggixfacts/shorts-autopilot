@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 21 Dec 2026 17:58 UTC, written automatically after every run.
+Updated 21 Dec 2026 21:28 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -11,15 +11,15 @@ Updated 21 Dec 2026 17:58 UTC, written automatically after every run.
 - **Tiktok**: 6,784 views (+644 in a day, +3,036 in a week), 123 likes (+53 in a week)
 - **Instagram**: 2,065 views (+134 in a day, +1,352 in a week), 24 likes (+6 in a week)
 - **Youtube**: 1,748 views (+1,601 in a day, +1,684 in a week), 27 likes (+24 in a week)
-- YouTube subscribers: 8
+- YouTube subscribers: 9
 
 ## Last 48 hours
 
+- **Posted**: Why Time Flies Faster As You Get Older (12-21 21:28)
 - **Posted**: Microplastics: What Heat Does to Your Cup (Part 1) (12-21 17:58)
 - **Posted**: Hypnic jerk explained: Why your brain thinks you’re falling (12-20 10:12)
 - **Posted**: Ocean recedes before tsunami – what happens next? (Part 1) (12-20 09:59). Not published on facebook
 - **Posted**: The Ocean Vanished at 6:14 AM, but It Wasn't Low Tide (Part 1) (12-20 01:32)
-- **Posted**: Airplane De-icing: How Planes Fight Ice in Mid-Air (12-19 20:58)
 
 ## Best videos (views, all platforms)
 
