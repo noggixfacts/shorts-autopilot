@@ -12,6 +12,7 @@ import argparse
 import datetime as dt
 import os
 import shutil
+import subprocess
 import time
 import traceback
 from pathlib import Path
@@ -428,7 +429,14 @@ def main() -> int:
             log(f"Posting: {s['title']}")
             passed, problems = verdicts.get(id(s), (True, []))
             pcfg = cfg if passed else dict(cfg, review_mode=True)   # failed check -> draft for Hamid
-            if s.get("only_platforms"):          # e.g. the TikTok-only video
+            try:                                  # Facebook Reels take up to 90 s; longer goes up as a video post
+                d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                          str(s["path"])], capture_output=True, text=True, timeout=60).stdout.strip())
+                if d > 90:
+                    s.setdefault("fb_type", "post")
+            except Exception:  # noqa: BLE001
+                pass
+            if s.get("only_platforms"):          # a video limited to some platforms
                 pcfg = dict(pcfg, platforms={p: r for p, r in cfg["platforms"].items() if p in s["only_platforms"]})
             results = publish.post_everywhere(s, url, pcfg)
             state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": s["kind"],

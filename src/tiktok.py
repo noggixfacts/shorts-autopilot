@@ -70,7 +70,10 @@ Return JSON only:
   "title": "max 60 characters, the main searchable keyword first",
   "caption": "1-2 lines phrased like what people search on TikTok, plus a question for the comments",
   "hashtags": ["4 tags"],
-  "platform_hashtags": {{"tiktok": ["4 or 5 tags people search on TikTok for this, including the trending one and a community tag like learnontiktok, sciencetok or historytok"]}}}}"""
+  "platform_hashtags": {{"tiktok": ["4 or 5 tags people search on TikTok for this, including the trending one and a community tag like learnontiktok, sciencetok or historytok"],
+                         "youtube": ["2 tags people search on YouTube for this topic"],
+                         "instagram": ["5 specific tags for Instagram Reels on this topic, no #fyp or #viral"],
+                         "facebook": ["2 broad topic tags"]}}}}"""
 
 CHECK = """You are a meticulous fact-checker and editor for a TikTok facts channel. Check this script.
 1. Be skeptical. Check every factual claim (names, dates, numbers, places, who did what, why). It must
@@ -101,7 +104,7 @@ def _cfg(cfg: dict) -> dict:
 
 def _finish(short: dict) -> dict:
     short["kind"] = "tiktok"
-    short["only_platforms"] = ["tiktok"]
+    # 22 Dec 2026: posted everywhere, not only on TikTok (Hamid's request)
     short["recipe"]["kind"] = "tiktok"
     return short
 
