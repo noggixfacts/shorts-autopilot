@@ -136,29 +136,36 @@ def write(cfg: dict, state: State) -> dict:
     queued = topicq.next("tiktok", state)        # approved ideas first (ideas/queue.yaml)
     prompt += topicq.brief(queued)
     topicq.mark(queued, state)
-    idea: dict = {}
-    for attempt in range(2):
-        idea = writers.best_of(prompt, cfg, lambda d: _words(d) >= 175 and bool(d.get("sentences")), label="TikTok")
-        if _words(idea) >= 175 and idea.get("sentences"):
+    rejected = ""
+    for round_ in range(3):                       # a rejected script is written again with the checker's notes
+        idea: dict = {}
+        for _ in range(2):
+            idea = writers.best_of(prompt + rejected, cfg, lambda d: _words(d) >= 175 and bool(d.get("sentences")), label="TikTok")
+            if _words(idea) >= 175 and idea.get("sentences"):
+                break
+            log(f"TikTok script too short ({_words(idea)} words); writing again")
+        idea.pop("_improve", None)
+        idea.pop("_hooks_rejected", None)
+        try:
+            fc = llm.ask_json(CHECK.format(script=json.dumps(idea, ensure_ascii=False)), cfg, temperature=0.1,
+                              task="check")
+        except Exception as e:  # noqa: BLE001
+            log(f"TikTok fact-check unavailable ({e})")
             break
-        log(f"TikTok script too short ({_words(idea)} words); writing again")
-    idea.pop("_improve", None)
-    idea.pop("_hooks_rejected", None)
-    try:
-        fc = llm.ask_json(CHECK.format(script=json.dumps(idea, ensure_ascii=False)), cfg, temperature=0.1,
-                          task="check")
         verdict = str(fc.get("verdict", "")).lower()
         log(f"TikTok fact-check: {verdict} {fc.get('errors') or ''}")
-        if verdict == "fix" and (fc.get("script") or {}).get("sentences") and _words(fc["script"]) >= 175:
-            for k, v in idea.items():
-                fc["script"].setdefault(k, v)
-            idea = fc["script"]
-        elif verdict == "reject":
-            raise RuntimeError("TikTok script failed the fact-check")
-    except RuntimeError:
-        raise
-    except Exception as e:  # noqa: BLE001
-        log(f"TikTok fact-check unavailable ({e})")
+        if verdict != "reject":
+            if verdict == "fix" and (fc.get("script") or {}).get("sentences") and _words(fc["script"]) >= 175:
+                for k, v in idea.items():
+                    fc["script"].setdefault(k, v)
+                idea = fc["script"]
+            break
+        rejected = ("\n\nYOUR LAST SCRIPT WAS REJECTED BY THE FACT-CHECKER. Write a new one. Keep the topic only if the true "
+                    "version is just as surprising; otherwise choose a different, well-documented one. Never fill a gap with an "
+                    "invented event, name, number or ending. What was wrong with \"" + str(idea.get("topic", ""))[:120] + "\": "
+                    + json.dumps(fc.get("errors") or [], ensure_ascii=False)[:1800])
+    else:
+        raise RuntimeError("TikTok script failed the fact-check three times")
     if _words(idea) < 170:
         raise RuntimeError(f"TikTok script too short ({_words(idea)} words)")
     return idea
