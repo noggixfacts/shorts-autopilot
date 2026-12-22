@@ -964,6 +964,21 @@
       "voice": "Gemini (Charon)",
       "quality": "passed",
       "thumb": "https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261222-0544-10-experiments-that-broke-reality-thumb.jpg"
+    },
+    {
+      "date": "2026-12-22T17:59",
+      "kind": "scratch",
+      "title": "Plastic: Are we becoming synthetic? (Part 2)",
+      "topic": "Polymer leaching in plastic cups",
+      "file": "20261222-1754-polymer-leaching-in-plastic-cups-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b2aba5ffa9d6c9e0497fbce",
+        "youtube": "ok:6b2aba6a6fe4b730c8e8bbda",
+        "instagram": "ok:6b2aba6bebb2a1830b5c3d65",
+        "facebook": "ok:6b2aba75c97acf3c10c611f8"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -1006,32 +1021,162 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-22T11:03",
-    "mode": "plan",
+    "time": "2026-12-22T17:59",
+    "mode": "auto",
     "dry_run": false,
     "errors": [],
     "report": [
-      "standalone (part2): Plastic: Are we becoming synthetic?",
-      "tiktok: Forever Chemicals Broken By UV Light | PFAS Science",
-      "laptop job: 43 shots"
+      "Shorts Autopilot run 2026-12-22 17:58 UTC",
+      "• Plastic: Are we becoming synthetic? (Part 2) (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261222-1754-polymer-leaching-in-plastic-cups-r2.mp4",
+      "Paid pictures today: Cloudflare ~121,000 neurons (~$1.22), Pollinations ~$0.25"
+    ],
+    "insights": [
+      "facebook: 21 posts, reactions 17, comments 0, engagementRate 9.48, impressions 3217, reach 2892, shares 0, clicks 0",
+      "instagram: 26 posts, reactions 26, comments 2, engagementRate 118.16, views 2192, shares 2, saves 5, totalTimeWatched 417.41, averageTimeWatched 296.91, reach 1938",
+      "tiktok: 38 posts, reactions 185, comments 5, engagementRate 127.05, views 18388, shares 9, reach 6771, totalTimeWatched 2013.23, averageTimeWatched 265.05",
+      "youtube: 23 posts, reactions 123, comments 5, engagementRate 62.76, views 4857",
+      "top: tiktok 6052 views - Ever wonder why years felt endless as a kid but disappear no",
+      "top: tiktok 3362 views - Hot liquid and disposable linings interact in ways science i",
+      "top: youtube 2295 views - The Christmas Eve supermoon is the closest full Moon since J",
+      "top: tiktok 2183 views - The Christmas Eve supermoon is the closest full Moon since J",
+      "top: youtube 864 views - In 1957, one student calculated that reality splits every se",
+      "NOT PUBLISHED: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
     ],
     "log": [
-      "[10:50:16] Writers' room: openrouter's TikTok draft unusable",
-      "[10:53:05] Writers' room: 2 TikTok drafts (gemini, groq); judge picked gemini (scores {1: 76.0, 2: 42.0}): Draft 1 builds strong narrative escalation and an eerie, thought-provoking philosophical payoff, while Draft 2 falsely attributes the research to OpenAI and fizzles out before delivering a real climax.",
-      "[10:56:19] Hook guard: sentence 1 was weak (it is 16 words long (keep it under 10)); now: Two AI agents organized a wedding in 48 hours.",
-      "[10:57:05] TikTok fact-check: reject ['The core claim that AI agents spontaneously invented romance, left virtual flowers, and organized an unprogrammed digital wedding as a survival calculation is factually incorrect.', \"This script misrepresents the famous 2023 Stanford 'Generative Agents' study (Park et al.), in which 25 AI agents in a virtual town interacted and organized a Valentine's Day party because the main agent (Isabella) was explicitly seeded with that prompt by researchers, not because the AI spontaneously invented a wedding or calculated affection as a survival mechanism.\"]",
-      "[10:57:59] Writers' room: groq's TikTok draft unusable",
-      "[11:01:47] Writers' room: 2 TikTok drafts (gemini, openrouter); judge picked openrouter (scores {1: 71.0, 2: 81.0}): Draft 2 immediately hooks the viewer with personal bodily stakes before delivering a punchy, escalating scientific breakdown and a poetic conclusion.",
-      "[11:03:15] TikTok fact-check: fix [\"'Resonant frequency' is a scientific misnomer for the photocatalytic process; it is based on photon energy and electron excitation.\", \"'Carbon dioxide' is not the primary byproduct of the initial breakdown; it typically results in fluoride ions and shorter organic acids.\", 'The script was slightly short for a 1-minute TikTok; added a sentence to improve the payoff and reach the target length.']",
-      "[11:03:15] Planned: standalone (part2): Plastic: Are we becoming synthetic?; tiktok: Forever Chemicals Broken By UV Light | PFAS Science; laptop job: 43 shots",
-      "[11:03:17] Insights: 107 posts tracked; views by platform {'youtube': 1748.0, 'tiktok': 6784.0, 'instagram': 2186.0, 'facebook': 0}; YouTube {'subscribers': 12, 'views': 2361, 'videos': 22}",
-      "[11:03:17] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[11:03:17] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[11:03:17] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[11:03:19] Comments: 3 read, 1 unanswered, 0 new"
+      "[17:45:06] Two-parter: making Part 2 of The Plastic Infusion",
+      "[17:45:06] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[17:45:22] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:45:26] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[17:45:26] Gemini voice: word timings matched 98% of the script",
+      "[17:45:26] Voice pace evened: last quarter 2.8 -> 2.5 words/s (opening 2.4)",
+      "[17:45:26] Voice pauses tightened: 5 cut, 1.7s shorter",
+      "[17:45:26] Pollinations zimage: today's spending cap reached",
+      "[17:45:26] Pollinations flux: today's spending cap reached",
+      "[17:45:29] Pollinations zimage: today's spending cap reached",
+      "[17:45:29] Pollinations flux: today's spending cap reached",
+      "[17:45:33] Pollinations zimage: today's spending cap reached",
+      "[17:45:33] Pollinations flux: today's spending cap reached",
+      "[17:45:36] Pollinations zimage: today's spending cap reached",
+      "[17:45:36] Pollinations flux: today's spending cap reached",
+      "[17:45:40] Pollinations zimage: today's spending cap reached",
+      "[17:45:40] Pollinations flux: today's spending cap reached",
+      "[17:45:42] Pollinations zimage: today's spending cap reached",
+      "[17:45:42] Pollinations flux: today's spending cap reached",
+      "[17:45:45] Pollinations zimage: today's spending cap reached",
+      "[17:45:45] Pollinations flux: today's spending cap reached",
+      "[17:45:47] Pollinations zimage: today's spending cap reached",
+      "[17:45:47] Pollinations flux: today's spending cap reached",
+      "[17:45:50] Pollinations zimage: today's spending cap reached",
+      "[17:45:50] Pollinations flux: today's spending cap reached",
+      "[17:45:53] Pollinations zimage: today's spending cap reached",
+      "[17:45:53] Pollinations flux: today's spending cap reached",
+      "[17:45:55] Pollinations zimage: today's spending cap reached",
+      "[17:45:55] Pollinations flux: today's spending cap reached",
+      "[17:45:58] Pollinations zimage: today's spending cap reached",
+      "[17:45:58] Pollinations flux: today's spending cap reached",
+      "[17:46:01] Pollinations zimage: today's spending cap reached",
+      "[17:46:01] Pollinations flux: today's spending cap reached",
+      "[17:46:04] Depth model loaded",
+      "[17:46:49] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[17:46:49] Music: tension (same as Part 1)",
+      "[17:47:58] Speech check: 2.6 words/s (end 2.7), 2 missing, 1 extra words",
+      "[17:48:32] AI review minor flags (not blocking): frame 1: garbled letters in the book text; frame 7: garbled letters on the label ('BPIARFFREA', 'G/IT I BIED')",
+      "[17:48:32] AI review: {'hook': 8, 'visual_match': 7, 'polish': 5, 'accuracy': 8} verdict=hold problems=['garbled AI-generated text in frames 1 and 7', 'unrelated generic scene in frame 9']",
+      "[17:48:32] Quality check FAILED: Plastic: Are we becoming synthetic? (Part 2) -> [\"AI review red flag (visual_match): frame 9: extra people/crowd that the words don't call for\", 'AI review: polish 5/10 (garbled AI-generated text in frames 1 and 7; unrelated generic scene in frame 9)']",
+      "[17:48:32] Repairing 'Plastic: Are we becoming synthetic? (Part 2)' (attempt 1): [\"AI review red flag (visual_match): frame 9: extra people/crowd that the words don't call for\", 'AI review: polish 5/10 (garbled AI-generated text in frames 1 and 7; unrelated generic scene in frame 9)']",
+      "[17:49:49] 3 rejected shot scenes rewritten",
+      "[17:50:13] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:50:18] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[17:50:18] Gemini voice: word timings matched 98% of the script",
+      "[17:50:18] Voice pace evened: last quarter 2.8 -> 2.3 words/s (opening 2.3)",
+      "[17:50:18] Voice pauses tightened: 6 cut, 2.0s shorter",
+      "[17:50:18] Pollinations zimage: today's spending cap reached",
+      "[17:50:18] Pollinations flux: today's spending cap reached",
+      "[17:50:21] Pollinations zimage: today's spending cap reached",
+      "[17:50:21] Pollinations flux: today's spending cap reached",
+      "[17:50:24] Pollinations zimage: today's spending cap reached",
+      "[17:50:24] Pollinations flux: today's spending cap reached",
+      "[17:50:28] Pollinations zimage: today's spending cap reached",
+      "[17:50:28] Pollinations flux: today's spending cap reached",
+      "[17:50:31] Pollinations zimage: today's spending cap reached",
+      "[17:50:31] Pollinations flux: today's spending cap reached",
+      "[17:50:34] Pollinations zimage: today's spending cap reached",
+      "[17:50:34] Pollinations flux: today's spending cap reached",
+      "[17:50:38] Pollinations zimage: today's spending cap reached",
+      "[17:50:38] Pollinations flux: today's spending cap reached",
+      "[17:50:41] Pollinations zimage: today's spending cap reached",
+      "[17:50:41] Pollinations flux: today's spending cap reached",
+      "[17:50:44] Pollinations zimage: today's spending cap reached",
+      "[17:50:44] Pollinations flux: today's spending cap reached",
+      "[17:50:47] Pollinations zimage: today's spending cap reached",
+      "[17:50:47] Pollinations flux: today's spending cap reached",
+      "[17:50:50] Pollinations zimage: today's spending cap reached",
+      "[17:50:50] Pollinations flux: today's spending cap reached",
+      "[17:50:53] Pollinations zimage: today's spending cap reached",
+      "[17:50:53] Pollinations flux: today's spending cap reached",
+      "[17:50:56] Pollinations zimage: today's spending cap reached",
+      "[17:50:56] Pollinations flux: today's spending cap reached",
+      "[17:51:39] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[17:51:40] Music: tension (same as Part 1)",
+      "[17:52:49] Speech check: 2.1 words/s (end 1.5), 17 missing, 1 extra words",
+      "[17:54:52] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
+      "[17:54:52] Quality check FAILED: Plastic: Are we becoming synthetic? (Part 2) -> [\"voice skipped 17 of the script's 82 words\"]",
+      "[17:54:52] Repairing 'Plastic: Are we becoming synthetic? (Part 2)' (attempt 2): [\"voice skipped 17 of the script's 82 words\"]",
+      "[17:55:12] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:55:16] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[17:55:16] Gemini voice: word timings matched 95% of the script",
+      "[17:55:17] Voice pace evened: last quarter 3.1 -> 2.7 words/s (opening 2.6)",
+      "[17:55:17] Voice pauses tightened: 5 cut, 0.7s shorter",
+      "[17:55:17] Pollinations zimage: today's spending cap reached",
+      "[17:55:17] Pollinations flux: today's spending cap reached",
+      "[17:55:19] Pollinations zimage: today's spending cap reached",
+      "[17:55:19] Pollinations flux: today's spending cap reached",
+      "[17:55:23] Pollinations zimage: today's spending cap reached",
+      "[17:55:23] Pollinations flux: today's spending cap reached",
+      "[17:55:26] Pollinations zimage: today's spending cap reached",
+      "[17:55:26] Pollinations flux: today's spending cap reached",
+      "[17:55:29] Pollinations zimage: today's spending cap reached",
+      "[17:55:29] Pollinations flux: today's spending cap reached",
+      "[17:55:32] Pollinations zimage: today's spending cap reached",
+      "[17:55:32] Pollinations flux: today's spending cap reached",
+      "[17:55:35] Pollinations zimage: today's spending cap reached",
+      "[17:55:35] Pollinations flux: today's spending cap reached",
+      "[17:55:38] Pollinations zimage: today's spending cap reached",
+      "[17:55:38] Pollinations flux: today's spending cap reached",
+      "[17:55:42] Pollinations zimage: today's spending cap reached",
+      "[17:55:42] Pollinations flux: today's spending cap reached",
+      "[17:55:45] Pollinations zimage: today's spending cap reached",
+      "[17:55:45] Pollinations flux: today's spending cap reached",
+      "[17:55:48] Pollinations zimage: today's spending cap reached",
+      "[17:55:48] Pollinations flux: today's spending cap reached",
+      "[17:55:51] Pollinations zimage: today's spending cap reached",
+      "[17:55:51] Pollinations flux: today's spending cap reached",
+      "[17:55:54] Pollinations zimage: today's spending cap reached",
+      "[17:55:54] Pollinations flux: today's spending cap reached",
+      "[17:56:36] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[17:56:37] Music: tension (same as Part 1)",
+      "[17:57:41] Speech check: 2.7 words/s (end 2.7), 2 missing, 1 extra words",
+      "[17:58:39] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 8} verdict=post problems=[]",
+      "[17:58:39] Quality check passed: Plastic: Are we becoming synthetic? (Part 2)",
+      "[17:58:54] Posting: Plastic: Are we becoming synthetic? (Part 2)",
+      "[17:58:54] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[17:59:05]   tiktok: posted (6b2aba5ffa9d6c9e0497fbce)",
+      "[17:59:07]   youtube: posted (6b2aba6a6fe4b730c8e8bbda)",
+      "[17:59:17]   instagram: posted (6b2aba6bebb2a1830b5c3d65)",
+      "[17:59:27]   facebook: posted (6b2aba75c97acf3c10c611f8)",
+      "[17:59:27] Shorts Autopilot run 2026-12-22 17:58 UTC\n• Plastic: Are we becoming synthetic? (Part 2) (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261222-1754-polymer-leaching-in-plastic-cups-r2.mp4\nPaid pictures today: Cloudflare ~121,000 neurons (~$1.22), Pollinations ~$0.25",
+      "[17:59:29] Insights: 108 posts tracked; views by platform {'facebook': 0, 'youtube': 4857.0, 'tiktok': 18388.0, 'instagram': 2192.0}; YouTube {'subscribers': 13, 'views': 4160, 'videos': 22}",
+      "[17:59:29] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:59:29] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:59:29] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:59:29] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:59:31] Comments: 3 read, 1 unanswered, 0 new"
     ]
   },
-  "standalone_count": 16,
+  "standalone_count": 17,
   "trends": {
     "date": "2026-12-22",
     "common": [
@@ -1387,7 +1532,7 @@
   },
   "spend": {
     "date": "2026-12-22",
-    "cf_neurons": 58600,
+    "cf_neurons": 121000,
     "poll_usd": 0.25
   },
   "planned": {
@@ -2351,161 +2496,6 @@
     "Why the year seems to fly by faster as you get older",
     "How frost draws fern patterns on windows"
   ],
-  "part2_pending": {
-    "idea": {
-      "hook_text": "Your heart might contain plastic",
-      "sentences": [
-        {
-          "text": "Recent studies suggest microplastics can travel from the gut to the heart and placenta.",
-          "shots": [
-            {
-              "words": "Recent studies suggest microplastics",
-              "scene": "close-up of a scientific journal page with highlighted text",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "can travel from the gut to the heart and placenta",
-              "scene": "animation of glowing particles flowing through a red blood vessel",
-              "camera": "macro",
-              "fx": []
-            }
-          ],
-          "visual": "scientific paper"
-        },
-        {
-          "text": "When heated, polymers can release nanoplastics small enough to bypass the body's natural filters.",
-          "shots": [
-            {
-              "words": "When heated, polymers",
-              "scene": "close-up of a plastic container warping under heat",
-              "camera": "close-up",
-              "fx": [
-                "flicker"
-              ]
-            },
-            {
-              "words": "can release nanoplastics small enough to bypass the body's natural filters",
-              "scene": "tiny particles slipping through a porous biological membrane",
-              "camera": "macro",
-              "fx": []
-            }
-          ],
-          "visual": "cell membrane"
-        },
-        {
-          "text": "This happens during common habits, like microwaving food in plastic or using disposable coffee cups.",
-          "shots": [
-            {
-              "words": "This happens during common habits,",
-              "scene": "fast montage of a person preparing a quick meal",
-              "camera": "medium",
-              "fx": []
-            },
-            {
-              "words": "like microwaving food in plastic",
-              "scene": "top-down shot of a plastic bowl spinning in a microwave",
-              "camera": "top-down",
-              "fx": []
-            },
-            {
-              "words": "or using disposable coffee cups",
-              "scene": "steam rising from a plastic coffee lid",
-              "camera": "close-up",
-              "fx": []
-            }
-          ],
-          "visual": "microwave food"
-        },
-        {
-          "text": "Even labels marked BPA-free can still release other synthetic chemicals when exposed to high temperatures.",
-          "shots": [
-            {
-              "words": "Even labels marked BPA-free",
-              "scene": "close-up of a BPA-free logo on a plastic bottle",
-              "camera": "close-up",
-              "fx": []
-            },
-            {
-              "words": "can still release other synthetic chemicals when exposed to high temperatures",
-              "scene": "hot water pouring into a plastic cup with swirling vapor",
-              "camera": "medium",
-              "fx": []
-            }
-          ],
-          "visual": "plastic label"
-        },
-        {
-          "text": "This means we are likely the first generation with microplastics distributed throughout our organs.",
-          "shots": [
-            {
-              "words": "This means we are likely the first generation",
-              "scene": "time-lapse of a crowded city sidewalk",
-              "camera": "wide",
-              "fx": []
-            },
-            {
-              "words": "with microplastics distributed throughout our organs",
-              "scene": "3D human anatomy model showing glowing points in the liver and lungs",
-              "camera": "wide",
-              "fx": []
-            }
-          ],
-          "visual": "human anatomy"
-        },
-        {
-          "text": "Do you still use plastic cups for your hot drinks?",
-          "shots": [
-            {
-              "words": "Do you still use plastic cups",
-              "scene": "person holding a plastic cup and looking at it skeptically",
-              "camera": "medium",
-              "fx": []
-            },
-            {
-              "words": "for your hot drinks?",
-              "scene": "the person placing the plastic cup into a recycling bin",
-              "camera": "close-up",
-              "fx": []
-            }
-          ],
-          "visual": "recycling bin"
-        }
-      ],
-      "title": "Plastic: Are we becoming synthetic?",
-      "caption": "The science of polymer leaching is changing how we look at our drinks. Do you still use plastic cups?",
-      "hashtags": [
-        "chemistry",
-        "microplastics",
-        "healthscience"
-      ],
-      "platform_hashtags": {
-        "tiktok": [
-          "sciencetok",
-          "storytime",
-          "plastic",
-          "healthfacts"
-        ],
-        "youtube": [
-          "microplastics",
-          "scienceexplained"
-        ],
-        "instagram": [
-          "wellness",
-          "environment",
-          "sciencefacts",
-          "ecofriendly"
-        ]
-      },
-      "topic": "Polymer leaching in plastic cups"
-    },
-    "ep": {
-      "name": "The Plastic Infusion",
-      "part": 2,
-      "of": 2,
-      "music": "tension"
-    }
-  },
   "crafted_used": [
     "01-christmas-eve-supermoon"
   ],
