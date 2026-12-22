@@ -13,10 +13,12 @@ LOOKS = [
     "volumetric haze, deep blue and warm amber",
     "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, "
     "luminous accents, teal and gold",
-    "Atmospheric painterly concept art, fine brushwork, strong rim light, rich shadows, natural colours",
+    "Cinematic film still from a big-budget science documentary, dramatic moonlit and golden light, high contrast, rich "
+    "shadows, fine natural detail",
 ]
 PERSON = re.compile(r"(?i)\b(person|people|figures?|man|men|woman|women|astronauts?|scientists?|physicist|cyclist|"
-                    r"astronomers?|family|humans?|passengers|student|hands?)\b")
+                    r"astronomers?|family|humans|passengers|student|couple|crowd)\b")
+PART = re.compile(r"(?i)\b(hands?|fingers?|head|silhouette|helmet|eye|arm)\b")
 
 
 def style(cfg: dict, topic: str) -> str:
@@ -27,7 +29,7 @@ def style(cfg: dict, topic: str) -> str:
 def prompt(look: str, scene: str, camera: str = "", wide: bool = False) -> str:
     from .story import clean_scene
     s = clean_scene(re.sub(r"(?i)\bfaceless\s+", "", str(scene))).rstrip(". ")
-    who = (" Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from "
+    who = "" if PART.search(s) and not re.search(r"(?i)\bpeople|person\b", s) else (" Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from "
            "behind, face turned away." if PERSON.search(s) else " An empty scene with nobody in it.")
     cam = f" {camera} shot." if camera else ""
     return (f"{s}.{cam}{who} One clear subject, large and instantly readable, with depth behind it. "
