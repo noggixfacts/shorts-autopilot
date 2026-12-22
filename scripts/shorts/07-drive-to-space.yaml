@@ -1,0 +1,28 @@
+# Facts: space starts at 100 km (Karman line); space station ~400 km; Moon 384,400 km = 160 days at 100 km/h; Sun 149.6 million km = 171 years; Proxima Centauri 4.24 light years = about 46 million years at 100 km/h.
+topic: How long it would take to drive to space
+hook: "Space is an hour away"
+title: "What If You Could Drive Straight Up?"
+caption: "What if you could drive straight up? Space is only an hour away. The next star is 46 million years. Where would you stop?"
+lines:
+- t: "If your car could drive straight up, you'd be in space in an hour."
+  s: ["a car seen from behind on a road that bends straight up into a starry sky", "a car on a vertical road rising above the clouds with the curved blue edge of the Earth below"]
+- t: "That's all it is. A hundred kilometres. Some people drive further than that to work."
+  s: ["the thin glowing blue line of the atmosphere at the edge of the Earth against black space"]
+- t: "Keep going, and you'd pass the space station before lunch."
+  s: ["a car's windscreen view of a space station gliding past with the blue Earth below"]
+- t: "Then it gets quiet. The Moon is a hundred and sixty days away. No petrol stations. No bends."
+  s: ["a lone pair of car headlights on a thin silver road stretching across black space towards a distant moon", "a dusty car parked on grey moon ground with the small blue Earth in the black sky"]
+- t: "The Sun? A hundred and seventy one years. Six generations of your family would have to take turns at the wheel."
+  s: ["an old rusted car driving towards a huge blazing sun in black space"]
+- t: "And the next star, the very closest one, would take forty six million years."
+  s: ["one faint red star far away in an enormous empty black sky", "a rusted car frame drifting among millions of distant stars"]
+- t: "If you'd left when whales still had legs, you'd only be pulling up now."
+  s: ["an ancient walking whale stepping into a shallow prehistoric sea at sunset"]
+- t: "Space isn't far. It's everything after it that is."
+  s: ["a car parked on a hilltop at night under an enormous bright Milky Way"]
+hashtags: [space, whatif, universe, scale]
+platform_hashtags:
+  tiktok: [whatif, space, universe, spacetok, learnontiktok]
+  youtube: [whatif, space]
+  instagram: [whatif, space, universe, astronomy, science]
+  facebook: [space, science]
