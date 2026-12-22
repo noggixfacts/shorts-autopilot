@@ -1,10 +1,10 @@
 # Noggix Facts: daily report
 
-Updated 22 Dec 2026 09:31 UTC, written automatically after every run.
+Updated 22 Dec 2026 11:03 UTC, written automatically after every run.
 
 ## Needs you
 
-- The last run had errors: plan: TikTok script failed the fact-check
+Nothing.
 
 ## Growth
 
@@ -19,9 +19,6 @@ Drafts only. Nothing is posted until you say yes.
 
 - **10 Experiments That Broke Reality**: "Broke reality? Confirmed it."
   - Draft: Fair point! It definitely broke our everyday intuition, even if it just confirmed how the universe actually works.
-- **Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years**: "IT'S SUPPOSED TO BE THE FULLEST WON IN THE LAST 200 AND MAYBE 40 YEARS BUY AN EXTRA 8%"
-  - Draft: That would be huge! I'll double-check the astronomical data to see how it compares over that long of a timeframe.
-  - Check first: Check if the 2026 supermoon is 8% larger or the fullest in 240 years.
 
 ## Last 48 hours
 
@@ -30,8 +27,6 @@ Drafts only. Nothing is posted until you say yes.
 - **Held**: Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years (12-22 01:52). AI review red flag (visual_match): frame 11: extra people/crowd of children not called for by the script; frame 12: extra people/crowd of children not called fo
 - **Posted**: Why Time Flies Faster As You Get Older (12-21 21:28)
 - **Posted**: Microplastics: What Heat Does to Your Cup (Part 1) (12-21 17:58)
-- **Posted**: Hypnic jerk explained: Why your brain thinks you’re falling (12-20 10:12)
-- **Posted**: Ocean recedes before tsunami – what happens next? (Part 1) (12-20 09:59). Not published on facebook
 
 ## Best videos (views, all platforms)
 
