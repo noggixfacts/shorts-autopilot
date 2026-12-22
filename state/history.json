@@ -34,7 +34,8 @@
     "Pistol Shrimp Sonoluminescence Heat",
     "Airplane De-icing",
     "Polymer leaching in plastic cups",
-    "Why time flies faster as you age"
+    "Why time flies faster as you age",
+    "Christmas Eve supermoon 2026"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -690,11 +691,13 @@
       "file": "20261218-0214-signal-from-tomorrow-ep004-r2.mp4",
       "results": {
         "tiktok": "ok:6b2499e6c0c7ba1de16f2d58",
-        "youtube": "ok:6b2499f04487d8c969180027",
+        "youtube": "ok:6b29d7f08ce2727aa111a7ca",
         "instagram": "ok:6b2499f151188606e60a9eb2"
       },
       "voice": "standard voice en-US-AvaNeural",
-      "quality": "passed"
+      "quality": "passed",
+      "yt_retry": "2026-12-22T01:52",
+      "yt_tries": 1
     },
     {
       "date": "2026-12-18T02:27",
@@ -913,6 +916,24 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-22T01:52",
+      "kind": "scratch",
+      "title": "Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years",
+      "topic": "Christmas Eve supermoon 2026",
+      "file": "20261222-0148-christmas-eve-supermoon-2026-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b29d7eb63db521ce1143c8e",
+        "youtube": "ok:6b29d7eb57f52dcb11ee47ea",
+        "instagram": "ok:6b29d7ec8ce2727aa111a4ba",
+        "facebook": "ok:6b29d7ecb3b57be55d0de966"
+      },
+      "voice": "standard voice en-US-ChristopherNeural",
+      "quality": [
+        "AI review red flag (visual_match): frame 11: extra people/crowd of children not called for by the script; frame 12: extra people/crowd of children not called for by the script",
+        "AI review: polish 4/10 (Frame 9 shows a middle finger, which is highly unprofessional and likely to be flagged by platforms.; Several frames use generic cartoon characters that don't relate to the scientific or seasonal topic.; The silhouettes in the final frames are messy AI generations with inconsistent shapes.)"
+      ]
     }
   ],
   "story": {
@@ -953,55 +974,273 @@
       ]
     }
   },
-  "held": [],
+  "held": [
+    {
+      "title": "Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years",
+      "tries": 0,
+      "recipe": {
+        "kind": "scratch",
+        "idea": {
+          "topic": "Christmas Eve supermoon 2026",
+          "hook_text": "Biggest Christmas Moon Ever?",
+          "sentences": [
+            {
+              "text": "Will you see the biggest Christmas moon?",
+              "visual": "Christmas Eve supermoon 2026",
+              "shots": [
+                {
+                  "words": "Will you see the",
+                  "scene": "a gigantic glowing full moon rising behind a snowy village with warm windows",
+                  "camera": "wide",
+                  "fx": []
+                },
+                {
+                  "words": "biggest Christmas moon?",
+                  "scene": "a huge detailed full moon filling the sky above a tiny pine forest",
+                  "camera": "wide",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "On Christmas Eve 2026, it will be nearer than any full Moon since 2018.",
+              "visual": "Christmas Eve supermoon 2026",
+              "shots": [
+                {
+                  "words": "On Christmas Eve 2026, it will be nearer than any full Moon since 2018.",
+                  "scene": "a glowing moon sliding along a curved silver path towards the Earth in space",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "The Moon’s orbit is an oval that swings closer once every month.",
+              "visual": "Christmas Eve supermoon 2026",
+              "shots": [
+                {
+                  "words": "The Moon’s orbit is an oval",
+                  "scene": "an oval glowing orbit line around a small blue Earth with the moon at its nearest point",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "that swings closer once every month.",
+                  "scene": "a bright moon moving along an oval path toward a blue Earth",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "This time, that close approach aligns with the full Moon on Christmas Eve.",
+              "visual": "Christmas Eve supermoon 2026",
+              "shots": [
+                {
+                  "words": "This time, that close approach aligns",
+                  "scene": "a diagram in space showing the sun, earth, and moon lining up in a perfectly straight line",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "with the full Moon on Christmas Eve.",
+                  "scene": "a brilliant full moon hanging above a decorated Christmas tree on a snowy hill",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "But the best view isn't actually at midnight.",
+              "visual": "Christmas Eve supermoon 2026",
+              "shots": [
+                {
+                  "words": "But the best view isn't actually at midnight.",
+                  "scene": "a small, bright moon high in the center of a dark, starless sky above the sharp silhouettes of house rooftops",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "Look just after sunset when the Moon is low on the horizon.",
+              "visual": "Christmas Eve supermoon 2026",
+              "shots": [
+                {
+                  "words": "Look just after sunset",
+                  "scene": "an enormous, deep-orange moon sitting on the horizon line behind the silhouettes of a small village",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "when the Moon is low on the horizon.",
+                  "scene": "a single silhouette of a person seen from behind looking at a colossal rising moon",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "Cover it with your thumb and it shrinks; your brain creates the illusion.",
+              "visual": "Christmas Eve supermoon 2026",
+              "shots": [
+                {
+                  "words": "Cover it with your thumb and it shrinks;",
+                  "scene": "a clean silhouette of a hand with the thumb held up against a large glowing moon",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "your brain creates the illusion.",
+                  "scene": "a glowing moon icon positioned inside a simple white outline of a human head",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "The next one isn't until 2034, so look east this Christmas Eve.",
+              "visual": "Christmas Eve supermoon 2026",
+              "shots": [
+                {
+                  "words": "The next one isn't until 2034, so look east this Christmas Eve.",
+                  "scene": "a group of silhouettes seen from behind on a snowy hill, looking at a huge rising moon",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            }
+          ],
+          "title": "Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years",
+          "caption": "The Christmas Eve supermoon is the closest full Moon since 2018. Look east just after sunset on the 24th to see the moon illusion in full effect. The next one isn't until 2034!",
+          "hashtags": [
+            "supermoon",
+            "christmaseve",
+            "fullmoon",
+            "astronomy"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "supermoon",
+              "christmaseve",
+              "fullmoon",
+              "astronomy",
+              "spacetok"
+            ],
+            "youtube": [
+              "supermoon",
+              "fullmoon",
+              "astronomy"
+            ],
+            "instagram": [
+              "supermoon",
+              "fullmoon",
+              "christmaseve",
+              "astronomy"
+            ],
+            "facebook": [
+              "supermoon",
+              "christmaseve"
+            ]
+          },
+          "hook_checked": true
+        },
+        "ep": null,
+        "used": [],
+        "seed_shift": 3000
+      },
+      "problems": [
+        "AI review red flag (visual_match): frame 11: extra people/crowd of children not called for by the script; frame 12: extra people/crowd of children not called for by the script",
+        "AI review: polish 4/10 (Frame 9 shows a middle finger, which is highly unprofessional and likely to be flagged by platforms.; Several frames use generic cartoon characters that don't relate to the scientific or seasonal topic.; The silhouettes in the final frames are messy AI generations with inconsistent shapes.)"
+      ],
+      "bad_scenes": [
+        "a glowing moon sliding along a curved silver path towards the Earth in space",
+        "a small, bright moon high in the center of a dark, starless sky above the sharp silhouettes of house rooftops",
+        "a clean silhouette of a hand with the thumb held up against a large glowing moon",
+        "a group of silhouettes seen from behind on a snowy hill, looking at a huge rising moon"
+      ],
+      "date": "2026-12-22T01:52"
+    }
+  ],
   "last_run": {
-    "time": "2026-12-22T00:56",
-    "mode": "scripttest",
-    "dry_run": true,
+    "time": "2026-12-22T01:52",
+    "mode": "crafted",
+    "dry_run": false,
     "errors": [],
     "report": [
-      "EPISODE: {\"n\": 6, \"ep\": {\"episode_title\": \"The Bell from the Deep\", \"sol\": 6, \"hook_text\": \"The sea returned a ghost ship.\", \"sentences\": [{\"text\": \"The sea just gave back a bell from a ship that vanished.\", \"shots\": [{\"words\": \"The sea just gave back\", \"scene\": \"Ivy, in her yellow raincoat, struggles to pull a heavy, barnacle-encrusted brass bell out of a wet crevice in the rocks.\", \"camera\": \"medium\", \"characters\": [\"ivy\"], \"fx\": [\"storm\"]}, {\"words\": \"a bell from a ship that vanished.\", \"scene\": \"The heavy bronze bell sits on the wet sand, moonlight reflecting off its salt-corroded surface.\", \"camera\": \"close-up\", \"characters\": [], \"fx\": []}]}, {\"text\": \"At 3:07 a.m., the lowest tide of the year reveals a rusted shape wedged in the jagged rocks near the jetty.\", \"shots\": [{\"words\": \"At 3:07 a.m., the lowest tide of the year\", \"scene\": \"An extreme wide shot of the lighthouse on the cliff at night, with the tide receded further than ever, exposing sharp, black reefs.\", \"camera\": \"extreme wide\", \"characters\": [], \"fx\": [\"stars\"]}, {\"words\": \"reveals a rusted shape wedged in the jagged rocks near the jetty.\", \"scene\": \"Ivy shines a flashlight onto a metallic object half-buried in seaweed and mud.\", \"camera\": \"low angle\", \"characters\": [\"ivy\"], \"fx\": []}]}, {\"text\": \"Every night, my own future voice on the radio warns me of things that haven't happened yet, but this relic is a ghost from the past.\", \"shots\": [{\"words\": \"Every night, my own future voice on the radio warns me\", \"scene\": \"Ivy stands by the brass shortwave radio in the cottage, looking at the glowing dial with a mix of fear and curiosity.\", \"camera\": \"medium\", \"characters\": [\"ivy\"], \"fx\": [\"flicker\"]}, {\"words\": \"of things that haven't happened yet, but this relic is a ghost from the past.\", \"scene\": \"Ivy's hands, wearing wet rubber boots nearby, reach down to touch the cold, pitted metal of the bell.\", \"camera\": \"close-up\", \"characters\": [\"ivy\"], \"fx\": []}]}, {\"text\": \"Callum kneels in the wet sand, his hands trembling as he wipes salt from the name engraved on the side: Halcyon.\", \"shots\": [{\"words\": \"Callum kneels in the wet sand, his hands trembling\", \"scene\": \"Callum, in his dark green fishing jacket, drops to his knees on the beach, his weathered face pale in the moonlight.\", \"camera\": \"medium\", \"characters\": [\"callum\"], \"fx\": []}, {\"words\": \"as he wipes salt from the name engraved on the side: Halcyon.\", \"scene\": \"A close-up of Callum’s rough hand rubbing away grime to reveal the raised letters of the ship's name on the bronze.\", \"camera\": \"insert\", \"characters\": [\"callum\"], \"fx\": []}]}, {\"text\": \"\\\"My father was on that boat,\\\" he whispers, his voice cracking against the rising wind.\", \"shots\": [{\"words\": \"\\\"My father was on that boat,\\\" he whispers,\", \"scene\": \"Callum looks up at Ivy, his eyes shining with unshed tears, wind whipping his beard.\", \"camera\": \"close-up\", \"characters\": [\"callum\"], \"fx\": [\"storm\"]}, {\"words\": \"his voice cracking against the rising wind.\", \"scene\": \"The ocean waves crash violently against the cliffs in the background as the wind picks up speed.\", \"camera\": \"wide\", \"characters\": [], \"fx\": [\"storm\"]}]}, {\"text\": \"Tides happen because the Moon’s gravity pulls on the Earth’s oceans, dragging secrets out from the deep.\", \"shots\": [{\"words\": \"Tides happen because the Moon’s gravity pulls on the Earth’s oceans,\", \"scene\": \"A top-down shot of the dark, swirling ocean water being pulled away from the shore by an unseen force.\", \"camera\": \"top-down\", \"characters\": [], \"fx\": []}, {\"words\": \"dragging secrets out from the deep.\", \"scene\": \"Ivy pulls a salt-stained, waterproof leather pouch out from inside the hollow of the bell.\", \"camera\": \"close-up\", \"characters\": [\"ivy\"], \"fx\": []}]}, {\"text\": \"Inside the bell, I find torn pages from my grandfather Tomas’s log, preserved for forty years.\", \"shots\": [{\"words\": \"Inside the bell, I find torn pages from my grandfather Tomas’s log,\", \"scene\": \"Ivy carefully unfolds yellowed, damp paper pages that are covered in frantic, handwritten scribbles.\", \"camera\": \"close-up\", \"characters\": [\"ivy\"], \"fx\": []}, {\"words\": \"preserved for forty years.\", \"scene\": \"Ivy looks down at the pages, her copper hair blowing across her face as she tries to read by flashlight.\", \"camera\": \"medium\", \"characters\": [\"ivy\"], \"fx\": [\"flicker\"]}]}, {\"text\": \"Morse arches his back, his amber eyes fixed on the darkening horizon as the air turns freezing.\", \"shots\": [{\"words\": \"Morse arches his back, his amber eyes fixed on the darkening horizon\", \"scene\": \"Morse the tuxedo cat stands on a high rock, his fur standing on end as he stares out at a massive wall of fog.\", \"camera\": \"medium\", \"characters\": [\"morse\"], \"fx\": [\"storm\"]}, {\"words\": \"as the air turns freezing.\", \"scene\": \"Frost rapidly forms on the surface of a nearby rock pool, the water turning to ice.\", \"camera\": \"close-up\", \"characters\": [], \"fx\": []}]}, {\"text\": \"The log proves Tomas was the last person to speak to the Halcyon before it disappeared.\", \"shots\": [{\"words\": \"The log proves Tomas was the last person to speak to the Halcyon\", \"scene\": \"A vintage photograph of Tomas in his navy coat, standing proudly next to the radio Ivy now uses.\", \"camera\": \"insert\", \"characters\": [\"tomas\"], \"fx\": []}, {\"words\": \"before it disappeared.\", \"scene\": \"Ivy looks at Callum, who is standing up, both of them dwarfed by the massive lighthouse tower.\", \"camera\": \"wide\", \"characters\": [\"ivy\", \"callum\"], \"fx\": []}]}, {\"text\": \"But the dates on these pages are for tomorrow, forty years ago.\", \"shots\": [{\"words\": \"But the dates on these pages are for tomorrow,\", \"scene\": \"Ivy points at the top of the log page, her finger trembling as she shows the date to Callum.\", \"camera\": \"close-up\", \"characters\": [\"ivy\"], \"fx\": []}, {\"words\": \"forty years ago.\", \"scene\": \"An extreme close-up of Ivy’s green eyes widening in realization and terror.\", \"camera\": \"extreme close-up\", \"characters\": [\"ivy\"], \"fx\": []}]}, {\"text\": \"The exact same storm that sank them is hitting us in three hours.\", \"shots\": [{\"words\": \"The exact same storm that sank them is hitting us in three hours.\", \"scene\": \"A massive, unnatural lightning bolt strikes the ocean surface in the distance, illuminating a wall of black clouds.\", \"camera\": \"extreme wide\", \"characters\": [], \"fx\": [\"storm\", \"flicker\"]}]}, {\"text\": \"Follow for part 7.\", \"shots\": [{\"words\": \"Follow for part 7.\", \"scene\": \"Ivy grabs her radio and starts running toward the lighthouse stairs, Morse sprinting ahead of her.\", \"camera\": \"medium\", \"characters\": [\"ivy\", \"morse\"], \"fx\": [\"storm\"]}]}], \"fact\": \"Tides happen because the Moon's gravity pulls on Earth's oceans.\", \"recap\": \"Ivy finds the bell of the long-lost ship Halcyon at low tide, revealing that Callum's father was on board. She discovers her grandfather's log pages hidden in the bell, dated for tomorrow forty years ago, warning that the same fatal storm is returning.\", \"title\": \"The storm is repeating itself\", \"caption\": \"The dates on the 40-year-old log are for tomorrow. The same storm is coming back for the lighthouse. Would you stay or run?\", \"hashtags\": [\"lighthouse\", \"ghostship\", \"timeloop\"], \"platform_hashtags\": {\"tiktok\": [\"storytime\", \"mysterytok\", \"oceansecrets\", \"spookystory\"], \"youtube\": [\"shortfilm\", \"scifi\"], \"instagram\": [\"mysteryseries\", \"oceanlife\", \"noggix\", \"ghoststories\"]}}}",
-      "TWO-PARTER: null",
-      "TIKTOK failed: All AI providers failed. groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 234 column 22 (char 8285) | openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retr | github/openai/gpt-4o-mini: bad response Expecting value: line 1 column 1 (char 0) | cloudflare/@cf/openai/gpt-oss-120b: bad response Expecting value: line 1 column 1 (char 0)"
+      "Shorts Autopilot run 2026-12-22 01:52 UTC",
+      "• Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years (scratch)\n  drafted: tiktok, youtube, instagram, facebook\n  voice: standard voice en-US-ChristopherNeural\n  held as draft: AI review red flag (visual_match): frame 11: extra people/crowd of children not called for by the script; frame 12: extra people/crowd of children not called for by the script; AI review: polish 4/10 (Frame 9 shows a middle finger, which is highly unprofessional and likely to be flagged by platforms.; Several frames use generic cartoon characters that don't relate to the scientific or seasonal topic.; The silhouettes in the final frames are messy AI generations with inconsistent shapes.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261222-0148-christmas-eve-supermoon-2026-r2.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.16",
+      "YouTube retry 1: Signal from Tomorrow Part 4: He called my grandfather Tom"
+    ],
+    "insights": [
+      "facebook: 19 posts, reactions 15, comments 0, engagementRate 7.69, impressions 2978, reach 2675, shares 0, clicks 0",
+      "instagram: 25 posts, reactions 24, comments 2, engagementRate 97.23, views 2065, shares 2, saves 5, totalTimeWatched 405.67, averageTimeWatched 277.98, reach 1829",
+      "tiktok: 37 posts, reactions 123, comments 4, engagementRate 124.28, views 6784, shares 0, reach 5713, totalTimeWatched 976.54, averageTimeWatched 250.21",
+      "youtube: 20 posts, reactions 27, comments 0, engagementRate 46.24, views 1748",
+      "top: youtube 864 views - In 1957, one student calculated that reality splits every se",
+      "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
+      "top: tiktok 534 views - Shooting stars look peaceful, but physics calls them a 130,0",
+      "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
+      "top: tiktok 455 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
+      "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
     ],
     "log": [
-      "[00:11:17] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[00:11:27] Writers' room: 2 episode drafts (gemini, groq); judge picked gemini (scores {1: 81.0, 2: 64.0}): Draft 1 uses a much more evocative hook and builds a cohesive atmosphere that mirrors our previous high-performing historical mystery videos.",
-      "[00:11:27] Story: Signal from Tomorrow episode 6: The Bell from the Deep",
-      "[00:11:30] Wikipedia top articles unavailable: 'items'",
-      "[00:11:30] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[00:11:32] Reddit explainlikeimfive unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[00:11:32] Reddit NoStupidQuestions unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[00:11:32] Reddit popular unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[00:11:32] Free trend signals: google_trends_today 30, news_headlines_today 20, science_news_today 15, technology_news_today 15, season_and_calendar 5",
-      "[00:12:46] Gemini daily quota used up on the first key; switching to the backup key",
-      "[00:14:00] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[00:14:00] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[00:15:15] AI answer from gemma",
-      "[00:15:15] Trends on YouTube Shorts (today's real trend data): ['The Christmas Eve Supermoon', \"NASA's Dragonfly Mission to Titan\", 'Willard the Giant Triceratops', \"The Spotted Lanternfly's 'Butt Flicker'\", 'The Engineering of the Card-Sized Android Phone', \"Breaking Down 'Forever Chemicals' with UV Light\", \"The Mystery of the Universe's First Stars\", 'The 32-Year Hinge: iPhone Duo Durability']",
-      "[00:15:15] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[00:16:47] AI answer from gemma",
-      "[00:16:47] Trends on TikTok (today's real trend data): ['Willard the Giant Triceratops', \"NASA's Dragonfly Mission to Titan\", 'The Christmas Eve Supermoon', \"The Spotted Lanternfly's 'Butt Flicker'\", \"Breaking Down 'Forever Chemicals' with UV Light\", \"The Universe's First Stars\", \"AI Agents' Virtual Wedding\", 'The Card-Sized Android Phone']",
-      "[00:16:47] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[00:17:56] AI answer from gemma",
-      "[00:17:56] Trends on Instagram Reels (today's real trend data): ['Willard the Giant Triceratops', 'The Christmas Eve Supermoon', \"NASA's Dragonfly Mission to Titan\", \"The 'Butt Flicker' of Spotted Lanternflies\", \"AI Agents' Virtual Wedding\", \"The Universe's First Stars\", 'The Card-Sized Android Phone', 'The Legacy of Alexander the Great']",
-      "[00:20:02] AI answer from gemma",
-      "[00:20:02] Cross-platform picks: The Christmas Eve Supermoon (YT 10/TT 9/IG 9); Breaking 'Forever Chemicals' with UV Light (YT 8/TT 9/IG 8); The Engineering of the Card-Sized Phone (YT 9/TT 8/IG 10); The Physics of Winter Warmth (YT 8/TT 8/IG 8); AI Agents' Emergent Social Behavior (YT 9/TT 10/IG 8); Willard the Giant Triceratops (YT 9/TT 9/IG 7)",
-      "[00:20:12] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Expecting property name enclosed in double quotes: line 267 column 11 (char 8095))",
-      "[00:20:43] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[00:23:20] Writers' room: only gemma answered; using its two-part",
-      "[00:25:53] AI answer from groq",
-      "[00:25:53] Fact-check of 'Christmas Eve Supermoon': reject ['There is no full moon (supermoon) on December 24, 2026; the closest full moon that year is on December 12 and it is not a supermoon.', 'The claim that this will be the closest lunar approach in 240 years is false; the most recent record‑close perigee was in 1946 and more recent supermoons (e.g., May 2023) were not 240‑year extremes.', 'Perigee‑full‑moon alignments (supermoons) occur several times per year and are not a \"rare glitch in orbital geometry\" nor a once‑in‑two‑centuries event.', 'Phrases like \"physics of the sky will shift\"",
-      "[00:26:13] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Expecting ',' delimiter: line 200 column 18 (char 6191))",
-      "[00:26:44] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[00:29:36] Writers' room: only gemma answered; using its two-part",
-      "[00:30:29] AI answer from gemma",
-      "[00:30:29] Fact-check of 'AI Agents' Emergent Social Behavior': reject [\"The core claim that AI agents 'got married' in a scientific simulation as an emergent behavior to optimize resource sharing is not a documented factual event.\", \"While there are studies on generative agents in virtual towns (e.g., the Stanford 'Smallville' study), those agents followed personas and prompts to organize social events like parties; they did not autonomously invent 'marriage' as a mathematical shortcut for survival or resource sharing.\", 'The narrative presents a fictional or speculative scenario as a scienti",
-      "[00:30:29] Topic queue: used \"How frost draws fern patterns on windows\"",
-      "[00:30:39] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Expecting ',' delimiter: line 166 column 16 (char 5448))",
-      "[00:31:09] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[00:33:35] Writers' room: only gemma answered; using its TikTok",
-      "[00:43:01] All AI providers busy; waiting 60s for one more round"
+      "[01:38:12] Hand-written Short: Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years (01-christmas-eve-supermoon)",
+      "[01:38:21] Hook text: 'Look up on Christmas Eve' was weak (it only restates the topic like a label, with no claim, number, contradiction or question); now \"The moon isn't biggest at midnight\"",
+      "[01:38:21] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[01:38:44] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:38:51] Gemini voice read its cues aloud (slow); using the standard voice",
+      "[01:38:51] Voice: standard voice en-US-ChristopherNeural",
+      "[01:38:58] Voice pauses tightened: 16 cut, 9.8s shorter",
+      "[01:40:06] Depth model loaded",
+      "[01:41:00] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[01:41:04] Music: wonder (The script and narrator direction emphasize awe at a rare celestial event and the scientific curiosity of the Moon illusion, aligning perfectly with the bright and airy nature of space exploration.)",
+      "[01:42:42] Speech check: 3.3 words/s (end 3.3), 2 missing, 0 extra words",
+      "[01:43:15] AI review minor flags (not blocking): frame 4: nonsensical AI generation showing the moon on a metallic ramp",
+      "[01:43:15] AI review: {'hook': 7, 'visual_match': 5, 'polish': 7, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'IN EIGHT YEARS' shows A pine tree in a forest under a large full moon.; 'FULL SINCE JANUARY 2018' shows The moon sitting on a metallic ramp or track in space above Earth.\", 'Contains a copyrighted character (Minion) in frame 9.', 'Frame 4 contains nonsensical AI-generated imagery (moon on a ramp).', 'Many frames use generic characters that do not visually illustrate the specific facts being discussed.']",
+      "[01:43:15] Quality check FAILED: Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years -> ['AI review red flag (visual_match): frame 9: recognizable existing character (Minion from Despicable Me)', \"AI review: visual_match 5/10 (pictures don't match: 'IN EIGHT YEARS' shows A pine tree in a forest under a large full moon.; 'FULL SINCE JANUARY 2018' shows The moon sitting on a metallic ramp or track in space above Earth.; Contains a copyrighted character (Minion) in frame 9.; Frame 4 contains nonsensical AI-generated imagery (moon on a ramp).)\"]",
+      "[01:43:15] Repairing 'Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years' (attempt 1): ['AI review red flag (visual_match): frame 9: recognizable existing character (Minion from Despicable Me)', \"AI review: visual_match 5/10 (pictures don't match: 'IN EIGHT YEARS' shows A pine tree in a forest under a large full moon.; 'FULL SINCE JANUARY 2018' shows The moon sitting on a metallic ramp or track in space above Earth.; Contains a copyrighted character (Minion) in frame 9.; Frame 4 contains nonsensical AI-generated imagery (moon on a ramp).)\"]",
+      "[01:43:30] 2 rejected shot scenes rewritten",
+      "[01:43:55] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:44:01] Gemini voice read its cues aloud (slow); using the standard voice",
+      "[01:44:01] Voice: standard voice en-US-ChristopherNeural",
+      "[01:44:02] Voice pauses tightened: 16 cut, 9.8s shorter",
+      "[01:45:55] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[01:45:59] Music: wonder (The bright, awe-inspiring tone matches the celestial event, cinematic visuals, and the narrator's sense of genuine wonder about the supermoon.)",
+      "[01:47:34] Speech check: 3.3 words/s (end 3.3), 2 missing, 0 extra words",
+      "[01:48:05] AI review minor flags (not blocking): frame 9: anatomical AI glitch with an unnaturally long and distorted finger",
+      "[01:48:05] AI review: {'hook': 7, 'visual_match': 6, 'polish': 5, 'accuracy': 4} verdict=hold problems=['Significant AI glitches in frames 9, 11, and 12 (distorted finger and melted faces).', 'Generic cartoon characters in frames 7 and 8 do not illustrate the spoken facts.', 'Inaccuracy: There is no full moon on Christmas in 2028 (the next one after 2026 is in 2034).']",
+      "[01:48:05] Quality check FAILED: Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years -> ['AI review red flag (visual_match): frame 11: child on the far right has a garbled, melted face; frame 12: child on the far left has a distorted head with a melted orange blob', 'AI review: polish 5/10, accuracy 4/10 (Significant AI glitches in frames 9, 11, and 12 (distorted finger and melted faces).; Generic cartoon characters in frames 7 and 8 do not illustrate the spoken facts.; Inaccuracy: There is no full moon on Christmas in 2028 (the next one after 2026 is in 2034).)']",
+      "[01:48:05] Repairing 'Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years' (attempt 2): ['AI review red flag (visual_match): frame 11: child on the far right has a garbled, melted face; frame 12: child on the far left has a distorted head with a melted orange blob', 'AI review: polish 5/10, accuracy 4/10 (Significant AI glitches in frames 9, 11, and 12 (distorted finger and melted faces).; Generic cartoon characters in frames 7 and 8 do not illustrate the spoken facts.; Inaccuracy: There is no full moon on Christmas in 2028 (the next one after 2026 is in 2034).)']",
+      "[01:48:42] Script repaired (91 words). Hook: Will you see the biggest Christmas moon?",
+      "[01:48:53] 2 rejected shot scenes rewritten",
+      "[01:49:15] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:49:20] Gemini voice read its cues aloud (slow); using the standard voice",
+      "[01:49:20] Voice: standard voice en-US-ChristopherNeural",
+      "[01:49:26] Voice pauses tightened: 9 cut, 5.3s shorter",
+      "[01:51:08] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[01:51:10] Music: wonder (The bright, awe-inspiring atmosphere perfectly matches the celestial event, cinematic visuals, and the narrator's sense of wonder.)",
+      "[01:52:12] Speech check: 3.4 words/s (end 3.3), 1 missing, 0 extra words",
+      "[01:52:27] AI review minor flags (not blocking): frame 9: the hand is clearly making an offensive gesture (middle finger)",
+      "[01:52:27] AI review: {'hook': 7, 'visual_match': 6, 'polish': 4, 'accuracy': 8} verdict=hold problems=['Frame 9 shows a middle finger, which is highly unprofessional and likely to be flagged by platforms.', \"Several frames use generic cartoon characters that don't relate to the scientific or seasonal topic.\", 'The silhouettes in the final frames are messy AI generations with inconsistent shapes.']",
+      "[01:52:27] Quality check FAILED: Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years -> ['AI review red flag (visual_match): frame 11: extra people/crowd of children not called for by the script; frame 12: extra people/crowd of children not called for by the script', \"AI review: polish 4/10 (Frame 9 shows a middle finger, which is highly unprofessional and likely to be flagged by platforms.; Several frames use generic cartoon characters that don't relate to the scientific or seasonal topic.; The silhouettes in the final frames are messy AI generations with inconsistent shapes.)\"]",
+      "[01:52:42] Posting: Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years",
+      "[01:52:42] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[01:52:43]   tiktok: drafted (6b29d7eb63db521ce1143c8e)",
+      "[01:52:43]   youtube: drafted (6b29d7eb57f52dcb11ee47ea)",
+      "[01:52:44]   instagram: drafted (6b29d7ec8ce2727aa111a4ba)",
+      "[01:52:44]   facebook: drafted (6b29d7ecb3b57be55d0de966)",
+      "[01:52:44] Shorts Autopilot run 2026-12-22 01:52 UTC\n• Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years (scratch)\n  drafted: tiktok, youtube, instagram, facebook\n  voice: standard voice en-US-ChristopherNeural\n  held as draft: AI review red flag (visual_match): frame 11: extra people/crowd of children not called for by the script; frame 12: extra people/crowd of children not called for by the script; AI review: polish 4/10 (Frame 9 shows a middle finger, which is highly unprofessional and likely to be flagged by platforms.; Several frames use generic cartoon characters that don't rel",
+      "[01:52:45] Insights: 101 posts tracked; views by platform {'tiktok': 6784.0, 'instagram': 2065.0, 'facebook': 0, 'youtube': 1748.0}; YouTube {'subscribers': 9, 'views': 1729, 'videos': 19}",
+      "[01:52:45] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[01:52:45] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[01:52:45] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[01:52:45] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[01:52:50] Upkeep: YouTube retry 1: Signal from Tomorrow Part 4: He called my grandfather Tom"
     ]
   },
   "standalone_count": 16,
@@ -1359,9 +1598,9 @@
     }
   },
   "spend": {
-    "date": "2026-12-21",
-    "cf_neurons": 72000,
-    "poll_usd": 0.25
+    "date": "2026-12-22",
+    "cf_neurons": 0,
+    "poll_usd": 0.156
   },
   "planned": {
     "episode": {
@@ -2138,5 +2377,8 @@
       "of": 2,
       "music": "tension"
     }
-  }
+  },
+  "crafted_used": [
+    "01-christmas-eve-supermoon"
+  ]
 }
