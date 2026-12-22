@@ -1,0 +1,29 @@
+# Facts: on 24 Dec 2026 the Moon comes to 356,650 km, closer than on any other 24 December since 1787 (356,586 km; computed for every year 1700-2100 with an ephemeris, also reported by IFLScience); Don Giovanni premiered Oct 1787; the other seven planets' diameters add up to ~388,000 km (equators) or ~365,000 km (pole to pole): they fit in the ~398,000 km gap at the Moon's farthest, not in the ~348,500 km gap that night; the difference from its farthest (~406,000 km) is nearly four Earth widths; tides are extra high in the days after a full Moon at perigee (NOAA). 24 Dec 2026 is a Thursday.
+topic: Christmas Eve Moon closest since 1787
+until: "2026-12-24"
+hook: "Not this close since 1787"
+title: "The Christmas Eve Moon Hasn't Been This Close Since 1787"
+caption: "The Christmas Eve Moon hasn't been this close to Earth on that date since 1787. Look east just after sunset. Who are you calling outside?"
+lines:
+- t: "The last time the Moon came this close on a Christmas Eve, it was 1787."
+  s: ["an enormous full moon filling the sky behind a snowy eighteenth century village with candlelit windows", "extreme close view of the full moon's cratered surface, sunlit, filling the frame"]
+- t: "No light bulbs. No photographs. Mozart had just finished an opera."
+  s: ["a single candle and a quill pen on an old wooden desk by a frosted window with moonlight", "an empty candlelit eighteenth century opera stage with red curtains"]
+- t: "This Thursday, it comes that close again."
+  s: ["an enormous full moon rising behind a modern city skyline at dusk in winter"]
+- t: "How close? At its farthest, you could line up every other planet between us and the Moon, and they'd all fit."
+  s: ["the blue Earth and a small distant moon in black space with a row of colourful planets lined up between them", "a row of planets side by side in black space, from tiny grey Mercury to huge striped Jupiter and ringed Saturn"]
+- t: "On Christmas Eve, they don't."
+  s: ["a gigantic cratered moon in the foreground with the blue Earth looming right behind it"]
+- t: "It'll be almost four Earths nearer. And the sea will feel it. In the days after, some coasts get their highest tides of the year."
+  s: ["four blue Earths side by side in a row in black space", "high dark waves washing over a stone sea wall under a bright full moon"]
+- t: "So on the twenty third, or on Christmas Eve, go outside just after sunset, and look east."
+  s: ["a lone person on a snowy hill, tiny in front of a colossal orange full moon that fills the sky"]
+- t: "The last people to see it like this, on this night, did it by candlelight."
+  s: ["a lit candle lantern standing in the snow under an enormous full moon"]
+hashtags: [supermoon, christmaseve, fullmoon, moon]
+platform_hashtags:
+  tiktok: [supermoon, christmaseve, fullmoon, astronomy, spacetok]
+  youtube: [supermoon, moon]
+  instagram: [supermoon, fullmoon, christmaseve, astronomy, coldmoon]
+  facebook: [supermoon, christmaseve]
