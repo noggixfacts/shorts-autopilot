@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-22T01:52Z",
+ "updated": "2026-12-22T02:24Z",
  "posts": [
+  {
+   "id": "6b29df698ce2727aa1149d7f",
+   "platform": "facebook",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-22T02:24",
+   "title": "The Christmas Eve supermoon is the closest full Moon since January 2018. Look east just af",
+   "link": "https://facebook.com/1389127560959948_122106176703583838",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reach": 0,
+    "shares": 0,
+    "clicks": 0
+   },
+   "updated": "2026-12-22T02:24"
+  },
+  {
+   "id": "6b29df5cb3b57be55d10e62c",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-22T02:24",
+   "title": "The Christmas Eve supermoon is the closest full Moon since January 2018. Look east just af",
+   "link": "https://www.youtube.com/watch?v=Ixjb1mtE4ak",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-22T02:24"
+  },
+  {
+   "id": "6b29d7f08ce2727aa111a7ca",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-22T01:52",
+   "title": "He used a secret name. How does he know it? 😱",
+   "link": "https://www.youtube.com/shorts/3UVLaNpn-l8",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-22T01:54"
+  },
   {
    "id": "6b2999ff365ff227253f60d0",
    "platform": "tiktok",
@@ -2371,6 +2419,23 @@
   {
    "date": "2026-12-22",
    "totals": {
+    "facebook": {
+     "posts": 20,
+     "reactions": 15.0,
+     "comments": 0.0,
+     "engagementRate": 7.69,
+     "impressions": 2978.0,
+     "reach": 2675.0,
+     "shares": 0.0,
+     "clicks": 0.0
+    },
+    "youtube": {
+     "posts": 22,
+     "reactions": 27.0,
+     "comments": 0.0,
+     "engagementRate": 46.24,
+     "views": 1748.0
+    },
     "tiktok": {
      "posts": 37,
      "reactions": 123.0,
@@ -2393,36 +2458,19 @@
      "totalTimeWatched": 405.67,
      "averageTimeWatched": 277.98,
      "reach": 1829.0
-    },
-    "facebook": {
-     "posts": 19,
-     "reactions": 15.0,
-     "comments": 0.0,
-     "engagementRate": 7.69,
-     "impressions": 2978.0,
-     "reach": 2675.0,
-     "shares": 0.0,
-     "clicks": 0.0
-    },
-    "youtube": {
-     "posts": 20,
-     "reactions": 27.0,
-     "comments": 0.0,
-     "engagementRate": 46.24,
-     "views": 1748.0
     }
    },
    "youtube_channel": {
     "subscribers": 9,
     "views": 1729,
-    "videos": 19
+    "videos": 20
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 9,
   "views": 1729,
-  "videos": 19
+  "videos": 20
  },
  "failed_posts": [
   {
@@ -2444,13 +2492,6 @@
    "platform": "youtube",
    "date": "2026-12-19T01:57",
    "title": "The second radio plays tonight's message — in Ivy's voice. She hasn't recorded it yet. Who",
-   "reason": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
-  },
-  {
-   "id": "6b2499f04487d8c969180027",
-   "platform": "youtube",
-   "date": "2026-12-18T02:26",
-   "title": "He used a secret name. How does he know it? 😱",
    "reason": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
   }
  ],
