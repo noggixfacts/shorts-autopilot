@@ -1688,346 +1688,237 @@
     },
     "tiktok": {
       "idea": {
-        "topic": "Forever Chemicals UV Breakdown",
-        "trend": "Breaking 'Forever Chemicals' with UV Light",
-        "hook_text": "99% Have Forever Chemicals Inside",
+        "locked": true,
+        "facts": "Yale (Fortner lab), Nature Water, Dec 2026: UV light plus platinum or palladium particles ~1 nm wide on porous silica removed nearly 100% of the fluorine from PFOA and PFOS in 72 hours at room temperature, in ultra-pure lab water; incineration needs over 1,000 C; ~15,000 PFAS exist; first use likely at firefighter training sites; CDC/ATSDR: nearly all people in the U.S. have PFAS in their blood.",
+        "topic": "Forever chemicals broken down by light",
+        "hook_text": "Forever chemicals just broke",
         "sentences": [
           {
-            "text": "99% of people have forever chemicals in their blood right now.",
+            "text": "Nearly every American ever tested has the same chemicals in their blood. And they were built never to break.",
+            "visual": "Forever chemicals broken down by light",
             "shots": [
               {
-                "words": "99% of people have forever chemicals",
-                "scene": "Extreme close-up of red blood cells flowing through a capillary, some glowing with a persistent faint green shimmer",
-                "camera": "macro",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "in their blood right now",
-                "scene": "A single white blood cell trying to engulf a glowing green particle but failing, the particle repelling the membrane",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "blood cells forever chemicals"
-          },
-          {
-            "text": "By the end you will know the specific light that finally breaks them.",
-            "shots": [
-              {
-                "words": "By the end you will know",
-                "scene": "A dark room suddenly illuminated by a sharp, focused beam of purple UV light cutting through dust motes",
-                "camera": "wide",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "the specific light that finally breaks them",
-                "scene": "The purple beam hits a molecular chain floating in darkness, the chain snaps instantly at one link",
-                "camera": "close-up",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "uv light breaking molecular bond"
-          },
-          {
-            "text": "Right now they coat your non-stick pan, your rain jacket, and your takeout wrapper.",
-            "shots": [
-              {
-                "words": "Right now they coat your non-stick pan",
-                "scene": "An egg sliding effortlessly off a dark pan surface, the coating shimmering with an invisible, slick resilience",
-                "camera": "close-up",
+                "words": "Nearly every American ever tested has the same chemicals in",
+                "scene": "a river of deep red blood cells flowing through a dark vessel with faint glowing green specks among them",
+                "camera": "",
                 "fx": []
               },
               {
-                "words": "your rain jacket and your takeout wrapper",
-                "scene": "Water beading perfectly on a synthetic fabric sleeve, then a greasy paper wrapper crumpling in a hand",
-                "camera": "medium",
+                "words": "their blood. And they were built never to break.",
+                "scene": "a chain of glowing green spheres locked tightly together, floating in darkness",
+                "camera": "",
                 "fx": []
               }
-            ],
-            "visual": "nonstick pan rain jacket wrapper"
+            ]
           },
           {
-            "text": "Chemists call them PFAS, and their carbon-fluorine bond is the strongest in organic chemistry.",
+            "text": "They're called PFAS. They make eggs slide off pans, and rain slide off jackets.",
+            "visual": "Forever chemicals broken down by light",
             "shots": [
               {
-                "words": "Chemists call them PFAS, and their carbon-fluorine bond",
-                "scene": "A stylized molecular structure: a carbon atom locked tight with fluorine atoms, vibrating with intense energy but holding fast",
-                "camera": "macro",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "is the strongest in organic chemistry",
-                "scene": "Other molecular bonds stretching and snapping nearby like dry twigs, while the C-F bond remains rigid and unyielding",
-                "camera": "macro",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "pfas carbon fluorine bond"
-          },
-          {
-            "text": "Nature has no enzyme to digest it, so it piles up in liver tissue for years.",
-            "shots": [
-              {
-                "words": "Nature has no enzyme to digest it",
-                "scene": "A liver lobule texture, green glowing particles settling into the crevices, immune cells passing over them blindly",
-                "camera": "macro",
+                "words": "They're called PFAS. They make eggs slide",
+                "scene": "a fried egg sliding across a glossy black frying pan",
+                "camera": "",
                 "fx": []
               },
               {
-                "words": "so it piles up in liver tissue for years",
-                "scene": "Time-lapse of the green particles accumulating, growing denser, displacing healthy tissue structure slowly",
-                "camera": "close-up",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "liver tissue accumulation toxins"
-          },
-          {
-            "text": "For decades, the only destruction method needed four hundred degrees Celsius and massive pressure reactors.",
-            "shots": [
-              {
-                "words": "For decades the only destruction method needed four hundred degrees Celsius",
-                "scene": "Industrial reactor vessel glowing white-hot, pressure gauges pegged at maximum, steam screaming from valves",
-                "camera": "wide",
-                "fx": [
-                  "storm",
-                  "smoke"
-                ]
-              },
-              {
-                "words": "and massive pressure reactors",
-                "scene": "Thick steel pipes and heavy flanges bolted down, representing brute force engineering, cold and imposing",
-                "camera": "low angle",
+                "words": "off pans, and rain slide off jackets.",
+                "scene": "perfect round beads of rain on dark waterproof fabric, extreme close view",
+                "camera": "",
                 "fx": []
               }
-            ],
-            "visual": "industrial reactor high pressure"
+            ]
           },
           {
-            "text": "Industry claimed cleanup was impossible, so they kept producing millions of tons.",
+            "text": "They're held together by one of the strongest bonds in chemistry. Water can't split it. Bacteria mostly give up.",
+            "visual": "Forever chemicals broken down by light",
             "shots": [
               {
-                "words": "Industry claimed cleanup was impossible",
-                "scene": "A locked steel gate blocking a pipe labeled only by a universal 'stop' symbol, green liquid backing up behind it",
-                "camera": "medium",
+                "words": "They're held together by one of the strongest bonds in",
+                "scene": "two glowing spheres joined by a thick bar of bright light in black space",
+                "camera": "",
                 "fx": []
               },
               {
-                "words": "so they kept producing millions of tons",
-                "scene": "Endless rows of white powder sacks on pallets stretching into a foggy warehouse vanishing point",
-                "camera": "extreme wide",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "chemical factory production waste"
-          },
-          {
-            "text": "But researchers just used a purple UV LED and a common boron catalyst at room temperature.",
-            "shots": [
-              {
-                "words": "But researchers just used a purple UV LED",
-                "scene": "A small, unassuming circuit board emitting a vivid violet glow in a quiet lab beaker setup",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "and a common boron catalyst at room temperature",
-                "scene": "White powder sprinkled into clear liquid, dissolving instantly, the beaker cool to the touch against a thermal camera palette",
-                "camera": "macro",
+                "words": "chemistry. Water can't split it. Bacteria mostly give up.",
+                "scene": "a green glowing chain lying untouched on a dark riverbed under moving water",
+                "camera": "",
                 "fx": []
               }
-            ],
-            "visual": "uv led boron catalyst lab"
+            ]
           },
           {
-            "text": "The photons hit the catalyst to release electrons that shatter the bond like glass.",
+            "text": "So destroying them has usually meant fire. Over a thousand degrees of it.",
+            "visual": "Forever chemicals broken down by light",
             "shots": [
               {
-                "words": "The photons hit the catalyst to release electrons",
-                "scene": "Purple light hitting a white powder surface, tiny sparks of blue electricity jumping off the grains",
-                "camera": "macro",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "that shatter the bond like glass",
-                "scene": "The C-F bond being struck by a blue spark and shattering into glowing dust",
-                "camera": "macro",
-                "fx": [
-                  "sparks"
-                ]
+                "words": "So destroying them has usually meant fire. Over a thousand degrees of it.",
+                "scene": "the roaring white and orange inside of an industrial furnace",
+                "camera": "",
+                "fx": []
               }
-            ],
-            "visual": "uv catalyst electron release"
+            ]
           },
           {
-            "text": "In hours the toxic chain unzips into simple fluoride and harmless minerals.",
+            "text": "Then, this month, a team at Yale showed another way. No furnace. Just water, light, and a powder.",
+            "visual": "Forever chemicals broken down by light",
             "shots": [
               {
-                "words": "In hours the toxic chain unzips",
-                "scene": "Time-lapse in the beaker: the green glow fading rapidly, the liquid turning crystal clear",
-                "camera": "close-up",
+                "words": "Then, this month, a team at Yale showed another",
+                "scene": "a glass beaker of clear water glowing violet in a dark laboratory",
+                "camera": "",
                 "fx": []
               },
               {
-                "words": "into simple fluoride and harmless minerals",
-                "scene": "Microscopic view of fluoride ions dispersing harmlessly in water, looking like tiny salt crystals",
-                "camera": "macro",
+                "words": "way. No furnace. Just water, light, and a powder.",
+                "scene": "a small mound of fine pale powder on black glass lit by violet light",
+                "camera": "",
                 "fx": []
               }
-            ],
-            "visual": "pfas breakdown fluoride minerals"
+            ]
           },
           {
-            "text": "This works on the two most notorious strains PFOA and PFOS.",
+            "text": "Each grain is a tiny sponge, made of something like glass. Inside it sit specks of platinum, a millionth of a millimetre wide.",
+            "visual": "Forever chemicals broken down by light",
             "shots": [
               {
-                "words": "This works on the two most notorious strains",
-                "scene": "Two distinct complex molecular structures side-by-side, both pulsing with the green warning glow",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "PFOA and PFOS",
-                "scene": "Both structures hit by the purple light, both unzipping simultaneously into harmless fragments",
-                "camera": "macro",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "pfas pfoa pfos molecules"
-          },
-          {
-            "text": "The forever label just expired because we finally found the off switch.",
-            "shots": [
-              {
-                "words": "The forever label just expired",
-                "scene": "A weathered metal tag stamped 'FOREVER' rusting and crumbling to dust in seconds",
-                "camera": "close-up",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "because we finally found the off switch",
-                "scene": "A finger tapping a small, elegant toggle switch; the purple UV light in the background snaps off",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "forever label expired switch"
-          },
-          {
-            "text": "We did not invent a new physics; we just found the exact wavelength to trigger the reaction.",
-            "shots": [
-              {
-                "words": "We did not invent a new physics",
-                "scene": "A scientist adjusting a high-precision LED array in a clean lab",
-                "camera": "medium",
+                "words": "Each grain is a tiny sponge, made of something like glass. Inside",
+                "scene": "a perfectly round glassy sphere full of tiny holes like a sponge, extreme close view",
+                "camera": "",
                 "fx": []
               },
               {
-                "words": "we just found the exact wavelength to trigger the reaction",
-                "scene": "A graph on a monitor showing a sharp peak at a specific wavelength, the 'PFAS' line dropping to zero",
-                "camera": "close-up",
+                "words": "it sit specks of platinum, a millionth of a millimetre wide.",
+                "scene": "tiny bright silver specks shining inside the tunnels of a glass sponge",
+                "camera": "",
                 "fx": []
               }
-            ],
-            "visual": "uv wavelength trigger"
+            ]
           },
           {
-            "text": "This breakthrough means we can finally scrub these chemicals from our water supply for good.",
+            "text": "The sponge draws the chemical in. Ultraviolet light hits the metal, and shakes electrons loose.",
+            "visual": "Forever chemicals broken down by light",
             "shots": [
               {
-                "words": "This breakthrough means we can finally scrub these chemicals",
-                "scene": "A large-scale water filtration plant with purple light glowing inside the main pipes",
-                "camera": "wide",
+                "words": "The sponge draws the chemical in. Ultraviolet light",
+                "scene": "glowing green chains drifting towards a porous glass sphere in dark water",
+                "camera": "",
                 "fx": []
               },
               {
-                "words": "from our water supply for good",
-                "scene": "A child drinking a glass of crystal clear water, a subtle 'pure' icon appearing in the corner",
-                "camera": "medium",
+                "words": "hits the metal, and shakes electrons loose.",
+                "scene": "a violet beam striking a silver speck and throwing off bright blue sparks",
+                "camera": "",
                 "fx": []
               }
-            ],
-            "visual": "water supply cleanup"
+            ]
           },
           {
-            "text": "So what else in your house is waiting for its specific wavelength to vanish?",
+            "text": "And those electrons do what rain, rot and decades in the ground couldn't. They take the molecule apart, atom by atom.",
+            "visual": "Forever chemicals broken down by light",
             "shots": [
               {
-                "words": "So what else in your house",
-                "scene": "A slow pan across a dim kitchen: plastic containers, dental floss, microwave popcorn bag, carpet fibers",
-                "camera": "wide",
-                "fx": [
-                  "dust"
-                ]
+                "words": "And those electrons do what rain, rot and decades in the ground couldn't. They take the molecule apart, atom by atom.",
+                "scene": "a glowing green chain coming apart link by link in a shower of blue sparks",
+                "camera": "",
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "After three days, nearly a hundred percent of the fluorine had come off. At room temperature.",
+            "visual": "Forever chemicals broken down by light",
+            "shots": [
+              {
+                "words": "After three days, nearly a hundred percent of the fluorine had come off. At room temperature.",
+                "scene": "clear still water in a glass beaker in soft morning light",
+                "camera": "",
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "Now the catch. That was very pure water, in a lab. And it was two chemicals, out of about fifteen thousand.",
+            "visual": "Forever chemicals broken down by light",
+            "shots": [
+              {
+                "words": "Now the catch. That was very pure water, in a",
+                "scene": "a single small glass vial of clear water alone on a huge dark table",
+                "camera": "",
+                "fx": []
               },
               {
-                "words": "is waiting for its specific wavelength to vanish",
-                "scene": "Each object briefly highlights with a different colored aura (red, blue, green, yellow) as if scanned by a spectrometer",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
+                "words": "lab. And it was two chemicals, out of about fifteen thousand.",
+                "scene": "thousands of small glass vials in endless rows fading into darkness",
+                "camera": "",
+                "fx": []
               }
-            ],
-            "visual": "household objects spectral scan"
+            ]
+          },
+          {
+            "text": "Nobody knows yet how it copes with a real river. So the first place could be where the stuff is thickest, like the ground where firefighters train.",
+            "visual": "Forever chemicals broken down by light",
+            "shots": [
+              {
+                "words": "Nobody knows yet how it copes with a real river. So the first place",
+                "scene": "a wide muddy river at dusk with mist over the water",
+                "camera": "",
+                "fx": []
+              },
+              {
+                "words": "could be where the stuff is thickest, like the ground where firefighters train.",
+                "scene": "thick white foam spread over dark ground at an empty training field at dusk",
+                "camera": "",
+                "fx": []
+              }
+            ]
+          },
+          {
+            "text": "We named them forever chemicals. Forever turned out to be about seventy two hours, and the right light.",
+            "visual": "Forever chemicals broken down by light",
+            "shots": [
+              {
+                "words": "We named them forever chemicals. Forever turned out to be about seventy two hours, and the right light.",
+                "scene": "a violet sunrise over a perfectly still clear lake",
+                "camera": "",
+                "fx": []
+              }
+            ]
           }
         ],
-        "title": "Forever Chemicals Broken By UV Light | PFAS Science",
-        "caption": "How UV light destroys PFAS forever chemicals found in your blood and pan. What wavelength breaks the unbreakable bond?",
+        "title": "Forever Chemicals Finally Broke. Here's the Light That Did It",
+        "caption": "Forever chemicals (PFAS) can now be broken apart with light, at room temperature. There's a catch, and it's near the end. Where should they try it first?",
         "hashtags": [
-          "foreverchemicals",
           "pfas",
-          "sciencefacts",
-          "uvlight"
+          "foreverchemicals",
+          "chemistry",
+          "science"
         ],
         "platform_hashtags": {
           "tiktok": [
-            "foreverchemicals",
             "pfas",
+            "foreverchemicals",
             "sciencetok",
-            "learnontiktok",
-            "chemistry"
+            "chemistry",
+            "learnontiktok"
           ],
           "youtube": [
-            "science",
+            "pfas",
             "chemistry"
           ],
           "instagram": [
-            "sciencefacts",
-            "environment",
+            "pfas",
+            "foreverchemicals",
             "chemistry",
-            "sustainability",
-            "didyouknow"
+            "science",
+            "sciencenews"
           ],
           "facebook": [
-            "science",
-            "health"
+            "pfas",
+            "science"
           ]
-        }
+        },
+        "trend": "Breaking 'Forever Chemicals' with UV Light"
       },
       "date": "2026-12-22T10:46"
     }
