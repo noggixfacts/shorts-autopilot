@@ -157,6 +157,8 @@ def perform(text: str, g: dict, cfg: dict) -> str:
 
 def _director_prompt(text: str, g: dict) -> str:
     """Google's recommended structure for Gemini voices: direction first, then the words to speak."""
+    if g.get("simple"):          # one short instruction: nothing the voice could read out by mistake
+        return f"{g['simple']}\n\n{text}"
     return ("Synthesize speech for the transcript below. The AUDIO PROFILE, SCENE and PERFORMANCE sections are "
             "direction only. Do NOT speak them. Speak ONLY the lines under #### TRANSCRIPT. Words in square "
             "brackets are delivery cues: perform them, never say them.\n\n"
@@ -191,6 +193,9 @@ def _gemini_tts(text: str, out: Path, g: dict) -> bool:
             except requests.RequestException as e:
                 log(f"Gemini voice {model}: {e}")
                 r = None
+            if r is not None and r.status_code == 429 and g.get("patient") and "PerDay" not in r.text and attempt < 2:
+                time.sleep(40)                 # the per-minute limit, not the daily one: a long video can wait
+                continue
             if r is not None and (r.status_code == 200 and '"inlineData"' in r.text or r.status_code in (400, 404, 429)):
                 break
             time.sleep(4 * (attempt + 1))
@@ -286,10 +291,13 @@ def _gemini_voice(text: str, out: Path, cfg: dict) -> list[dict] | None:
         except Exception as e:  # noqa: BLE001
             log(f"Gemini voice: no word timings ({e}); using the standard voice")
             return None
-        # a delivery cue read out loud ("short pause", "awe"...) ruins the take: redo it without cues
-        said = [re.sub(r"[^a-z0-9]", "", w["word"].lower()) for w in heard]
+        # a delivery cue read out loud ("short pause", "awe"...) ruins the take: redo it without cues.
+        # Only inside the script's own span: direction read before or after it is cut off further down, and one odd
+        # word in a take without cues is speech recognition mishearing (22 Dec 2026: "awe", "short")
+        _, _, first, final = _align(text, heard) if heard else ([], 0, 0, -1)
+        said = [re.sub(r"[^a-z0-9]", "", w["word"].lower()) for w in heard[first:final + 1]]
         leaked = [w for w in said if w in tag_words]
-        if not leaked:
+        if not leaked or (spoken == text and len(leaked) < 3):
             break
         log(f"Gemini voice read its cues aloud ({', '.join(leaked[:6])}); "
             + ("redoing without cues" if spoken != text else "using the standard voice"))
@@ -397,7 +405,15 @@ def speak(text: str, out: Path, cfg: dict) -> list[dict]:
         global LAST_VOICE
         LAST_VOICE = f"standard voice {voice}"
         log(f"Voice: {LAST_VOICE}")
-        words = asyncio.run(_synth(text, voice, rate, out))
+        for attempt in range(6):               # the free service drops the connection now and then
+            try:
+                words = asyncio.run(_synth(text, voice, rate, out))
+                break
+            except Exception as e:  # noqa: BLE001
+                if attempt == 5:
+                    raise
+                log(f"Standard voice: connection dropped ({str(e)[:80]}); trying again")
+                time.sleep(8 * (attempt + 1))
         if not words:
             log("No word timings from TTS; spacing captions evenly")
             words = _even_timings(text, duration(out))

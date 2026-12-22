@@ -148,6 +148,10 @@ def write_script(cfg: dict, state) -> tuple[str, dict]:
 
 
 # ------------------------------------------------------------------ voice
+SIMPLE = ("Read this aloud as a warm, unhurried documentary narrator who is quietly amazed, at one even pace from start "
+          "to finish:")
+
+
 def _voices(chapters: list[dict], job: Path, cfg: dict) -> list[tuple[Path, list[dict]]]:
     """One narrator for the whole video: Gemini if it can read every chapter, otherwise the standard voice for all."""
     texts = [" ".join(c["say"]) for c in chapters]
@@ -155,12 +159,17 @@ def _voices(chapters: list[dict], job: Path, cfg: dict) -> list[tuple[Path, list
     if (cfg.get("longform") or {}).get("use_gemini_voice", True):
         for i, t in enumerate(texts):
             out = job / f"voice_{i:02d}.mp3"
-            try:
-                w = tts._gemini_voice(t, out, cfg)
-                w = tts.tighten(out, w, 0.8) if w else None
-            except Exception as e:  # noqa: BLE001
-                log(f"Long-form Gemini voice failed on chapter {i}: {e}")
-                w = None
+            w = None
+            for simple in ("", SIMPLE, SIMPLE):           # full direction first; then one plain line it can't read out
+                try:
+                    g = dict(cfg["voice"].get("gemini") or {}, simple=simple, patient=True)
+                    w = tts._gemini_voice(t, out, dict(cfg, voice=dict(cfg["voice"], gemini=g)))
+                    w = tts.tighten(out, w, 0.8) if w else None
+                except Exception as e:  # noqa: BLE001
+                    log(f"Long-form Gemini voice failed on chapter {i}: {e}")
+                if w:
+                    log(f"Chapter {i}: narrated")
+                    break
             if not w:
                 log(f"Gemini voice not available for chapter {i}; using the standard voice for the whole video")
                 takes = []
