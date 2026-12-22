@@ -1006,23 +1006,29 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-22T09:31",
+    "time": "2026-12-22T11:03",
     "mode": "plan",
     "dry_run": false,
-    "errors": [
-      "plan: TikTok script failed the fact-check"
+    "errors": [],
+    "report": [
+      "standalone (part2): Plastic: Are we becoming synthetic?",
+      "tiktok: Forever Chemicals Broken By UV Light | PFAS Science",
+      "laptop job: 43 shots"
     ],
-    "report": [],
     "log": [
-      "[09:20:23] Writers' room: groq's TikTok draft unusable",
-      "[09:27:31] Writers' room: 2 TikTok drafts (gemini, openrouter); judge picked openrouter (scores {1: 57.0, 2: 90.0}): Draft 2 uses a superior narrative structure with specific character names and a compelling 'culture vs tool' escalation that connects the experiment directly to the viewer's daily life.",
-      "[09:30:35] TikTok fact-check: reject [\"The script is based on the Stanford/Google 'Generative Agents' study (Park et al., 2023) in the virtual town of Smallville, but fabricates key events.\", \"No AI agents got married or exchanged vows. While Klaus Mueller asked Maria Lopez to accompany him to Isabella's Valentine's Day party, there was never a wedding.\", \"Not every agent showed up to the Valentine's Day party; only five attended out of twelve who were invited.\", \"The researchers never panicked when stopping the simulation, nor did the agents 'whisper goodbye in the logs' upon shutdown. These ",
-      "[09:30:35] Planning failed: TikTok script failed the fact-check",
-      "[09:30:38] Insights: 107 posts tracked; views by platform {'youtube': 1748.0, 'tiktok': 6784.0, 'instagram': 2186.0, 'facebook': 0}; YouTube {'subscribers': 12, 'views': 2361, 'videos': 22}",
-      "[09:30:38] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:30:38] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:30:38] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:31:29] Comments: 3 read, 2 unanswered, 1 new"
+      "[10:50:16] Writers' room: openrouter's TikTok draft unusable",
+      "[10:53:05] Writers' room: 2 TikTok drafts (gemini, groq); judge picked gemini (scores {1: 76.0, 2: 42.0}): Draft 1 builds strong narrative escalation and an eerie, thought-provoking philosophical payoff, while Draft 2 falsely attributes the research to OpenAI and fizzles out before delivering a real climax.",
+      "[10:56:19] Hook guard: sentence 1 was weak (it is 16 words long (keep it under 10)); now: Two AI agents organized a wedding in 48 hours.",
+      "[10:57:05] TikTok fact-check: reject ['The core claim that AI agents spontaneously invented romance, left virtual flowers, and organized an unprogrammed digital wedding as a survival calculation is factually incorrect.', \"This script misrepresents the famous 2023 Stanford 'Generative Agents' study (Park et al.), in which 25 AI agents in a virtual town interacted and organized a Valentine's Day party because the main agent (Isabella) was explicitly seeded with that prompt by researchers, not because the AI spontaneously invented a wedding or calculated affection as a survival mechanism.\"]",
+      "[10:57:59] Writers' room: groq's TikTok draft unusable",
+      "[11:01:47] Writers' room: 2 TikTok drafts (gemini, openrouter); judge picked openrouter (scores {1: 71.0, 2: 81.0}): Draft 2 immediately hooks the viewer with personal bodily stakes before delivering a punchy, escalating scientific breakdown and a poetic conclusion.",
+      "[11:03:15] TikTok fact-check: fix [\"'Resonant frequency' is a scientific misnomer for the photocatalytic process; it is based on photon energy and electron excitation.\", \"'Carbon dioxide' is not the primary byproduct of the initial breakdown; it typically results in fluoride ions and shorter organic acids.\", 'The script was slightly short for a 1-minute TikTok; added a sentence to improve the payoff and reach the target length.']",
+      "[11:03:15] Planned: standalone (part2): Plastic: Are we becoming synthetic?; tiktok: Forever Chemicals Broken By UV Light | PFAS Science; laptop job: 43 shots",
+      "[11:03:17] Insights: 107 posts tracked; views by platform {'youtube': 1748.0, 'tiktok': 6784.0, 'instagram': 2186.0, 'facebook': 0}; YouTube {'subscribers': 12, 'views': 2361, 'videos': 22}",
+      "[11:03:17] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[11:03:17] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[11:03:17] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[11:03:19] Comments: 3 read, 1 unanswered, 0 new"
     ]
   },
   "standalone_count": 16,
@@ -1679,10 +1685,355 @@
         "13bb5c2b4dd4ff": "20261219-plan-13bb5c2b4dd4ff.png",
         "0a215f319e9877": "20261219-plan-0a215f319e9877.png"
       }
+    },
+    "tiktok": {
+      "idea": {
+        "topic": "Forever Chemicals UV Breakdown",
+        "trend": "Breaking 'Forever Chemicals' with UV Light",
+        "hook_text": "99% Have Forever Chemicals Inside",
+        "sentences": [
+          {
+            "text": "99% of people have forever chemicals in their blood right now.",
+            "shots": [
+              {
+                "words": "99% of people have forever chemicals",
+                "scene": "Extreme close-up of red blood cells flowing through a capillary, some glowing with a persistent faint green shimmer",
+                "camera": "macro",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "in their blood right now",
+                "scene": "A single white blood cell trying to engulf a glowing green particle but failing, the particle repelling the membrane",
+                "camera": "macro",
+                "fx": []
+              }
+            ],
+            "visual": "blood cells forever chemicals"
+          },
+          {
+            "text": "By the end you will know the specific light that finally breaks them.",
+            "shots": [
+              {
+                "words": "By the end you will know",
+                "scene": "A dark room suddenly illuminated by a sharp, focused beam of purple UV light cutting through dust motes",
+                "camera": "wide",
+                "fx": [
+                  "dust"
+                ]
+              },
+              {
+                "words": "the specific light that finally breaks them",
+                "scene": "The purple beam hits a molecular chain floating in darkness, the chain snaps instantly at one link",
+                "camera": "close-up",
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ],
+            "visual": "uv light breaking molecular bond"
+          },
+          {
+            "text": "Right now they coat your non-stick pan, your rain jacket, and your takeout wrapper.",
+            "shots": [
+              {
+                "words": "Right now they coat your non-stick pan",
+                "scene": "An egg sliding effortlessly off a dark pan surface, the coating shimmering with an invisible, slick resilience",
+                "camera": "close-up",
+                "fx": []
+              },
+              {
+                "words": "your rain jacket and your takeout wrapper",
+                "scene": "Water beading perfectly on a synthetic fabric sleeve, then a greasy paper wrapper crumpling in a hand",
+                "camera": "medium",
+                "fx": []
+              }
+            ],
+            "visual": "nonstick pan rain jacket wrapper"
+          },
+          {
+            "text": "Chemists call them PFAS, and their carbon-fluorine bond is the strongest in organic chemistry.",
+            "shots": [
+              {
+                "words": "Chemists call them PFAS, and their carbon-fluorine bond",
+                "scene": "A stylized molecular structure: a carbon atom locked tight with fluorine atoms, vibrating with intense energy but holding fast",
+                "camera": "macro",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "is the strongest in organic chemistry",
+                "scene": "Other molecular bonds stretching and snapping nearby like dry twigs, while the C-F bond remains rigid and unyielding",
+                "camera": "macro",
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ],
+            "visual": "pfas carbon fluorine bond"
+          },
+          {
+            "text": "Nature has no enzyme to digest it, so it piles up in liver tissue for years.",
+            "shots": [
+              {
+                "words": "Nature has no enzyme to digest it",
+                "scene": "A liver lobule texture, green glowing particles settling into the crevices, immune cells passing over them blindly",
+                "camera": "macro",
+                "fx": []
+              },
+              {
+                "words": "so it piles up in liver tissue for years",
+                "scene": "Time-lapse of the green particles accumulating, growing denser, displacing healthy tissue structure slowly",
+                "camera": "close-up",
+                "fx": [
+                  "dust"
+                ]
+              }
+            ],
+            "visual": "liver tissue accumulation toxins"
+          },
+          {
+            "text": "For decades, the only destruction method needed four hundred degrees Celsius and massive pressure reactors.",
+            "shots": [
+              {
+                "words": "For decades the only destruction method needed four hundred degrees Celsius",
+                "scene": "Industrial reactor vessel glowing white-hot, pressure gauges pegged at maximum, steam screaming from valves",
+                "camera": "wide",
+                "fx": [
+                  "storm",
+                  "smoke"
+                ]
+              },
+              {
+                "words": "and massive pressure reactors",
+                "scene": "Thick steel pipes and heavy flanges bolted down, representing brute force engineering, cold and imposing",
+                "camera": "low angle",
+                "fx": []
+              }
+            ],
+            "visual": "industrial reactor high pressure"
+          },
+          {
+            "text": "Industry claimed cleanup was impossible, so they kept producing millions of tons.",
+            "shots": [
+              {
+                "words": "Industry claimed cleanup was impossible",
+                "scene": "A locked steel gate blocking a pipe labeled only by a universal 'stop' symbol, green liquid backing up behind it",
+                "camera": "medium",
+                "fx": []
+              },
+              {
+                "words": "so they kept producing millions of tons",
+                "scene": "Endless rows of white powder sacks on pallets stretching into a foggy warehouse vanishing point",
+                "camera": "extreme wide",
+                "fx": [
+                  "dust"
+                ]
+              }
+            ],
+            "visual": "chemical factory production waste"
+          },
+          {
+            "text": "But researchers just used a purple UV LED and a common boron catalyst at room temperature.",
+            "shots": [
+              {
+                "words": "But researchers just used a purple UV LED",
+                "scene": "A small, unassuming circuit board emitting a vivid violet glow in a quiet lab beaker setup",
+                "camera": "close-up",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "and a common boron catalyst at room temperature",
+                "scene": "White powder sprinkled into clear liquid, dissolving instantly, the beaker cool to the touch against a thermal camera palette",
+                "camera": "macro",
+                "fx": []
+              }
+            ],
+            "visual": "uv led boron catalyst lab"
+          },
+          {
+            "text": "The photons hit the catalyst to release electrons that shatter the bond like glass.",
+            "shots": [
+              {
+                "words": "The photons hit the catalyst to release electrons",
+                "scene": "Purple light hitting a white powder surface, tiny sparks of blue electricity jumping off the grains",
+                "camera": "macro",
+                "fx": [
+                  "sparks"
+                ]
+              },
+              {
+                "words": "that shatter the bond like glass",
+                "scene": "The C-F bond being struck by a blue spark and shattering into glowing dust",
+                "camera": "macro",
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ],
+            "visual": "uv catalyst electron release"
+          },
+          {
+            "text": "In hours the toxic chain unzips into simple fluoride and harmless minerals.",
+            "shots": [
+              {
+                "words": "In hours the toxic chain unzips",
+                "scene": "Time-lapse in the beaker: the green glow fading rapidly, the liquid turning crystal clear",
+                "camera": "close-up",
+                "fx": []
+              },
+              {
+                "words": "into simple fluoride and harmless minerals",
+                "scene": "Microscopic view of fluoride ions dispersing harmlessly in water, looking like tiny salt crystals",
+                "camera": "macro",
+                "fx": []
+              }
+            ],
+            "visual": "pfas breakdown fluoride minerals"
+          },
+          {
+            "text": "This works on the two most notorious strains PFOA and PFOS.",
+            "shots": [
+              {
+                "words": "This works on the two most notorious strains",
+                "scene": "Two distinct complex molecular structures side-by-side, both pulsing with the green warning glow",
+                "camera": "close-up",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "PFOA and PFOS",
+                "scene": "Both structures hit by the purple light, both unzipping simultaneously into harmless fragments",
+                "camera": "macro",
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ],
+            "visual": "pfas pfoa pfos molecules"
+          },
+          {
+            "text": "The forever label just expired because we finally found the off switch.",
+            "shots": [
+              {
+                "words": "The forever label just expired",
+                "scene": "A weathered metal tag stamped 'FOREVER' rusting and crumbling to dust in seconds",
+                "camera": "close-up",
+                "fx": [
+                  "dust"
+                ]
+              },
+              {
+                "words": "because we finally found the off switch",
+                "scene": "A finger tapping a small, elegant toggle switch; the purple UV light in the background snaps off",
+                "camera": "medium",
+                "fx": []
+              }
+            ],
+            "visual": "forever label expired switch"
+          },
+          {
+            "text": "We did not invent a new physics; we just found the exact wavelength to trigger the reaction.",
+            "shots": [
+              {
+                "words": "We did not invent a new physics",
+                "scene": "A scientist adjusting a high-precision LED array in a clean lab",
+                "camera": "medium",
+                "fx": []
+              },
+              {
+                "words": "we just found the exact wavelength to trigger the reaction",
+                "scene": "A graph on a monitor showing a sharp peak at a specific wavelength, the 'PFAS' line dropping to zero",
+                "camera": "close-up",
+                "fx": []
+              }
+            ],
+            "visual": "uv wavelength trigger"
+          },
+          {
+            "text": "This breakthrough means we can finally scrub these chemicals from our water supply for good.",
+            "shots": [
+              {
+                "words": "This breakthrough means we can finally scrub these chemicals",
+                "scene": "A large-scale water filtration plant with purple light glowing inside the main pipes",
+                "camera": "wide",
+                "fx": []
+              },
+              {
+                "words": "from our water supply for good",
+                "scene": "A child drinking a glass of crystal clear water, a subtle 'pure' icon appearing in the corner",
+                "camera": "medium",
+                "fx": []
+              }
+            ],
+            "visual": "water supply cleanup"
+          },
+          {
+            "text": "So what else in your house is waiting for its specific wavelength to vanish?",
+            "shots": [
+              {
+                "words": "So what else in your house",
+                "scene": "A slow pan across a dim kitchen: plastic containers, dental floss, microwave popcorn bag, carpet fibers",
+                "camera": "wide",
+                "fx": [
+                  "dust"
+                ]
+              },
+              {
+                "words": "is waiting for its specific wavelength to vanish",
+                "scene": "Each object briefly highlights with a different colored aura (red, blue, green, yellow) as if scanned by a spectrometer",
+                "camera": "medium",
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ],
+            "visual": "household objects spectral scan"
+          }
+        ],
+        "title": "Forever Chemicals Broken By UV Light | PFAS Science",
+        "caption": "How UV light destroys PFAS forever chemicals found in your blood and pan. What wavelength breaks the unbreakable bond?",
+        "hashtags": [
+          "foreverchemicals",
+          "pfas",
+          "sciencefacts",
+          "uvlight"
+        ],
+        "platform_hashtags": {
+          "tiktok": [
+            "foreverchemicals",
+            "pfas",
+            "sciencetok",
+            "learnontiktok",
+            "chemistry"
+          ],
+          "youtube": [
+            "science",
+            "chemistry"
+          ],
+          "instagram": [
+            "sciencefacts",
+            "environment",
+            "chemistry",
+            "sustainability",
+            "didyouknow"
+          ],
+          "facebook": [
+            "science",
+            "health"
+          ]
+        }
+      },
+      "date": "2026-12-22T10:46"
     }
   },
   "laptop_job": {
-    "date": "2026-12-20T09:09",
+    "date": "2026-12-22T10:46",
     "width": 544,
     "height": 960,
     "videos": [
@@ -1690,297 +2041,396 @@
         "name": "standalone",
         "shots": [
           {
-            "key": "b9892fc6207ac5",
-            "words": "You might be consuming",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: extreme close-up shot. Scene: extreme close-up of a person's lips touching the rim of a clear plastic cup The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. extreme close-up of a person's lips touching the rim of a clear plastic cup. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "key": "c02771caa6b102",
+            "words": "Recent studies suggest microplastics",
+            "picture": "close-up of a scientific journal page with highlighted text. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. close-up of a scientific journal page with highlighted text. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 45,
             "seed": 4100,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. extreme close-up of a person's lips touching the rim of a clear plastic cup. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. close-up of a scientific journal page with highlighted text. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "ce744ebbb30869",
-            "words": "thousands of microplastics in a single drink",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: macro shot. Scene: macro view of shimmering, jagged transparent micro-fragments floating in a liquid The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. macro view of shimmering, jagged transparent micro-fragments floating in a liquid. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "f7d45749a773f5",
+            "words": "can travel from the gut to the heart and placenta",
+            "picture": "animation of glowing particles flowing through a red blood vessel. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. animation of glowing particles flowing through a red blood vessel. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 69,
             "seed": 4101,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. macro view of shimmering, jagged transparent micro-fragments floating in a liquid. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. animation of glowing particles flowing through a red blood vessel. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "6549b893a3166b",
-            "words": "When hot coffee hits a plastic cup",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: close-up shot. Scene: steaming dark coffee pouring into a disposable plastic cup The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. steaming dark coffee pouring into a disposable plastic cup. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "f5236f6249937d",
+            "words": "When heated, polymers",
+            "picture": "close-up of a plastic container warping under heat. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. close-up of a plastic container warping under heat. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 37,
             "seed": 4102,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. steaming dark coffee pouring into a disposable plastic cup. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. close-up of a plastic container warping under heat. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "0a1d5fd90cad0e",
-            "words": "a process called leaching begins",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: macro shot. Scene: the inner wall of the plastic cup slightly warping under heat The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. the inner wall of the plastic cup slightly warping under heat. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 49,
+            "key": "71829345775247",
+            "words": "can release nanoplastics small enough to bypass the body's natural filters",
+            "picture": "tiny particles slipping through a porous biological membrane. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. tiny particles slipping through a porous biological membrane. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 69,
             "seed": 4103,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. the inner wall of the plastic cup slightly warping under heat. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. tiny particles slipping through a porous biological membrane. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "a5077912cbe03d",
-            "words": "Extreme heat can break the polymer chains",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: medium shot. Scene: abstract 3D visualization of long molecular strings snapping apart The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. abstract 3D visualization of long molecular strings snapping apart. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "72f92620869567",
+            "words": "This happens during common habits,",
+            "picture": "fast montage of a person preparing a quick meal. medium shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. fast montage of a person preparing a quick meal. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4104,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. abstract 3D visualization of long molecular strings snapping apart. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. fast montage of a person preparing a quick meal. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "f478a0a9cafc46",
-            "words": "that hold the plastic together",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: macro shot. Scene: close-up of a plastic cup rim showing microscopic cracks The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. close-up of a plastic cup rim showing microscopic cracks. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "key": "deb018d9792c3c",
+            "words": "like microwaving food in plastic",
+            "picture": "top-down shot of a plastic bowl spinning in a microwave. top-down shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. top-down shot of a plastic bowl spinning in a microwave. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow overhead rotation. Smooth and cinematic, no text.",
             "frames": 49,
             "seed": 4105,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. close-up of a plastic cup rim showing microscopic cracks. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. top-down shot of a plastic bowl spinning in a microwave. An empty place with no people or animals unless the scene names them. Camera: slow overhead rotation. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "267905b5634ad6",
-            "words": "These invisible particles",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: macro shot. Scene: tiny clear beads drifting away from the cup wall The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. tiny clear beads drifting away from the cup wall. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 37,
+            "key": "65d9c716495283",
+            "words": "or using disposable coffee cups",
+            "picture": "steam rising from a plastic coffee lid. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. steam rising from a plastic coffee lid. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 49,
             "seed": 4106,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. tiny clear beads drifting away from the cup wall. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. steam rising from a plastic coffee lid. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "2caab02e5533e9",
-            "words": "then drift directly into your beverage",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: close-up shot. Scene: wide view of coffee swirling with tiny sparkling dots The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. wide view of coffee swirling with tiny sparkling dots. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 57,
+            "key": "ae798266647727",
+            "words": "Even labels marked BPA-free",
+            "picture": "close-up of a BPA-free logo on a plastic bottle. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. close-up of a BPA-free logo on a plastic bottle. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 45,
             "seed": 4107,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. wide view of coffee swirling with tiny sparkling dots. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. close-up of a BPA-free logo on a plastic bottle. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "46f6177f040ed0",
-            "words": "You can't taste, see, or smell them",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: medium shot. Scene: a person taking a sip with a satisfied expression The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a person taking a sip with a satisfied expression. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 65,
+            "key": "0aef364c253e98",
+            "words": "can still release other synthetic chemicals when exposed to high temperatures",
+            "picture": "hot water pouring into a plastic cup with swirling vapor. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. hot water pouring into a plastic cup with swirling vapor. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 69,
             "seed": 4108,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a person taking a sip with a satisfied expression. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. hot water pouring into a plastic cup with swirling vapor. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "43d1859af3b7e2",
-            "words": "Research suggests these particles can enter the bloodstream",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: macro shot. Scene: red blood cells flowing through a vein with sharp clear shards floating among them The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. red blood cells flowing through a vein with sharp clear shards floating among them. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "key": "8985a49d799f0c",
+            "words": "This means we are likely the first generation",
+            "picture": "time-lapse of a crowded city sidewalk. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. time-lapse of a crowded city sidewalk. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 69,
             "seed": 4109,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. red blood cells flowing through a vein with sharp clear shards floating among them. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. time-lapse of a crowded city sidewalk. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "48c395062e0404",
-            "words": "and travel through the body",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: wide shot. Scene: 3D animation of blood flowing toward a human heart The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. 3D animation of blood flowing toward a human heart. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
-            "frames": 49,
+            "key": "edde4b585eef67",
+            "words": "with microplastics distributed throughout our organs",
+            "picture": "3D human anatomy model showing glowing points in the liver and lungs. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. 3D human anatomy model showing glowing points in the liver and lungs. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4110,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. 3D animation of blood flowing toward a human heart. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. 3D human anatomy model showing glowing points in the liver and lungs. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "a675a27c87b4d4",
-            "words": "Scientists have found them",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: medium shot. Scene: a scientist in a white lab coat looking through a microscope The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a scientist in a white lab coat looking through a microscope. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 45,
+            "key": "a0183b9256c987",
+            "words": "Do you still use plastic cups",
+            "picture": "person holding a plastic cup and looking at it skeptically. medium shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. person holding a plastic cup and looking at it skeptically. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 57,
             "seed": 4111,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a scientist in a white lab coat looking through a microscope. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. person holding a plastic cup and looking at it skeptically. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "7f6ebbee192ef9",
-            "words": "in some of the most unexpected places",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: wide shot. Scene: a glowing human silhouette with a single bright point of light in the chest The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a glowing human silhouette with a single bright point of light in the chest. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
-            "frames": 65,
-            "seed": 4112,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a glowing human silhouette with a single bright point of light in the chest. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "6576ba4ff6dfed",
-            "words": "Follow for part two",
-            "picture": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. Camera: medium shot. Scene: a hand holding a plastic cup against a stark black background The main subject is exactly what the scene names, in the foreground with a separate background; add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, never photorealistic, never a photograph. Family-friendly, no gore. Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.",
-            "motion": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a hand holding a plastic cup against a stark black background. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "key": "e747065e69dd5e",
+            "words": "for your hot drinks?",
+            "picture": "the person placing the plastic cup into a recycling bin. close-up shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. the person placing the plastic cup into a recycling bin. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 45,
-            "seed": 4113,
-            "veo": "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly. a hand holding a plastic cup against a stark black background. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "seed": 4112,
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. the person placing the plastic cup into a recycling bin. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           }
         ]
       },
       {
-        "name": "episode",
+        "name": "tiktok",
         "shots": [
           {
-            "key": "1caa0136d75ea1",
-            "words": "The sea just coughed up",
-            "image": "20261219-plan-1caa0136d75ea1.png",
-            "frames": 49,
-            "seed": 6100,
-            "motion": "3D animated film style. Bronze bell half-buried in wet sand, gentle waves lapping around it, name HALCYON visible on flared rim, dawn light glinting on green patina. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow upward tilt. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Bronze bell half-buried in wet sand, gentle waves lapping around it, name HALCYON visible on flared rim, dawn light glinting on green patina. An empty place with no people or animals unless the scene names them. Camera: slow upward tilt. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "488606879d8ab8",
+            "words": "99% of people have forever chemicals",
+            "picture": "Extreme close-up of red blood cells flowing through a capillary, some glowing with a persistent faint green shimmer. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Extreme close-up of red blood cells flowing through a capillary, some glowing with a persistent faint green shimmer. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4100,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Extreme close-up of red blood cells flowing through a capillary, some glowing with a persistent faint green shimmer. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "58b37eaa9804df",
-            "words": "a ship's bell at my feet.",
-            "image": "20261219-plan-58b37eaa9804df.png",
-            "frames": 57,
-            "seed": 6101,
-            "motion": "3D animated film style. Ivy's black rubber boots beside the bell, Morse the tuxedo cat crouched low beside her, amber eyes fixed on the object, wind ruffling fur. Ivy Marsh and Morse the cat are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Ivy's black rubber boots beside the bell, Morse the tuxedo cat crouched low beside her, amber eyes fixed on the object, wind ruffling fur. Characters (draw them exactly like this): Ivy Marsh, a 27-year-old woman lighthouse keeper with light freckled skin, shoulder-length wavy copper-red hair, green eyes, a chunky cream knitted fisherman's jumper under a bright yellow oilskin raincoat, dark trousers and black rubber boots | Morse, a small scruffy black-and-white tuxedo cat with a white chest, white paws and big amber eyes. Nobody else appears. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "7489a66ab81038",
+            "words": "in their blood right now",
+            "picture": "A single white blood cell trying to engulf a glowing green particle but failing, the particle repelling the membrane. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A single white blood cell trying to engulf a glowing green particle but failing, the particle repelling the membrane. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4101,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A single white blood cell trying to engulf a glowing green particle but failing, the particle repelling the membrane. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "12efba6215aee8",
-            "words": "Every night my unplugged radio",
-            "image": "20261219-plan-12efba6215aee8.png",
-            "frames": 49,
-            "seed": 6102,
-            "motion": "3D animated film style. Brass shortwave radio on cottage table, power cord coiled loose beside it, dial glowing faint amber in dim room, dust motes drifting. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Brass shortwave radio on cottage table, power cord coiled loose beside it, dial glowing faint amber in dim room, dust motes drifting. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "1e2c3a8efb6904",
+            "words": "By the end you will know",
+            "picture": "A dark room suddenly illuminated by a sharp, focused beam of purple UV light cutting through dust motes. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A dark room suddenly illuminated by a sharp, focused beam of purple UV light cutting through dust motes. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4102,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A dark room suddenly illuminated by a sharp, focused beam of purple UV light cutting through dust motes. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "2efa8f95bd4b4a",
-            "words": "warns me in my own voice from tomorrow.",
-            "image": "20261219-plan-2efa8f95bd4b4a.png",
-            "frames": 69,
-            "seed": 6103,
-            "motion": "3D animated film style. Ivy's hand hovers near the speaker, freckled fingers tense, green eyes wide listening to static that shapes into her voice. Ivy Marsh is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Ivy's hand hovers near the speaker, freckled fingers tense, green eyes wide listening to static that shapes into her voice. Characters (draw them exactly like this): Ivy Marsh, a 27-year-old woman lighthouse keeper with light freckled skin, shoulder-length wavy copper-red hair, green eyes, a chunky cream knitted fisherman's jumper under a bright yellow oilskin raincoat, dark trousers and black rubber boots. Nobody else appears. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "b54bdfc7cc38c8",
+            "words": "the specific light that finally breaks them",
+            "picture": "The purple beam hits a molecular chain floating in darkness, the chain snaps instantly at one link. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. The purple beam hits a molecular chain floating in darkness, the chain snaps instantly at one link. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4103,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. The purple beam hits a molecular chain floating in darkness, the chain snaps instantly at one link. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "23af643bfc74cb",
-            "words": "Low tide dragged the Halcyon's bronze bell",
-            "image": "20261219-plan-23af643bfc74cb.png",
-            "frames": 65,
-            "seed": 6104,
-            "motion": "3D animated film style. Bell fully exposed now, seaweed dripping from clapper, wet sand rippled around it where water retreated, lighthouse beam sweeping distant cliffs. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Bell fully exposed now, seaweed dripping from clapper, wet sand rippled around it where water retreated, lighthouse beam sweeping distant cliffs. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "4b1c3663d3874e",
+            "words": "Right now they coat your non-stick pan",
+            "picture": "An egg sliding effortlessly off a dark pan surface, the coating shimmering with an invisible, slick resilience. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. An egg sliding effortlessly off a dark pan surface, the coating shimmering with an invisible, slick resilience. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4104,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. An egg sliding effortlessly off a dark pan surface, the coating shimmering with an invisible, slick resilience. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "94dcd7aba754a5",
-            "words": "from forty years of silt.",
-            "image": "20261219-plan-94dcd7aba754a5.png",
-            "frames": 49,
-            "seed": 6105,
-            "motion": "3D animated film style. Tide line far out on horizon, wet flats glistening, gulls wheeling, the bell a small bronze dot in vast emptiness. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: sweeping aerial fly-through. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Tide line far out on horizon, wet flats glistening, gulls wheeling, the bell a small bronze dot in vast emptiness. An empty place with no people or animals unless the scene names them. Camera: sweeping aerial fly-through. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "4593c7d5bf737a",
+            "words": "your rain jacket and your takeout wrapper",
+            "picture": "Water beading perfectly on a synthetic fabric sleeve, then a greasy paper wrapper crumpling in a hand. medium shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Water beading perfectly on a synthetic fabric sleeve, then a greasy paper wrapper crumpling in a hand. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4105,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Water beading perfectly on a synthetic fabric sleeve, then a greasy paper wrapper crumpling in a hand. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "e2bd7135616d94",
-            "words": "Callum traced the name with a calloused thumb",
-            "image": "20261219-plan-e2bd7135616d94.png",
-            "frames": 69,
-            "seed": 6106,
-            "motion": "3D animated film style. Callum's weathered hands, green fishing jacket sleeves rolled up, rough fingers brushing raised a sealed envelope on bell, grey beanie pulled low. Callum is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Callum's weathered hands, green fishing jacket sleeves rolled up, rough fingers brushing raised a sealed envelope on bell, grey beanie pulled low. Characters (draw them exactly like this): Callum, a broad-shouldered bearded fisherman in his forties with a weathered face, grey woollen beanie and a dark green fishing jacket (appears from episode 4). Nobody else appears. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "10fb427fd38b53",
+            "words": "Chemists call them PFAS, and their carbon-fluorine bond",
+            "picture": "A stylized molecular structure: a carbon atom locked tight with fluorine atoms, vibrating with intense energy but holding fast. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A stylized molecular structure: a carbon atom locked tight with fluorine atoms, vibrating with intense energy but holding fast. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4106,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A stylized molecular structure: a carbon atom locked tight with fluorine atoms, vibrating with intense energy but holding fast. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "a93d74c4191f8e",
-            "words": "his father's ship.",
-            "image": "20261219-plan-a93d74c4191f8e.png",
+            "key": "3cc1ad66706673",
+            "words": "is the strongest in organic chemistry",
+            "picture": "Other molecular bonds stretching and snapping nearby like dry twigs, while the C-F bond remains rigid and unyielding. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Other molecular bonds stretching and snapping nearby like dry twigs, while the C-F bond remains rigid and unyielding. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4107,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Other molecular bonds stretching and snapping nearby like dry twigs, while the C-F bond remains rigid and unyielding. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "5668577bc9b8db",
+            "words": "Nature has no enzyme to digest it",
+            "picture": "A liver lobule texture, green glowing particles settling into the crevices, immune cells passing over them blindly. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A liver lobule texture, green glowing particles settling into the crevices, immune cells passing over them blindly. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4108,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A liver lobule texture, green glowing particles settling into the crevices, immune cells passing over them blindly. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "f0ab71b469a758",
+            "words": "so it piles up in liver tissue for years",
+            "picture": "Time-lapse of the green particles accumulating, growing denser, displacing healthy tissue structure slowly. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Time-lapse of the green particles accumulating, growing denser, displacing healthy tissue structure slowly. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4109,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Time-lapse of the green particles accumulating, growing denser, displacing healthy tissue structure slowly. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "b3ef3adefccad4",
+            "words": "For decades the only destruction method needed four hundred degrees Celsius",
+            "picture": "Industrial reactor vessel glowing white-hot, pressure gauges pegged at maximum, steam screaming from valves. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Industrial reactor vessel glowing white-hot, pressure gauges pegged at maximum, steam screaming from valves. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4110,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Industrial reactor vessel glowing white-hot, pressure gauges pegged at maximum, steam screaming from valves. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "42353f2b11eedf",
+            "words": "and massive pressure reactors",
+            "picture": "Thick steel pipes and heavy flanges bolted down, representing brute force engineering, cold and imposing. low angle shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Thick steel pipes and heavy flanges bolted down, representing brute force engineering, cold and imposing. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow upward tilt. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4111,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Thick steel pipes and heavy flanges bolted down, representing brute force engineering, cold and imposing. An empty place with no people or animals unless the scene names them. Camera: slow upward tilt. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "a2ad23d4095c79",
+            "words": "Industry claimed cleanup was impossible",
+            "picture": "A locked steel gate blocking a pipe labeled only by a universal symbol, green liquid backing up behind it. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A locked steel gate blocking a pipe labeled only by a universal 'stop' symbol, green liquid backing up behind it. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4112,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A locked steel gate blocking a pipe labeled only by a universal 'stop' symbol, green liquid backing up behind it. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "057e1c24bbda25",
+            "words": "so they kept producing millions of tons",
+            "picture": "Endless rows of white powder sacks on pallets stretching into a foggy warehouse vanishing point. extreme wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Endless rows of white powder sacks on pallets stretching into a foggy warehouse vanishing point. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: sweeping aerial fly-through. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4113,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Endless rows of white powder sacks on pallets stretching into a foggy warehouse vanishing point. An empty place with no people or animals unless the scene names them. Camera: sweeping aerial fly-through. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "6a28f0d80afc13",
+            "words": "But researchers just used a purple UV LED",
+            "picture": "A small, unassuming circuit board emitting a vivid violet glow in a quiet lab beaker setup. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A small, unassuming circuit board emitting a vivid violet glow in a quiet lab beaker setup. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4114,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A small, unassuming circuit board emitting a vivid violet glow in a quiet lab beaker setup. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "6cfaa2965d224b",
+            "words": "and a common boron catalyst at room temperature",
+            "picture": "White powder sprinkled into clear liquid, dissolving instantly, the beaker cool to the touch against a thermal camera palette. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. White powder sprinkled into clear liquid, dissolving instantly, the beaker cool to the touch against a thermal camera palette. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4115,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. White powder sprinkled into clear liquid, dissolving instantly, the beaker cool to the touch against a thermal camera palette. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "94a105e19cef92",
+            "words": "The photons hit the catalyst to release electrons",
+            "picture": "Purple light hitting a white powder surface, tiny sparks of blue electricity jumping off the grains. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Purple light hitting a white powder surface, tiny sparks of blue electricity jumping off the grains. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4116,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Purple light hitting a white powder surface, tiny sparks of blue electricity jumping off the grains. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "77f7b9e214e908",
+            "words": "that shatter the bond like glass",
+            "picture": "The C-F bond being struck by a blue spark and shattering into glowing dust. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. The C-F bond being struck by a blue spark and shattering into glowing dust. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4117,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. The C-F bond being struck by a blue spark and shattering into glowing dust. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "e1251e9fef72c9",
+            "words": "In hours the toxic chain unzips",
+            "picture": "Time-lapse in the beaker: the green glow fading rapidly, the liquid turning crystal clear. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Time-lapse in the beaker: the green glow fading rapidly, the liquid turning crystal clear. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4118,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Time-lapse in the beaker: the green glow fading rapidly, the liquid turning crystal clear. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "684d5717fa7349",
+            "words": "into simple fluoride and harmless minerals",
+            "picture": "Microscopic view of fluoride ions dispersing harmlessly in water, looking like tiny salt crystals. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Microscopic view of fluoride ions dispersing harmlessly in water, looking like tiny salt crystals. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4119,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Microscopic view of fluoride ions dispersing harmlessly in water, looking like tiny salt crystals. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "8617a060ff5cca",
+            "words": "This works on the two most notorious strains",
+            "picture": "Two distinct complex molecular structures side-by-side, both pulsing with the green warning glow. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Two distinct complex molecular structures side-by-side, both pulsing with the green warning glow. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4120,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Two distinct complex molecular structures side-by-side, both pulsing with the green warning glow. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "880ad1e7123837",
+            "words": "PFOA and PFOS",
+            "picture": "Both structures hit by the purple light, both unzipping simultaneously into harmless fragments. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Both structures hit by the purple light, both unzipping simultaneously into harmless fragments. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 37,
-            "seed": 6107,
-            "motion": "3D animated film style. Callum's face in profile, jaw tight, eyes on the bell then lifting to the lighthouse, salt spray on beard, grief and pride warring. Callum is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Callum's face in profile, jaw tight, eyes on the bell then lifting to the lighthouse, salt spray on beard, grief and pride warring. Characters (draw them exactly like this): Callum, a broad-shouldered bearded fisherman in his forties with a weathered face, grey woollen beanie and a dark green fishing jacket (appears from episode 4). Nobody else appears. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "seed": 4121,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Both structures hit by the purple light, both unzipping simultaneously into harmless fragments. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "acbe677ef45cdf",
-            "words": "Torn log pages in the cottage",
-            "image": "20261219-plan-acbe677ef45cdf.png",
-            "frames": 57,
-            "seed": 6108,
-            "motion": "3D animated film style. Scattered paper fragments on wooden table, fountain pen lying across them, ink smudged, Morse pawing at a corner, tail flicking. Morse the cat is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow overhead rotation. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Scattered paper fragments on wooden table, fountain pen lying across them, ink smudged, Morse pawing at a corner, tail flicking. Characters (draw them exactly like this): Morse, a small scruffy black-and-white tuxedo cat with a white chest, white paws and big amber eyes. Nobody else appears. Camera: slow overhead rotation. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "a242ba1aeb92a5",
+            "words": "The forever label just expired",
+            "picture": "A weathered metal tag stamped rusting and crumbling to dust in seconds. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A weathered metal tag stamped 'FOREVER' rusting and crumbling to dust in seconds. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4122,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A weathered metal tag stamped 'FOREVER' rusting and crumbling to dust in seconds. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "83390cda9584ae",
-            "words": "prove Tomas answered their final distress call.",
-            "image": "20261219-plan-83390cda9584ae.png",
-            "frames": 65,
-            "seed": 6109,
-            "motion": "3D animated film style. Ivy kneeling, reading upside-down fragments, copper hair falling forward, finger tracing faded handwriting, realization dawning. Ivy Marsh is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Ivy kneeling, reading upside-down fragments, copper hair falling forward, finger tracing faded handwriting, realization dawning. Characters (draw them exactly like this): Ivy Marsh, a 27-year-old woman lighthouse keeper with light freckled skin, shoulder-length wavy copper-red hair, green eyes, a chunky cream knitted fisherman's jumper under a bright yellow oilskin raincoat, dark trousers and black rubber boots. Nobody else appears. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "fa86d5ff2bcf43",
+            "words": "because we finally found the off switch",
+            "picture": "A finger tapping a small, elegant toggle switch; the purple UV light in the background snaps off. medium shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A finger tapping a small, elegant toggle switch; the purple UV light in the background snaps off. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4123,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A finger tapping a small, elegant toggle switch; the purple UV light in the background snaps off. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "c4cc8cbd6d2b1c",
-            "words": "The Moon's gravity pulls our oceans",
-            "image": "20261219-plan-c4cc8cbd6d2b1c.png",
-            "frames": 57,
-            "seed": 6110,
-            "motion": "3D animated film style. Full moon rising huge and pale over dark Atlantic, silver path across water, clouds scudding, no land visible. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: sweeping aerial fly-through. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Full moon rising huge and pale over dark Atlantic, silver path across water, clouds scudding, no land visible. An empty place with no people or animals unless the scene names them. Camera: sweeping aerial fly-through. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "ba9f6e1735f51d",
+            "words": "We did not invent a new physics",
+            "picture": "A scientist adjusting a high-precision LED array in a clean lab. medium shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A scientist adjusting a high-precision LED array in a clean lab. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4124,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A scientist adjusting a high-precision LED array in a clean lab. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "38675aa3a3a553",
-            "words": "into tides that hide and reveal history.",
-            "image": "20261219-plan-38675aa3a3a553.png",
-            "frames": 65,
-            "seed": 6111,
-            "motion": "3D animated film style. Animation-style: Moon pulling a bulge of blue water around a rotating Earth, simple clean lines, no labels, elegant motion. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Animation-style: Moon pulling a bulge of blue water around a rotating Earth, simple clean lines, no labels, elegant motion. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "84fa7964ddd727",
+            "words": "we just found the exact wavelength to trigger the reaction",
+            "picture": "A graph on a monitor glowing with simple coloured shapes, the line dropping to zero. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A graph on a monitor showing a sharp peak at a specific wavelength, the 'PFAS' line dropping to zero. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4125,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A graph on a monitor showing a sharp peak at a specific wavelength, the 'PFAS' line dropping to zero. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "f3790f08c7ea0f",
-            "words": "Those pages are dated tomorrow",
-            "image": "20261219-plan-f3790f08c7ea0f.png",
-            "frames": 49,
-            "seed": 6112,
-            "motion": "3D animated film style. Ivy's finger pressing on a torn edge where a date would be, paper fibers visible, her nail dirty, Morse pressing against her knee. Ivy Marsh and Morse the cat are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Ivy's finger pressing on a torn edge where a date would be, paper fibers visible, her nail dirty, Morse pressing against her knee. Characters (draw them exactly like this): Ivy Marsh, a 27-year-old woman lighthouse keeper with light freckled skin, shoulder-length wavy copper-red hair, green eyes, a chunky cream knitted fisherman's jumper under a bright yellow oilskin raincoat, dark trousers and black rubber boots | Morse, a small scruffy black-and-white tuxedo cat with a white chest, white paws and big amber eyes. Nobody else appears. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "d66a131fce7089",
+            "words": "This breakthrough means we can finally scrub these chemicals",
+            "picture": "A large-scale water filtration plant with purple light glowing inside the main pipes. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A large-scale water filtration plant with purple light glowing inside the main pipes. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4126,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A large-scale water filtration plant with purple light glowing inside the main pipes. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "20392f4028d593",
-            "words": "forty years ago, in my grandfather's handwriting.",
-            "image": "20261219-plan-20392f4028d593.png",
-            "frames": 65,
-            "seed": 6113,
-            "motion": "3D animated film style. Flash of memory: Tomas at this same table, navy wool coat, peaked cap, fountain pen scratching across log page, lamp light warm on white beard. Tomas is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Flash of memory: Tomas at this same table, navy wool coat, peaked cap, fountain pen scratching across log page, lamp light warm on white beard. Characters (draw them exactly like this): Tomas, Ivy's grandfather, a white-bearded old lighthouse keeper in a navy wool coat and peaked cap (appears from episode 6, in old photographs, visions and memories). Nobody else appears. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "996ad65166da8b",
+            "words": "from our water supply for good",
+            "picture": "A child drinking a glass of crystal clear water, a subtle icon appearing in the corner. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A child drinking a glass of crystal clear water, a subtle 'pure' icon appearing in the corner. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4127,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A child drinking a glass of crystal clear water, a subtle 'pure' icon appearing in the corner. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "fe623f140bb50d",
-            "words": "Those pages are dated tomorrow, forty years ago, in my grandfather's handwriting.",
-            "image": "20261219-plan-fe623f140bb50d.png",
-            "frames": 69,
-            "seed": 6114,
-            "motion": "3D animated film style. Back to Ivy: her face pale in dawn light, green eyes locked on the page, breath visible in cold air, the implication landing. Ivy Marsh is the only figure in this shot from start to end; nobody else appears, enters or walks in. It stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Back to Ivy: her face pale in dawn light, green eyes locked on the page, breath visible in cold air, the implication landing. Characters (draw them exactly like this): Ivy Marsh, a 27-year-old woman lighthouse keeper with light freckled skin, shoulder-length wavy copper-red hair, green eyes, a chunky cream knitted fisherman's jumper under a bright yellow oilskin raincoat, dark trousers and black rubber boots. Nobody else appears. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "ac0bb01a271fe6",
+            "words": "So what else in your house",
+            "picture": "A slow pan across a dim kitchen: plastic containers, dental floss, microwave popcorn bag, carpet fibers. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A slow pan across a dim kitchen: plastic containers, dental floss, microwave popcorn bag, carpet fibers. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4128,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A slow pan across a dim kitchen: plastic containers, dental floss, microwave popcorn bag, carpet fibers. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "bd95b4276167c7",
-            "words": "The same storm that sank the Halcyon",
-            "image": "20261219-plan-bd95b4276167c7.png",
-            "frames": 65,
-            "seed": 6115,
-            "motion": "3D animated film style. Bruised purple-black clouds boiling over horizon, lightning forking inside the mass, wind whipping whitecaps into streaks, advancing fast. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Bruised purple-black clouds boiling over horizon, lightning forking inside the mass, wind whipping whitecaps into streaks, advancing fast. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "13bb5c2b4dd4ff",
-            "words": "is rolling in right now.",
-            "image": "20261219-plan-13bb5c2b4dd4ff.png",
-            "frames": 49,
-            "seed": 6116,
-            "motion": "3D animated film style. Ivy and Callum separate on jetty rocks, both facing sea, oilskin and fishing jacket snapping, hair and beard flying, spray hitting faces. Ivy Marsh and Callum are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Ivy and Callum separate on jetty rocks, both facing sea, oilskin and fishing jacket snapping, hair and beard flying, spray hitting faces. Characters (draw them exactly like this): Ivy Marsh, a 27-year-old woman lighthouse keeper with light freckled skin, shoulder-length wavy copper-red hair, green eyes, a chunky cream knitted fisherman's jumper under a bright yellow oilskin raincoat, dark trousers and black rubber boots | Callum, a broad-shouldered bearded fisherman in his forties with a weathered face, grey woollen beanie and a dark green fishing jacket (appears from episode 4). Nobody else appears. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "0a215f319e9877",
-            "words": "Follow for part 7.",
-            "image": "20261219-plan-0a215f319e9877.png",
-            "frames": 45,
-            "seed": 6117,
-            "motion": "3D animated film style. Radio dial pulsing red, speaker crackling with new static, a fresh voice forming — not Ivys — saying her name. Ivy Marsh and Tomas are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "veo": "3D animated film style, cinematic moody lighting, deep teal sea and warm amber lamplight, rich detail, expressive characters, vertical 9:16 composition. Radio dial pulsing red, speaker crackling with new static, a fresh voice forming — not Ivys — saying her name. Characters (draw them exactly like this): Ivy Marsh, a 27-year-old woman lighthouse keeper with light freckled skin, shoulder-length wavy copper-red hair, green eyes, a chunky cream knitted fisherman's jumper under a bright yellow oilskin raincoat, dark trousers and black rubber boots | Tomas, Ivy's grandfather, a white-bearded old lighthouse keeper in a navy wool coat and peaked cap (appears from episode 6, in old photographs, visions and memories). Nobody else appears. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "key": "97e9ee1a027811",
+            "words": "is waiting for its specific wavelength to vanish",
+            "picture": "Each object briefly highlights with a different colored aura (red, blue, green, yellow) as if scanned by a spectrometer. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Each object briefly highlights with a different colored aura (red, blue, green, yellow) as if scanned by a spectrometer. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4129,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Each object briefly highlights with a different colored aura (red, blue, green, yellow) as if scanned by a spectrometer. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           }
         ]
       }
@@ -1992,8 +2442,13 @@
     "narration": [
       {
         "name": "standalone",
-        "key": "a03a5497ffdfd1",
-        "text": "You might be consuming thousands of microplastics in a single drink. When hot coffee hits a plastic cup, a process called leaching begins. Extreme heat can break the polymer chains that hold the plastic together. These invisible particles then drift directly into your beverage. You can't taste, see, or smell them. Research suggests these particles can enter the bloodstream and travel through the body. Scientists have found them in some of the most unexpected places. Follow for part two."
+        "key": "750699ba0f8963",
+        "text": "Recent studies suggest microplastics can travel from the gut to the heart and placenta. When heated, polymers can release nanoplastics small enough to bypass the body's natural filters. This happens during common habits, like microwaving food in plastic or using disposable coffee cups. Even labels marked BPA-free can still release other synthetic chemicals when exposed to high temperatures. This means we are likely the first generation with microplastics distributed throughout our organs. Do you still use plastic cups for your hot drinks?"
+      },
+      {
+        "name": "tiktok",
+        "key": "316554c59a9051",
+        "text": "99% of people have forever chemicals in their blood right now. By the end you will know the specific light that finally breaks them. Right now they coat your non-stick pan, your rain jacket, and your takeout wrapper. Chemists call them PFAS, and their carbon-fluorine bond is the strongest in organic chemistry. Nature has no enzyme to digest it, so it piles up in liver tissue for years. For decades, the only destruction method needed four hundred degrees Celsius and massive pressure reactors. Industry claimed cleanup was impossible, so they kept producing millions of tons. But researchers just used a purple UV LED and a common boron catalyst at room temperature. The photons hit the catalyst to release electrons that shatter the bond like glass. In hours the toxic chain unzips into simple fluoride and harmless minerals. This works on the two most notorious strains PFOA and PFOS. The forever label just expired because we finally found the off switch. We did not invent a new physics; we just found the exact wavelength to trigger the reaction. This breakthrough means we can finally scrub these chemicals from our water supply for good. So what else in your house is waiting for its specific wavelength to vanish?"
       }
     ]
   },
