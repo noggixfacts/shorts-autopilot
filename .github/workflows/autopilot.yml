@@ -21,7 +21,7 @@ on:
         description: "What to make"
         type: choice
         default: auto
-        options: [auto, crafted, longform, longpost, looktest, reels, factreel, scratch, clip, story, tiktok, imagetest, motiontest, scripttest, llmtest, plan]
+        options: [auto, crafted, longform, longpost, looktest, comments, reels, factreel, scratch, clip, story, tiktok, imagetest, motiontest, scripttest, llmtest, plan]
       dry_run:
         description: "Make videos only (don't post)"
         type: boolean

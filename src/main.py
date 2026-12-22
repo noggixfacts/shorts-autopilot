@@ -217,7 +217,7 @@ def _long(cfg: dict, state: State, args, work) -> int:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest", "insights", "plan", "reels", "factreel", "crafted", "longform", "longpost", "looktest"])
+    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest", "insights", "plan", "reels", "factreel", "crafted", "longform", "longpost", "looktest", "comments"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test", action="store_true",
                     help="practice run: quality-check and host the videos, but never post")
@@ -238,6 +238,13 @@ def main() -> int:
             url = host.publish([pic], cfg)[pic.name]
             log(f"Image test picture: {url}")
         return 0 if pic else 1
+
+    if args.mode == "comments":      # read new YouTube comments and draft replies (never posts)
+        from . import insights, upkeep
+        upkeep.run(cfg, state, insights.collect(cfg))
+        state.save()
+        host.save_file(STATE_FILE, "state/history.json", "Update history [skip ci]")
+        return 0
 
     if args.mode == "looktest":      # draw real scenes from the waiting scripts on one sheet, before a whole video is made
         from . import look

@@ -142,7 +142,7 @@ def _change(hist: list[dict], plat: str, key: str, days: int) -> tuple[float, fl
     return cur, cur - (old["totals"].get(plat, {}).get(key, 0) or 0)
 
 
-def write_report(state, data: dict, notes: list[str]) -> str:
+def write_report(state, data: dict, notes: list[str], replies: dict | None = None) -> str:
     """Phone-friendly Markdown page in the repo, refreshed after every run."""
     posts, hist, failed = state.data.get("posts", []), data.get("history") or [], data.get("failed_posts") or []
     now = _now()
@@ -167,6 +167,8 @@ def write_report(state, data: dict, notes: list[str]) -> str:
     yt = data.get("youtube_channel") or {}
     if yt:
         L.append(f"- YouTube subscribers: {yt.get('subscribers', 0):,}")
+    from . import comments
+    L += comments.report_lines(replies or {})
     L += ["", "## Last 48 hours", ""]
     recent = [p for p in reversed(posts) if now - _when(p) < dt.timedelta(hours=48)]
     for p in recent:
@@ -206,8 +208,8 @@ def run(cfg: dict, state, data: dict) -> list[str]:
     for x in notes:
         log(f"Upkeep: {x}")
     try:
-        from . import host
-        write_report(state, data, notes)
+        from . import comments, host
+        write_report(state, data, notes, comments.run(cfg))
         host.save_file(REPORT, "state/REPORT.md", "Daily report [skip ci]")
     except Exception as e:  # noqa: BLE001
         log(f"Report not written: {e}")
