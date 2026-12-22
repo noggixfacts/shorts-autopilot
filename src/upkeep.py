@@ -21,6 +21,7 @@ DELETE = "mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename ..
 RETRY_DAYS = 6        # older videos are no longer worth sending
 RETRY_GAP_H = 6       # leave YouTube alone this long after the last attempt
 MAX_TRIES = 4
+LIMIT_RAISED = "2026-12-22T06:00"     # Hamid verified the Buffer email and unlocked advanced features
 
 
 def _now() -> dt.datetime:
@@ -147,9 +148,10 @@ def write_report(state, data: dict, notes: list[str]) -> str:
     now = _now()
     fail_ids = {f["id"]: f for f in failed}
     todo = []
-    if any("limit" in f["reason"].lower() for f in failed if f["date"] >= (now - dt.timedelta(days=3)).isoformat()):
-        todo.append("YouTube refused posts because of its daily upload limit. YouTube Studio > Settings > Channel > "
-                    "Feature eligibility: unlocking advanced features may raise it. Refused videos are retried automatically.")
+    since = max((now - dt.timedelta(days=3)).isoformat(), LIMIT_RAISED)
+    if any("limit" in f["reason"].lower() for f in failed if f["date"] >= since):
+        todo.append("YouTube refused a post for its daily limit even after the Buffer email and advanced features were done "
+                    "on 22 Dec. Check both really show as verified. Refused videos are retried automatically.")
     if not any(_live(p) and now - _when(p) < dt.timedelta(hours=36) for p in posts):
         todo.append("No video has passed the quality check for 36 hours. Look at the held reasons below.")
     errs = (state.data.get("last_run") or {}).get("errors") or []

@@ -64,7 +64,7 @@ quality:
 label_ai_generated: false   # stock footage + generic voice needs no AI label; never use realistic AI footage while this is off
 reels:                      # Gemini/Flow reels made by hand and prepared by ReelPrep on the laptop (src/reels.py)
   label_ai: true            # Veo video can look realistic: YouTube and TikTok ask for the AI label on realistic AI video
-  youtube_daily_limit: 5    # Buffer Essentials (paid since 20 Dec 2026); free plan was 1. Buffer free plan = 1 YouTube post per 24h. Set to 5 on a paid plan: both reels go to YouTube right away
+  youtube_daily_limit: 15   # Buffer Essentials (paid since 20 Dec 2026) with a verified email (22 Dec); 5 before that, 1 on the free plan. Buffer free plan = 1 YouTube post per 24h. Set to 5 on a paid plan: both reels go to YouTube right away
   youtube_kind: story       # (free plan only) which reel gets the one YouTube post: fact|story
   youtube_time_utc: "10:15" # the daily YouTube slot (9:15pm Melbourne in summer), at least 24h after the last one
 label_cartoon_ai: true      # 22 Dec 2026: on. The new documentary look (src/look.py) can pass for real, and YouTube, TikTok and
