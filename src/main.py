@@ -199,7 +199,7 @@ def _long(cfg: dict, state: State, args, work) -> int:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest", "insights", "plan", "reels", "factreel", "crafted", "longform", "longpost"])
+    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest", "insights", "plan", "reels", "factreel", "crafted", "longform", "longpost", "looktest"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test", action="store_true",
                     help="practice run: quality-check and host the videos, but never post")
@@ -220,6 +220,12 @@ def main() -> int:
             url = host.publish([pic], cfg)[pic.name]
             log(f"Image test picture: {url}")
         return 0 if pic else 1
+
+    if args.mode == "looktest":      # draw real scenes from the waiting scripts on one sheet, before a whole video is made
+        from . import look
+        sheet = look.test_sheet(cfg, state, work)
+        log(f"Look test: {host.publish([sheet], cfg)[sheet.name]}" if sheet else "Look test: no pictures")
+        return 0 if sheet else 1
 
     if args.mode in ("longform", "longpost"):    # the weekly 10-15 minute YouTube video (watch hours)
         return _long(cfg, state, args, work)

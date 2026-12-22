@@ -10,6 +10,7 @@ going live. If the AI reviewer is unavailable, only the technical checks decide.
 """
 from __future__ import annotations
 
+import datetime as dt
 import re
 import subprocess
 from pathlib import Path
@@ -26,6 +27,7 @@ Decide if this vertical short is good enough to post publicly right now.
 Kind: {kind}
 Title: {title}
 Caption: {caption}{cast}
+Today is {today}.{facts}
 The {n} images are frames spread evenly from the start to the end of the video.
 Series episodes and "Part 1" videos deliberately end on an unresolved cliffhanger with a "FOLLOW FOR
 PART ..." end card: that is the intended format, not a problem.
@@ -53,6 +55,12 @@ Return JSON only:
   "hook": 0, "visual_match": 0, "polish": 0, "accuracy": 0,
   "verdict": "post" or "hold",
   "problems": ["short reason", "..."]}}"""
+
+
+def _facts(short: dict) -> str:
+    f = str(((short.get("recipe") or {}).get("idea") or {}).get("facts") or "")
+    return (f" The script was checked by hand against these sources, so judge accuracy against them, not against what you "
+            f"remember: {f}") if f else ""
 
 
 def _ffmpeg_log(path: Path, vf: str = "", af: str = "") -> str:
@@ -206,7 +214,8 @@ def check(short: dict, cfg: dict) -> tuple[bool, list[str]]:
                 try:
                     ans = llm.ask_json(JUDGE.format(channel=cfg["channel"].get("name", ""), kind=short.get("kind", ""),
                                                   title=short.get("title", ""), caption=short.get("caption", ""),
-                                                  cast=_cast(short, cfg), n=len(frames)),
+                                                  cast=_cast(short, cfg), n=len(frames),
+                                                  today=dt.date.today().isoformat(), facts=_facts(short)),
                                      cfg, temperature=0.2, images=frames)
                 except Exception as e:  # noqa: BLE001
                     if not j:

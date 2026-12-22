@@ -22,7 +22,9 @@ def next_script(state) -> tuple[str, dict] | None:
     for f in sorted(FOLDER.glob("*.yaml")):
         if f.stem in used:
             continue
-        d = yaml.safe_load(f.read_text(encoding="utf-8"))
+        raw = f.read_text(encoding="utf-8")
+        d = yaml.safe_load(raw)
+        d["facts"] = raw.splitlines()[0].lstrip("# ") if raw.startswith("#") else ""
         if d.get("until") and str(d["until"]) < today:
             continue
         return f.stem, d
@@ -39,7 +41,7 @@ def idea_of(d: dict) -> dict:
         sents.append({"text": text, "visual": str(x.get("v") or d["topic"]),
                       "shots": [{"words": " ".join(words[a:b]), "scene": s, "camera": str(x.get("c") or ""), "fx": x.get("fx") or []}
                                 for a, b, s in zip(cut, cut[1:], scenes)]})
-    return {"topic": d["topic"], "hook_text": d["hook"], "sentences": sents, "title": d["title"], "caption": d["caption"],
+    return {"locked": True, "facts": d.get("facts", ""), "topic": d["topic"], "hook_text": d["hook"], "sentences": sents, "title": d["title"], "caption": d["caption"],
             "hashtags": d.get("hashtags") or [], "platform_hashtags": d.get("platform_hashtags") or {}}
 
 

@@ -193,11 +193,8 @@ def _draw(args) -> bytes | None:
 
 
 def _prompt(style: str, scene: str) -> str:
-    from .story import clean_scene
-    return (f"{style.strip()}. Wide 16:9 landscape composition. Scene: {clean_scene(scene)}. The main subject is exactly what "
-            "the scene names, clear and large; no extra people. Any person is seen from behind or as a faceless figure. Clearly "
-            "stylised 3D animation, never a photograph. Family-friendly. Absolutely no text, letters, numbers, logos or "
-            "watermarks anywhere; no real famous people or brands.")
+    from . import look
+    return look.prompt(style, scene, wide=True)
 
 
 MOVES = [  # zoom start, zoom end, parallax x, parallax y (share of width), depth push
@@ -368,8 +365,8 @@ def make(cfg: dict, state, workdir: Path) -> dict:
     job = workdir / f"long-{slug(key)}"
     job.mkdir(parents=True, exist_ok=True)
     fps = c["video"]["fps"]
-    style = sc.get("style") or ("Cinematic 3D animated film still, dramatic volumetric lighting, deep blue and amber palette, "
-                                "high detail, shallow depth of field")
+    from . import look
+    style = sc.get("style") or look.LOOKS[0]
     chapters = sc["chapters"]
     for ch in chapters:
         n = int(ch.get("number") or 0)

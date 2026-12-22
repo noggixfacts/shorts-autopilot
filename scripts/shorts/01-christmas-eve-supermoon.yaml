@@ -9,19 +9,19 @@ lines:
   s: ["a gigantic glowing full moon rising behind a snowy village with warm windows", "a huge detailed full moon filling the sky above a tiny pine forest"]
   c: wide
 - t: "It hasn't come this near, this full, since January 2018."
-  s: ["a glowing moon sliding along a curved silver path towards the Earth in space"]
+  s: ["the full moon and the Earth close together in black space, both brightly lit"]
 - t: "That's because the Moon's path around you isn't a circle. It's stretched, so once a month it swings in close."
-  s: ["an oval glowing orbit line around a small blue Earth with the moon at its nearest point", "a bright moon swinging in close past a blue Earth"]
+  s: ["the Earth in black space with one thin glowing oval orbit line around it and the moon sitting on that line", "a huge cratered moon in the foreground with the blue Earth right behind it"]
 - t: "Usually it isn't full when that happens. This time, the two line up within hours of each other, on Christmas Eve."
-  s: ["a thin crescent moon close to the Earth in dark space", "a brilliant full moon hanging above a decorated Christmas tree on a snowy hill"]
+  s: ["a thin crescent moon low in a dark blue evening sky above bare winter trees", "a brilliant full moon hanging above a decorated Christmas tree on a snowy hill"]
 - t: "But here's the strange part. The best moment isn't midnight."
-  s: ["a cold empty midnight sky with a small high moon over dark rooftops"]
+  s: ["a tiny full moon very high in a midnight sky above snowy rooftops"]
 - t: "It's just after sunset, when the Moon is low. Your brain sees it next to houses and trees, and makes it look enormous."
-  s: ["an enormous orange moon sitting right on the horizon behind small houses", "a faceless figure on a hill dwarfed by a colossal rising moon"]
-- t: "Cover it with your thumb and it shrinks. The Moon didn't grow at the horizon. Your brain did that."
-  s: ["a faceless person's outstretched thumb covering the whole glowing moon", "a glowing moon floating inside the outline of a faceless head"]
+  s: ["an enormous orange moon sitting right on the horizon behind small houses", "a lone person on a snowy hill, tiny in front of a colossal rising orange moon"]
+- t: "Look at it through a rolled up sheet of paper and it shrinks. The Moon didn't grow at the horizon. Your brain did that."
+  s: ["the view through a dark paper tube with a small round full moon at the far end", "a glowing full moon shining inside the silhouette of a human head in profile"]
 - t: "The next one this close is in 2028. So look east on the twenty third, and again on Christmas Eve."
-  s: ["a family seen from behind on a snowy hill, looking at a huge rising moon"]
+  s: ["a couple seen from behind on a snowy hill, looking at a huge full moon rising over a village"]
 hashtags: [supermoon, christmaseve, fullmoon, moon]
 platform_hashtags:
   tiktok: [supermoon, christmaseve, fullmoon, astronomy, spacetok]

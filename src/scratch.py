@@ -9,7 +9,7 @@ import datetime as dt
 import json
 from pathlib import Path
 
-from . import hooks, music, trends, writers, captions, llm, motion, render, stock, tts, laptop, topicq
+from . import hooks, look, music, trends, writers, captions, llm, motion, render, stock, tts, laptop, topicq
 from .common import State, duration, log, slug
 
 STRUCTURES = [
@@ -547,24 +547,11 @@ def build(idea: dict, ep: dict | None, cfg: dict, workdir: Path, avoid=(), suffi
 
 
 def _style(cfg: dict, topic: str) -> str:
-    sc = cfg.get("scratch", {})
-    styles = sc.get("art_styles") or []
-    if styles:                         # one look per video, rotated by topic
-        return styles[sum(map(ord, topic or "")) % len(styles)]
-    return sc.get("art_style") or (
-        "Cinematic 3D animated film still, dramatic lighting, vivid colour, high detail, shallow depth of field")
+    return look.style(cfg, topic)
 
 
 def _picture_prompt(cfg: dict, shot: dict, line: str, style: str = "") -> str:
-    style = style or _style(cfg, "")
-    cam = f"Camera: {shot['camera']} shot. " if shot.get("camera") else ""
-    from .story import clean_scene
-    return (f"{style.strip()}. {cam}Scene: {clean_scene(str(shot.get('scene', '')))} "
-            "The main subject is exactly what the scene names, in the foreground with a separate background; "
-            "add no people, characters, mascots or creatures the scene does not mention. Clearly stylised 3D animation, "
-            "never photorealistic, never a photograph. Family-friendly, no gore. "
-            "Absolutely no text, letters, numbers, words, logos or watermarks anywhere, including on screens "
-            "and signs; every object is plain and unbranded. No real famous people or brands. Every character and creature is an original design, never an existing cartoon, film, game or brand character or mascot.")
+    return look.prompt(style or _style(cfg, ""), str(shot.get("scene", "")), str(shot.get("camera") or ""))
 
 
 def _ai_parts(idea: dict, spans: list[tuple[float, float]], cfg: dict, job: Path, seed_shift: int) -> list[Path] | None:
@@ -747,7 +734,7 @@ def remake(short: dict, problems: list[str], cfg: dict, workdir: Path, attempt: 
     """Refurbish a video that failed the quality check: fix the script if needed and use fresh footage."""
     r = short["recipe"]
     idea = r["idea"]
-    if script_problem(problems):
+    if script_problem(problems) and not idea.get("locked"):     # hand-written scripts are already fact-checked: only new pictures
         idea = fix_script(idea, problems, cfg)
     if any(k in str(p) for p in problems for k in ("don't match", "visual_match", "red flag")):
         idea = fix_shots(idea, problems, cfg, _rejected(idea, short))       # new, literal scenes (also means fresh pictures, not the same clips)

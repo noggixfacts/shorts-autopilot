@@ -67,8 +67,8 @@ reels:                      # Gemini/Flow reels made by hand and prepared by Ree
   youtube_daily_limit: 5    # Buffer Essentials (paid since 20 Dec 2026); free plan was 1. Buffer free plan = 1 YouTube post per 24h. Set to 5 on a paid plan: both reels go to YouTube right away
   youtube_kind: story       # (free plan only) which reel gets the one YouTube post: fact|story
   youtube_time_utc: "10:15" # the daily YouTube slot (9:15pm Melbourne in summer), at least 24h after the last one
-label_cartoon_ai: false     # cartoon-style AI pictures (series + standalone) posted without the "made with AI" box;
-                            # pictures are always forced to an animated look; turn on if anything ever looks realistic
+label_cartoon_ai: true      # 22 Dec 2026: on. The new documentary look (src/look.py) can pass for real, and YouTube, TikTok and
+                            # Meta all ask for the AI label on realistic-looking AI pictures
 
 # Where each platform is posted from:
 #   buffer = through your free Buffer account (TikTok, YouTube, Instagram)
@@ -190,14 +190,8 @@ scratch:
   max_pictures: 16
   stock_fallback: false  # never post stock footage: without pictures the video waits for the next run
   two_part_cycle: 3      # standalone days run Part 1, Part 2 (the answer), then a single video; 0 = off
-  art_style: "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field"
-  # Visual looks rotated by topic so the channel never looks template-made (all clearly animated,
-  # never photorealistic, which keeps the cartoon exemption from AI labels).
-  art_styles:
-    - "Cinematic 3D animated film still, dramatic lighting, vivid saturated colour, high detail, shallow depth of field"
-    - "Hand-painted storybook illustration, rich textured brushwork, warm dramatic light, detailed, painterly"
-    - "Stylised graphic-novel illustration, bold ink lines, cinematic shading, moody colour palette"
-    - "Claymation-style 3D scene, handcrafted textures, soft studio lighting, playful and detailed"
+  # The look lives in src/look.py (three cinematic documentary styles, rotated by topic). To override, list styles here:
+  # art_styles: ["..."]
 
 # Daily TikTok-only video (20:11 UTC run): over one minute (TikTok Creator Rewards only pays on
 # those), built around this week's TikTok trends found with Gemini + Google Search.

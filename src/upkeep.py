@@ -61,7 +61,7 @@ def retry_candidate(posts: list[dict], failed: list[dict], now: dt.datetime) -> 
     if tried and now - max(tried) < dt.timedelta(hours=RETRY_GAP_H):
         return None
     for p in sorted(posts, key=_when):
-        if (_live(p) and _id(p, "youtube") in refused and now - _when(p) < dt.timedelta(days=RETRY_DAYS)
+        if (_live(p) and p.get("kind") != "story" and _id(p, "youtube") in refused and now - _when(p) < dt.timedelta(days=RETRY_DAYS)
                 and int(p.get("yt_tries", 0)) < MAX_TRIES):
             return p
     return None
