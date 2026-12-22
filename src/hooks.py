@@ -63,23 +63,52 @@ VIRAL_RULES = """WHAT MAKES THIS GO VIRAL (follow all of it):
   no recap, no moral at the end. Every 2-3 seconds something new must happen on screen.
 - Make it about the viewer: within the first 5 seconds tie the topic to something they do, see or feel in
   their own day, this season or this week ("every time you charge your phone...", "that cold-morning fog
-  on your window..."), so the fact feels personal, not like a textbook."""
+  on your window..."), so the fact feels personal, not like a textbook.
+- LAYERED HOOK: the first picture, the on-screen hook_text and the spoken sentence 1 hit at the same moment and
+  sell the SAME promise from three angles (picture = the most striking frame, already mid-action; text = the
+  claim in a few words; voice = the full line). Most people watch on mute: the hook must work with no sound.
+- PROMISE KEPT: write down to yourself what sentence 1 promises; the payoff must deliver exactly that, and the
+  best item or biggest reveal comes last. A hook the video doesn't pay off makes people swipe and kills reach.
+- SEARCH: say the plain words people would type to find this topic (e.g. "why we yawn") out loud in sentence
+  1 or 2, and use the same words in the title and caption (spoken + on screen + caption).
+- FRESH ANGLE: platforms now hold back look-alike content. Bring one angle a viewer has NOT seen in other
+  videos on this topic, and don't reuse the opening shape of the channel's recent videos.
+- ONE call to action at most, about 2 seconds, tied to a reason (follow for part two / send this to someone
+  who...). Never "like and subscribe".
+- VOICE (brand/brand-profile.md): amazed, never hyped; confident, never smug or preachy; a friend telling you
+  something incredible, never a textbook or a news anchor; suspense from real stakes, never cheap shock.
+- Plain human words. Never use: delve, unleash, unlock, journey, testament, tapestry, realm, game-changer,
+  "in today's world", "let's dive in", "buckle up", "mind-blowing", "it's not X, it's Y" constructions or
+  stacks of three adjectives."""
+
+# Hook mechanisms (from the hook-writer skill, social-media-skills by Frank Heijdenrijk, MIT): generate across
+# several, score, keep one. Truth and pull are pass/fail.
+HOOK_CHOICE = """HOOK SELECTION: before settling sentence 1, privately write 5 different candidate first sentences, each on a
+different mechanism (curiosity gap, contrarian flip, specific number, stakes, in-the-middle-of-the-action,
+question, mistake people make). Score each 0-2 on: gap (a stranger needs the next line), specificity (a real
+number, name or detail), truth (the video pays it off), fit (under 10 words, lands in 2 seconds), pull (read
+cold, you must keep watching). Truth or pull of 0 disqualifies a candidate. Use the winner as sentence 1 and
+put the 4 others in "_hooks_rejected" (they are dropped before filming)."""
 
 JUDGE = """You are the head of a viral short-video writers' room. Several writers drafted the same video.
 Score each draft from 1 to 10 on: stop_power (would the first 2 seconds stop a scroll?), curiosity
 (an open question that holds until a real payoff), retention (would people watch to the very last
 second, or does any line feel like an ending too early?), emotion (awe / surprise / tension felt, not told),
 escalation (each line adds something), payoff (surprising, concrete, satisfying), shareability (a line
-people would send to a friend), loop (ending that invites a rewatch or a comment) and accuracy
-(no doubtful or made-up claims; anything doubtful scores 1-3 here).
+people would send to a friend), loop (ending that invites a rewatch or a comment), promise_kept (the
+payoff delivers exactly what sentence 1 promised; bait scores 1-3), novelty (an angle viewers haven't
+already seen in a hundred other videos on this topic) and accuracy (no doubtful or made-up claims;
+anything doubtful scores 1-3 here).
 {lessons}
-Pick the draft most likely to be watched to the end and shared. Accuracy below 6 disqualifies a draft.
+Pick the draft most likely to be watched to the end and shared. Accuracy below 6 or promise_kept below 5
+disqualifies a draft.
 
 Drafts:
 {drafts}
 
 Return JSON: {{"scores": [{{"draft": 1, "stop_power": 0, "curiosity": 0, "emotion": 0, "escalation": 0,
-"payoff": 0, "shareability": 0, "loop": 0, "retention": 0, "accuracy": 0}}], "winner": <draft number>,
+"payoff": 0, "shareability": 0, "loop": 0, "retention": 0, "promise_kept": 0, "novelty": 0, "accuracy": 0}}],
+"winner": <draft number>,
 "why": "<one sentence>", "improve": ["<up to 3 specific fixes for the winner>"]}}"""
 
 ANGLES = [

@@ -174,7 +174,10 @@ Check and fix:
 7. hook_text: max 6 punchy words. title: max 60 characters, main keyword first.
 8. If the draft has "_improve" notes from the writers' room judge, apply them (without breaking 1-7),
    and leave the "_improve" key out of your answer.
-Return JSON only, with the same keys and format as the draft.
+9. """ + hooks.HOOK_CHOICE + """
+   Keep a strong existing sentence 1 if it wins; if a candidate beats it, rewrite sentence 1 (and its shots)
+   and make sure the rest of the script still pays off the new promise.
+Return JSON only, with the same keys and format as the draft (plus "_hooks_rejected").
 Draft:
 {draft}"""
 
@@ -201,6 +204,9 @@ def _review(idea: dict, cfg: dict, length: str = "70-100") -> dict:
     try:
         better = llm.ask_json(REVIEW.format(draft=json.dumps(idea, ensure_ascii=False)), cfg)
         better.pop("_improve", None)
+        rejected = better.pop("_hooks_rejected", None)
+        if rejected:
+            log(f"Hook candidates passed over: {[str(h)[:60] for h in rejected][:4]}")
         sents = [s for s in better.get("sentences", []) if str(s.get("text", "")).strip()]
         words = sum(len(str(s["text"]).split()) for s in sents)
         lo, hi = (int(x) for x in length.split("-"))

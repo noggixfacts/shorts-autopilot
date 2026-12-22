@@ -94,6 +94,7 @@ Return JSON with:
 - "title": max 70 characters, a scroll-stopping hook built on the story's most surprising concrete detail{f', ending with " (Part {part})"' if part else ''}. No clickbait the video does not deliver.
 - "caption": 1-2 short sentences that tease the story without spoiling it. If the story contains a real-world fact or safety tip, include it plainly and accurately. {'End with: Part ' + str(int(part) + 1) + ' tomorrow.' if part else ''}
 - "hashtags": {{"youtube": [...], "tiktok": [...], "instagram": [...], "facebook": [...]}}, 3-5 tags each without "#", search-style and specific to this story (youtube includes "shorts"; tiktok includes "storytime").
+Plain human words, at most 1 emoji, no "you won't believe", "mind-blowing", "delve" or "buckle up".
 """
     try:
         d = llm.ask_json(prompt, cfg, temperature=0.7)
@@ -122,6 +123,8 @@ Return JSON with:
   that invites a comment.
 - "hashtags": {{"youtube": [...], "tiktok": [...], "instagram": [...], "facebook": [...]}}, 3-5 tags each without "#",
   search-style and specific to this fact (youtube includes "shorts"; tiktok includes "learnontiktok" or "sciencetok").
+Put the words people would search for this fact in the first 80 characters of the title and caption. Plain human
+words, at most 1 emoji, no "you won't believe", "mind-blowing", "delve" or "buckle up".
 """
     try:
         d = llm.ask_json(prompt, cfg, temperature=0.7)

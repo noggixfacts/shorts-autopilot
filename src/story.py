@@ -59,6 +59,8 @@ Rules (these follow how the most-followed short-form series are written):
   quoted line from another character or the radio. No filler, no scenery chatter.
 - Exactly one real, well-established science fact, explained simply inside the story, never as a lecture.
 - Make viewers care: one honest feeling from the hero and one small warm or funny companion moment.
+- Anchor it in specifics: one concrete sensory detail per beat (the smell of salt, the cold of the radio's
+  metal, a sound) makes it feel real; one real detail beats ten adjectives. One emotional goal per episode.
 - CLIFFHANGER: the second-to-last sentence is the cliffhanger from the planned beat (reveal, threat,
   revelation or decision), cut ONE beat before the answer, short and punchy (under 10 words), and it
   must spell out what makes it shocking (e.g. "Fresh footprints outside. Not mine." rather than just
@@ -542,6 +544,7 @@ def make(cfg: dict, state: State, workdir: Path) -> dict:
     else:
         ep = writers.best_of(prompt, cfg, _illustrated, label="episode")
     ep.pop("_improve", None)
+    ep.pop("_hooks_rejected", None)
     log(f"Story: {b['title']} episode {n}: {ep.get('episode_title', '')}")
     if workdir is None:          # script only (practice "scripttest" mode)
         return {"n": n, "ep": ep}

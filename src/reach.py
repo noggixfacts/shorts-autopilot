@@ -136,6 +136,11 @@ RESEARCH (real data, use it):
 
 RULES
 - Everything must be true to what the video says. No clickbait the video does not pay off. English.
+- Pick ONE primary search phrase (how people actually type it, ideally one the voiceover says out loud) and put
+  it in the first 80 characters of every caption and in the title: spoken + on screen + caption is what the
+  platforms' search ranks.
+- Sound like a person: plain words, at most 1 emoji per caption, no "you won't believe", "mind-blowing",
+  "delve", "unleash", "journey", "buckle up", "it's not X, it's Y", no stacks of three adjectives.
 - "title" (YouTube, max 70 chars): put the strongest real search phrase in the first 40 characters, plus a
   curiosity gap{', ending with " (Part ' + str(part) + ')"' if story and part else ''}.
 - "captions" per platform, written for that platform:

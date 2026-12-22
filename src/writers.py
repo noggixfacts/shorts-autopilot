@@ -91,9 +91,11 @@ def _best_of(prompt: str, cfg: dict, valid, label: str = "script", temperature: 
             j = j[0] if j and isinstance(j[0], dict) else {}
         win = int(j.get("winner", 1)) - 1
         scores = j.get("scores") or []
-        acc = next((s.get("accuracy") for s in scores if int(s.get("draft", 0)) == win + 1), 10)
-        if not 0 <= win < len(drafts) or (acc is not None and float(acc) < 6):
-            ok = [i for i, s in enumerate(scores) if float(s.get("accuracy", 10) or 10) >= 6 and i < len(drafts)]
+        def _fit(s: dict) -> bool:        # accuracy and a kept hook promise are pass/fail
+            return float(s.get("accuracy", 10) or 10) >= 6 and float(s.get("promise_kept", 10) or 10) >= 5
+        won = next((s for s in scores if isinstance(s, dict) and int(s.get("draft", 0)) == win + 1), {})
+        if not 0 <= win < len(drafts) or not _fit(won):
+            ok = [i for i, s in enumerate(scores) if isinstance(s, dict) and _fit(s) and i < len(drafts)]
             win = ok[0] if ok else 0
         name, best = drafts[win]
         total = {int(s.get("draft", 0)): sum(float(v) for k, v in s.items() if k != "draft" and isinstance(v, (int, float)))

@@ -130,7 +130,7 @@ def write(cfg: dict, state: State) -> dict:
     avoid = "\n".join(f"- {t}" for t in state.recent_topics()) or "- (none yet)"
     prompt = SCRIPT.format(
         channel=ch.get("name", "our channel"), niche=ch["niche"], audience=ch["audience"],
-        language=ch["language"], trends=trend_text, avoid=avoid, hooks=hooks.prompt_list(),
+        language=ch["language"], trends=trend_text, avoid=avoid, hooks=hooks.prompt_list() + "\n" + hooks.HOOK_CHOICE,
         viral=hooks.VIRAL_RULES, lessons=writers.lessons(cfg))
     from . import topicq
     queued = topicq.next("tiktok", state)        # approved ideas first (ideas/queue.yaml)
@@ -143,6 +143,7 @@ def write(cfg: dict, state: State) -> dict:
             break
         log(f"TikTok script too short ({_words(idea)} words); writing again")
     idea.pop("_improve", None)
+    idea.pop("_hooks_rejected", None)
     try:
         fc = llm.ask_json(CHECK.format(script=json.dumps(idea, ensure_ascii=False)), cfg, temperature=0.1,
                           task="check")
