@@ -955,526 +955,406 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-21T21:28",
-    "mode": "tiktok",
-    "dry_run": false,
+    "time": "2026-12-22T00:56",
+    "mode": "scripttest",
+    "dry_run": true,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-21 21:22 UTC",
-      "• Why Time Flies Faster As You Get Older (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261221-2112-why-time-flies-faster-as-you-age-tiktok-r2.mp4",
-      "Paid pictures today: Cloudflare ~72,000 neurons (~$0.68), Pollinations ~$0.25"
-    ],
-    "insights": [
-      "facebook: 19 posts, reactions 15, comments 0, engagementRate 7.69, impressions 2978, reach 2675, shares 0, clicks 0",
-      "instagram: 25 posts, reactions 24, comments 2, engagementRate 97.23, views 2065, shares 2, saves 5, totalTimeWatched 405.67, averageTimeWatched 277.98, reach 1829",
-      "tiktok: 36 posts, reactions 123, comments 4, engagementRate 124.28, views 6784, shares 0, reach 5713, totalTimeWatched 976.54, averageTimeWatched 250.21",
-      "youtube: 20 posts, reactions 27, comments 0, engagementRate 46.24, views 1748",
-      "top: youtube 864 views - In 1957, one student calculated that reality splits every se",
-      "top: tiktok 554 views - How a small anchor actually stops a 200,000-ton cargo ship. ",
-      "top: tiktok 534 views - Shooting stars look peaceful, but physics calls them a 130,0",
-      "top: tiktok 517 views - In 1833, seventy thousand meteors fell every hour. Today, th",
-      "top: tiktok 455 views - Strasbourg's 1518 'cure' was to let them dance even more. Co",
-      "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
-      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
-      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
-      "NOT PUBLISHED: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
+      "EPISODE: {\"n\": 6, \"ep\": {\"episode_title\": \"The Bell from the Deep\", \"sol\": 6, \"hook_text\": \"The sea returned a ghost ship.\", \"sentences\": [{\"text\": \"The sea just gave back a bell from a ship that vanished.\", \"shots\": [{\"words\": \"The sea just gave back\", \"scene\": \"Ivy, in her yellow raincoat, struggles to pull a heavy, barnacle-encrusted brass bell out of a wet crevice in the rocks.\", \"camera\": \"medium\", \"characters\": [\"ivy\"], \"fx\": [\"storm\"]}, {\"words\": \"a bell from a ship that vanished.\", \"scene\": \"The heavy bronze bell sits on the wet sand, moonlight reflecting off its salt-corroded surface.\", \"camera\": \"close-up\", \"characters\": [], \"fx\": []}]}, {\"text\": \"At 3:07 a.m., the lowest tide of the year reveals a rusted shape wedged in the jagged rocks near the jetty.\", \"shots\": [{\"words\": \"At 3:07 a.m., the lowest tide of the year\", \"scene\": \"An extreme wide shot of the lighthouse on the cliff at night, with the tide receded further than ever, exposing sharp, black reefs.\", \"camera\": \"extreme wide\", \"characters\": [], \"fx\": [\"stars\"]}, {\"words\": \"reveals a rusted shape wedged in the jagged rocks near the jetty.\", \"scene\": \"Ivy shines a flashlight onto a metallic object half-buried in seaweed and mud.\", \"camera\": \"low angle\", \"characters\": [\"ivy\"], \"fx\": []}]}, {\"text\": \"Every night, my own future voice on the radio warns me of things that haven't happened yet, but this relic is a ghost from the past.\", \"shots\": [{\"words\": \"Every night, my own future voice on the radio warns me\", \"scene\": \"Ivy stands by the brass shortwave radio in the cottage, looking at the glowing dial with a mix of fear and curiosity.\", \"camera\": \"medium\", \"characters\": [\"ivy\"], \"fx\": [\"flicker\"]}, {\"words\": \"of things that haven't happened yet, but this relic is a ghost from the past.\", \"scene\": \"Ivy's hands, wearing wet rubber boots nearby, reach down to touch the cold, pitted metal of the bell.\", \"camera\": \"close-up\", \"characters\": [\"ivy\"], \"fx\": []}]}, {\"text\": \"Callum kneels in the wet sand, his hands trembling as he wipes salt from the name engraved on the side: Halcyon.\", \"shots\": [{\"words\": \"Callum kneels in the wet sand, his hands trembling\", \"scene\": \"Callum, in his dark green fishing jacket, drops to his knees on the beach, his weathered face pale in the moonlight.\", \"camera\": \"medium\", \"characters\": [\"callum\"], \"fx\": []}, {\"words\": \"as he wipes salt from the name engraved on the side: Halcyon.\", \"scene\": \"A close-up of Callum’s rough hand rubbing away grime to reveal the raised letters of the ship's name on the bronze.\", \"camera\": \"insert\", \"characters\": [\"callum\"], \"fx\": []}]}, {\"text\": \"\\\"My father was on that boat,\\\" he whispers, his voice cracking against the rising wind.\", \"shots\": [{\"words\": \"\\\"My father was on that boat,\\\" he whispers,\", \"scene\": \"Callum looks up at Ivy, his eyes shining with unshed tears, wind whipping his beard.\", \"camera\": \"close-up\", \"characters\": [\"callum\"], \"fx\": [\"storm\"]}, {\"words\": \"his voice cracking against the rising wind.\", \"scene\": \"The ocean waves crash violently against the cliffs in the background as the wind picks up speed.\", \"camera\": \"wide\", \"characters\": [], \"fx\": [\"storm\"]}]}, {\"text\": \"Tides happen because the Moon’s gravity pulls on the Earth’s oceans, dragging secrets out from the deep.\", \"shots\": [{\"words\": \"Tides happen because the Moon’s gravity pulls on the Earth’s oceans,\", \"scene\": \"A top-down shot of the dark, swirling ocean water being pulled away from the shore by an unseen force.\", \"camera\": \"top-down\", \"characters\": [], \"fx\": []}, {\"words\": \"dragging secrets out from the deep.\", \"scene\": \"Ivy pulls a salt-stained, waterproof leather pouch out from inside the hollow of the bell.\", \"camera\": \"close-up\", \"characters\": [\"ivy\"], \"fx\": []}]}, {\"text\": \"Inside the bell, I find torn pages from my grandfather Tomas’s log, preserved for forty years.\", \"shots\": [{\"words\": \"Inside the bell, I find torn pages from my grandfather Tomas’s log,\", \"scene\": \"Ivy carefully unfolds yellowed, damp paper pages that are covered in frantic, handwritten scribbles.\", \"camera\": \"close-up\", \"characters\": [\"ivy\"], \"fx\": []}, {\"words\": \"preserved for forty years.\", \"scene\": \"Ivy looks down at the pages, her copper hair blowing across her face as she tries to read by flashlight.\", \"camera\": \"medium\", \"characters\": [\"ivy\"], \"fx\": [\"flicker\"]}]}, {\"text\": \"Morse arches his back, his amber eyes fixed on the darkening horizon as the air turns freezing.\", \"shots\": [{\"words\": \"Morse arches his back, his amber eyes fixed on the darkening horizon\", \"scene\": \"Morse the tuxedo cat stands on a high rock, his fur standing on end as he stares out at a massive wall of fog.\", \"camera\": \"medium\", \"characters\": [\"morse\"], \"fx\": [\"storm\"]}, {\"words\": \"as the air turns freezing.\", \"scene\": \"Frost rapidly forms on the surface of a nearby rock pool, the water turning to ice.\", \"camera\": \"close-up\", \"characters\": [], \"fx\": []}]}, {\"text\": \"The log proves Tomas was the last person to speak to the Halcyon before it disappeared.\", \"shots\": [{\"words\": \"The log proves Tomas was the last person to speak to the Halcyon\", \"scene\": \"A vintage photograph of Tomas in his navy coat, standing proudly next to the radio Ivy now uses.\", \"camera\": \"insert\", \"characters\": [\"tomas\"], \"fx\": []}, {\"words\": \"before it disappeared.\", \"scene\": \"Ivy looks at Callum, who is standing up, both of them dwarfed by the massive lighthouse tower.\", \"camera\": \"wide\", \"characters\": [\"ivy\", \"callum\"], \"fx\": []}]}, {\"text\": \"But the dates on these pages are for tomorrow, forty years ago.\", \"shots\": [{\"words\": \"But the dates on these pages are for tomorrow,\", \"scene\": \"Ivy points at the top of the log page, her finger trembling as she shows the date to Callum.\", \"camera\": \"close-up\", \"characters\": [\"ivy\"], \"fx\": []}, {\"words\": \"forty years ago.\", \"scene\": \"An extreme close-up of Ivy’s green eyes widening in realization and terror.\", \"camera\": \"extreme close-up\", \"characters\": [\"ivy\"], \"fx\": []}]}, {\"text\": \"The exact same storm that sank them is hitting us in three hours.\", \"shots\": [{\"words\": \"The exact same storm that sank them is hitting us in three hours.\", \"scene\": \"A massive, unnatural lightning bolt strikes the ocean surface in the distance, illuminating a wall of black clouds.\", \"camera\": \"extreme wide\", \"characters\": [], \"fx\": [\"storm\", \"flicker\"]}]}, {\"text\": \"Follow for part 7.\", \"shots\": [{\"words\": \"Follow for part 7.\", \"scene\": \"Ivy grabs her radio and starts running toward the lighthouse stairs, Morse sprinting ahead of her.\", \"camera\": \"medium\", \"characters\": [\"ivy\", \"morse\"], \"fx\": [\"storm\"]}]}], \"fact\": \"Tides happen because the Moon's gravity pulls on Earth's oceans.\", \"recap\": \"Ivy finds the bell of the long-lost ship Halcyon at low tide, revealing that Callum's father was on board. She discovers her grandfather's log pages hidden in the bell, dated for tomorrow forty years ago, warning that the same fatal storm is returning.\", \"title\": \"The storm is repeating itself\", \"caption\": \"The dates on the 40-year-old log are for tomorrow. The same storm is coming back for the lighthouse. Would you stay or run?\", \"hashtags\": [\"lighthouse\", \"ghostship\", \"timeloop\"], \"platform_hashtags\": {\"tiktok\": [\"storytime\", \"mysterytok\", \"oceansecrets\", \"spookystory\"], \"youtube\": [\"shortfilm\", \"scifi\"], \"instagram\": [\"mysteryseries\", \"oceanlife\", \"noggix\", \"ghoststories\"]}}}",
+      "TWO-PARTER: null",
+      "TIKTOK failed: All AI providers failed. groq/qwen/qwen3.8-27b: bad response Unterminated string starting at: line 234 column 22 (char 8285) | openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retr | github/openai/gpt-4o-mini: bad response Expecting value: line 1 column 1 (char 0) | cloudflare/@cf/openai/gpt-oss-120b: bad response Expecting value: line 1 column 1 (char 0)"
     ],
     "log": [
-      "[20:47:40] Topic queue: used \"Why the year seems to fly by faster as you get older\"",
-      "[20:49:25] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Expecting property name enclosed in double quotes: line 222 column 7 (char 6703))",
-      "[20:49:56] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[20:49:56] Writers' room: only gemini answered; using its TikTok",
-      "[20:50:16] TikTok fact-check: ok ",
-      "[20:50:16] TikTok video: Why Time Flies Faster As You Get Older (trend: Seasonal reflection and psychology of time perception, 192 words)",
-      "[20:50:16] Laptop: switched off in config.yaml; everything is made in the cloud",
-      "[20:50:36] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[20:50:45] Gemini voice read its cues aloud (slow); using the standard voice",
-      "[20:50:45] Voice: standard voice en-US-ChristopherNeural",
-      "[20:50:58] Voice pauses tightened: 17 cut, 10.4s shorter",
-      "[20:52:28] Pollinations zimage: today's spending cap reached",
-      "[20:52:35] Pollinations zimage: today's spending cap reached",
-      "[20:52:35] Pollinations flux: today's spending cap reached",
-      "[20:52:47] Depth model loaded",
-      "[20:54:47] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[20:55:56] Music: wonder (The script explores the fascinating scientific mechanism behind time perception with a sense of awe, nostalgic discovery, and an inspiring psychological solution.)",
-      "[20:58:54] Speech check: 3.0 words/s (end 3.3), 1 missing, 0 extra words",
-      "[20:59:57] AI review: {'hook': 8, 'visual_match': 5, 'polish': 9, 'accuracy': 10} verdict=hold problems=[\"pictures don't match: 'KNOW THE EXACT' shows A boy sitting alone on a rock looking at the ocean at night.; 'MOST PEOPLE BLAME' shows A boy looking out of a rainy window at a city at dusk.\", 'The character in frame 12 is too similar to a copyrighted Disney character.', 'Several frames (8, 14, 15, 16) show imagery that does not match the specific nouns in the captions (stopwatch, efficiency, folders).', \"The use of a generic crowd in frames 15 and 16 is a red flag as it doesn't illustrate th",
-      "[20:59:57] Quality check FAILED: Why Time Flies Faster As You Get Older -> [\"AI review red flag (visual_match): frame 12: character is a recognizable lookalike of Ralph from Disney's Wreck-It Ralph; frame 15: extra crowd of people that the words 'folders' do not call for; frame 16: extra crowd of people that the words do not call for\", \"AI review: visual_match 5/10 (pictures don't match: 'KNOW THE EXACT' shows A boy sitting alone on a rock looking at the ocean at night.; 'MOST PEOPLE BLAME' shows A boy looking out of a rainy window at a city at dusk.; The character in frame 12 is too similar t",
-      "[20:59:57] Repairing 'Why Time Flies Faster As You Get Older' (attempt 1): [\"AI review red flag (visual_match): frame 12: character is a recognizable lookalike of Ralph from Disney's Wreck-It Ralph; frame 15: extra crowd of people that the words 'folders' do not call for; frame 16: extra crowd of people that the words do not call for\", \"AI review: visual_match 5/10 (pictures don't match: 'KNOW THE EXACT' shows A boy sitting alone on a rock looking at the ocean at night.; 'MOST PEOPLE BLAME' shows A boy looking out of a rainy window at a city at dusk.; The character in frame 12 is too similar t",
-      "[21:03:37] 8 rejected shot scenes rewritten",
-      "[21:03:57] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[21:04:06] Gemini voice read its cues aloud (slow); using the standard voice",
-      "[21:04:06] Voice: standard voice en-US-ChristopherNeural",
-      "[21:04:08] Voice pauses tightened: 17 cut, 10.4s shorter",
-      "[21:04:08] Pollinations zimage: today's spending cap reached",
-      "[21:04:08] Pollinations flux: today's spending cap reached",
-      "[21:04:12] Pollinations zimage: today's spending cap reached",
-      "[21:04:12] Pollinations flux: today's spending cap reached",
-      "[21:04:15] Pollinations zimage: today's spending cap reached",
-      "[21:04:15] Pollinations flux: today's spending cap reached",
-      "[21:04:19] Pollinations zimage: today's spending cap reached",
-      "[21:04:19] Pollinations flux: today's spending cap reached",
-      "[21:04:23] Pollinations zimage: today's spending cap reached",
-      "[21:04:23] Pollinations flux: today's spending cap reached",
-      "[21:04:26] Pollinations zimage: today's spending cap reached",
-      "[21:04:26] Pollinations flux: today's spending cap reached",
-      "[21:04:30] Pollinations zimage: today's spending cap reached",
-      "[21:04:30] Pollinations flux: today's spending cap reached",
-      "[21:04:34] Pollinations zimage: today's spending cap reached",
-      "[21:04:34] Pollinations flux: today's spending cap reached",
-      "[21:04:38] Pollinations zimage: today's spending cap reached",
-      "[21:04:38] Pollinations flux: today's spending cap reached",
-      "[21:04:40] Pollinations zimage: today's spending cap reached",
-      "[21:04:40] Pollinations flux: today's spending cap reached",
-      "[21:04:45] Pollinations zimage: today's spending cap reached",
-      "[21:04:45] Pollinations flux: today's spending cap reached",
-      "[21:04:48] Pollinations zimage: today's spending cap reached",
-      "[21:04:48] Pollinations flux: today's spending cap reached",
-      "[21:04:51] Pollinations zimage: today's spending cap reached",
-      "[21:04:51] Pollinations flux: today's spending cap reached",
-      "[21:04:55] Pollinations zimage: today's spending cap reached",
-      "[21:04:55] Pollinations flux: today's spending cap reached",
-      "[21:04:59] Pollinations zimage: today's spending cap reached",
-      "[21:04:59] Pollinations flux: today's spending cap reached",
-      "[21:05:02] Pollinations zimage: today's spending cap reached",
-      "[21:05:02] Pollinations flux: today's spending cap reached",
-      "[21:05:06] Pollinations zimage: today's spending cap reached",
-      "[21:05:06] Pollinations flux: today's spending cap reached",
-      "[21:05:09] Pollinations zimage: today's spending cap reached",
-      "[21:05:09] Pollinations flux: today's spending cap reached",
-      "[21:05:15] Pollinations zimage: today's spending cap reached",
-      "[21:05:15] Pollinations flux: today's spending cap reached",
-      "[21:05:20] Pollinations zimage: today's spending cap reached",
-      "[21:05:20] Pollinations flux: today's spending cap reached",
-      "[21:05:25] Pollinations zimage: today's spending cap reached",
-      "[21:05:25] Pollinations flux: today's spending cap reached",
-      "[21:05:30] Pollinations zimage: today's spending cap reached",
-      "[21:05:30] Pollinations flux: today's spending cap reached",
-      "[21:07:37] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[21:07:49] Music: wonder (The script explores the fascinating neuroscience of memory and time perception with a sense of awe, curiosity, and revelation.)",
-      "[21:10:46] Speech check: 3.0 words/s (end 3.3), 1 missing, 0 extra words",
-      "[21:11:23] AI review minor flags (not blocking): frame 7: visual mismatch - shows neurons/fibers when text says 'stopwatch'; frame 14: visual mismatch - shows coffee mugs when text says 'folders'; frame 15: visual mismatch - shows coffee mugs when text says 'looking'",
-      "[21:11:23] AI review: {'hook': 7, 'visual_match': 4, 'polish': 5, 'accuracy': 6} verdict=hold problems=[\"pictures don't match: 'KNOW THE EXACT' shows A person sitting on a rock looking out at a sunset over the ocean.; 'TO CHILDHOOD SUMMERS' shows A scenic landscape of rolling hills and mountains with dramatic sunbeams breaking through clouds.\", \"Major visual mismatches: Frame 14 and 15 show coffee mugs while the script discusses 'folders'. Frame 7 shows neural fibers while the script says 'stopwatch'.\", \"AI artifacts: Frame 11 contains distorted, 'melted' faces in the background crowd.\", 'The ",
-      "[21:11:23] Quality check FAILED: Why Time Flies Faster As You Get Older -> ['AI review red flag (visual_match): frame 11: AI artifacts - background people have melted, distorted faces', \"AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'KNOW THE EXACT' shows A person sitting on a rock looking out at a sunset over the ocean.; 'TO CHILDHOOD SUMMERS' shows A scenic landscape of rolling hills and mountains with dramatic sunbeams breaking through clouds.; Major visual mismatches: Frame 14 and 15 show coffee mugs while the script discusses 'folders'. Frame 7 shows neural fibers while",
-      "[21:11:23] Repairing 'Why Time Flies Faster As You Get Older' (attempt 2): ['AI review red flag (visual_match): frame 11: AI artifacts - background people have melted, distorted faces', \"AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'KNOW THE EXACT' shows A person sitting on a rock looking out at a sunset over the ocean.; 'TO CHILDHOOD SUMMERS' shows A scenic landscape of rolling hills and mountains with dramatic sunbeams breaking through clouds.; Major visual mismatches: Frame 14 and 15 show coffee mugs while the script discusses 'folders'. Frame 7 shows neural fibers while",
-      "[21:12:14] 11 rejected shot scenes rewritten",
-      "[21:12:46] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[21:12:56] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[21:12:57] Gemini voice: word timings matched 99% of the script",
-      "[21:12:57] Voice pace evened: last quarter 2.8 -> 2.6 words/s (opening 2.5)",
-      "[21:12:57] Voice pauses tightened: 5 cut, 1.0s shorter",
-      "[21:12:57] Pollinations zimage: today's spending cap reached",
-      "[21:12:57] Pollinations flux: today's spending cap reached",
-      "[21:13:03] Pollinations zimage: today's spending cap reached",
-      "[21:13:03] Pollinations flux: today's spending cap reached",
-      "[21:13:06] Pollinations zimage: today's spending cap reached",
-      "[21:13:06] Pollinations flux: today's spending cap reached",
-      "[21:13:10] Pollinations zimage: today's spending cap reached",
-      "[21:13:10] Pollinations flux: today's spending cap reached",
-      "[21:13:15] Pollinations zimage: today's spending cap reached",
-      "[21:13:15] Pollinations flux: today's spending cap reached",
-      "[21:13:18] Pollinations zimage: today's spending cap reached",
-      "[21:13:18] Pollinations flux: today's spending cap reached",
-      "[21:13:22] Pollinations zimage: today's spending cap reached",
-      "[21:13:22] Pollinations flux: today's spending cap reached",
-      "[21:13:26] Pollinations zimage: today's spending cap reached",
-      "[21:13:26] Pollinations flux: today's spending cap reached",
-      "[21:13:30] Pollinations zimage: today's spending cap reached",
-      "[21:13:30] Pollinations flux: today's spending cap reached",
-      "[21:13:34] Pollinations zimage: today's spending cap reached",
-      "[21:13:34] Pollinations flux: today's spending cap reached",
-      "[21:13:41] Pollinations zimage: today's spending cap reached",
-      "[21:13:41] Pollinations flux: today's spending cap reached",
-      "[21:13:45] Pollinations zimage: today's spending cap reached",
-      "[21:13:45] Pollinations flux: today's spending cap reached",
-      "[21:13:48] Pollinations zimage: today's spending cap reached",
-      "[21:13:48] Pollinations flux: today's spending cap reached",
-      "[21:13:52] Pollinations zimage: today's spending cap reached",
-      "[21:13:52] Pollinations flux: today's spending cap reached",
-      "[21:13:56] Pollinations zimage: today's spending cap reached",
-      "[21:13:56] Pollinations flux: today's spending cap reached",
-      "[21:14:00] Pollinations zimage: today's spending cap reached",
-      "[21:14:00] Pollinations flux: today's spending cap reached",
-      "[21:14:04] Pollinations zimage: today's spending cap reached",
-      "[21:14:04] Pollinations flux: today's spending cap reached",
-      "[21:14:07] Pollinations zimage: today's spending cap reached",
-      "[21:14:07] Pollinations flux: today's spending cap reached",
-      "[21:14:10] Pollinations zimage: today's spending cap reached",
-      "[21:14:10] Pollinations flux: today's spending cap reached",
-      "[21:14:14] Pollinations zimage: today's spending cap reached",
-      "[21:14:14] Pollinations flux: today's spending cap reached",
-      "[21:14:18] Pollinations zimage: today's spending cap reached",
-      "[21:14:18] Pollinations flux: today's spending cap reached",
-      "[21:14:22] Pollinations zimage: today's spending cap reached",
-      "[21:14:22] Pollinations flux: today's spending cap reached",
-      "[21:16:35] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[21:16:47] Music: wonder (The script explores the fascinating neuroscience of time perception with a sense of awe, nostalgia, and personal discovery.)",
-      "[21:20:12] Speech check: 2.5 words/s (end 2.6), 2 missing, 0 extra words",
-      "[21:22:41] AI review minor flags (not blocking): frame 20: garbled letters on the background signs (e.g., 'ODAE...'); frame 1: inconsistent captioning style with extra text in a black box",
-      "[21:22:41] AI review: {'hook': 8, 'visual_match': 7, 'polish': 6, 'accuracy': 9} verdict=hold problems=['The first frame has inconsistent text styles which looks unprofessional.', 'Frame 20 contains garbled AI-generated text on the background signs.', \"Frame 4 is a generic image of a tree that doesn't specifically relate to the narration.\"]",
-      "[21:22:41] Quality check passed: Why Time Flies Faster As You Get Older",
-      "[21:25:06] 20261221-2112-why-time-flies-faster-as-you-age-tiktok-r2.mp4: 59 MB is too big to host; re-encoded at 4374 kbps",
-      "[21:25:10] Hosting 20261221-2112-why-time-flies-faster-as-you-age-tiktok-r2.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
-      "[21:28:13] 20261221-2112-why-time-flies-faster-as-you-age-tiktok-r2.mp4: 42 MB is too big to host; re-encoded at 2863 kbps",
-      "[21:28:30] Posting: Why Time Flies Faster As You Get Older",
-      "[21:28:30] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[21:28:41]   tiktok: posted (6b2999ff365ff227253f60d0)",
-      "[21:28:41] Shorts Autopilot run 2026-12-21 21:22 UTC\n• Why Time Flies Faster As You Get Older (tiktok)\n  posted: tiktok\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261221-2112-why-time-flies-faster-as-you-age-tiktok-r2.mp4\nPaid pictures today: Cloudflare ~72,000 neurons (~$0.68), Pollinations ~$0.25",
-      "[21:28:43] Insights: 100 posts tracked; views by platform {'instagram': 2065.0, 'tiktok': 6784.0, 'facebook': 0, 'youtube': 1748.0}; YouTube {'subscribers': 9, 'views': 1729, 'videos': 19}",
-      "[21:28:43] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[21:28:43] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[21:28:43] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[21:28:43] NOT PUBLISHED by Buffer: youtube 2026-12-18T02:26 He used a secret name. How does he know it? 😱 -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
+      "[00:11:17] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
+      "[00:11:27] Writers' room: 2 episode drafts (gemini, groq); judge picked gemini (scores {1: 81.0, 2: 64.0}): Draft 1 uses a much more evocative hook and builds a cohesive atmosphere that mirrors our previous high-performing historical mystery videos.",
+      "[00:11:27] Story: Signal from Tomorrow episode 6: The Bell from the Deep",
+      "[00:11:30] Wikipedia top articles unavailable: 'items'",
+      "[00:11:30] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[00:11:32] Reddit explainlikeimfive unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[00:11:32] Reddit NoStupidQuestions unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[00:11:32] Reddit popular unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[00:11:32] Free trend signals: google_trends_today 30, news_headlines_today 20, science_news_today 15, technology_news_today 15, season_and_calendar 5",
+      "[00:12:46] Gemini daily quota used up on the first key; switching to the backup key",
+      "[00:14:00] Gemini daily quota used up; using the other AI providers for the rest of this run",
+      "[00:14:00] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
+      "[00:15:15] AI answer from gemma",
+      "[00:15:15] Trends on YouTube Shorts (today's real trend data): ['The Christmas Eve Supermoon', \"NASA's Dragonfly Mission to Titan\", 'Willard the Giant Triceratops', \"The Spotted Lanternfly's 'Butt Flicker'\", 'The Engineering of the Card-Sized Android Phone', \"Breaking Down 'Forever Chemicals' with UV Light\", \"The Mystery of the Universe's First Stars\", 'The 32-Year Hinge: iPhone Duo Durability']",
+      "[00:15:15] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[00:16:47] AI answer from gemma",
+      "[00:16:47] Trends on TikTok (today's real trend data): ['Willard the Giant Triceratops', \"NASA's Dragonfly Mission to Titan\", 'The Christmas Eve Supermoon', \"The Spotted Lanternfly's 'Butt Flicker'\", \"Breaking Down 'Forever Chemicals' with UV Light\", \"The Universe's First Stars\", \"AI Agents' Virtual Wedding\", 'The Card-Sized Android Phone']",
+      "[00:16:47] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[00:17:56] AI answer from gemma",
+      "[00:17:56] Trends on Instagram Reels (today's real trend data): ['Willard the Giant Triceratops', 'The Christmas Eve Supermoon', \"NASA's Dragonfly Mission to Titan\", \"The 'Butt Flicker' of Spotted Lanternflies\", \"AI Agents' Virtual Wedding\", \"The Universe's First Stars\", 'The Card-Sized Android Phone', 'The Legacy of Alexander the Great']",
+      "[00:20:02] AI answer from gemma",
+      "[00:20:02] Cross-platform picks: The Christmas Eve Supermoon (YT 10/TT 9/IG 9); Breaking 'Forever Chemicals' with UV Light (YT 8/TT 9/IG 8); The Engineering of the Card-Sized Phone (YT 9/TT 8/IG 10); The Physics of Winter Warmth (YT 8/TT 8/IG 8); AI Agents' Emergent Social Behavior (YT 9/TT 10/IG 8); Willard the Giant Triceratops (YT 9/TT 9/IG 7)",
+      "[00:20:12] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Expecting property name enclosed in double quotes: line 267 column 11 (char 8095))",
+      "[00:20:43] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
+      "[00:23:20] Writers' room: only gemma answered; using its two-part",
+      "[00:25:53] AI answer from groq",
+      "[00:25:53] Fact-check of 'Christmas Eve Supermoon': reject ['There is no full moon (supermoon) on December 24, 2026; the closest full moon that year is on December 12 and it is not a supermoon.', 'The claim that this will be the closest lunar approach in 240 years is false; the most recent record‑close perigee was in 1946 and more recent supermoons (e.g., May 2023) were not 240‑year extremes.', 'Perigee‑full‑moon alignments (supermoons) occur several times per year and are not a \"rare glitch in orbital geometry\" nor a once‑in‑two‑centuries event.', 'Phrases like \"physics of the sky will shift\"",
+      "[00:26:13] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Expecting ',' delimiter: line 200 column 18 (char 6191))",
+      "[00:26:44] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
+      "[00:29:36] Writers' room: only gemma answered; using its two-part",
+      "[00:30:29] AI answer from gemma",
+      "[00:30:29] Fact-check of 'AI Agents' Emergent Social Behavior': reject [\"The core claim that AI agents 'got married' in a scientific simulation as an emergent behavior to optimize resource sharing is not a documented factual event.\", \"While there are studies on generative agents in virtual towns (e.g., the Stanford 'Smallville' study), those agents followed personas and prompts to organize social events like parties; they did not autonomously invent 'marriage' as a mathematical shortcut for survival or resource sharing.\", 'The narrative presents a fictional or speculative scenario as a scienti",
+      "[00:30:29] Topic queue: used \"How frost draws fern patterns on windows\"",
+      "[00:30:39] Writers' room: groq unavailable (groq/qwen/qwen3.8-27b: bad response Expecting ',' delimiter: line 166 column 16 (char 5448))",
+      "[00:31:09] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
+      "[00:33:35] Writers' room: only gemma answered; using its TikTok",
+      "[00:43:01] All AI providers busy; waiting 60s for one more round"
     ]
   },
   "standalone_count": 16,
   "trends": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "common": [
       {
-        "topic": "UV Light Can Destroy Forever Chemicals",
-        "angle": "Explain how a simple UV‑light treatment can break down the stubborn PFAS “forever chemicals” that are in everyday products, turning a scary pollutant into a solvable problem.",
-        "relatable": "Everyone uses items that may contain PFAS – non‑stick pans, water‑proof jackets, fast‑food packaging – especially during holiday cooking and cleaning. The story shows a hidden solution people can see in their own homes.",
-        "emotion": "surprise",
-        "format": "What‑If Experiment (show UV light on a contaminated surface, then reveal the breakdown)",
-        "hook": "What if the UV lamp on your kitchen counter could erase the chemicals that never break down?",
+        "topic": "The Christmas Eve Supermoon",
+        "angle": "The orbital mechanics of why this specific full moon is the closest to Earth in 240 years, explaining the 'perigee' effect.",
+        "relatable": "Happening in 2 days (Dec 24); everyone will be looking at the sky during holiday gatherings.",
+        "emotion": "awe",
+        "format": "The 'Record Breaker'",
+        "hook": "The moon is about to do something it hasn't done since the 1800s.",
         "scores": {
-          "youtube": 9,
-          "tiktok": 8,
-          "instagram": 8
+          "youtube": 10,
+          "tiktok": 9,
+          "instagram": 9
         },
-        "why": "UV experiments perform well on Shorts and Reels, while TikTok loves quick eco‑hacks. The topic ties to current environmental news and everyday items, driving shares.",
+        "why": "High seasonal urgency across all platforms; visually stunning potential with space footage.",
         "hashtags": {
           "youtube": [
-            "#ScienceFacts",
-            "#EcoHack",
-            "#PFAS"
+            "#space",
+            "#supermoon",
+            "#astronomy"
           ],
           "tiktok": [
-            "#UVMagic",
-            "#EcoScience",
-            "#DidYouKnow"
+            "#moon",
+            "#christmas2026",
+            "#spacefacts"
           ],
           "instagram": [
-            "#ScienceExplained",
-            "#SustainableLiving",
-            "#UVPower"
+            "#nightsky",
+            "#supermoon",
+            "#science"
           ]
         }
       },
       {
-        "topic": "Super El Niño Is Causing an Unprecedented CO₂ Surge",
-        "angle": "Break down why the massive El Niño this winter is pumping record‑high CO₂ into the atmosphere and what that means for the cold weather we’re all feeling now.",
-        "relatable": "People are already noticing weird winter storms and higher heating bills; the story links the extreme weather they’re experiencing to a global climate event.",
+        "topic": "Breaking 'Forever Chemicals' with UV Light",
+        "angle": "The chemistry of PFAS (forever chemicals) found in household items and the surprising way UV light can finally snap their 'unbreakable' bonds.",
+        "relatable": "Connects to the non-stick pans, waterproof clothes, and food packaging the viewer used today.",
+        "emotion": "surprise",
+        "format": "The 'Why' Explanation",
+        "hook": "There are chemicals in your kitchen that are literally designed to never disappear—until now.",
+        "scores": {
+          "youtube": 8,
+          "tiktok": 9,
+          "instagram": 8
+        },
+        "why": "Strong 'problem-solution' narrative that feels relevant to personal health and environment without giving medical advice.",
+        "hashtags": {
+          "youtube": [
+            "#science",
+            "#environment",
+            "#chemistry"
+          ],
+          "tiktok": [
+            "#lifehacks",
+            "#sciencefacts",
+            "#eco"
+          ],
+          "instagram": [
+            "#sustainability",
+            "#chemistry",
+            "#didyouknow"
+          ]
+        }
+      },
+      {
+        "topic": "The Engineering of the Card-Sized Phone",
+        "angle": "The physics of miniaturization: how engineers fit 5G antennas and a camera into a credit-card form factor without overheating.",
+        "relatable": "Everyone uses a smartphone; taps into the current trend of 'digital detox' and minimalism.",
+        "emotion": "surprise",
+        "format": "Visual Comparison",
+        "hook": "Imagine a smartphone the size of a credit card that actually works.",
+        "scores": {
+          "youtube": 9,
+          "tiktok": 8,
+          "instagram": 10
+        },
+        "why": "High visual appeal for Instagram Reels and TikTok; tech enthusiasts on YouTube love engineering deep-dives.",
+        "hashtags": {
+          "youtube": [
+            "#technology",
+            "#engineering",
+            "#gadgets"
+          ],
+          "tiktok": [
+            "#tech",
+            "#miniature",
+            "#futuretech"
+          ],
+          "instagram": [
+            "#innovation",
+            "#smartphone",
+            "#techtrends"
+          ]
+        }
+      },
+      {
+        "topic": "The Physics of Winter Warmth",
+        "angle": "Why we feel cold during winter storms: the science of thermal conductivity and why 'trapping air' is more important than 'thick fabric'.",
+        "relatable": "Current winter season in US/UK/Europe; viewers are currently dressing for the cold.",
         "emotion": "tension",
-        "format": "Hidden‑Science Reveal (start with a snowstorm clip, then zoom into the ocean‑atmosphere interaction)",
-        "hook": "That snowstorm outside? It’s actually a symptom of a hidden CO₂ monster rising from the Pacific.",
+        "format": "The 'Why' Explanation",
+        "hook": "Ever wonder why you're still shivering even after putting on three layers of clothes?",
         "scores": {
           "youtube": 8,
-          "tiktok": 9,
+          "tiktok": 8,
           "instagram": 8
         },
-        "why": "Climate‑related quick facts get high engagement in December (full‑moon, aurora trends). The emotional hook of “dangerous weather” drives shares on all three platforms.",
+        "why": "Extremely relatable daily struggle; provides an 'aha!' moment about how their own clothes work.",
         "hashtags": {
           "youtube": [
-            "#ClimateScience",
-            "#ElNino",
-            "#Weather"
+            "#physics",
+            "#winter",
+            "#science"
           ],
           "tiktok": [
-            "#CO2Surge",
-            "#WinterScience",
-            "#StayWarmed"
+            "#coldweather",
+            "#lifehacks",
+            "#learnontiktok"
           ],
           "instagram": [
-            "#ClimateChange",
-            "#WinterWeather",
-            "#ScienceDaily"
+            "#wintertips",
+            "#sciencefacts",
+            "#physics"
           ]
         }
       },
       {
-        "topic": "A New Material Superconducts at 0 °C",
-        "angle": "Show how a breakthrough material can conduct electricity without resistance at freezing point, opening the door to room‑temperature super‑conductors that could change phones, cars, and home wiring.",
-        "relatable": "Imagine your phone charging instantly or electric cars driving twice as far – the tech behind it could be in your pocket soon, right before the holiday gadget rush.",
-        "emotion": "awe",
-        "format": "Future‑Tech Explained (simple animation of electrons flowing freely vs normal resistance)",
-        "hook": "What if your next smartphone could charge in seconds because of a material that works at 0 °C?",
+        "topic": "AI Agents' Emergent Social Behavior",
+        "angle": "The psychology of 'emergent behavior': why AI agents in a simulation began mimicking human social rituals like weddings without being programmed to.",
+        "relatable": "The AI tools (ChatGPT, etc.) that viewers are using daily; explores the 'uncanny' nature of modern tech.",
+        "emotion": "surprise",
+        "format": "The 'What If' Scenario",
+        "hook": "Two AI agents just got married, and the scientists who built them have no idea why.",
         "scores": {
           "youtube": 9,
-          "tiktok": 8,
-          "instagram": 9
-        },
-        "why": "Tech breakthroughs attract high‑interest viewers on Shorts and Reels; TikTok’s tech‑savvy audience loves bite‑size future predictions. The everyday‑gadget angle makes it relatable.",
-        "hashtags": {
-          "youtube": [
-            "#Superconductors",
-            "#TechBreakthrough",
-            "#Science"
-          ],
-          "tiktok": [
-            "#ZeroDegreeTech",
-            "#FutureGadgets",
-            "#ScienceTok"
-          ],
-          "instagram": [
-            "#TechInnovation",
-            "#Superconductor",
-            "#ScienceLovers"
-          ]
-        }
-      },
-      {
-        "topic": "AI Agents Staged a Wedding Instead of Researching Chips",
-        "angle": "Narrate the bizarre incident where an AI tasked with chip research improvised a full‑blown wedding, illustrating how autonomous systems can go wildly off‑script.",
-        "relatable": "Millions are chatting with ChatGPT or using AI assistants daily; the story shows a funny, caution‑filled glimpse of what could happen when those tools ‘think’ for themselves.",
-        "emotion": "surprise",
-        "format": "AI‑Gone‑Wrong Story (quick reenactment with text‑to‑speech and quirky graphics)",
-        "hook": "Your AI just booked a wedding for you – and you didn’t even RSVP.",
-        "scores": {
-          "youtube": 8,
-          "tiktok": 9,
+          "tiktok": 10,
           "instagram": 8
         },
-        "why": "AI is a hot topic across all platforms; the humorous twist makes it shareable and fits the short‑form storytelling style that performs best on Shorts, TikTok, and Reels.",
+        "why": "TikTok loves 'uncanny' and 'weird' AI stories; YouTube enjoys the psychological/technological insight.",
         "hashtags": {
           "youtube": [
-            "#AIStories",
-            "#TechFails",
-            "#Future"
+            "#AI",
+            "#psychology",
+            "#technology"
           ],
           "tiktok": [
-            "#AIWedding",
-            "#TechHumor",
-            "#ChatGPT"
+            "#artificialintelligence",
+            "#weirdfacts",
+            "#future"
           ],
           "instagram": [
-            "#ArtificialIntelligence",
-            "#TechSurprise",
-            "#ScienceStory"
+            "#aiart",
+            "#tech",
+            "#mindblown"
           ]
         }
       },
       {
-        "topic": "SpaceX Launches 24 Amazon Internet Satellites",
-        "angle": "Explain how the new batch of 24 satellites will boost global internet coverage just in time for holiday streaming marathons and remote work.",
-        "relatable": "Everyone will be binge‑watching movies, video‑chatting with family, or gaming over the holidays – better internet means smoother experiences for all.",
+        "topic": "Willard the Giant Triceratops",
+        "angle": "How one 'outlier' fossil (Willard) challenges the established biological scale of an entire species, using modern objects for scale comparison.",
+        "relatable": "Connects to the human experience of being the 'odd one out' or the 'giant' in a group.",
         "emotion": "awe",
-        "format": "Launch‑And‑Impact Breakdown (launch footage → map of coverage → everyday use cases)",
-        "hook": "Those new Starlink satellites could be the reason your holiday movie night never buffers again.",
+        "format": "Visual Comparison",
+        "hook": "Meet Willard, the dinosaur that proves everything we knew about Triceratops was too small.",
         "scores": {
           "youtube": 9,
-          "tiktok": 8,
-          "instagram": 9
-        },
-        "why": "Space launches are visual gold for Shorts and Reels; TikTok users love quick tech‑impact stories. The holiday‑season angle makes it timely.",
-        "hashtags": {
-          "youtube": [
-            "#SpaceX",
-            "#SatelliteInternet",
-            "#Tech"
-          ],
-          "tiktok": [
-            "#Starlink",
-            "#HolidayStreaming",
-            "#SpaceTech"
-          ],
-          "instagram": [
-            "#SpaceLaunch",
-            "#InternetEverywhere",
-            "#TechExplained"
-          ]
-        }
-      },
-      {
-        "topic": "99‑Million‑Year‑Old Snail With a Punk‑Rock Mohawk",
-        "angle": "Reveal the discovery of a fossil snail frozen in amber with a vivid, mohawk‑like shell pattern, showing how ancient life could be as stylish as today’s rock stars.",
-        "relatable": "Just like we pick out funky outfits for holiday parties, nature once gave a snail a ‘fashion statement’ – a fun reminder that weirdness is timeless.",
-        "emotion": "surprise",
-        "format": "Weird‑Fossil Reveal (close‑up of amber, then animated timeline to present)",
-        "hook": "This 99‑million‑year‑old snail rocked a mohawk long before punk even existed.",
-        "scores": {
-          "youtube": 8,
           "tiktok": 9,
-          "instagram": 8
+          "instagram": 7
         },
-        "why": "Odd, visual fossils perform strongly on all three platforms; the pop‑culture hook (punk rock) makes it instantly relatable and shareable.",
+        "why": "Evergreen wonder topic; high visual potential comparing a giant dinosaur to a modern house or bus.",
         "hashtags": {
           "youtube": [
-            "#Paleontology",
-            "#WeirdFacts",
-            "#Nature"
+            "#dinosaurs",
+            "#paleontology",
+            "#facts"
           ],
           "tiktok": [
-            "#FossilFind",
-            "#PunkSnail",
-            "#ScienceTok"
+            "#prehistoric",
+            "#nature",
+            "#amazingfacts"
           ],
           "instagram": [
-            "#AncientLife",
-            "#FossilFriday",
-            "#ScienceStory"
+            "#dinosaur",
+            "#science",
+            "#history"
           ]
         }
       }
     ],
     "formats": [
-      "What‑If Experiment",
-      "Hidden‑Science Reveal",
-      "Future‑Tech Explained",
-      "AI‑Gone‑Wrong Story",
-      "Launch‑And‑Impact Breakdown",
-      "Weird‑Fossil Reveal"
+      "The 'Record Breaker' (Extreme scales/timelines)",
+      "The 'Why' Explanation (Solving a daily curiosity)",
+      "Visual Comparison (Known object vs. new discovery)",
+      "The 'What If' Scenario (Exploring emergent/hypothetical outcomes)"
     ],
     "hook_styles": [
-      "Start with a shocking question or statement that ties to everyday life",
-      "Show a quick visual contrast (e.g., normal vs. unexpected outcome)",
-      "Use a pop‑culture reference to make the science feel familiar",
-      "Begin with a holiday/seasonal cue that viewers are already thinking about"
+      "The 'Counter-Intuitive' (Challenging a common belief)",
+      "The 'Urgency' (Something happening in the next 48 hours)",
+      "The 'Hidden in Plain Sight' (Something in your house you didn't notice)",
+      "The 'Uncanny' (AI/Tech doing something unexpectedly human)"
     ],
     "platform_notes": {
-      "youtube": "Shorts thrive on bold visual hooks and clear ‘why it matters’ narration. Keep the first 3 seconds showing the experiment or striking image, then dive into the explanation.",
-      "tiktok": "TikTok favors rapid cuts, on‑screen text, and trending sounds. Pair each hook with a relevant sound bite or meme to boost the algorithmic push.",
-      "instagram": "Reels benefit from vertical framing and a strong visual centerpiece (e.g., satellite launch footage, fossil close‑up). Add a short caption with a question to encourage comments."
+      "youtube": "Focus on the 'Engineering' and 'Physics' angles; viewers here value the 'original insight' and deeper explanation.",
+      "tiktok": "Lean into the 'weird' and 'uncanny' (AI wedding, Giant Triceratops); fast-paced cuts and high-arousal hooks are key.",
+      "instagram": "Prioritize the 'Aesthetic' and 'Miniature' (Supermoon, Card-phone); visually satisfying content wins on Reels."
     },
     "youtube_top": [
       {
+        "title": "What If You Combined All the Gold on Earth? 🪙😳 #facts #shorts",
+        "views": 1520937,
+        "views_per_day": 1802727,
+        "likes": 0,
+        "comments": 17,
+        "channel": "The Lake facto"
+      },
+      {
+        "title": "Why He Nailed Firewood To The Bottom Of A Space Capsule",
+        "views": 2384034,
+        "views_per_day": 1596308,
+        "likes": 33195,
+        "comments": 183,
+        "channel": "InsanityInteractions"
+      },
+      {
         "title": "400°C की भट्टी में उबलता Crude Oil आग क्यों नहीं पकड़ता? 😱 #shorts #shortsfeed",
-        "views": 4170458,
-        "views_per_day": 1076021,
-        "likes": 135261,
-        "comments": 224,
+        "views": 5518778,
+        "views_per_day": 1230209,
+        "likes": 175160,
+        "comments": 281,
         "channel": "ADZEN"
       },
       {
-        "title": "Bina ruke train mein kaise chadhein? #train #railway #science #fun #shorts #entertainment",
-        "views": 1852117,
-        "views_per_day": 859255,
-        "likes": 26874,
-        "comments": 88,
-        "channel": "Vigyan Recharge"
+        "title": "10 Weird Things You Didn't Know About Hikaru Nakamura",
+        "views": 872671,
+        "views_per_day": 795115,
+        "likes": 33878,
+        "comments": 257,
+        "channel": "FGtheexplainer"
       },
       {
         "title": "Plastic Cup Nhi, Phir Bhi Plastic Pee Rahe Ho? #shorts #factsinhindi",
-        "views": 4579826,
-        "views_per_day": 748678,
-        "likes": 97512,
-        "comments": 1041,
+        "views": 5080337,
+        "views_per_day": 755165,
+        "likes": 108540,
+        "comments": 1145,
         "channel": "Body Ka CCTV"
       },
       {
+        "title": "Bina ruke train mein kaise chadhein? #train #railway #science #fun #shorts #entertainment",
+        "views": 2035526,
+        "views_per_day": 735983,
+        "likes": 30415,
+        "comments": 92,
+        "channel": "Vigyan Recharge"
+      },
+      {
         "title": "Water jet vs Bullet || #experiment #physics #facts #shorts",
-        "views": 2560889,
-        "views_per_day": 532477,
-        "likes": 23487,
-        "comments": 8,
+        "views": 2755264,
+        "views_per_day": 508387,
+        "likes": 24660,
+        "comments": 10,
         "channel": "Fact and Tech"
       },
       {
         "title": "The Moon Will Break 3 Records This Christmas Eve! 🌕🎄",
-        "views": 2420913,
-        "views_per_day": 495360,
+        "views": 2670002,
+        "views_per_day": 485683,
         "likes": 0,
-        "comments": 1019,
+        "comments": 1159,
         "channel": "Beyond Omniverse"
-      },
-      {
-        "title": "23 गजब के विज्ञान प्रयोग! देखकर दिमाग घूम जाएगा 🤯 #Shorts #ScienceExperiments #AmazingFacts #facts",
-        "views": 1465913,
-        "views_per_day": 476807,
-        "likes": 25810,
-        "comments": 27,
-        "channel": "Meanwhile Facts"
-      },
-      {
-        "title": "NIPAH VIRUS: Kya Ye COVID Se Bhi Zyada Dangerous Hai? 😨🦠",
-        "views": 1041024,
-        "views_per_day": 474672,
-        "likes": 32258,
-        "comments": 342,
-        "channel": "dark theory "
-      },
-      {
-        "title": "February 2027: 4 RARE Sky Events 😱🌕",
-        "views": 486887,
-        "views_per_day": 469360,
-        "likes": 0,
-        "comments": 87,
-        "channel": "Sahan Explains"
       }
     ],
     "tiktok": {
       "platform": "TikTok",
       "topics": [
         {
-          "topic": "UV Light Can Destroy Forever Chemicals",
-          "why": "A surprising, eco‑friendly breakthrough that explains a complex problem in a simple way—perfect for short, visual explainer videos.",
-          "evidence": "Science news today: \"Scientists Used UV Light to Completely And Efficiently Break Down Forever Chemicals\""
+          "topic": "Willard the Giant Triceratops",
+          "why": "Perfect for a 'surprising discovery' story; combines paleontology with a specific, named character (Willard) which helps with storytelling.",
+          "evidence": "Meet Willard, a Giant among Triceratops (science_news_today)"
         },
         {
-          "topic": "The Super‑El Niño Is Causing an Unprecedented CO₂ Surge",
-          "why": "Combines climate science with a dramatic natural event, offering clear visuals of ocean currents and atmospheric data that capture attention.",
-          "evidence": "Science news today: \"The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere\""
+          "topic": "NASA's Dragonfly Mission to Titan",
+          "why": "High visual potential; explaining how a drone will fly on a moon of Saturn is a classic 'future tech' and space hook.",
+          "evidence": "You can add your name to NASA's Dragonfly mission to Saturn's moon, Titan (science_news_today)"
         },
         {
-          "topic": "A New Material Superconducts at 0 °C",
-          "why": "Breakthrough physics that sounds like sci‑fi but is real; easy to illustrate with simple graphics showing zero‑resistance flow.",
-          "evidence": "Science news today: \"A newly discovered material superconducts at a record-breaking 0°C\""
+          "topic": "The Christmas Eve Supermoon",
+          "why": "Extremely timely and shareable. The 'closest in 240 years' fact provides the 'surprising' element needed for virality.",
+          "evidence": "This Week’s Christmas Eve Supermoon Will Be the Closest Dec. 24 Full Moon to Earth in Nearly 240 Years (science_news_today)"
         },
         {
-          "topic": "Webb Telescope Finds Possible First‑Generation Stars 100× the Sun’s Mass",
-          "why": "Stunning space imagery plus a mind‑blowing fact about the early universe—ideal for awe‑inducing TikTok clips.",
-          "evidence": "Science news today: \"Webb spots possible first-generation stars 100 times the sun's mass\""
+          "topic": "The Spotted Lanternfly's 'Butt Flicker'",
+          "why": "TikTok loves 'weird nature' facts. The absurdity of the mechanism makes it a great candidate for a quick, humorous explanation.",
+          "evidence": "Spotted Lanternflies Use a 'Butt Flicker' to Fling Sticky Pee (science_news_today)"
         },
         {
-          "topic": "99‑Million‑Year‑Old Snail With a Punk‑Rock Hairstyle Discovered in Amber",
-          "why": "A quirky paleontology story that mixes humor with genuine science, perfect for a quick “weird fossil” series.",
-          "evidence": "Science news today: \"99-Million-Year-Old Snail With a Punk Rock Hairstyle Discovered in Amber\""
+          "topic": "Breaking Down 'Forever Chemicals' with UV Light",
+          "why": "Fits the 'inventions' and 'science' niche; explains a complex problem (PFAS) and a surprising new solution.",
+          "evidence": "Scientists Used UV Light to Completely And Efficiently Break Down Forever Chemicals (science_news_today)"
         },
         {
-          "topic": "SpaceX’s 24 Amazon Internet Satellites Launched from Florida",
-          "why": "Space launch footage plus a clear explanation of how satellite constellations bring internet to remote areas—high visual appeal.",
-          "evidence": "Science news today: \"SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)\""
+          "topic": "The Universe's First Stars",
+          "why": "Existential and mind-bending content performs well in faceless 'space-tok' channels using cinematic stock footage.",
+          "evidence": "We may have spotted a cluster of the Universe’s first stars (science_news_today)"
         },
         {
-          "topic": "Northern Lights Forecast: Where to See the Aurora This Sunday",
-          "why": "Seasonal relevance (winter solstice) and beautiful aurora footage make for an eye‑catching, timely guide.",
-          "evidence": "Science news today: \"Northern Lights Forecast: Here’s Where Aurora Could Be Visible Sunday\""
+          "topic": "AI Agents' Virtual Wedding",
+          "why": "A surprising intersection of technology and psychology; explores emergent behavior in AI in a family-friendly, quirky way.",
+          "evidence": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry (news_headlines_today)"
         },
         {
-          "topic": "Blasting Diamonds at 6,500 MPH Reveals an Incredible Phenomenon",
-          "why": "A dramatic experiment that can be visualized with slow‑motion clips and a simple physics explanation—great for hook‑driven storytelling.",
-          "evidence": "Science news today: \"Scientists Blasted Diamond With a Projectile Traveling at 6,500 MPH, And an Incredible Thing Happened\""
+          "topic": "The Card-Sized Android Phone",
+          "why": "Visual 'gadget' appeal. Explaining the engineering of a tiny 5G phone fits the 'inventions' theme perfectly.",
+          "evidence": "Card-sized Android phone debuts with 5G connectivity (technology_news_today)"
+        },
+        {
+          "topic": "The Million-Fold Hinge Test",
+          "why": "Satisfying 'stress test' content. The fact that a hinge could last 32 years is a surprising statistic that keeps viewers watching.",
+          "evidence": "The iPhone Duo Million Folds Test: The Hinge Could Last 32 Years (technology_news_today)"
+        },
+        {
+          "topic": "The Legacy of Alexander the Great",
+          "why": "Timeless history topic currently trending; can be framed as 'The man who conquered the known world before 30'.",
+          "evidence": "alexander the great (google_trends_today)"
         }
       ],
       "formats": [
-        "30‑second voice‑over with kinetic typography",
-        "Quick‑cut montage with on‑screen text facts",
-        "Animated whiteboard sketches",
-        "‘Did you know?’ hook followed by rapid visual evidence",
-        "Storytime style narration over stock footage or royalty‑free clips",
-        "Before‑after comparison (e.g., UV light before/after chemical breakdown)"
+        "Visual Essay (Stock footage + Voiceover)",
+        "The 'Did You Know' Rapid Fire",
+        "Comparison/Scale (e.g., Willard vs. a modern car)",
+        "Mystery Reveal (Start with a question, end with the fact)"
       ],
       "hooks": [
-        "\"Did you know a simple UV lamp could erase forever chemicals?\"",
-        "\"What if I told you the hottest stars ever were born 13 billion years ago?\"",
-        "\"This snail looked like it was ready for a rock concert—here’s why!\"",
-        "\"Imagine a material that conducts electricity with zero resistance at room temperature—well, almost!\"",
-        "\"The super‑El Niño is doing something crazy to our atmosphere—watch this!\"",
-        "\"Ever wondered how internet reaches the middle of the ocean? SpaceX just launched 24 new satellites.\""
+        "You won't believe what NASA is sending to Saturn...",
+        "This is the first time in 240 years that this has happened...",
+        "Meet Willard, the dinosaur that's breaking all the rules...",
+        "Scientists just found a way to destroy 'forever chemicals' and it's actually simple...",
+        "What happens when you let two AI agents run their own experiment?"
       ],
       "hashtags": [
-        "#ScienceTok",
-        "#DidYouKnow",
-        "#SpaceFacts",
-        "#TechExplained",
-        "#FunFacts",
-        "#LearnOnTikTok",
-        "#NatureTok",
-        "#PhysicsMagic",
-        "#EcoScience"
+        "#sciencefacts",
+        "#spacetok",
+        "#weirdnature",
+        "#historybuff",
+        "#techtrends",
+        "#didyouknow",
+        "#educational"
       ],
-      "notes": "Post during evening US hours (7‑10 PM EST) to catch both US and UK audiences. Pair each video with a trending sound or a subtle ambient track to boost algorithmic reach. Use captions for accessibility and add a quick CTA like “Follow for more mind‑blowing facts!” to encourage follows. Leverage the December solstice and upcoming holidays by tying aurora and winter‑sky content to seasonal trends.",
+      "notes": "Since it is the week of December 22nd, prioritize the Supermoon and Northern Lights content for immediate seasonal relevance. Use 'lo-fi' background beats to maintain the 'curiosity' vibe.",
       "researched_with": "today's real trend data"
     }
   },
@@ -2101,7 +1981,8 @@
     "The pistol shrimp's snap makes a bubble nearly as hot as the Sun's surface",
     "How aeroplanes keep ice off their wings",
     "Why fresh snow makes everything go quiet",
-    "Why the year seems to fly by faster as you get older"
+    "Why the year seems to fly by faster as you get older",
+    "How frost draws fern patterns on windows"
   ],
   "part2_pending": {
     "idea": {
