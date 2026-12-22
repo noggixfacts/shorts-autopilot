@@ -241,6 +241,7 @@ def main() -> int:
 
     if args.mode == "comments":      # read new YouTube comments and draft replies (never posts)
         from . import insights, upkeep
+        from .common import STATE_FILE
         upkeep.run(cfg, state, insights.collect(cfg))
         state.save()
         host.save_file(STATE_FILE, "state/history.json", "Update history [skip ci]")
