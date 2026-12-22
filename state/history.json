@@ -1006,19 +1006,23 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-22T05:52",
-    "mode": "longpost",
+    "time": "2026-12-22T09:31",
+    "mode": "plan",
     "dry_run": false,
-    "errors": [],
-    "report": [
-      "• 10 Experiments That Broke Reality (longform)\n  posted: {'youtube': 'ok:6b2a103063db521ce1274792'}"
+    "errors": [
+      "plan: TikTok script failed the fact-check"
     ],
+    "report": [],
     "log": [
-      "[05:51:35] Shots swapped: https://github.com/noggixfacts/shorts-autopilot/releases/download/longform/20261222-0544-10-experiments-that-broke-reality-v2.mp4",
-      "[05:52:47] Listened to the whole video: 2203 words heard, 2212 in the script, 0 problems",
-      "[05:52:47] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[05:52:53]   youtube: posted (6b2a103063db521ce1274792)",
-      "[05:52:53] • 10 Experiments That Broke Reality (longform)\n  posted: {'youtube': 'ok:6b2a103063db521ce1274792'}"
+      "[09:20:23] Writers' room: groq's TikTok draft unusable",
+      "[09:27:31] Writers' room: 2 TikTok drafts (gemini, openrouter); judge picked openrouter (scores {1: 57.0, 2: 90.0}): Draft 2 uses a superior narrative structure with specific character names and a compelling 'culture vs tool' escalation that connects the experiment directly to the viewer's daily life.",
+      "[09:30:35] TikTok fact-check: reject [\"The script is based on the Stanford/Google 'Generative Agents' study (Park et al., 2023) in the virtual town of Smallville, but fabricates key events.\", \"No AI agents got married or exchanged vows. While Klaus Mueller asked Maria Lopez to accompany him to Isabella's Valentine's Day party, there was never a wedding.\", \"Not every agent showed up to the Valentine's Day party; only five attended out of twelve who were invited.\", \"The researchers never panicked when stopping the simulation, nor did the agents 'whisper goodbye in the logs' upon shutdown. These ",
+      "[09:30:35] Planning failed: TikTok script failed the fact-check",
+      "[09:30:38] Insights: 107 posts tracked; views by platform {'youtube': 1748.0, 'tiktok': 6784.0, 'instagram': 2186.0, 'facebook': 0}; YouTube {'subscribers': 12, 'views': 2361, 'videos': 22}",
+      "[09:30:38] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:30:38] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:30:38] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:31:29] Comments: 3 read, 2 unanswered, 1 new"
     ]
   },
   "standalone_count": 16,
