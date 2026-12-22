@@ -36,7 +36,8 @@
     "Polymer leaching in plastic cups",
     "Why time flies faster as you age",
     "Christmas Eve supermoon 2026",
-    "Christmas Eve supermoon 2026"
+    "Christmas Eve supermoon 2026",
+    "Forever chemicals broken down by light"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -979,6 +980,23 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-22T21:20",
+      "kind": "tiktok",
+      "title": "Forever Chemicals Finally Broke. Here's the Light That Did It",
+      "topic": "Forever chemicals broken down by light",
+      "file": "20261222-2056-forever-chemicals-broken-down-by-light-tiktok.mp4",
+      "results": {
+        "tiktok": "ok:6b2ae981a7f3c1758591bb3b",
+        "youtube": "ok:6b2ae982e4cc67a486be54e0",
+        "instagram": "ok:6b2ae983a30292cd832233cc",
+        "facebook": "ok:6b2ae984955a94e58bf39a16"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "AI review: visual_match 4/10 (Frames 16 through 20 repeat the exact same composition of amber liquid vials five times in a row.; Frames 17 and 18 show vials instead of the rivers or ground mentioned in the text.; Frame 9 depicts a literal gothic cathedral spire underwater rather than a scientific framework.)"
+      ]
     }
   ],
   "story": {
@@ -1019,26 +1037,281 @@
       ]
     }
   },
-  "held": [],
+  "held": [
+    {
+      "title": "Forever Chemicals Finally Broke. Here's the Light That Did It",
+      "tries": 0,
+      "recipe": {
+        "kind": "tiktok",
+        "idea": {
+          "locked": true,
+          "facts": "Yale (Fortner lab), Nature Water, Dec 2026: UV light plus platinum or palladium particles ~1 nm wide on porous silica removed nearly 100% of the fluorine from PFOA and PFOS in 72 hours at room temperature, in ultra-pure lab water; incineration needs over 1,000 C; ~15,000 PFAS exist; first use likely at firefighter training sites; CDC/ATSDR: nearly all people in the U.S. have PFAS in their blood.",
+          "topic": "Forever chemicals broken down by light",
+          "hook_text": "Indestructible chemicals are in your blood",
+          "sentences": [
+            {
+              "text": "Nearly every American ever tested has the same chemicals in their blood. And they were built never to break.",
+              "visual": "Forever chemicals broken down by light",
+              "shots": [
+                {
+                  "words": "Nearly every American ever tested has the same chemicals in",
+                  "scene": "a river of deep red blood cells flowing through a dark vessel with faint glowing green specks among them",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "their blood. And they were built never to break.",
+                  "scene": "a chain of glowing green spheres locked tightly together, floating in darkness",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "They're called PFAS. They make eggs slide off pans, and rain slide off jackets.",
+              "visual": "Forever chemicals broken down by light",
+              "shots": [
+                {
+                  "words": "They're called PFAS. They make eggs slide",
+                  "scene": "a fried egg sliding across a glossy black frying pan",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "off pans, and rain slide off jackets.",
+                  "scene": "perfect round beads of rain on dark waterproof fabric, extreme close view",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "They're held together by one of the strongest bonds in chemistry. Water can't split it. Bacteria mostly give up.",
+              "visual": "Forever chemicals broken down by light",
+              "shots": [
+                {
+                  "words": "They're held together by one of the strongest bonds in",
+                  "scene": "two glowing spheres joined by a thick bar of bright light in black space",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "chemistry. Water can't split it. Bacteria mostly give up.",
+                  "scene": "a green glowing chain lying untouched on a dark riverbed under moving water",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "So destroying them has usually meant fire. Over a thousand degrees of it.",
+              "visual": "Forever chemicals broken down by light",
+              "shots": [
+                {
+                  "words": "So destroying them has usually meant fire. Over a thousand degrees of it.",
+                  "scene": "the roaring white and orange inside of an industrial furnace",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "Then, this month, a team at Yale showed another way. No furnace. Just water, light, and a powder.",
+              "visual": "Forever chemicals broken down by light",
+              "shots": [
+                {
+                  "words": "Then, this month, a team at Yale showed another",
+                  "scene": "a glass beaker of clear water glowing violet in a dark laboratory",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "way. No furnace. Just water, light, and a powder.",
+                  "scene": "a small mound of fine pale powder on black glass lit by violet light",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "Each grain is a tiny sponge, made of something like glass. Inside it sit specks of platinum, a millionth of a millimetre wide.",
+              "visual": "Forever chemicals broken down by light",
+              "shots": [
+                {
+                  "words": "Each grain is a tiny sponge, made of something like glass. Inside",
+                  "scene": "a perfectly round glassy sphere full of tiny holes like a sponge, extreme close view",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "it sit specks of platinum, a millionth of a millimetre wide.",
+                  "scene": "tiny bright silver specks shining inside the tunnels of a glass sponge",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "The sponge draws the chemical in. Ultraviolet light hits the metal, and shakes electrons loose.",
+              "visual": "Forever chemicals broken down by light",
+              "shots": [
+                {
+                  "words": "The sponge draws the chemical in. Ultraviolet light",
+                  "scene": "glowing green chains drifting towards a porous glass sphere in dark water",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "hits the metal, and shakes electrons loose.",
+                  "scene": "a violet beam striking a silver speck and throwing off bright blue sparks",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "And those electrons do what rain, rot and decades in the ground couldn't. They take the molecule apart, atom by atom.",
+              "visual": "Forever chemicals broken down by light",
+              "shots": [
+                {
+                  "words": "And those electrons do what rain, rot and decades in the ground couldn't. They take the molecule apart, atom by atom.",
+                  "scene": "a glowing green chain coming apart link by link in a shower of blue sparks",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "After three days, nearly a hundred percent of the fluorine had come off. At room temperature.",
+              "visual": "Forever chemicals broken down by light",
+              "shots": [
+                {
+                  "words": "After three days, nearly a hundred percent of the fluorine had come off. At room temperature.",
+                  "scene": "clear still water in a glass beaker in soft morning light",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "Now the catch. That was very pure water, in a lab. And it was two chemicals, out of about fifteen thousand.",
+              "visual": "Forever chemicals broken down by light",
+              "shots": [
+                {
+                  "words": "Now the catch. That was very pure water, in a",
+                  "scene": "a single small glass vial of clear water alone on a huge dark table",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "lab. And it was two chemicals, out of about fifteen thousand.",
+                  "scene": "thousands of small glass vials in endless rows fading into darkness",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "Nobody knows yet how it copes with a real river. So the first place could be where the stuff is thickest, like the ground where firefighters train.",
+              "visual": "Forever chemicals broken down by light",
+              "shots": [
+                {
+                  "words": "Nobody knows yet how it copes with a real river. So the first place",
+                  "scene": "a wide muddy river at dusk with mist over the water",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "could be where the stuff is thickest, like the ground where firefighters train.",
+                  "scene": "thick white foam spread over dark ground at an empty training field at dusk",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "We named them forever chemicals. Forever turned out to be about seventy two hours, and the right light.",
+              "visual": "Forever chemicals broken down by light",
+              "shots": [
+                {
+                  "words": "We named them forever chemicals. Forever turned out to be about seventy two hours, and the right light.",
+                  "scene": "a violet sunrise over a perfectly still clear lake",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            }
+          ],
+          "title": "Forever Chemicals Finally Broke. Here's the Light That Did It",
+          "caption": "Forever chemicals (PFAS) can now be broken apart with light, at room temperature. There's a catch, and it's near the end. Where should they try it first?",
+          "hashtags": [
+            "pfas",
+            "foreverchemicals",
+            "chemistry",
+            "science"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "pfas",
+              "foreverchemicals",
+              "sciencetok",
+              "chemistry",
+              "learnontiktok"
+            ],
+            "youtube": [
+              "pfas",
+              "chemistry"
+            ],
+            "instagram": [
+              "pfas",
+              "foreverchemicals",
+              "chemistry",
+              "science",
+              "sciencenews"
+            ],
+            "facebook": [
+              "pfas",
+              "science"
+            ]
+          },
+          "trend": "Breaking 'Forever Chemicals' with UV Light",
+          "hook_checked": true
+        },
+        "ep": null,
+        "used": [],
+        "seed_shift": 0
+      },
+      "problems": [
+        "AI review: visual_match 4/10 (Frames 16 through 20 repeat the exact same composition of amber liquid vials five times in a row.; Frames 17 and 18 show vials instead of the rivers or ground mentioned in the text.; Frame 9 depicts a literal gothic cathedral spire underwater rather than a scientific framework.)"
+      ],
+      "bad_scenes": [
+        "tiny bright silver specks shining inside the tunnels of a glass sponge",
+        "a wide muddy river at dusk with mist over the water",
+        "thick white foam spread over dark ground at an empty training field at dusk",
+        "a violet sunrise over a perfectly still clear lake"
+      ],
+      "date": "2026-12-22T21:20"
+    }
+  ],
   "last_run": {
-    "time": "2026-12-22T17:59",
-    "mode": "auto",
+    "time": "2026-12-22T21:21",
+    "mode": "tiktok",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-22 17:58 UTC",
-      "• Plastic: Are we becoming synthetic? (Part 2) (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261222-1754-polymer-leaching-in-plastic-cups-r2.mp4",
-      "Paid pictures today: Cloudflare ~121,000 neurons (~$1.22), Pollinations ~$0.25"
+      "Shorts Autopilot run 2026-12-22 21:16 UTC",
+      "• Forever Chemicals Finally Broke. Here's the Light That Did It (tiktok)\n  drafted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 4/10 (Frames 16 through 20 repeat the exact same composition of amber liquid vials five times in a row.; Frames 17 and 18 show vials instead of the rivers or ground mentioned in the text.; Frame 9 depicts a literal gothic cathedral spire underwater rather than a scientific framework.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261222-2056-forever-chemicals-broken-down-by-light-tiktok.mp4",
+      "Paid pictures today: Cloudflare ~150,000 neurons (~$1.54), Pollinations ~$0.25"
     ],
     "insights": [
       "facebook: 21 posts, reactions 17, comments 0, engagementRate 9.48, impressions 3217, reach 2892, shares 0, clicks 0",
-      "instagram: 26 posts, reactions 26, comments 2, engagementRate 118.16, views 2192, shares 2, saves 5, totalTimeWatched 417.41, averageTimeWatched 296.91, reach 1938",
-      "tiktok: 38 posts, reactions 185, comments 5, engagementRate 127.05, views 18388, shares 9, reach 6771, totalTimeWatched 2013.23, averageTimeWatched 265.05",
+      "instagram: 27 posts, reactions 26, comments 2, engagementRate 118.16, views 2192, shares 2, saves 5, totalTimeWatched 417.41, averageTimeWatched 296.91, reach 1938",
+      "tiktok: 39 posts, reactions 188, comments 5, engagementRate 129.39, views 18523, shares 14, reach 6771, totalTimeWatched 2060.67, averageTimeWatched 266.83",
       "youtube: 23 posts, reactions 123, comments 5, engagementRate 62.76, views 4857",
       "top: tiktok 6052 views - Ever wonder why years felt endless as a kid but disappear no",
       "top: tiktok 3362 views - Hot liquid and disposable linings interact in ways science i",
       "top: youtube 2295 views - The Christmas Eve supermoon is the closest full Moon since J",
-      "top: tiktok 2183 views - The Christmas Eve supermoon is the closest full Moon since J",
+      "top: tiktok 2271 views - The Christmas Eve supermoon is the closest full Moon since J",
       "top: youtube 864 views - In 1957, one student calculated that reality splits every se",
       "NOT PUBLISHED: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
       "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
@@ -1046,134 +1319,115 @@
       "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
     ],
     "log": [
-      "[17:45:06] Two-parter: making Part 2 of The Plastic Infusion",
-      "[17:45:06] Laptop: switched off in config.yaml; everything is made in the cloud",
-      "[17:45:22] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[17:45:26] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[17:45:26] Gemini voice: word timings matched 98% of the script",
-      "[17:45:26] Voice pace evened: last quarter 2.8 -> 2.5 words/s (opening 2.4)",
-      "[17:45:26] Voice pauses tightened: 5 cut, 1.7s shorter",
-      "[17:45:26] Pollinations zimage: today's spending cap reached",
-      "[17:45:26] Pollinations flux: today's spending cap reached",
-      "[17:45:29] Pollinations zimage: today's spending cap reached",
-      "[17:45:29] Pollinations flux: today's spending cap reached",
-      "[17:45:33] Pollinations zimage: today's spending cap reached",
-      "[17:45:33] Pollinations flux: today's spending cap reached",
-      "[17:45:36] Pollinations zimage: today's spending cap reached",
-      "[17:45:36] Pollinations flux: today's spending cap reached",
-      "[17:45:40] Pollinations zimage: today's spending cap reached",
-      "[17:45:40] Pollinations flux: today's spending cap reached",
-      "[17:45:42] Pollinations zimage: today's spending cap reached",
-      "[17:45:42] Pollinations flux: today's spending cap reached",
-      "[17:45:45] Pollinations zimage: today's spending cap reached",
-      "[17:45:45] Pollinations flux: today's spending cap reached",
-      "[17:45:47] Pollinations zimage: today's spending cap reached",
-      "[17:45:47] Pollinations flux: today's spending cap reached",
-      "[17:45:50] Pollinations zimage: today's spending cap reached",
-      "[17:45:50] Pollinations flux: today's spending cap reached",
-      "[17:45:53] Pollinations zimage: today's spending cap reached",
-      "[17:45:53] Pollinations flux: today's spending cap reached",
-      "[17:45:55] Pollinations zimage: today's spending cap reached",
-      "[17:45:55] Pollinations flux: today's spending cap reached",
-      "[17:45:58] Pollinations zimage: today's spending cap reached",
-      "[17:45:58] Pollinations flux: today's spending cap reached",
-      "[17:46:01] Pollinations zimage: today's spending cap reached",
-      "[17:46:01] Pollinations flux: today's spending cap reached",
-      "[17:46:04] Depth model loaded",
-      "[17:46:49] Standalone pictures: 13 drawn for 13 shots, animated",
-      "[17:46:49] Music: tension (same as Part 1)",
-      "[17:47:58] Speech check: 2.6 words/s (end 2.7), 2 missing, 1 extra words",
-      "[17:48:32] AI review minor flags (not blocking): frame 1: garbled letters in the book text; frame 7: garbled letters on the label ('BPIARFFREA', 'G/IT I BIED')",
-      "[17:48:32] AI review: {'hook': 8, 'visual_match': 7, 'polish': 5, 'accuracy': 8} verdict=hold problems=['garbled AI-generated text in frames 1 and 7', 'unrelated generic scene in frame 9']",
-      "[17:48:32] Quality check FAILED: Plastic: Are we becoming synthetic? (Part 2) -> [\"AI review red flag (visual_match): frame 9: extra people/crowd that the words don't call for\", 'AI review: polish 5/10 (garbled AI-generated text in frames 1 and 7; unrelated generic scene in frame 9)']",
-      "[17:48:32] Repairing 'Plastic: Are we becoming synthetic? (Part 2)' (attempt 1): [\"AI review red flag (visual_match): frame 9: extra people/crowd that the words don't call for\", 'AI review: polish 5/10 (garbled AI-generated text in frames 1 and 7; unrelated generic scene in frame 9)']",
-      "[17:49:49] 3 rejected shot scenes rewritten",
-      "[17:50:13] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[17:50:18] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[17:50:18] Gemini voice: word timings matched 98% of the script",
-      "[17:50:18] Voice pace evened: last quarter 2.8 -> 2.3 words/s (opening 2.3)",
-      "[17:50:18] Voice pauses tightened: 6 cut, 2.0s shorter",
-      "[17:50:18] Pollinations zimage: today's spending cap reached",
-      "[17:50:18] Pollinations flux: today's spending cap reached",
-      "[17:50:21] Pollinations zimage: today's spending cap reached",
-      "[17:50:21] Pollinations flux: today's spending cap reached",
-      "[17:50:24] Pollinations zimage: today's spending cap reached",
-      "[17:50:24] Pollinations flux: today's spending cap reached",
-      "[17:50:28] Pollinations zimage: today's spending cap reached",
-      "[17:50:28] Pollinations flux: today's spending cap reached",
-      "[17:50:31] Pollinations zimage: today's spending cap reached",
-      "[17:50:31] Pollinations flux: today's spending cap reached",
-      "[17:50:34] Pollinations zimage: today's spending cap reached",
-      "[17:50:34] Pollinations flux: today's spending cap reached",
-      "[17:50:38] Pollinations zimage: today's spending cap reached",
-      "[17:50:38] Pollinations flux: today's spending cap reached",
-      "[17:50:41] Pollinations zimage: today's spending cap reached",
-      "[17:50:41] Pollinations flux: today's spending cap reached",
-      "[17:50:44] Pollinations zimage: today's spending cap reached",
-      "[17:50:44] Pollinations flux: today's spending cap reached",
-      "[17:50:47] Pollinations zimage: today's spending cap reached",
-      "[17:50:47] Pollinations flux: today's spending cap reached",
-      "[17:50:50] Pollinations zimage: today's spending cap reached",
-      "[17:50:50] Pollinations flux: today's spending cap reached",
-      "[17:50:53] Pollinations zimage: today's spending cap reached",
-      "[17:50:53] Pollinations flux: today's spending cap reached",
-      "[17:50:56] Pollinations zimage: today's spending cap reached",
-      "[17:50:56] Pollinations flux: today's spending cap reached",
-      "[17:51:39] Standalone pictures: 13 drawn for 13 shots, animated",
-      "[17:51:40] Music: tension (same as Part 1)",
-      "[17:52:49] Speech check: 2.1 words/s (end 1.5), 17 missing, 1 extra words",
-      "[17:54:52] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 9} verdict=post problems=[]",
-      "[17:54:52] Quality check FAILED: Plastic: Are we becoming synthetic? (Part 2) -> [\"voice skipped 17 of the script's 82 words\"]",
-      "[17:54:52] Repairing 'Plastic: Are we becoming synthetic? (Part 2)' (attempt 2): [\"voice skipped 17 of the script's 82 words\"]",
-      "[17:55:12] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[17:55:16] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[17:55:16] Gemini voice: word timings matched 95% of the script",
-      "[17:55:17] Voice pace evened: last quarter 3.1 -> 2.7 words/s (opening 2.6)",
-      "[17:55:17] Voice pauses tightened: 5 cut, 0.7s shorter",
-      "[17:55:17] Pollinations zimage: today's spending cap reached",
-      "[17:55:17] Pollinations flux: today's spending cap reached",
-      "[17:55:19] Pollinations zimage: today's spending cap reached",
-      "[17:55:19] Pollinations flux: today's spending cap reached",
-      "[17:55:23] Pollinations zimage: today's spending cap reached",
-      "[17:55:23] Pollinations flux: today's spending cap reached",
-      "[17:55:26] Pollinations zimage: today's spending cap reached",
-      "[17:55:26] Pollinations flux: today's spending cap reached",
-      "[17:55:29] Pollinations zimage: today's spending cap reached",
-      "[17:55:29] Pollinations flux: today's spending cap reached",
-      "[17:55:32] Pollinations zimage: today's spending cap reached",
-      "[17:55:32] Pollinations flux: today's spending cap reached",
-      "[17:55:35] Pollinations zimage: today's spending cap reached",
-      "[17:55:35] Pollinations flux: today's spending cap reached",
-      "[17:55:38] Pollinations zimage: today's spending cap reached",
-      "[17:55:38] Pollinations flux: today's spending cap reached",
-      "[17:55:42] Pollinations zimage: today's spending cap reached",
-      "[17:55:42] Pollinations flux: today's spending cap reached",
-      "[17:55:45] Pollinations zimage: today's spending cap reached",
-      "[17:55:45] Pollinations flux: today's spending cap reached",
-      "[17:55:48] Pollinations zimage: today's spending cap reached",
-      "[17:55:48] Pollinations flux: today's spending cap reached",
-      "[17:55:51] Pollinations zimage: today's spending cap reached",
-      "[17:55:51] Pollinations flux: today's spending cap reached",
-      "[17:55:54] Pollinations zimage: today's spending cap reached",
-      "[17:55:54] Pollinations flux: today's spending cap reached",
-      "[17:56:36] Standalone pictures: 13 drawn for 13 shots, animated",
-      "[17:56:37] Music: tension (same as Part 1)",
-      "[17:57:41] Speech check: 2.7 words/s (end 2.7), 2 missing, 1 extra words",
-      "[17:58:39] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 8} verdict=post problems=[]",
-      "[17:58:39] Quality check passed: Plastic: Are we becoming synthetic? (Part 2)",
-      "[17:58:54] Posting: Plastic: Are we becoming synthetic? (Part 2)",
-      "[17:58:54] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[17:59:05]   tiktok: posted (6b2aba5ffa9d6c9e0497fbce)",
-      "[17:59:07]   youtube: posted (6b2aba6a6fe4b730c8e8bbda)",
-      "[17:59:17]   instagram: posted (6b2aba6bebb2a1830b5c3d65)",
-      "[17:59:27]   facebook: posted (6b2aba75c97acf3c10c611f8)",
-      "[17:59:27] Shorts Autopilot run 2026-12-22 17:58 UTC\n• Plastic: Are we becoming synthetic? (Part 2) (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261222-1754-polymer-leaching-in-plastic-cups-r2.mp4\nPaid pictures today: Cloudflare ~121,000 neurons (~$1.22), Pollinations ~$0.25",
-      "[17:59:29] Insights: 108 posts tracked; views by platform {'facebook': 0, 'youtube': 4857.0, 'tiktok': 18388.0, 'instagram': 2192.0}; YouTube {'subscribers': 13, 'views': 4160, 'videos': 22}",
-      "[17:59:29] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[17:59:29] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[17:59:29] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[17:59:29] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[17:59:31] Comments: 3 read, 1 unanswered, 0 new"
+      "[20:56:30] Using the planned TikTok script",
+      "[20:56:30] TikTok video: Forever Chemicals Finally Broke. Here's the Light That Did It (trend: Breaking 'Forever Chemicals' with UV Light, 224 words)",
+      "[20:56:50] Hook text: 'Forever chemicals just broke' was weak (it only restates the topic like a label, with no claim, number, contradiction or question); now 'Indestructible chemicals are in your blood'",
+      "[20:56:50] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[20:57:10] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[20:57:26] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[20:57:26] Gemini voice: word timings matched 93% of the script",
+      "[20:57:26] Voice pace evened: last quarter 3.1 -> 2.9 words/s (opening 2.8)",
+      "[20:57:27] Voice pauses tightened: 7 cut, 0.8s shorter",
+      "[20:57:27] Pollinations zimage: today's spending cap reached",
+      "[20:57:27] Pollinations flux: today's spending cap reached",
+      "[20:57:29] Pollinations zimage: today's spending cap reached",
+      "[20:57:29] Pollinations flux: today's spending cap reached",
+      "[20:57:32] Picture came out blank or almost black; drawing it again",
+      "[20:57:32] Pollinations zimage: today's spending cap reached",
+      "[20:57:32] Pollinations flux: today's spending cap reached",
+      "[20:57:35] Pollinations zimage: today's spending cap reached",
+      "[20:57:35] Pollinations flux: today's spending cap reached",
+      "[20:57:38] Pollinations zimage: today's spending cap reached",
+      "[20:57:38] Pollinations flux: today's spending cap reached",
+      "[20:57:41] Pollinations zimage: today's spending cap reached",
+      "[20:57:41] Pollinations flux: today's spending cap reached",
+      "[20:57:44] Pollinations zimage: today's spending cap reached",
+      "[20:57:44] Pollinations flux: today's spending cap reached",
+      "[20:57:46] Pollinations zimage: today's spending cap reached",
+      "[20:57:46] Pollinations flux: today's spending cap reached",
+      "[20:57:49] Pollinations zimage: today's spending cap reached",
+      "[20:57:49] Pollinations flux: today's spending cap reached",
+      "[20:57:53] Pollinations zimage: today's spending cap reached",
+      "[20:57:53] Pollinations flux: today's spending cap reached",
+      "[20:57:56] Picture came out blank or almost black; drawing it again",
+      "[20:57:56] Pollinations zimage: today's spending cap reached",
+      "[20:57:56] Pollinations flux: today's spending cap reached",
+      "[20:57:59] Pollinations zimage: today's spending cap reached",
+      "[20:57:59] Pollinations flux: today's spending cap reached",
+      "[20:58:02] Pollinations zimage: today's spending cap reached",
+      "[20:58:02] Pollinations flux: today's spending cap reached",
+      "[20:58:05] Pollinations zimage: today's spending cap reached",
+      "[20:58:05] Pollinations flux: today's spending cap reached",
+      "[20:58:08] Pollinations zimage: today's spending cap reached",
+      "[20:58:08] Pollinations flux: today's spending cap reached",
+      "[20:58:11] Pollinations zimage: today's spending cap reached",
+      "[20:58:11] Pollinations flux: today's spending cap reached",
+      "[20:58:14] Pollinations zimage: today's spending cap reached",
+      "[20:58:14] Pollinations flux: today's spending cap reached",
+      "[20:58:17] Pollinations zimage: today's spending cap reached",
+      "[20:58:17] Pollinations flux: today's spending cap reached",
+      "[20:58:19] Pollinations zimage: today's spending cap reached",
+      "[20:58:19] Pollinations flux: today's spending cap reached",
+      "[20:58:19] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: today's spending cap reached; trying a cheaper model",
+      "[20:58:23] Pollinations zimage: today's spending cap reached",
+      "[20:58:23] Pollinations flux: today's spending cap reached",
+      "[20:58:23] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: today's spending cap reached; trying a cheaper model",
+      "[20:58:23] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[20:58:23] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[20:58:23] Pollinations zimage: today's spending cap reached",
+      "[20:58:23] Pollinations flux: today's spending cap reached",
+      "[20:58:23] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: today's spending cap reached; trying a cheaper model",
+      "[20:58:23] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[20:58:23] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[20:58:23] Pollinations zimage: today's spending cap reached",
+      "[20:58:23] Pollinations flux: today's spending cap reached",
+      "[20:58:23] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: today's spending cap reached; trying a cheaper model",
+      "[20:58:23] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[20:58:23] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[20:58:23] Depth model loaded",
+      "[21:01:23] Standalone pictures: 17 drawn for 20 shots, animated",
+      "[21:07:56] Music: wonder (The video highlights an awe-inspiring scientific breakthrough that uses light to solve a famous problem, perfectly matching the visual and narrative focus on scientific awe.)",
+      "[21:12:34] Speech check: 2.8 words/s (end 2.9), 11 missing, 1 extra words",
+      "[21:14:35] AI review: {'hook': 8, 'visual_match': 4, 'polish': 6, 'accuracy': 9} verdict=hold problems=['Frames 16 through 20 repeat the exact same composition of amber liquid vials five times in a row.', 'Frames 17 and 18 show vials instead of the rivers or ground mentioned in the text.', 'Frame 9 depicts a literal gothic cathedral spire underwater rather than a scientific framework.', 'Frames 19 and 20 are missing caption text entirely.']",
+      "[21:14:35] Quality check FAILED: Forever Chemicals Finally Broke. Here's the Light That Did It -> ['AI review: visual_match 4/10 (Frames 16 through 20 repeat the exact same composition of amber liquid vials five times in a row.; Frames 17 and 18 show vials instead of the rivers or ground mentioned in the text.; Frame 9 depicts a literal gothic cathedral spire underwater rather than a scientific framework.)']",
+      "[21:14:35] Repairing 'Forever Chemicals Finally Broke. Here's the Light That Did It' (attempt 1): ['AI review: visual_match 4/10 (Frames 16 through 20 repeat the exact same composition of amber liquid vials five times in a row.; Frames 17 and 18 show vials instead of the rivers or ground mentioned in the text.; Frame 9 depicts a literal gothic cathedral spire underwater rather than a scientific framework.)']",
+      "[21:15:51] 4 rejected shot scenes rewritten",
+      "[21:16:18] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[21:16:37] Gemini voice: trimmed extra speech ('Synthesized speech for the transcript below. The audio profi' at the start, 0 words at the end)",
+      "[21:16:37] Gemini voice: word timings matched 96% of the script",
+      "[21:16:38] Voice pace evened: last quarter 3.5 -> 3.2 words/s (opening 3.1)",
+      "[21:16:38] Voice pauses tightened: 4 cut, 0.8s shorter",
+      "[21:16:38] Pollinations zimage: today's spending cap reached",
+      "[21:16:38] Pollinations flux: today's spending cap reached",
+      "[21:16:38] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: today's spending cap reached; trying a cheaper model",
+      "[21:16:38] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[21:16:38] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[21:16:38] Pollinations zimage: today's spending cap reached",
+      "[21:16:38] Pollinations flux: today's spending cap reached",
+      "[21:16:38] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: today's spending cap reached; trying a cheaper model",
+      "[21:16:38] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[21:16:38] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[21:16:38] Pollinations zimage: today's spending cap reached",
+      "[21:16:38] Pollinations flux: today's spending cap reached",
+      "[21:16:38] Cloudflare @cf/black-forest-labs/flux-2-klein-9b: today's spending cap reached; trying a cheaper model",
+      "[21:16:38] Cloudflare @cf/black-forest-labs/flux-2-klein-4b: today's spending cap reached; trying a cheaper model",
+      "[21:16:38] Cloudflare @cf/black-forest-labs/flux-1-schnell: today's spending cap reached; trying a cheaper model",
+      "[21:16:38] No pictures could be drawn (allowance used up or service down); using stock footage",
+      "[21:16:38] Repair attempt failed: no AI pictures available; video postponed to the next run",
+      "[21:19:44] 20261222-2056-forever-chemicals-broken-down-by-light-tiktok.mp4: 61 MB is too big to host; re-encoded at 4185 kbps",
+      "[21:20:00] Posting: Forever Chemicals Finally Broke. Here's the Light That Did It",
+      "[21:20:00] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[21:20:02]   tiktok: drafted (6b2ae981a7f3c1758591bb3b)",
+      "[21:20:02]   youtube: drafted (6b2ae982e4cc67a486be54e0)",
+      "[21:20:03]   instagram: drafted (6b2ae983a30292cd832233cc)",
+      "[21:20:04]   facebook: drafted (6b2ae984955a94e58bf39a16)",
+      "[21:20:04] Shorts Autopilot run 2026-12-22 21:16 UTC\n• Forever Chemicals Finally Broke. Here's the Light That Did It (tiktok)\n  drafted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 4/10 (Frames 16 through 20 repeat the exact same composition of amber liquid vials five times in a row.; Frames 17 and 18 show vials instead of the rivers or ground mentioned in the text.; Frame 9 depicts a literal gothic cathedral spire underwater rather than a scientific framework.)\n  kept: it will be refurbished and retried next run\n ",
+      "[21:20:06] Insights: 110 posts tracked; views by platform {'instagram': 2192.0, 'facebook': 0, 'tiktok': 18523.0, 'youtube': 4857.0}; YouTube {'subscribers': 19, 'views': 4160, 'videos': 22}",
+      "[21:20:06] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[21:20:06] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[21:20:06] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[21:20:06] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[21:21:34] Comments: 5 read, 2 unanswered, 2 new"
     ]
   },
   "standalone_count": 17,
@@ -1532,7 +1786,7 @@
   },
   "spend": {
     "date": "2026-12-22",
-    "cf_neurons": 121000,
+    "cf_neurons": 150000,
     "poll_usd": 0.25
   },
   "planned": {
@@ -1830,242 +2084,6 @@
         "13bb5c2b4dd4ff": "20261219-plan-13bb5c2b4dd4ff.png",
         "0a215f319e9877": "20261219-plan-0a215f319e9877.png"
       }
-    },
-    "tiktok": {
-      "idea": {
-        "locked": true,
-        "facts": "Yale (Fortner lab), Nature Water, Dec 2026: UV light plus platinum or palladium particles ~1 nm wide on porous silica removed nearly 100% of the fluorine from PFOA and PFOS in 72 hours at room temperature, in ultra-pure lab water; incineration needs over 1,000 C; ~15,000 PFAS exist; first use likely at firefighter training sites; CDC/ATSDR: nearly all people in the U.S. have PFAS in their blood.",
-        "topic": "Forever chemicals broken down by light",
-        "hook_text": "Forever chemicals just broke",
-        "sentences": [
-          {
-            "text": "Nearly every American ever tested has the same chemicals in their blood. And they were built never to break.",
-            "visual": "Forever chemicals broken down by light",
-            "shots": [
-              {
-                "words": "Nearly every American ever tested has the same chemicals in",
-                "scene": "a river of deep red blood cells flowing through a dark vessel with faint glowing green specks among them",
-                "camera": "",
-                "fx": []
-              },
-              {
-                "words": "their blood. And they were built never to break.",
-                "scene": "a chain of glowing green spheres locked tightly together, floating in darkness",
-                "camera": "",
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "They're called PFAS. They make eggs slide off pans, and rain slide off jackets.",
-            "visual": "Forever chemicals broken down by light",
-            "shots": [
-              {
-                "words": "They're called PFAS. They make eggs slide",
-                "scene": "a fried egg sliding across a glossy black frying pan",
-                "camera": "",
-                "fx": []
-              },
-              {
-                "words": "off pans, and rain slide off jackets.",
-                "scene": "perfect round beads of rain on dark waterproof fabric, extreme close view",
-                "camera": "",
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "They're held together by one of the strongest bonds in chemistry. Water can't split it. Bacteria mostly give up.",
-            "visual": "Forever chemicals broken down by light",
-            "shots": [
-              {
-                "words": "They're held together by one of the strongest bonds in",
-                "scene": "two glowing spheres joined by a thick bar of bright light in black space",
-                "camera": "",
-                "fx": []
-              },
-              {
-                "words": "chemistry. Water can't split it. Bacteria mostly give up.",
-                "scene": "a green glowing chain lying untouched on a dark riverbed under moving water",
-                "camera": "",
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "So destroying them has usually meant fire. Over a thousand degrees of it.",
-            "visual": "Forever chemicals broken down by light",
-            "shots": [
-              {
-                "words": "So destroying them has usually meant fire. Over a thousand degrees of it.",
-                "scene": "the roaring white and orange inside of an industrial furnace",
-                "camera": "",
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Then, this month, a team at Yale showed another way. No furnace. Just water, light, and a powder.",
-            "visual": "Forever chemicals broken down by light",
-            "shots": [
-              {
-                "words": "Then, this month, a team at Yale showed another",
-                "scene": "a glass beaker of clear water glowing violet in a dark laboratory",
-                "camera": "",
-                "fx": []
-              },
-              {
-                "words": "way. No furnace. Just water, light, and a powder.",
-                "scene": "a small mound of fine pale powder on black glass lit by violet light",
-                "camera": "",
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Each grain is a tiny sponge, made of something like glass. Inside it sit specks of platinum, a millionth of a millimetre wide.",
-            "visual": "Forever chemicals broken down by light",
-            "shots": [
-              {
-                "words": "Each grain is a tiny sponge, made of something like glass. Inside",
-                "scene": "a perfectly round glassy sphere full of tiny holes like a sponge, extreme close view",
-                "camera": "",
-                "fx": []
-              },
-              {
-                "words": "it sit specks of platinum, a millionth of a millimetre wide.",
-                "scene": "tiny bright silver specks shining inside the tunnels of a glass sponge",
-                "camera": "",
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "The sponge draws the chemical in. Ultraviolet light hits the metal, and shakes electrons loose.",
-            "visual": "Forever chemicals broken down by light",
-            "shots": [
-              {
-                "words": "The sponge draws the chemical in. Ultraviolet light",
-                "scene": "glowing green chains drifting towards a porous glass sphere in dark water",
-                "camera": "",
-                "fx": []
-              },
-              {
-                "words": "hits the metal, and shakes electrons loose.",
-                "scene": "a violet beam striking a silver speck and throwing off bright blue sparks",
-                "camera": "",
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "And those electrons do what rain, rot and decades in the ground couldn't. They take the molecule apart, atom by atom.",
-            "visual": "Forever chemicals broken down by light",
-            "shots": [
-              {
-                "words": "And those electrons do what rain, rot and decades in the ground couldn't. They take the molecule apart, atom by atom.",
-                "scene": "a glowing green chain coming apart link by link in a shower of blue sparks",
-                "camera": "",
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "After three days, nearly a hundred percent of the fluorine had come off. At room temperature.",
-            "visual": "Forever chemicals broken down by light",
-            "shots": [
-              {
-                "words": "After three days, nearly a hundred percent of the fluorine had come off. At room temperature.",
-                "scene": "clear still water in a glass beaker in soft morning light",
-                "camera": "",
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Now the catch. That was very pure water, in a lab. And it was two chemicals, out of about fifteen thousand.",
-            "visual": "Forever chemicals broken down by light",
-            "shots": [
-              {
-                "words": "Now the catch. That was very pure water, in a",
-                "scene": "a single small glass vial of clear water alone on a huge dark table",
-                "camera": "",
-                "fx": []
-              },
-              {
-                "words": "lab. And it was two chemicals, out of about fifteen thousand.",
-                "scene": "thousands of small glass vials in endless rows fading into darkness",
-                "camera": "",
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "Nobody knows yet how it copes with a real river. So the first place could be where the stuff is thickest, like the ground where firefighters train.",
-            "visual": "Forever chemicals broken down by light",
-            "shots": [
-              {
-                "words": "Nobody knows yet how it copes with a real river. So the first place",
-                "scene": "a wide muddy river at dusk with mist over the water",
-                "camera": "",
-                "fx": []
-              },
-              {
-                "words": "could be where the stuff is thickest, like the ground where firefighters train.",
-                "scene": "thick white foam spread over dark ground at an empty training field at dusk",
-                "camera": "",
-                "fx": []
-              }
-            ]
-          },
-          {
-            "text": "We named them forever chemicals. Forever turned out to be about seventy two hours, and the right light.",
-            "visual": "Forever chemicals broken down by light",
-            "shots": [
-              {
-                "words": "We named them forever chemicals. Forever turned out to be about seventy two hours, and the right light.",
-                "scene": "a violet sunrise over a perfectly still clear lake",
-                "camera": "",
-                "fx": []
-              }
-            ]
-          }
-        ],
-        "title": "Forever Chemicals Finally Broke. Here's the Light That Did It",
-        "caption": "Forever chemicals (PFAS) can now be broken apart with light, at room temperature. There's a catch, and it's near the end. Where should they try it first?",
-        "hashtags": [
-          "pfas",
-          "foreverchemicals",
-          "chemistry",
-          "science"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "pfas",
-            "foreverchemicals",
-            "sciencetok",
-            "chemistry",
-            "learnontiktok"
-          ],
-          "youtube": [
-            "pfas",
-            "chemistry"
-          ],
-          "instagram": [
-            "pfas",
-            "foreverchemicals",
-            "chemistry",
-            "science",
-            "sciencenews"
-          ],
-          "facebook": [
-            "pfas",
-            "science"
-          ]
-        },
-        "trend": "Breaking 'Forever Chemicals' with UV Light"
-      },
-      "date": "2026-12-22T10:46"
     }
   },
   "laptop_job": {
