@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 22 Dec 2026 01:52 UTC, written automatically after every run.
+Updated 22 Dec 2026 02:24 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -15,6 +15,7 @@ Updated 22 Dec 2026 01:52 UTC, written automatically after every run.
 
 ## Last 48 hours
 
+- **Posted**: Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years (12-22 02:24)
 - **Held**: Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years (12-22 01:52). AI review red flag (visual_match): frame 11: extra people/crowd of children not called for by the script; frame 12: extra people/crowd of children not called fo
 - **Posted**: Why Time Flies Faster As You Get Older (12-21 21:28)
 - **Posted**: Microplastics: What Heat Does to Your Cup (Part 1) (12-21 17:58)
@@ -31,4 +32,4 @@ Updated 22 Dec 2026 01:52 UTC, written automatically after every run.
 
 ## Upkeep this run
 
-- YouTube retry 1: Signal from Tomorrow Part 4: He called my grandfather Tom
+- 4 replaced drafts removed from Buffer
