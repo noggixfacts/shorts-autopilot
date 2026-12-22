@@ -154,12 +154,12 @@ def _long(cfg: dict, state: State, args, work) -> int:
     try:
         if args.mode == "longform":
             s = longform.make(cfg, state, work)
-            bad = longform.problems(s)
+            bad = longform.problems(s) + longform.extra_speech(s["path"], s["chapters"], cfg)
             url = host.publish_release(s["path"])
             thumb = host.publish([s["thumb"]], cfg)[s["thumb"].name] if s.get("thumb") else ""
             ready = {k: s[k] for k in ("title", "caption", "topic", "voice", "hashtags", "platform_hashtags", "yt_type",
                                        "yt_category", "ai_images", "kind", "key", "seconds")}
-            ready.update(url=url, thumb=thumb, file=s["path"].name, problems=bad)
+            ready.update(listened=True, url=url, thumb=thumb, file=s["path"].name, problems=bad)
             state.data["long_ready"] = ready
             report.append(f"Long video ready: {s['title']} ({s['seconds']:.0f}s)\n  {url}\n  thumbnail: {thumb}\n  "
                           f"checks: {'passed' if not bad else '; '.join(bad)}")
@@ -170,6 +170,24 @@ def _long(cfg: dict, state: State, args, work) -> int:
             report.append("Not posted (practice run or failed checks); run mode longpost to post it")
             ok = True
         else:
+            if not ready.get("listened"):          # built before the listening check existed: listen now
+                import requests
+
+                import yaml
+                f = work / "ready.mp4"
+                f.write_bytes(requests.get(ready["url"], timeout=600).content)
+                if ready.get("swap"):              # shots replaced after I looked at the finished video
+                    g = longform.swap_shots(f, [(a, b, longform.SCRIPTS / "swap" / n) for a, b, n in ready["swap"]],
+                                            work / ready["file"].replace(".mp4", "-v2.mp4"))
+                    ready.update(url=host.publish_release(g), file=g.name)
+                    ready.pop("swap")
+                    f = g
+                    log(f"Shots swapped: {ready['url']}")
+                sc = yaml.safe_load((longform.SCRIPTS / f"{ready['key']}.yaml").read_text(encoding="utf-8"))
+                bad = longform.extra_speech(f, sc["chapters"], cfg)
+                ready.update(listened=True, problems=bad)
+                if bad:
+                    raise RuntimeError("; ".join(bad))
             s = dict(ready)
             s["text"] = post_text(s, cfg)
             s["texts"] = {"youtube": post_text(s, cfg, "youtube")[:4900]}

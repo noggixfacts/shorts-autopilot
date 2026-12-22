@@ -184,7 +184,7 @@ chapters:
   - t: "The last one is the one that bothered Einstein. Take two particles that were made together, and send them far apart. Measure one, and you instantly know something about the other. He called it spooky action at a distance."
     s: ["two glowing particles joined by a faint thread of light, drifting apart through deep space", "two distant glowing spheres on opposite sides of a galaxy lighting up together"]
   - t: "Einstein's explanation was sensible. The particles must have been carrying the answer all along, like a pair of gloves in two boxes. Open one box, find a left glove, and you know the other is a right. No magic. Just a secret we hadn't seen."
-    s: ["two wooden boxes far apart on a long dark table, each lit by its own lamp", "an open wooden box with a single leather glove glowing inside"]
+    s: ["two wooden boxes far apart on a long dark table, each lit by its own lamp", "a small open wooden box lit from inside by warm golden light"]
   - t: "Then in 1964, John Bell found a way to catch the universe in a lie. If there was a hidden secret, the results could only match up so often. There was a limit. And when people ran the experiment, nature sailed straight past it."
     s: ["a chalkboard covered in glowing abstract shapes in a dark lecture hall", "a glowing line rising past a thin red barrier and shattering it"]
     k: "PAST THE LIMIT"
@@ -195,7 +195,7 @@ chapters:
     s: ["a swirling cloud of dust and gas before any planets have formed", "three golden medals floating in a dark hall"]
     k: "NOT A TRICK"
   - t: "So there's no ordinary secret hiding in those boxes. Either the gloves aren't left or right until somebody looks, or the two boxes are linked in a way that ignores distance. Physicists still argue about which. Neither one is normal."
-    s: ["a glowing glove flickering between two shapes inside a dark wooden box"]
+    s: ["two closed wooden boxes on a long dark table joined by a thin thread of light"]
 - name: "What all ten have in common"
   number: 0
   mood: warm

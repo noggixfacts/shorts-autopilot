@@ -2221,7 +2221,7 @@
     "title": "10 Experiments That Broke Reality",
     "caption": "Time runs at different speeds. Empty space pushes. Light can be parked. These are ten real physics experiments, done by real people in real labs, that showed reality doesn't work the way it feels.\n\nChapters\n0:00 The clocks that disagreed\n0:41 Time runs at different speeds\n1:40 Solid things are almost empty\n2:49 The sky is still glowing\n4:15 Nature only gives two answers\n5:25 Empty space pushes back\n6:34 The universe isn't symmetrical\n7:55 The day light was parked\n9:16 Space rang like a bell\n10:49 In two places at once\n12:06 The universe isn't keeping a secret\n13:25 What all ten have in common\n\nSources\n- Hafele & Keating, Science 177 (1972); USNO 50-year note\n- APS News: Rutherford and the nucleus (1909-1911)\n- APS historic sites: Holmdel Horn Antenna\n- Friedrich & Herschbach, Physics Today 56(12), 2003\n- Lamoreaux, Physics Today, Feb 2007 (Casimir forces)\n- APS News, Oct 2022: Lee, Yang and the mirror of parity\n- Hau Lab, Harvard: slow and stopped light\n- LIGO / APS News 2016: GW150914\n- Fein et al., Nature Physics 2019; Physics World, 5 Feb 2026\n- Rauch et al., PRL 121, 080403 (2018); MIT News\n\nThe pictures and narration in this video are made with AI tools.",
     "topic": "Real physics experiments that broke common sense",
-    "voice": "Gemini gemini-3.1-flash-tts-preview (Charon)",
+    "voice": "Gemini (Charon)",
     "hashtags": [
       "physics",
       "quantumphysics",
@@ -2243,6 +2243,18 @@
     "url": "https://github.com/noggixfacts/shorts-autopilot/releases/download/longform/20261222-0544-10-experiments-that-broke-reality.mp4",
     "thumb": "https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261222-0544-10-experiments-that-broke-reality-thumb.jpg",
     "file": "20261222-0544-10-experiments-that-broke-reality.mp4",
-    "problems": []
+    "problems": [],
+    "swap": [
+      [
+        17918,
+        18068,
+        "long01-17918-18068.mp4"
+      ],
+      [
+        19014,
+        19331,
+        "long01-19014-19331.mp4"
+      ]
+    ]
   }
 }

@@ -25,7 +25,7 @@ SCRIPTS = ROOT / "scripts" / "long"
 IDEAS = ROOT / "ideas" / "long.yaml"
 MAX_SECONDS = 870.0            # Buffer refuses YouTube videos over 15 minutes
 NUMBERS = ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"]
-X264 = ["-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "3500k", "-bufsize", "7M", "-tune", "animation",
+X264 = ["-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "6000k", "-bufsize", "12M", "-tune", "animation", "-aq-mode", "3",
         "-profile:v", "high", "-pix_fmt", "yuv420p"]
 
 
@@ -460,7 +460,57 @@ def make(cfg: dict, state, workdir: Path) -> dict:
     return {"kind": "longform", "path": final, "title": str(sc["title"])[:100], "caption": caption, "thumb": thumb,
             "topic": sc.get("topic") or sc["title"], "voice": tts.LAST_VOICE, "hashtags": sc.get("hashtags") or [],
             "platform_hashtags": {"youtube": sc.get("hashtags") or []}, "yt_type": "regularVideo",
-            "yt_category": str(sc.get("category", "27")), "ai_images": True, "key": key, "seconds": duration(final)}
+            "yt_category": str(sc.get("category", "27")), "ai_images": True, "key": key, "seconds": duration(final),
+            "chapters": chapters}
+
+
+def swap_shots(video: Path, clips: list[tuple[int, int, Path]], out: Path, fps: int = 24) -> Path:
+    """Replace whole shots (first frame, end frame, new clip) in a finished video without re-encoding the rest.
+    Both ends must be keyframes, which every shot change is."""
+    pts = sorted(float(x.strip().strip(",")) for x in run(
+        ["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "packet=pts_time", "-of", "csv=p=0", str(video)]).split())
+    job, parts, at = out.parent, [], 0
+
+    def raw(src, n, name, start=None):
+        dst = job / name
+        run(["ffmpeg", "-y", "-v", "error", *(["-ss", f"{start + 0.001:.6f}"] if start else []), "-i", str(src), "-map", "0:v", "-c", "copy",
+             "-frames:v", str(n), "-bsf:v", "h264_mp4toannexb", "-f", "h264", str(dst)])
+        parts.append(dst)
+    for k, (a, b, clip_file) in enumerate(sorted(clips)):
+        raw(video, a - at, f"keep{k}.h264", pts[at] if at else None)
+        raw(clip_file, b - a, f"new{k}.h264")
+        at = b
+    raw(video, len(pts) - at, "keep_end.h264", pts[at])
+    joined = job / "joined.h264"
+    joined.write_bytes(b"".join(p.read_bytes() for p in parts))
+    run(["ffmpeg", "-y", "-v", "error", "-fflags", "+genpts", "-r", str(fps), "-i", str(joined), "-i", str(video), "-map", "0:v",
+         "-map", "1:a", "-c", "copy", "-movflags", "+faststart", str(out)])
+    n = int(run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v", "-show_entries", "stream=nb_read_packets",
+                 "-of", "csv=p=0", str(out)]).strip().strip(","))
+    if n != len(pts):
+        raise RuntimeError(f"swapping shots changed the length ({len(pts)} -> {n} frames)")
+    return out
+
+
+def extra_speech(path: Path, chapters: list[dict], cfg: dict) -> list[str]:
+    """Listen to the finished video and compare it with the script: stage directions the voice read out, or a missing
+    passage, must never reach the channel."""
+    import difflib
+
+    from . import clip
+    _, heard = clip.transcribe(path, dict(cfg, clips=dict(cfg.get("clips", {}), whisper_model="base")))
+    want = tts._words(" ".join(t for ch in chapters for t in
+                               ([f"Number {NUMBERS[int(ch.get('number') or 0)].lower()}. {ch['name']}."] if ch.get("number") else [])
+                               + [str(x["t"]) for x in ch["lines"]]))
+    got = [(w, h["start"]) for h in heard for w in tts._words(h["word"])]
+    out = []
+    for op, a0, a1, b0, b1 in difflib.SequenceMatcher(None, want, [w for w, _ in got], autojunk=False).get_opcodes():
+        if b1 - b0 >= (a1 - a0) + 5:
+            out.append(f"extra speech at {_stamp(got[b0][1])}: {' '.join(w for w, _ in got[b0:b1])[:80]}")
+        elif a1 - a0 >= (b1 - b0) + 8:
+            out.append(f"missing speech: {' '.join(want[a0:a1])[:80]}")
+    log(f"Listened to the whole video: {len(got)} words heard, {len(want)} in the script, {len(out)} problems")
+    return out
 
 
 def problems(short: dict) -> list[str]:
