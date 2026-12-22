@@ -1,0 +1,57 @@
+"""Hand-written, fact-checked Shorts (scripts/shorts/*.yaml), filmed and posted one per run.
+
+Written from what is breaking out on small channels right now and from this channel's own best and worst videos
+(state/insights.json). Used in file order; a script with `until` is dropped once its moment has passed.
+"""
+from __future__ import annotations
+
+import datetime as dt
+from pathlib import Path
+
+import yaml
+
+from . import scratch
+from .common import ROOT, log
+
+FOLDER = ROOT / "scripts" / "shorts"
+
+
+def next_script(state) -> tuple[str, dict] | None:
+    used = set(state.data.get("crafted_used") or [])
+    today = dt.datetime.utcnow().date().isoformat()
+    for f in sorted(FOLDER.glob("*.yaml")):
+        if f.stem in used:
+            continue
+        d = yaml.safe_load(f.read_text(encoding="utf-8"))
+        if d.get("until") and str(d["until"]) < today:
+            continue
+        return f.stem, d
+    return None
+
+
+def idea_of(d: dict) -> dict:
+    sents = []
+    for x in d["lines"]:
+        text, scenes = str(x["t"]).strip(), [str(s) for s in x["s"]]
+        words = text.split()
+        n = len(scenes)
+        cut = [round(i * len(words) / n) for i in range(n + 1)]
+        sents.append({"text": text, "visual": str(x.get("v") or d["topic"]),
+                      "shots": [{"words": " ".join(words[a:b]), "scene": s, "camera": str(x.get("c") or ""), "fx": x.get("fx") or []}
+                                for a, b, s in zip(cut, cut[1:], scenes)]})
+    return {"topic": d["topic"], "hook_text": d["hook"], "sentences": sents, "title": d["title"], "caption": d["caption"],
+            "hashtags": d.get("hashtags") or [], "platform_hashtags": d.get("platform_hashtags") or {}}
+
+
+def make(cfg: dict, state, workdir: Path) -> dict | None:
+    picked = next_script(state)
+    if not picked:
+        log("No hand-written Shorts left")
+        return None
+    key, d = picked
+    log(f"Hand-written Short: {d['title']} ({key})")
+    c = dict(cfg, scratch=dict(cfg.get("scratch", {}), max_pictures=20))
+    short = scratch.build(idea_of(d), None, c, workdir)
+    state.data.setdefault("crafted_used", []).append(key)
+    state.add_topic(d["topic"])
+    return short

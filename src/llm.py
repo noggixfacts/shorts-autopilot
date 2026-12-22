@@ -33,7 +33,17 @@ def _parse(text: str):
     except json.JSONDecodeError:
         i = text.find("{")
         if i >= 0:                       # first complete JSON object, ignoring any text after it
-            return json.JSONDecoder().raw_decode(text[i:])[0]
+            try:
+                return json.JSONDecoder().raw_decode(text[i:])[0]
+            except json.JSONDecodeError:  # free models drop a comma or quote in long scripts: mend it
+                try:
+                    from json_repair import repair_json
+                except ImportError:
+                    raise
+                fixed = repair_json(text[i:], return_objects=True)
+                if isinstance(fixed, dict) and fixed:
+                    return fixed
+                raise
         raise
 
 

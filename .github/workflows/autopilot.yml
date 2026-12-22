@@ -5,8 +5,9 @@ on:
     # Times are UTC. GitHub may start runs a few minutes late.
     # 21 Dec 2026: the cloud's own daily videos are back on (as before 20 Dec):
     - cron: "41 16 * * *"   # standalone video, ~5pm London / noon New York
-    - cron: "41 0 * * *"    # next series episode, ~7:40pm New York / 11:40am Melbourne
-    - cron: "11 20 * * *"   # TikTok-only 1-minute trend video, ~3:10pm New York / 7:10am Melbourne
+    - cron: "41 0 * * *"    # hand-written Short (scripts/shorts), ~7:40pm New York / 11:40am Melbourne (was the story series until 22 Dec 2026)
+    - cron: "11 13 * * 6"   # Saturdays: the long YouTube video (watch hours), ~8-9am New York / midnight Melbourne
+    - cron: "11 20 * * *"   # 1-minute trend video, every platform, ~3:10pm New York / 7:10am Melbourne
     # Hamid's own Gemini reels (laptop ReelPrep -> reels branch) still post when one is waiting; otherwise these do nothing:
     - cron: "41 2 * * *"    # Gemini FACT reel, ~9:41pm New York / 1:41pm Melbourne
     - cron: "41 19 * * *"   # Gemini STORY part, ~7:41pm London / 6:41am Melbourne
@@ -20,7 +21,7 @@ on:
         description: "What to make"
         type: choice
         default: auto
-        options: [auto, reels, factreel, scratch, clip, story, tiktok, imagetest, motiontest, scripttest, llmtest, plan]
+        options: [auto, crafted, longform, longpost, reels, factreel, scratch, clip, story, tiktok, imagetest, motiontest, scripttest, llmtest, plan]
       dry_run:
         description: "Make videos only (don't post)"
         type: boolean
@@ -37,7 +38,7 @@ concurrency:
 jobs:
   make-and-post:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
 
@@ -108,7 +109,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           MODE="${{ github.event.inputs.mode || 'auto' }}"
-          if [ "${{ github.event.schedule }}" = "41 0 * * *" ]; then MODE=story; fi
+          if [ "${{ github.event.schedule }}" = "41 0 * * *" ]; then MODE=crafted; fi
+          if [ "${{ github.event.schedule }}" = "11 13 * * 6" ]; then MODE=longform; fi
           if [ "${{ github.event.schedule }}" = "41 2 * * *" ]; then MODE=factreel; fi
           if [ "${{ github.event.schedule }}" = "11 20 * * *" ]; then MODE=tiktok; fi
           if [ "${{ github.event.schedule }}" = "31 8 * * *" ]; then MODE=plan; fi

@@ -19,7 +19,7 @@ from pathlib import Path
 
 import requests
 
-from . import clip, compile, host, laptop, publish, qc, scratch, story, tiktok
+from . import clip, compile, crafted, host, laptop, longform, publish, qc, scratch, story, tiktok
 from .common import ROOT, State, load_config, log
 
 OUT = ROOT / "out"
@@ -147,9 +147,59 @@ def quality_pass(s: dict, cfg: dict, work: Path, tries: int) -> tuple[dict, bool
     return s, passed, problems
 
 
+def _long(cfg: dict, state: State, args, work) -> int:
+    """Build (longform) or post (longpost: the last finished one) the long YouTube video."""
+    from .common import LOG_LINES, STATE_FILE
+    report, errors, ok = [], [], False
+    try:
+        if args.mode == "longform":
+            s = longform.make(cfg, state, work)
+            bad = longform.problems(s)
+            url = host.publish_release(s["path"])
+            thumb = host.publish([s["thumb"]], cfg)[s["thumb"].name] if s.get("thumb") else ""
+            ready = {k: s[k] for k in ("title", "caption", "topic", "voice", "hashtags", "platform_hashtags", "yt_type",
+                                       "yt_category", "ai_images", "kind", "key", "seconds")}
+            ready.update(url=url, thumb=thumb, file=s["path"].name, problems=bad)
+            state.data["long_ready"] = ready
+            report.append(f"Long video ready: {s['title']} ({s['seconds']:.0f}s)\n  {url}\n  thumbnail: {thumb}\n  "
+                          f"checks: {'passed' if not bad else '; '.join(bad)}")
+        ready = state.data.get("long_ready")
+        if not ready:
+            report.append("No finished long video waiting")
+        elif args.dry_run or (ready.get("problems") and args.mode == "longform"):
+            report.append("Not posted (practice run or failed checks); run mode longpost to post it")
+            ok = True
+        else:
+            s = dict(ready)
+            s["text"] = post_text(s, cfg)
+            s["texts"] = {"youtube": post_text(s, cfg, "youtube")[:4900]}
+            res = publish.post_everywhere(s, s["url"], dict(cfg, platforms={"youtube": cfg["platforms"].get("youtube", "buffer")}))
+            ok = any(r.startswith("ok") for r in res.values())
+            report.append(f"• {s['title']} (longform)\n  posted: {res}")
+            if ok:
+                state.data.setdefault("long_used", []).append(s["key"])
+                state.data.pop("long_ready", None)
+                state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": "longform", "title": s["title"],
+                                "topic": s.get("topic", ""), "file": s["file"], "results": res, "voice": s.get("voice", ""),
+                                "quality": "passed", "thumb": s.get("thumb", "")})
+    except longform.NotReady as e:
+        report.append(f"Long video waits for the next run: {e}")
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"longform: {e}")
+        report.append(f"Long video failed: {e}")
+        traceback.print_exc()
+    log("\n".join(report))
+    notify(report)
+    state.data["last_run"] = {"time": dt.datetime.utcnow().isoformat(timespec="minutes"), "mode": args.mode,
+                              "dry_run": bool(args.dry_run), "errors": errors, "report": report, "log": LOG_LINES[-150:]}
+    state.save()
+    host.save_file(STATE_FILE, "state/history.json", "Update history [skip ci]")
+    return 0 if ok else 1
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest", "insights", "plan", "reels", "factreel"])
+    ap.add_argument("--mode", default="auto", choices=["auto", "scratch", "clip", "story", "tiktok", "imagetest", "motiontest", "scripttest", "llmtest", "insights", "plan", "reels", "factreel", "crafted", "longform", "longpost"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--test", action="store_true",
                     help="practice run: quality-check and host the videos, but never post")
@@ -170,6 +220,9 @@ def main() -> int:
             url = host.publish([pic], cfg)[pic.name]
             log(f"Image test picture: {url}")
         return 0 if pic else 1
+
+    if args.mode in ("longform", "longpost"):    # the weekly 10-15 minute YouTube video (watch hours)
+        return _long(cfg, state, args, work)
 
     if args.mode in ("reels", "factreel"):   # post one finished Gemini/Flow reel (laptop ReelPrep -> reels branch)
         from . import reels
@@ -293,12 +346,26 @@ def main() -> int:
         n_clips = max(n_clips, 1)
 
     n_story = 1 if args.mode == "story" else 0
-    if n_story or args.mode == "tiktok":
+    if n_story or args.mode in ("tiktok", "crafted"):
         n_scratch, n_clips = 0, 0
 
     shorts: list[dict] = []
     errors: list[str] = []
     postponed = []
+
+    if args.mode == "crafted":     # a hand-written, fact-checked Short; when they run out, the writers make one
+        try:
+            one = crafted.make(cfg, state, work)
+            if one:
+                shorts.append(one)
+            else:
+                n_scratch += 1
+        except scratch.PicturesUnavailable as e:
+            log(f"Hand-written Short waits for the next run: {e}")
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"crafted: {e}")
+            log(f"Hand-written Short failed: {e}")
+            traceback.print_exc()
 
     if args.mode == "tiktok" and cfg.get("tiktok", {}).get("enabled", True):
         try:                     # a trend-based TikTok-only video over a minute long (Creator Rewards)

@@ -1,0 +1,223 @@
+# Hand-written and fact-checked 22 Dec 2026 (sources at the bottom). Lines: t = narration, s = pictures, k = key text on screen.
+title: "10 Experiments That Broke Reality"
+thumb: "REALITY IS BROKEN"
+thumb_scene: "a giant glass sphere containing a glowing city cracking open like an egg in black space, blinding white light bursting out of the crack on the right side, one tiny lone figure standing on the left looking up at it, empty dark space on the left half"
+topic: "Real physics experiments that broke common sense"
+style: "Cinematic 3D animated film still, dramatic volumetric lighting, deep blue and amber palette, high detail, shallow depth of field"
+category: "27"
+description: |
+  Time runs at different speeds. Empty space pushes. Light can be parked. These are ten real physics experiments, done by real people in real labs, that showed reality doesn't work the way it feels.
+tags: ["physics", "quantum physics", "science documentary", "experiments", "reality"]
+hashtags: ["physics", "quantumphysics", "science"]
+chapters:
+- name: "The clocks that disagreed"
+  number: 0
+  mood: mystery
+  lines:
+  - t: "In 1971, two scientists walked onto a passenger jet with a very strange travelling companion. It had its own seats. It had its own ticket. And the name on that ticket was Mister Clock."
+    s: ["two men in 1970s suits wheeling a refrigerator-sized metal instrument cabinet down the aisle of a retro passenger jet", "a big metal atomic clock cabinet with dials strapped into airplane seats with seatbelts, passengers staring"]
+  - t: "Mister Clock flew all the way around the world. And when he came home, he no longer agreed with the clocks that had stayed behind about how much time had passed."
+    s: ["a retro jet airliner flying above a glowing curved Earth at dusk", "two identical metal clock cabinets side by side in a dark lab, one glowing blue and one glowing amber"]
+    k: "HE CAME BACK IN A DIFFERENT TIME"
+  - t: "The clock wasn't broken. Our idea of time was."
+    s: ["a giant glass clock face cracking apart in slow motion against a starry sky"]
+  - t: "This is the story of ten real experiments that broke common sense. Not theories. Not thought experiments. Things people actually built, switched on, and then stared at in silence. And each one goes a little deeper than the last."
+    s: ["a long dark corridor of ten glowing laboratory doors stretching into the distance", "a lone scientist seen from behind staring at a glowing machine in a dark lab", "a staircase spiralling down into deep blue light"]
+- name: "Time runs at different speeds"
+  number: 1
+  mood: wonder
+  lines:
+  - t: "Let's finish that flight first. Joseph Hafele and Richard Keating wanted to test a claim that sounds like science fiction. Einstein said that moving changes how fast time passes, and so does gravity."
+    s: ["a row of brass pendulum clocks swinging out of step with each other in a dark room", "a spinning Earth bending a glowing grid of light around it"]
+  - t: "So they took four atomic clocks around the planet on ordinary commercial flights. Once heading east. Once heading west."
+    s: ["a globe with two glowing flight paths wrapping around it in opposite directions", "a retro airport tarmac at sunrise with a jet and a metal clock cabinet on a trolley"]
+  - t: "The clocks that flew east came home fifty nine billionths of a second behind. The clocks that flew west came home two hundred and seventy three billionths ahead. Almost exactly as Einstein's equations said they should."
+    s: ["a glowing clock cabinet sinking slightly below a line of light", "a glowing clock cabinet floating slightly above a line of light", "a chalk-dusted hand resting on a desk beside a small glowing model of the Earth"]
+    k: "EAST: 59 NANOSECONDS BEHIND"
+  - t: "Think about what that means. There is no master clock for the universe. Your head is ageing very slightly faster than your feet, because your feet sit deeper in Earth's gravity."
+    s: ["a faceless human figure standing on a small planet, head glowing amber, feet glowing blue", "countless tiny clocks floating in space, each showing a different glow"]
+    k: "YOUR HEAD AGES FASTER THAN YOUR FEET"
+  - t: "And this isn't a curiosity. The satellites that guide your phone have to correct for it every single day, or your map would slowly drift away from the real world."
+    s: ["a ring of navigation satellites orbiting a glowing Earth at night", "a small car driving on a glowing road that drifts away from the real street in a miniature city"]
+- name: "Solid things are almost empty"
+  number: 2
+  mood: mystery
+  lines:
+  - t: "So time isn't what it seems. But surely the table in front of you is solid. In 1909, a student named Ernest Marsden was given a small job in Manchester that ended that idea."
+    s: ["a heavy wooden table lit by a single lamp in a dark room", "a young man in Edwardian clothes seen from behind, bent over a brass microscope in a pitch-dark lab"]
+  - t: "He fired tiny particles at a sheet of gold foil, thinner than anything you've ever held. Almost all of them sailed straight through, as if the gold wasn't there. Everyone expected that."
+    s: ["a stream of tiny glowing green sparks flying towards a shimmering sheet of gold foil", "glowing green sparks passing cleanly through a thin gold sheet and out the other side"]
+  - t: "What nobody expected was that a few of them, roughly one in eight thousand, bounced back."
+    s: ["a single glowing green spark ricocheting backwards off a gold sheet in a burst of light"]
+    k: "1 IN 8,000 BOUNCED BACK"
+  - t: "His boss, Ernest Rutherford, later said it was as if you fired a fifteen inch shell at a piece of tissue paper, and it came back and hit you."
+    s: ["a huge naval cannon shell bouncing off a floating sheet of white tissue paper"]
+  - t: "There was only one way to explain it. The atom had to be almost entirely empty, with nearly all of its weight crushed into a speck in the middle. A speck about a hundred thousand times smaller than the atom around it."
+    s: ["a gigantic empty glass sphere the size of a stadium with one tiny glowing dot at its centre", "a tiny intensely bright grain of light floating alone in a vast dark hall"]
+    k: "100,000× SMALLER THAN THE ATOM"
+  - t: "So why can't you push your hand through a wall? Not because there's stuff in the way. It's because the electric fields of your atoms refuse to share space with the fields of the wall. You have never really touched anything. You've only ever been pushed back."
+    s: ["a faceless translucent hand pressing towards a stone wall with a thin glowing blue field between them", "extreme close-up of two glowing blue fields repelling each other with a bright gap between"]
+    k: "YOU'VE NEVER REALLY TOUCHED ANYTHING"
+- name: "The sky is still glowing"
+  number: 3
+  mood: wonder
+  lines:
+  - t: "If solid things are empty, what about the emptiness above you? In 1964, two radio astronomers in New Jersey tried to listen to it. And they couldn't get rid of a hiss."
+    s: ["a gigantic metal horn-shaped antenna on a grassy hill under a starry sky", "two people in 1960s shirts seen from behind, listening at a wall of radio equipment with glowing dials"]
+  - t: "Arno Penzias and Robert Wilson pointed their giant antenna at the city. It wasn't the city. They checked the season. They checked the wiring. The hiss never changed, day or night, in every direction they turned."
+    s: ["a giant horn antenna aimed at a glittering 1960s city skyline at night", "hands in work gloves checking thick copper cables inside a metal box", "a giant horn antenna turning slowly beneath circling star trails"]
+  - t: "Then they found the pigeons. A pair had been nesting inside the antenna, and had coated it in what Penzias delicately called a white dielectric material. They scrubbed it all out."
+    s: ["two plump grey pigeons nesting inside a huge shiny metal horn", "a person in overalls scrubbing the inside of a giant metal horn with a broom"]
+    k: "THEY BLAMED THE PIGEONS"
+  - t: "The hiss stayed."
+    s: ["a giant metal horn antenna alone on a dark hill, the sky above it glowing faintly orange"]
+  - t: "What they were hearing was the oldest light in the universe. The leftover glow of the Big Bang, stretched by billions of years of expansion until it became a whisper of microwaves. A team at Princeton was preparing to search for exactly this. When the phone call came, their leader put down the receiver and told them, we've been scooped."
+    s: ["a colossal wall of soft orange light filling the whole universe behind dark galaxies", "a wave of light stretching longer and longer as it crosses deep space", "an old black telephone on a desk piled with papers in a dim office"]
+    k: "THE OLDEST LIGHT THERE IS"
+  - t: "It's still arriving. It's passing through your room right now. The beginning of everything isn't only in the past. It's in the background."
+    s: ["a cosy dark living room at night with faint orange light drifting through the walls and furniture"]
+- name: "Nature only gives two answers"
+  number: 4
+  mood: tension
+  lines:
+  - t: "Now we go smaller, and this is where things stop behaving. It's 1922, in Frankfurt, and Otto Stern wants to prove that a strange new idea about atoms is nonsense."
+    s: ["a 1920s German laboratory at night with glass tubes and glowing filaments", "a man in a 1920s suit seen from behind, arms folded, facing a glowing glass apparatus"]
+  - t: "The plan was simple. Shoot silver atoms through a magnet. If atoms were like normal little magnets, they'd point every which way, and land as one wide smear."
+    s: ["a thin beam of silver sparkles flying between the jaws of a huge iron magnet", "a wide soft smear of silver dust on a pane of dark glass"]
+  - t: "His partner, Walther Gerlach, pulled out the glass plate and handed it over. They both leaned in. And there was nothing on it at all."
+    s: ["two hands holding up a small blank pane of glass to a lamp"]
+  - t: "Then, slowly, something appeared. Stern couldn't afford good cigars, and the cheap ones he smoked were full of sulphur. His breath was turning the invisible silver black, like a photograph developing."
+    s: ["thick grey cigar smoke curling across a small pane of glass", "dark marks slowly appearing on a pane of glass wrapped in smoke"]
+    k: "SAVED BY A CHEAP CIGAR"
+  - t: "It wasn't a smear. The silver had split in two. Not a range. Not a blur. Two answers, up or down, and nothing in between."
+    s: ["a glowing silver beam splitting cleanly into two separate beams, one up and one down", "two small dark marks side by side on glowing glass"]
+    k: "UP OR DOWN. NOTHING IN BETWEEN."
+  - t: "Imagine asking everyone on Earth how tall they are, and hearing only two heights. That's what an atom does. Stern set out to kill the quantum world, and became one of the first people to see it."
+    s: ["an endless crowd of simple faceless figures that are all exactly one of two heights", "a doorway opening onto a strange glowing blue landscape of floating particles"]
+- name: "Empty space pushes back"
+  number: 5
+  mood: eerie
+  lines:
+  - t: "Take a box. Remove the air. Remove the light. Remove every last atom. What's left? In 1948, a Dutch physicist called Hendrik Casimir worked out that the answer is not nothing."
+    s: ["an open glass box in darkness with the last few glowing particles drifting out", "an empty glass cube floating in blackness, its inside faintly shimmering"]
+  - t: "He'd been stuck on a puzzle, and mentioned it to Niels Bohr during a walk. Bohr mumbled something about zero point energy. That was all. But it put Casimir on a new track."
+    s: ["two men in long 1940s coats walking away along a foggy canal path"]
+  - t: "His prediction was this. Hold two metal plates incredibly close together in a perfect vacuum, and they will be pushed towards each other. Nothing is touching them. There's no air, and no charge. The push comes from space itself, which is never completely still."
+    s: ["two mirror-bright metal plates hanging a hair's breadth apart in darkness", "a sea of tiny ripples of light bubbling up and vanishing in black space", "two metal plates drifting together while faint blue waves press on them from outside"]
+    k: "PUSHED TOGETHER BY NOTHING"
+  - t: "It took almost fifty years to measure it properly. In 1997, Steve Lamoreaux finally did, and the force from empty space was there, within a few percent of the number Casimir had written down."
+    s: ["a delicate torsion balance with a tiny golden lens hanging inside a glowing vacuum chamber"]
+    k: "1997: MEASURED"
+  - t: "There's a real argument about what exactly causes it, and physicists still have it. But the push is real. When you take everything away, you don't reach zero."
+    s: ["a dark empty room where the air itself faintly ripples like the surface of water"]
+- name: "The universe isn't symmetrical"
+  number: 6
+  mood: tension
+  lines:
+  - t: "Here's a question nobody bothered to ask for a very long time. If you watched the universe in a mirror, could you tell? Every physicist was sure the answer was no. Left and right are just labels. Nature couldn't possibly care."
+    s: ["an entire galaxy reflected perfectly in a still black lake", "a faceless figure standing between two huge mirrors with endless reflections"]
+  - t: "In 1956, Chien-Shiung Wu decided to actually check. She was so sure it mattered that she cancelled a long planned trip abroad with her husband, and went into the lab instead."
+    s: ["two old leather suitcases left standing by a front door in the rain", "a woman in a 1950s lab coat seen from behind, walking into a dark laboratory"]
+  - t: "She cooled radioactive cobalt to a sliver above absolute zero, and lined up its atoms like spinning tops, all turning the same way. Then she watched which way the electrons flew out."
+    s: ["a frosted metal chamber pouring cold white vapour in a dark lab", "rows of tiny glowing spinning tops all tilted the same way", "bright blue sparks shooting out of a spinning glowing top"]
+  - t: "The great Wolfgang Pauli wrote to a friend that he refused to believe God was a weak left-hander. Richard Feynman bet against it too, and lost his money."
+    s: ["an old fountain pen lying beside a stack of gold coins on a wooden desk"]
+    k: "THEY BET AGAINST HER"
+  - t: "The electrons had a favourite direction. More flew one way than the other. In the mirror, the experiment came out wrong."
+    s: ["a spinning glowing top firing far more blue sparks downwards than upwards", "a spinning top in front of a mirror whose reflection sparks the opposite way"]
+    k: "THE MIRROR LIES"
+  - t: "The universe can tell its left from its right. Two men won the Nobel Prize for the idea, the very next year. Wu, who proved it, was left out."
+    s: ["a golden medal in a spotlight on black velvet, with an empty space beside it"]
+- name: "The day light was parked"
+  number: 7
+  mood: wonder
+  lines:
+  - t: "Nothing is faster than light. In the time it takes you to blink, it could circle the Earth more than twice. So in the late nineties, a Danish physicist named Lene Hau decided to make some wait."
+    s: ["a streak of light whipping around a glowing Earth", "a woman scientist seen from behind in a dark lab full of green and yellow laser beams"]
+  - t: "She built a tiny cloud of sodium atoms, and chilled it to billionths of a degree above absolute zero. That cold, the atoms stop acting like separate things, and move together, like one single giant atom."
+    s: ["a small glowing golden cloud floating inside a glass chamber wrapped in frost", "scattered golden sparks melting together into one smooth golden sphere"]
+  - t: "Then she fired a pulse of light into it. And the fastest thing in the universe slowed to seventeen metres a second. A good cyclist could race it."
+    s: ["a beam of light bending and slowing as it enters a small golden cloud", "a cyclist seen from behind racing beside a slow glowing ribbon of light on a night road"]
+    k: "LIGHT AT CYCLING SPEED"
+  - t: "Two years later, her team went further. They stopped it. The light went into the cloud, and simply stayed there, stored in the atoms. Then they switched a laser back on, and out it came, and carried on its way as if nothing had happened."
+    s: ["a pulse of light frozen completely still inside a golden cloud", "a golden cloud holding a glowing imprint deep inside it", "a bright pulse of light shooting out of a golden cloud"]
+    k: "2001: LIGHT STOPPED"
+  - t: "We talk about the speed of light as if it's the one thing you can count on. And it is, in empty space. But give light the right crowd to walk through, and you can hold it still."
+    s: ["a single glowing beam of light waiting patiently among a crowd of faceless golden figures"]
+- name: "Space rang like a bell"
+  number: 8
+  mood: epic
+  lines:
+  - t: "More than a billion years ago, two black holes spiralled into each other at around half the speed of light. In a fraction of a second, three times the mass of our Sun was turned into pure energy. As far as anyone can tell, none of it came out as light."
+    s: ["two enormous black holes with glowing rims spiralling around each other", "a colossal silent shockwave spreading out from a dark collision in space"]
+    k: "3 SUNS OF MASS, GONE"
+  - t: "What it made was a ripple in space itself. That ripple began to spread. On Earth, there was barely more than simple life in the oceans. It crossed galaxies while plants reached the land, while the dinosaurs came and went, while we learned to make fire."
+    s: ["a vast ripple spreading through a grid of stars like a wave across a pond", "strange simple creatures drifting in a dark ancient ocean", "long-necked dinosaurs silhouetted against a sunset", "a small group of early humans around a campfire under the stars"]
+  - t: "On the fourteenth of September 2015, it arrived. Two detectors in the United States had only just been upgraded, and weren't even due to start their official run for a few more days."
+    s: ["two long white tunnels meeting at a right angle across an empty desert at dawn"]
+  - t: "Each one bounces lasers down tunnels four kilometres long. And for a fifth of a second, those tunnels changed length, by about a thousandth of the width of a proton."
+    s: ["a brilliant red laser beam racing down an endless white tunnel", "a tunnel of light gently stretching and squeezing"]
+    k: "1/1000 THE WIDTH OF A PROTON"
+  - t: "You stretched too. Everyone alive that morning was pulled slightly taller, and then slightly wider, by something that happened before there were animals. Space isn't the stage. It's one of the actors."
+    s: ["a quiet city street at dawn with the buildings and air rippling very slightly", "a faceless figure standing under a night sky while a transparent wave passes through them"]
+    k: "YOU STRETCHED TOO"
+- name: "In two places at once"
+  number: 9
+  mood: mystery
+  lines:
+  - t: "You may have heard of the double slit. Fire something tiny at a wall with two gaps, and it builds a pattern of stripes, the kind that only waves can make. Even if you fire just one particle at a time."
+    s: ["a dark wall with two glowing vertical slits and a haze of light passing through", "bright and dark stripes of light spread across a far wall", "one single glowing particle floating alone towards a wall with two slits"]
+  - t: "One at a time. So what is each one waving with? The way physicists describe it, a single particle explores both paths, and meets itself on the other side."
+    s: ["one glowing particle splitting into two ghostly copies passing through two gaps", "two ghostly glowing trails merging back into one bright point"]
+    k: "IT MEETS ITSELF"
+  - t: "And you might think, fine, tiny things are weird. That's what makes the next part so uncomfortable. In 2019, a team in Vienna did it with giant molecules, made of two thousand atoms each. They still behaved like waves."
+    s: ["a huge complicated molecule made of thousands of glowing beads drifting through a vacuum tube", "a giant glowing molecule blurring into a soft wave"]
+    k: "2,000 ATOMS, TWO PLACES"
+  - t: "Then, in 2026, they did it again, with specks of metal made of thousands of atoms, heavier than some of the proteins working inside your body. Still waves. Every single time we've looked for the size where the strangeness switches off, we haven't found it."
+    s: ["a tiny shining metal nugget dissolving into ripples of blue light", "a line of objects growing from an atom to a pebble, each surrounded by a soft glowing wave"]
+    k: "2026: EVEN BIGGER"
+  - t: "Which leaves a question that nobody can answer yet. If there's no line between their world and ours, why have you never seen a cup in two places at once?"
+    s: ["a single coffee cup on a table with a faint ghostly second cup beside it"]
+- name: "The universe isn't keeping a secret"
+  number: 10
+  mood: eerie
+  lines:
+  - t: "The last one is the one that bothered Einstein. Take two particles that were made together, and send them far apart. Measure one, and you instantly know something about the other. He called it spooky action at a distance."
+    s: ["two glowing particles joined by a faint thread of light, drifting apart through deep space", "two distant glowing spheres on opposite sides of a galaxy lighting up together"]
+  - t: "Einstein's explanation was sensible. The particles must have been carrying the answer all along, like a pair of gloves in two boxes. Open one box, find a left glove, and you know the other is a right. No magic. Just a secret we hadn't seen."
+    s: ["two wooden boxes far apart on a long dark table, each lit by its own lamp", "an open wooden box with a single leather glove glowing inside"]
+  - t: "Then in 1964, John Bell found a way to catch the universe in a lie. If there was a hidden secret, the results could only match up so often. There was a limit. And when people ran the experiment, nature sailed straight past it."
+    s: ["a chalkboard covered in glowing abstract shapes in a dark lecture hall", "a glowing line rising past a thin red barrier and shattering it"]
+    k: "PAST THE LIMIT"
+  - t: "But maybe the test was rigged. Maybe something had quietly influenced the machines beforehand. So in 2018, a team on a mountain in the Canary Islands let the light of two ancient quasars choose the settings. One of those beams had left its home seven point eight billion years ago. The other, more than twelve billion."
+    s: ["two large white observatory domes on a volcanic mountaintop above a sea of clouds at night", "a brilliant quasar blazing with two long jets in deep space", "two beams of starlight falling into a telescope dome"]
+    k: "12 BILLION YEAR OLD LIGHT"
+  - t: "For the result to be a trick, something would have had to set it up before the Earth existed. The result didn't change. In 2022, three of the people behind these tests won the Nobel Prize."
+    s: ["a swirling cloud of dust and gas before any planets have formed", "three golden medals floating in a dark hall"]
+    k: "NOT A TRICK"
+  - t: "So there's no ordinary secret hiding in those boxes. Either the gloves aren't left or right until somebody looks, or the two boxes are linked in a way that ignores distance. Physicists still argue about which. Neither one is normal."
+    s: ["a glowing glove flickering between two shapes inside a dark wooden box"]
+- name: "What all ten have in common"
+  number: 0
+  mood: warm
+  lines:
+  - t: "Look back at that list, and you'll notice something. Again and again, the surprise came from checking a thing that everyone already knew."
+    s: ["ten glowing doors standing open in a long dark corridor", "a hand reaching out to touch a perfectly ordinary stone wall that ripples like water"]
+  - t: "Everyone knew time was the same everywhere. Everyone knew empty meant empty. Everyone knew that a mirror tells the truth."
+    s: ["a still black lake with a mirror image of the stars that is slightly wrong"]
+  - t: "And I think that's the real lesson. Your common sense isn't stupid. It was just trained on things the size of fruit, moving at the speed of a run. It never had to deal with an atom, or a black hole. It's a brilliant guide to about one tiny corner of reality, and you've lived your whole life in that corner."
+    s: ["a warm cosy kitchen table with a bowl of fruit in golden light", "a tiny glowing room floating alone inside an enormous dark universe", "a faceless figure standing at the doorway of a small lit room, looking out at endless stars"]
+    k: "ONE TINY CORNER OF REALITY"
+  - t: "So here's my question for you. Which one do you find hardest to believe? Tell me in the comments. And if you'd like the next one, about the things we're certain of that nobody has ever actually checked, subscribe, and I'll see you there."
+    s: ["a question-mark-shaped nebula glowing softly in deep space", "a small lit doorway closing gently in the middle of the starry dark"]
+sources:
+- "Hafele & Keating, Science 177 (1972); USNO 50-year note"
+- "APS News: Rutherford and the nucleus (1909-1911)"
+- "APS historic sites: Holmdel Horn Antenna"
+- "Friedrich & Herschbach, Physics Today 56(12), 2003"
+- "Lamoreaux, Physics Today, Feb 2007 (Casimir forces)"
+- "APS News, Oct 2022: Lee, Yang and the mirror of parity"
+- "Hau Lab, Harvard: slow and stopped light"
+- "LIGO / APS News 2016: GW150914"
+- "Fein et al., Nature Physics 2019; Physics World, 5 Feb 2026"
+- "Rauch et al., PRL 121, 080403 (2018); MIT News"

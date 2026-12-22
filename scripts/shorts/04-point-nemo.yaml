@@ -1,0 +1,29 @@
+# Facts: Point Nemo, about 2,688 km from nearest land; ISS ~400 km up; spacecraft cemetery, Mir 2001; "the Bloop" 1997, later identified as icequakes (NOAA).
+topic: Point Nemo the loneliest place on Earth
+hook: "Your nearest human is in space"
+title: "Point Nemo: Where Your Nearest Neighbour Is an Astronaut"
+caption: "Point Nemo is so remote that the closest people to you are often astronauts. Could you spend one night there?"
+lines:
+- t: "There's a spot on Earth where the closest human to you is often in space."
+  s: ["a tiny wooden boat alone in the middle of a vast dark ocean seen from very high above", "a space station gliding over an empty blue ocean"]
+  c: extreme wide
+- t: "It's called Point Nemo. The middle of the Pacific, and the middle of nothing."
+  s: ["an endless empty ocean under heavy grey clouds"]
+- t: "The nearest land is more than two and a half thousand kilometres away, in every direction."
+  s: ["a small lonely boat with flat horizon on every side", "three tiny islands on the far edge of a huge blue globe"]
+- t: "But the space station passes just four hundred kilometres above your head."
+  s: ["a space station passing directly above a small boat at night"]
+- t: "It gets stranger. There's very little life here. The currents keep the food away, so the water is close to a desert."
+  s: ["a deep empty blue underwater scene with one single small fish"]
+- t: "Which makes it the perfect place to hide something. Hundreds of dead spacecraft were steered down here on purpose."
+  s: ["a burning spacecraft streaking down towards a dark ocean", "a graveyard of broken spacecraft resting on a dark sea floor"]
+- t: "Even a whole space station called Mir."
+  s: ["a huge broken space station lying on the sea floor with drifting bubbles"]
+- t: "So the loneliest place on Earth is also where we bury the things that left it."
+  s: ["a small boat floating on a calm night ocean above a faint glow deep below"]
+hashtags: [pointnemo, ocean, space, geography]
+platform_hashtags:
+  tiktok: [pointnemo, ocean, geographytok, space, learnontiktok]
+  youtube: [pointnemo, ocean]
+  instagram: [pointnemo, ocean, space, geography, facts]
+  facebook: [ocean, space]

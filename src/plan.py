@@ -159,7 +159,8 @@ def plan(cfg: dict, state: State) -> list[str]:
             sh["frames"] = min(sh["frames"], 41)   # posted) let all three videos finish in one night
         videos.append({"name": "tiktok", "shots": tt})
     try:
-        ep_video = _plan_episode(cfg, state, planned, today, report)
+        ep_video = (_plan_episode(cfg, state, planned, today, report)
+                    if cfg.get("story", {}).get("enabled", True) else None)
     except Exception as e:  # noqa: BLE001
         log(f"Episode planning failed ({e}); the episode run will write and draw it as before")
         ep_video = None

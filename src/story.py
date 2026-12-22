@@ -288,7 +288,7 @@ def _cloudflare(prompt: str, seed: int, cfg: dict, ref: bytes | list[bytes] | No
         return None
     head = {"Authorization": f"Bearer {token}"}
     v = cfg["video"]
-    w, h = 768, 1344                     # 9:16, upscaled later
+    w, h = (1344, 768) if v["width"] > v["height"] else (768, 1344)     # upscaled later
     for model in cfg.get("story", {}).get("cf_models", ["@cf/black-forest-labs/flux-2-klein-4b",
                                                         "@cf/black-forest-labs/flux-1-schnell"]):
         if ref and "flux-2" not in model:   # can't take the reference: it would draw strangers as Maya/Bolt

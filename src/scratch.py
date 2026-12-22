@@ -19,6 +19,11 @@ STRUCTURES = [
     "Myth vs truth: state a common belief, then flip it with the real fact",
     "POV: put the viewer inside the situation ('You are...')",
     "Question: open with a 'why' question and answer it with a twist",
+    # the three shapes breaking out on tiny channels in Dec 2026 (vidIQ, 22 Dec):
+    "What if: one impossible change to the real world ('What if the Moon vanished tonight?'), then what would really "
+    "happen, step by step, each step bigger than the last",
+    "The -est: the single coldest / loneliest / roundest / oldest thing ever found, named late, with the real number",
+    "Scale: put something huge or tiny next to an everyday object, then zoom until the viewer loses their footing",
 ]
 
 PROMPT = """You write viral short-form video scripts for a faceless channel called {channel}.
@@ -275,7 +280,9 @@ def _two_part(cfg: dict, state: State, workdir: Path) -> dict | None:
 
 FACTCHECK = """You are a meticulous fact-checker for a facts channel. Check this two-part video script.
 List every factual claim (names, dates, places, numbers, events, cause and effect) and check each
-against well-established knowledge. Be skeptical. Errors include: details from a different story mixed
+against well-established knowledge. Be skeptical. Today is {today}. Events of this month found by today's live web research
+are real even if you haven't heard of them, so don't reject a story for that alone: {live}
+ Errors include: details from a different story mixed
 in, wrong dates or numbers, invented events, motives or quotes, legends told as certain fact, and
 exaggerations presented as fact. Any claim you cannot confirm must be removed or framed as uncertain.
 - If everything is accurate: verdict "ok".
@@ -300,7 +307,8 @@ def _checked_two_part(cfg: dict, state: State, queued: dict | None = None) -> di
         if not (p1.get("sentences") and p2.get("sentences") and raw.get("topic")):
             continue
         try:
-            fc = llm.ask_json(FACTCHECK.format(script=json.dumps({"part1": p1, "part2": p2}, ensure_ascii=False)),
+            live = "; ".join(str(c.get("topic", "")) for c in (trends.daily(cfg, state) or {}).get("common", [])[:8]) or "(none today)"
+            fc = llm.ask_json(FACTCHECK.format(today=dt.date.today().isoformat(), live=live, script=json.dumps({"part1": p1, "part2": p2}, ensure_ascii=False)),
                               cfg, temperature=0.1, task="check")
         except Exception as e:  # noqa: BLE001
             log(f"Fact-check unavailable ({e}); not making a two-parter today")

@@ -104,6 +104,27 @@ def publish(paths: list[Path], cfg: dict) -> dict[str, str]:
     return urls
 
 
+def publish_release(path: Path, tag: str = "longform", keep_days: int = 30) -> str:
+    """Long videos are too big for the media branch: they go up as a file on a GitHub release (up to 2 GB, free)."""
+    repo = env("GITHUB_REPOSITORY")
+    r = _gh("GET", f"/repos/{repo}/releases/tags/{tag}")
+    if r.status_code == 404:
+        r = _gh("POST", f"/repos/{repo}/releases", json={"tag_name": tag, "name": "Long videos", "prerelease": True,
+                                                         "body": "Finished long videos, kept here so Buffer can fetch them."})
+    r.raise_for_status()
+    rel = r.json()
+    old = (dt.datetime.utcnow() - dt.timedelta(days=keep_days)).isoformat()
+    for a in rel.get("assets", []):
+        if a["name"] == path.name or a["created_at"] < old:
+            _gh("DELETE", f"/repos/{repo}/releases/assets/{a['id']}")
+    with open(path, "rb") as f:
+        up = requests.post(f"https://uploads.github.com/repos/{repo}/releases/{rel['id']}/assets", params={"name": path.name},
+                           headers={"Authorization": f"Bearer {env('GITHUB_TOKEN')}", "Content-Type": "video/mp4"},
+                           data=f, timeout=900)
+    up.raise_for_status()
+    return up.json()["browser_download_url"]
+
+
 def save_file(path: Path, repo_path: str, message: str) -> None:
     """Commit one small file (e.g. state/history.json) to the main branch through the API."""
     repo = env("GITHUB_REPOSITORY", required=False)

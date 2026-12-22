@@ -215,10 +215,22 @@ compilation:
   min_episodes: 4
   days: 8
 
+# Weekly long-form YouTube documentary (src/longform.py), Saturdays. This is the route to watch hours: time in the Shorts
+# feed never counts. Hand-written scripts in scripts/long/ first, then topics from ideas/long.yaml. YouTube only, under 15 min.
+longform:
+  fps: 24
+  use_gemini_voice: true               # needs every chapter; otherwise the standard voice reads the whole video
+  gemini_voice: "Charon"
+  voice: "en-US-AndrewMultilingualNeural"
+  rate: "-2%"
+  cf_models: ["@cf/black-forest-labs/flux-2-klein-4b", "@cf/black-forest-labs/flux-1-schnell"]   # ~120 pictures, about $0.15
+
 # Daily story series. The 00:41 UTC run makes the next episode; the 16:41 UTC run makes a
 # standalone video. Pictures come only from AI image services (no real footage); if too few can
 # be drawn, the episode waits until the next day and a standalone video is posted instead.
 story:
+  enabled: false        # 22 Dec 2026: off. Weakest format on every platform (3-4 s average watch, ~90 TikTok views); its slot
+                        # now posts the hand-written Shorts in scripts/shorts/ (src/crafted.py). true + the workflow line = back on
   bible: "series/signal_from_tomorrow.yaml"   # Dec 2026 reboot: replaces Stranded on Mars, made as AI video on the laptop
   episodes_per_series: 7          # a brand-new series every week (src/series.py writes it)
   next_series: ["series/the_glass_bathysphere.yaml"]   # approved series, run in this order before the writers pitch new ones
