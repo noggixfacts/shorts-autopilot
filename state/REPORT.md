@@ -1,22 +1,24 @@
 # Noggix Facts: daily report
 
-Updated 22 Dec 2026 06:02 UTC, written automatically after every run.
+Updated 22 Dec 2026 09:31 UTC, written automatically after every run.
 
 ## Needs you
 
-Nothing.
+- The last run had errors: plan: TikTok script failed the fact-check
 
 ## Growth
 
 - **Tiktok**: 6,784 views (+0 in a day, +2,604 in a week), 123 likes (+42 in a week)
 - **Instagram**: 2,186 views (+121 in a day, +1,218 in a week), 26 likes (+6 in a week)
 - **Youtube**: 1,748 views (+0 in a day, +1,684 in a week), 27 likes (+24 in a week)
-- YouTube subscribers: 10
+- YouTube subscribers: 12
 
 ## Comments to answer
 
 Drafts only. Nothing is posted until you say yes.
 
+- **10 Experiments That Broke Reality**: "Broke reality? Confirmed it."
+  - Draft: Fair point! It definitely broke our everyday intuition, even if it just confirmed how the universe actually works.
 - **Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years**: "IT'S SUPPOSED TO BE THE FULLEST WON IN THE LAST 200 AND MAYBE 40 YEARS BUY AN EXTRA 8%"
   - Draft: That would be huge! I'll double-check the astronomical data to see how it compares over that long of a timeframe.
   - Check first: Check if the 2026 supermoon is 8% larger or the fullest in 240 years.
