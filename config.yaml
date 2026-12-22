@@ -299,6 +299,14 @@ music:
   duck_threshold: 0.02   # how readily the music dips when the voice speaks
   duck_ratio: 6
 
+# YouTube comment replies (src/comments.py). Friendly replies are posted without asking, through YouTube's own free API.
+# Needs the three YT_OAUTH_* secrets (README, "Automatic comment replies"); without them replies are only drafted.
+# Corrections and fact questions are never answered automatically: they are listed in state/REPORT.md.
+comments:
+  auto_reply: true       # false = drafts only
+  max_per_day: 10
+  max_age_days: 3        # older comments are left alone: a late reply can be out of date
+
 insights:
   youtube_handle: "noggixfacts"
   days: 60

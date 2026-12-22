@@ -224,6 +224,8 @@ def main() -> int:
     args = ap.parse_args()
 
     cfg = load_config()
+    if args.dry_run or args.test:
+        cfg.setdefault("comments", {})["auto_reply"] = False    # a practice run never posts replies
     state = State()
     story.SPEND = state.data.setdefault("spend", {})   # paid pictures today, shared by the day's runs
     from . import series
@@ -239,7 +241,7 @@ def main() -> int:
             log(f"Image test picture: {url}")
         return 0 if pic else 1
 
-    if args.mode == "comments":      # read new YouTube comments and draft replies (never posts)
+    if args.mode == "comments":      # read new YouTube comments, draft replies, post the safe ones if switched on
         from . import insights, upkeep
         from .common import STATE_FILE
         upkeep.run(cfg, state, insights.collect(cfg))
