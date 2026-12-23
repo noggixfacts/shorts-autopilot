@@ -38,7 +38,8 @@
     "Christmas Eve supermoon 2026",
     "Christmas Eve supermoon 2026",
     "Forever chemicals broken down by light",
-    "Christmas Eve Moon closest since 1787"
+    "Christmas Eve Moon closest since 1787",
+    "What if the Moon vanished tonight"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -1029,6 +1030,21 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-23T17:48",
+      "kind": "scratch",
+      "title": "What If the Moon Vanished Tonight?",
+      "topic": "What if the Moon vanished tonight",
+      "file": "20261223-1738-what-if-the-moon-vanished-tonight.mp4",
+      "results": {
+        "tiktok": "ok:6b2c096ab3be36d863ac9ea9",
+        "youtube": "ok:6b2c09750dc2c75ea70e4f2a",
+        "instagram": "ok:6b2c09764b424460a1dbef06",
+        "facebook": "ok:6b2c09800dc2c75ea70e513c"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -1071,68 +1087,61 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-23T09:57",
-    "mode": "plan",
+    "time": "2026-12-23T17:49",
+    "mode": "crafted",
     "dry_run": false,
     "errors": [],
     "report": [
-      "standalone (single): Tongue Taste Map Myth: How Your Taste Buds Really Work",
-      "tiktok: Deer Glow: The Secret UV Light Discovery",
-      "laptop job: 33 shots"
+      "Shorts Autopilot run 2026-12-23 17:48 UTC",
+      "• What If the Moon Vanished Tonight? (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261223-1738-what-if-the-moon-vanished-tonight.mp4",
+      "Paid pictures today: Cloudflare ~1,600 neurons (~$0.00), Pollinations ~$0.25"
+    ],
+    "insights": [
+      "facebook: 24 posts, reactions 29, comments 0, engagementRate 16, impressions 3657, reach 3284, shares 3, clicks 1",
+      "instagram: 29 posts, reactions 31, comments 2, engagementRate 112.01, views 2591, shares 2, saves 5, totalTimeWatched 464.28, averageTimeWatched 315.16, reach 2283",
+      "tiktok: 41 posts, reactions 201, comments 5, engagementRate 134.07, views 19250, shares 17, reach 9366, totalTimeWatched 2192.85, averageTimeWatched 293.44",
+      "youtube: 25 posts, reactions 123, comments 5, engagementRate 62.76, views 4857",
+      "top: tiktok 6052 views - Ever wonder why years felt endless as a kid but disappear no",
+      "top: tiktok 3363 views - Hot liquid and disposable linings interact in ways science i",
+      "top: tiktok 2374 views - The Christmas Eve supermoon is the closest full Moon since J",
+      "top: youtube 2295 views - The Christmas Eve supermoon is the closest full Moon since J",
+      "top: youtube 864 views - In 1957, one student calculated that reality splits every se",
+      "NOT PUBLISHED: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
     ],
     "log": [
-      "[09:19:50] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:19:51] Reddit explainlikeimfive unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:19:51] Reddit NoStupidQuestions unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:19:51] Reddit popular unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:19:51] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30, news_headlines_today 20, science_news_today 15, technology_news_today 15, season_and_calendar 5",
-      "[09:21:04] Gemini daily quota used up on the first key; switching to the backup key",
-      "[09:22:18] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[09:22:18] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[09:23:53] AI answer from gemma",
-      "[09:23:53] Trends on YouTube Shorts (today's real trend data): ['The Christmas Eve Supermoon', \"SpaceX Starship's Double Catch\", 'The Secret Glow of White-Tailed Deer', 'The Final Images of the Odyssey Mars Mission', \"NASA's Celestial Christmas Art\", 'The Mystery of Uncontacted Amazon Tribes', \"The Roman Telescope's First Visions\", 'The Greatest Scientific Breakthroughs of 2026']",
-      "[09:23:53] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:26:20] AI answer from gemma",
-      "[09:26:20] Trends on TikTok (today's real trend data): ['The Christmas Eve Supermoon', \"The SpaceX Starship 'Double Catch'\", 'The Secret Glow of White-Tailed Deer', \"The Mystery of the 'Little Red Dots'\", 'Biological Lasers in Fish Cells', 'The Final Mission of Mars Odyssey', \"NASA's Star-Made Holiday Decorations\", 'The Retirement of the Terra Satellite']",
-      "[09:26:20] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:28:20] AI answer from groq",
-      "[09:28:20] Trends on Instagram Reels (today's real trend data): ['White‑tailed deer glow under ultraviolet light', 'Christmas Eve Supermoon 2026 – the biggest, brightest full Moon of the year', 'NASA schedules emergency spacewalks to fix a thermal issue on the ISS', 'First images from the Roman Space Telescope reveal unprecedented cosmic detail', 'James Webb’s mysterious Little Red Dots – what they might be', 'Eukaryotic‑like phospholipid transfer protein found in Asgard archaea', 'AI pendant that runs errands for $999 a month', 'The Arc browser is dead – why it vanished and what’s replacing i",
-      "[09:30:46] AI answer from gemma",
-      "[09:30:46] Cross-platform picks: ",
-      "[09:30:51] Writers' room: groq's standalone draft unusable",
-      "[09:33:45] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
-      "[09:33:45] Writers' room: only openrouter answered; using its standalone",
-      "[09:35:09] AI answer from groq",
-      "[09:35:09] Editor pass applied (87 words). Hook: Did you know taste zones don't exist?",
-      "[09:35:11] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:35:12] Reddit explainlikeimfive unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:35:12] Reddit NoStupidQuestions unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:35:12] Reddit popular unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:35:12] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30, news_headlines_today 20, science_news_today 15, technology_news_today 15, season_and_calendar 5",
-      "[09:35:12] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:36:31] AI answer from groq",
-      "[09:36:31] Trends on YouTube Shorts (today's real trend data): ['The 2026 Christmas Eve Supermoon and its record‑breaking size', 'Why crude oil doesn’t catch fire at 400\\u202f°C in a furnace', 'How a power outage reveals the hidden workings of the electric grid', 'The secret history of uncontacted Amazon tribes', 'The science behind steel mills and why steel is the backbone of modern life', 'SpaceX’s first double Starship catch – what it means for reusable rockets', 'First images from the Roman Space Telescope – a glimpse into the next frontier', 'Water jet vs. bullet – which one is faster and",
-      "[09:36:31] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:37:43] AI answer from gemma",
-      "[09:37:43] Trends on TikTok (today's real trend data): ['The Hidden Glow of Deer', \"SpaceX's Double Starship Catch\", 'Living Fish Lasers', 'The 25-Year Journey of Odyssey', 'The Mystery of Uncontacted Tribes', 'The 2026 Christmas Eve Supermoon', \"NASA's Celestial Art\", 'The Legacy of Gene Kranz and Moon Bases']",
-      "[09:37:43] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:39:42] AI answer from gemma",
-      "[09:39:42] Trends on Instagram Reels (today's real trend data): ['The Secret Glow of Deer', 'Biocompatible Fish Lasers', 'The SpaceX Double Catch', \"Odyssey's 25-Year Farewell\", 'The 2026 Supermoon Phenomenon', \"The Roman Telescope's First Glimpse\", 'Celestial Holiday Art', 'The Greatest Science Wins of 2026']",
-      "[09:44:36] AI answer from gemma",
-      "[09:44:36] Cross-platform picks: The Physics of a Power Outage (YT 9/TT 9/IG 8); The Flash Point Mystery of Crude Oil (YT 10/TT 8/IG 7); SpaceX's 'Chopstick' Catch (YT 9/TT 9/IG 8); How Tornado Warnings Actually Work (YT 8/TT 10/IG 8); The Secret World of Uncontacted Tribes (YT 7/TT 8/IG 8); Water Jet vs. Bullet (YT 10/TT 9/IG 8)",
-      "[09:44:41] Writers' room: groq's TikTok draft unusable",
-      "[09:52:27] AI answer from gemma",
-      "[09:52:27] Writers' room: 2 TikTok drafts (openrouter, gemma); judge picked gemma (scores {1: 69.0, 2: 94.0}): Draft 2 has a significantly stronger visual hook and a 'twist' (the deer can't see the glow) that drives high retention and shareability compared to the more technical nature of Draft 1.",
-      "[09:57:40] AI answer from groq",
-      "[09:57:40] TikTok fact-check: fix ['The claim that \"Six parts of a deer glow under UV light\" is inaccurate; fluorescence is observed in several areas, not exactly six.', 'Stating that \"hind leg glands\" emit a bright glow is false; fluorescence comes from pigments in the hair, not glands.', 'The script says the eyes and ears glow, which is not supported; fluorescence is strongest on the rump, legs, and around the ears, but not the eyes.', 'Speculative statements about a \"secret language for predators\" and a \"leftover biological glitch\" are not established facts.', 'The description of the animal",
-      "[09:57:40] Planned: standalone (single): Tongue Taste Map Myth: How Your Taste Buds Really Work; tiktok: Deer Glow: The Secret UV Light Discovery; laptop job: 33 shots",
-      "[09:57:41] Insights: 118 posts tracked; views by platform {'youtube': 4857.0, 'tiktok': 18523.0, 'instagram': 2565.0, 'facebook': 0}; YouTube {'subscribers': 23, 'views': 6042, 'videos': 24}",
-      "[09:57:41] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:57:41] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:57:41] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:57:41] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:57:43] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[09:57:43] YouTube: 3 of the 3 posts per 24 hours used or booked; next free slot 23 Dec 18:02 UTC"
+      "[17:38:44] Hand-written Short: What If the Moon Vanished Tonight? (02-moon-vanished)",
+      "[17:38:44] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[17:39:15] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:39:21] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[17:39:21] Gemini voice: word timings matched 98% of the script",
+      "[17:39:21] Voice pauses tightened: 12 cut, 2.4s shorter",
+      "[17:39:45] Picture came out blank or almost black; drawing it again",
+      "[17:40:32] Pollinations zimage: today's spending cap reached",
+      "[17:40:38] Pollinations zimage: today's spending cap reached",
+      "[17:40:38] Pollinations flux: today's spending cap reached",
+      "[17:40:41] Depth model loaded",
+      "[17:41:28] Standalone pictures: 14 drawn for 14 shots, animated",
+      "[17:45:30] Music: wonder (The cinematic science documentary aesthetic and cosmic scale of the topic call for a sense of awe at nature and space.)",
+      "[17:46:47] Speech check: 3.1 words/s (end 3.0), 2 missing, 0 extra words",
+      "[17:48:10] AI review: {'hook': 8, 'visual_match': 8, 'polish': 8, 'accuracy': 9} verdict=post problems=[]",
+      "[17:48:10] Quality check passed: What If the Moon Vanished Tonight?",
+      "[17:48:25] Posting: What If the Moon Vanished Tonight?",
+      "[17:48:26] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[17:48:37]   tiktok: posted (6b2c096ab3be36d863ac9ea9)",
+      "[17:48:37]   youtube: booked for 23 Dec 18:02 UTC (3 posts per 24 hours)",
+      "[17:48:38]   youtube: posted (6b2c09750dc2c75ea70e4f2a)",
+      "[17:48:48]   instagram: posted (6b2c09764b424460a1dbef06)",
+      "[17:48:58]   facebook: posted (6b2c09800dc2c75ea70e513c)",
+      "[17:48:58] Shorts Autopilot run 2026-12-23 17:48 UTC\n• What If the Moon Vanished Tonight? (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261223-1738-what-if-the-moon-vanished-tonight.mp4\nPaid pictures today: Cloudflare ~1,600 neurons (~$0.00), Pollinations ~$0.25",
+      "[17:48:59] Insights: 119 posts tracked; views by platform {'facebook': 0, 'youtube': 4857.0, 'tiktok': 19250.0, 'instagram': 2591.0}; YouTube {'subscribers': 25, 'views': 8439, 'videos': 24}",
+      "[17:48:59] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:48:59] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:48:59] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:48:59] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:49:01] YouTube: 4 of the 3 posts per 24 hours used or booked; next free slot 24 Dec 02:15 UTC"
     ]
   },
   "standalone_count": 17,
@@ -1481,8 +1490,8 @@
   },
   "spend": {
     "date": "2026-12-23",
-    "cf_neurons": 0,
-    "poll_usd": 0.196
+    "cf_neurons": 1600,
+    "poll_usd": 0.25
   },
   "planned": {
     "episode": {
@@ -2567,10 +2576,11 @@
   ],
   "crafted_used": [
     "01-christmas-eve-supermoon",
-    "01b-supermoon-1787"
+    "01b-supermoon-1787",
+    "02-moon-vanished"
   ],
   "long_used": [
     "01-experiments-that-broke-reality"
   ],
-  "crafted_last": "2026-12-23T01:16:49.062203"
+  "crafted_last": "2026-12-23T17:46:42.233906"
 }
