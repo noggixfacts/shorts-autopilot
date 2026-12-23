@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "23 * * * *"        # every hour; GitHub may start late
   workflow_dispatch:
+    inputs:
+      samples:
+        description: "Practice on made-up comments (nothing is posted)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write               # saves state/replies.json
@@ -34,4 +39,4 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python -m src.comments
+        run: python -m src.comments ${{ inputs.samples && '--samples' || '' }}
