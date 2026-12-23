@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 22 Dec 2026 21:21 UTC, written automatically after every run.
+Updated 23 Dec 2026 01:21 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -8,14 +8,14 @@ Updated 22 Dec 2026 21:21 UTC, written automatically after every run.
 
 ## Growth
 
-- **Tiktok**: 18,523 views (+11,739 in a day, +14,343 in a week), 188 likes (+107 in a week)
-- **Instagram**: 2,192 views (+127 in a day, +1,224 in a week), 26 likes (+6 in a week)
-- **Youtube**: 4,857 views (+3,109 in a day, +4,793 in a week), 123 likes (+120 in a week)
+- **Tiktok**: 18,523 views (+0 in a day, +13,738 in a week), 188 likes (+96 in a week)
+- **Instagram**: 2,192 views (+0 in a day, +1,068 in a week), 26 likes (+6 in a week)
+- **Youtube**: 4,857 views (+0 in a day, +4,759 in a week), 123 likes (+120 in a week)
 - YouTube subscribers: 19
 
 ## Comments to answer
 
-Drafts only. Nothing is posted until you say yes.
+Drafts only. Automatic replies are off.
 
 - **Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years**: "Around 7:30 p.m. here"
   - Draft: Sounds like a great time to look east! Fingers crossed for clear skies.
@@ -24,6 +24,7 @@ Drafts only. Nothing is posted until you say yes.
 
 ## Last 48 hours
 
+- **Posted**: The Christmas Eve Moon Hasn't Been This Close Since 1787 (12-23 01:21). Not published on youtube
 - **Held**: Forever Chemicals Finally Broke. Here's the Light That Did It (12-22 21:20). AI review: visual_match 4/10 (Frames 16 through 20 repeat the exact same composition of amber liquid vials five times in a row.; Frames 17 and 18 show vials ins
 - **Posted**: Plastic: Are we becoming synthetic? (Part 2) (12-22 17:59). Not published on youtube
 - **Posted**: 10 Experiments That Broke Reality (12-22 05:52)
