@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-22T21:20Z",
+ "updated": "2026-12-23T01:21Z",
  "posts": [
+  {
+   "id": "6b2b221be4cc67a486d69d46",
+   "platform": "facebook",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-23T01:21",
+   "title": "The Christmas Eve Moon hasn't been this close to Earth on that date since 1787. Look east ",
+   "link": "https://facebook.com/1389127560959948_122106943497583838",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reach": 0,
+    "shares": 0,
+    "clicks": 0
+   },
+   "updated": "2026-12-23T01:21"
+  },
   {
    "id": "6b2aba6bebb2a1830b5c3d65",
    "platform": "instagram",
@@ -2576,6 +2594,56 @@
     "views": 4160,
     "videos": 22
    }
+  },
+  {
+   "date": "2026-12-23",
+   "totals": {
+    "facebook": {
+     "posts": 22,
+     "reactions": 17.0,
+     "comments": 0.0,
+     "engagementRate": 9.48,
+     "impressions": 3217.0,
+     "reach": 2892.0,
+     "shares": 0.0,
+     "clicks": 0.0
+    },
+    "instagram": {
+     "posts": 27,
+     "reactions": 26.0,
+     "comments": 2.0,
+     "engagementRate": 118.16,
+     "views": 2192.0,
+     "shares": 2.0,
+     "saves": 5.0,
+     "totalTimeWatched": 417.41,
+     "averageTimeWatched": 296.91,
+     "reach": 1938.0
+    },
+    "tiktok": {
+     "posts": 39,
+     "reactions": 188.0,
+     "comments": 5.0,
+     "engagementRate": 129.39,
+     "views": 18523.0,
+     "shares": 14.0,
+     "reach": 6771.0,
+     "totalTimeWatched": 2060.67,
+     "averageTimeWatched": 266.83
+    },
+    "youtube": {
+     "posts": 23,
+     "reactions": 123.0,
+     "comments": 5.0,
+     "engagementRate": 62.76,
+     "views": 4857.0
+    }
+   },
+   "youtube_channel": {
+    "subscribers": 19,
+    "views": 4160,
+    "videos": 22
+   }
   }
  ],
  "youtube_channel": {
@@ -2584,6 +2652,13 @@
   "videos": 22
  },
  "failed_posts": [
+  {
+   "id": "6b2b220f26d3a0dbe555adcf",
+   "platform": "youtube",
+   "date": "2026-12-23T01:21",
+   "title": "The Christmas Eve Moon hasn't been this close to Earth on that date since 1787. Look east ",
+   "reason": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
+  },
   {
    "id": "6b2aba6a6fe4b730c8e8bbda",
    "platform": "youtube",
