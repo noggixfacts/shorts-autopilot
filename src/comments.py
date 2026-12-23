@@ -107,7 +107,7 @@ Rules:
 - "viewer": "asks" (a question), "right" (they correctly point out a mistake in the video), "wrong" (they say it's wrong, but it isn't).
 - Medical, legal, money or personal questions, and politics or religion: "sure": false.
 - The reply answers directly in the first words, then at most one more short sentence. Under 45 words. Casual and friendly, like a
-  person who knows their stuff, not a textbook. Match their language. Explain any technical word simply.
+  person who knows their stuff, not a textbook. Leave out jargon (say "it reflects sunlight", not "albedo of 0.12"). Match their language. Explain any technical word simply.
 - If they are right, say so plainly and give the correct fact ("good catch, you're right: ..."). If they are wrong, be kind, never smug.
 - Say "about" for rounded numbers. No links, hashtags, questions back, or claims of personal experience.
 
