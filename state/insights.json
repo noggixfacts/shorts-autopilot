@@ -1,13 +1,67 @@
 {
- "updated": "2026-12-23T02:12Z",
+ "updated": "2026-12-23T09:57Z",
  "posts": [
+  {
+   "id": "6b2b220f26d3a0dbe555adcf",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-23T02:32",
+   "title": "The Christmas Eve Moon hasn't been this close to Earth on that date since 1787. Look east ",
+   "link": "https://www.youtube.com/shorts/UkuLkGo-GU0",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-23T02:33"
+  },
+  {
+   "id": "6b2b2e03a7f3c17585ae5fd7",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-23T02:14",
+   "title": "PFAS 'forever chemicals' are in our blood, but a new Yale study shows they can be broken d",
+   "link": "https://tiktok.com/@noggix.facts/video/7722316580452928774",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-23T02:12"
+  },
+  {
+   "id": "6b2b2e10a7f3c17585ae6029",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-23T02:13",
+   "title": "PFAS 'forever chemicals' are in our blood, but a new Yale study shows they can be broken d",
+   "link": "https://www.instagram.com/reel/DhRhvOvp4s9/",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 90,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 7.08,
+    "averageTimeWatched": 5.11,
+    "reach": 83
+   },
+   "updated": "2026-12-23T05:41"
+  },
   {
    "id": "6b2b2e1ae4cc67a486db3ca7",
    "platform": "facebook",
    "channel": "Noggix Facts",
    "sent": "2026-12-23T02:12",
    "title": "PFAS 'forever chemicals' are in our blood, but a new Yale study shows they can be broken d",
-   "link": "https://facebook.com/1389127560959948_122106953907583838",
+   "link": "https://www.facebook.com/reel/2564825600713382/",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -17,7 +71,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-23T02:12"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b2b2e0de4cc67a486db3464",
@@ -25,14 +79,14 @@
    "channel": "Noggix Facts",
    "sent": "2026-12-23T02:12",
    "title": "PFAS 'forever chemicals' are in our blood, but a new Yale study shows they can be broken d",
-   "link": "https://www.youtube.com/watch?v=pX_K85hHtSc",
+   "link": "https://www.youtube.com/shorts/pX_K85hHtSc",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-23T02:12"
+   "updated": "2026-12-23T02:14"
   },
   {
    "id": "6b2b2210e4cc67a486d69a3d",
@@ -41,8 +95,18 @@
    "sent": "2026-12-23T01:24",
    "title": "The Christmas Eve Moon hasn't been this close to Earth on that date since 1787. Look east ",
    "link": "https://www.instagram.com/reel/DhRb4XsTIr6/",
-   "metrics": {},
-   "updated": "2026-12-23T01:21"
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.89,
+    "views": 133,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 22.15,
+    "averageTimeWatched": 12.78,
+    "reach": 106
+   },
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b2b22040e2d6912ecc10ad0",
@@ -74,12 +138,12 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 0,
-    "reach": 0,
+    "impressions": 7,
+    "reach": 4,
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-23T01:23"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b2aba6bebb2a1830b5c3d65",
@@ -88,8 +152,18 @@
    "sent": "2026-12-22T18:00",
    "title": "The science of polymer leaching is changing how we look at our drinks. Do you still use pl",
    "link": "https://www.instagram.com/reel/DhQpRZOoW_m/",
-   "metrics": {},
-   "updated": "2026-12-22T17:59"
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 113,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 10.77,
+    "averageTimeWatched": 6.28,
+    "reach": 99
+   },
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b2aba75c97acf3c10c611f8",
@@ -101,13 +175,13 @@
    "metrics": {
     "reactions": 0,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reach": 0,
+    "engagementRate": 0.58,
+    "impressions": 171,
+    "reach": 156,
     "shares": 0,
-    "clicks": 0
+    "clicks": 1
    },
-   "updated": "2026-12-22T18:00"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b2aba5ffa9d6c9e0497fbce",
@@ -170,17 +244,17 @@
    "title": "The Christmas Eve supermoon is the closest full Moon since January 2018. Look east just af",
    "link": "https://www.instagram.com/reel/DhO-UCXR_5W/",
    "metrics": {
-    "reactions": 1,
+    "reactions": 4,
     "comments": 0,
-    "engagementRate": 20,
-    "views": 6,
+    "engagementRate": 11.11,
+    "views": 42,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 1.57,
-    "averageTimeWatched": 13.5,
-    "reach": 5
+    "totalTimeWatched": 4.8,
+    "averageTimeWatched": 7.39,
+    "reach": 36
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b29df698ce2727aa1149d7f",
@@ -190,15 +264,15 @@
    "title": "The Christmas Eve supermoon is the closest full Moon since January 2018. Look east just af",
    "link": "https://www.facebook.com/reel/1684487149839656/",
    "metrics": {
-    "reactions": 0,
+    "reactions": 12,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 1,
-    "reach": 0,
-    "shares": 0,
+    "engagementRate": 5.95,
+    "impressions": 252,
+    "reach": 223,
+    "shares": 3,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b29df5cb3b57be55d10e62c",
@@ -257,17 +331,17 @@
    "title": "Hot liquid and disposable linings interact in ways science is only beginning to uncover. H",
    "link": "https://www.instagram.com/reel/DhOEX51ODHS/",
    "metrics": {
-    "reactions": 1,
+    "reactions": 2,
     "comments": 0,
-    "engagementRate": 0.99,
-    "views": 119,
+    "engagementRate": 1.96,
+    "views": 120,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 9.8,
-    "averageTimeWatched": 5.6,
-    "reach": 101
+    "totalTimeWatched": 10.1,
+    "averageTimeWatched": 5.72,
+    "reach": 102
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b2968a97a792a6c599da28d",
@@ -299,12 +373,12 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 230,
-    "reach": 212,
+    "impressions": 237,
+    "reach": 218,
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b2968b3e64b62e1bd138849",
@@ -371,7 +445,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b27a9ebc7a6e541bd288fc1",
@@ -391,7 +465,7 @@
     "averageTimeWatched": 3.76,
     "reach": 45
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b27a9e8ba690c34a138780e",
@@ -438,13 +512,13 @@
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 0.41,
-    "impressions": 244,
-    "reach": 225,
+    "engagementRate": 0.4,
+    "impressions": 248,
+    "reach": 228,
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b27a6e48853afb10b21f53c",
@@ -513,7 +587,7 @@
     "averageTimeWatched": 7.69,
     "reach": 82
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b273013c7a6e541bd014a3b",
@@ -571,7 +645,7 @@
     "averageTimeWatched": 95.75,
     "reach": 114
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b26be4eba690c34a1e9db13",
@@ -608,7 +682,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b2765f8e61f4fa77bef62ea",
@@ -626,7 +700,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b2655f0a35e6e409db69d08",
@@ -661,7 +735,7 @@
     "averageTimeWatched": 5.57,
     "reach": 21
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b25e4800f5247b3d5a64ead",
@@ -700,7 +774,7 @@
     "averageTimeWatched": 6.37,
     "reach": 108
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b25e46af769fff1151db001",
@@ -792,7 +866,7 @@
     "averageTimeWatched": 5.59,
     "reach": 55
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b2450334487d8c969fe9603",
@@ -831,7 +905,7 @@
     "averageTimeWatched": 8.72,
     "reach": 229
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b24503efe56bf747cc853c5",
@@ -868,7 +942,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b23ae46391948b0d006fb87",
@@ -922,7 +996,7 @@
     "averageTimeWatched": 7.73,
     "reach": 112
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b23057a95c98ae7d4a07737",
@@ -959,7 +1033,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b2223441052e0dcc41c8fa3",
@@ -979,7 +1053,7 @@
     "averageTimeWatched": 8.04,
     "reach": 13
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b2223363bd148c2c9aedfb3",
@@ -1052,7 +1126,7 @@
     "averageTimeWatched": 9.36,
     "reach": 120
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b21b30a14db818070104702",
@@ -1091,7 +1165,7 @@
     "averageTimeWatched": 8.06,
     "reach": 110
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b2182ec775bf43bef006e29",
@@ -1128,7 +1202,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b2765f8e61f4fa77bef62ed",
@@ -1146,7 +1220,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b20a604cc96372284443133",
@@ -1166,7 +1240,7 @@
     "averageTimeWatched": 10.37,
     "reach": 6
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b20a5f78f61f5c2da48cf61",
@@ -1258,7 +1332,7 @@
     "averageTimeWatched": 5.37,
     "reach": 121
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b2035c5877a81e6f1192baf",
@@ -1312,7 +1386,7 @@
     "averageTimeWatched": 6.69,
     "reach": 105
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b1eda26bee0e9daaef58a11",
@@ -1385,7 +1459,7 @@
     "averageTimeWatched": 6.62,
     "reach": 107
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b1dbfc7466ad54a0790a797",
@@ -1405,7 +1479,7 @@
     "averageTimeWatched": 5.58,
     "reach": 117
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b1dbfba466ad54a0790a00d",
@@ -1476,7 +1550,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b2765f8e61f4fa77bef62ec",
@@ -1494,7 +1568,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b2765f8e61f4fa77bef62f1",
@@ -1512,7 +1586,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b2765f8e61f4fa77bef62f0",
@@ -1530,7 +1604,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b1cb3656424bceeb2f24ac5",
@@ -1550,7 +1624,7 @@
     "averageTimeWatched": 8.99,
     "reach": 115
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b1cb358eb81417f37e6491e",
@@ -1623,7 +1697,7 @@
     "averageTimeWatched": 7.79,
     "reach": 110
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b1c443e8f298016c6581939",
@@ -1694,7 +1768,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b1aee60469d3ea2d4f25223",
@@ -1714,7 +1788,7 @@
     "averageTimeWatched": 9.9,
     "reach": 16
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b1aee537ff66efb3694edb0",
@@ -1766,7 +1840,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b2765f8e61f4fa77bef62ef",
@@ -1784,7 +1858,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b1a15931299f579c176757c",
@@ -1823,7 +1897,7 @@
     "averageTimeWatched": 10.58,
     "reach": 15
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b1a157b40c646cba9885942",
@@ -1896,7 +1970,7 @@
     "averageTimeWatched": 19.71,
     "reach": 19
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b19d3b4658bb36a5f6a52a0",
@@ -1973,7 +2047,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b165a3d66486dea50ad5596",
@@ -2012,7 +2086,7 @@
     "averageTimeWatched": 10.75,
     "reach": 22
    },
-   "updated": "2026-12-22T14:01"
+   "updated": "2026-12-23T05:41"
   },
   {
    "id": "6b165a3d85735df213a1b1eb",
@@ -2045,7 +2119,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   },
   {
    "id": "6b2765f7e61f4fa77bef62e4",
@@ -2063,7 +2137,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-22T03:22"
+   "updated": "2026-12-23T02:22"
   }
  ],
  "history": [
@@ -2660,37 +2734,15 @@
   {
    "date": "2026-12-23",
    "totals": {
-    "facebook": {
-     "posts": 23,
-     "reactions": 17.0,
-     "comments": 0.0,
-     "engagementRate": 9.48,
-     "impressions": 3217.0,
-     "reach": 2892.0,
-     "shares": 0.0,
-     "clicks": 0.0
-    },
     "youtube": {
-     "posts": 24,
+     "posts": 25,
      "reactions": 123.0,
      "comments": 5.0,
      "engagementRate": 62.76,
      "views": 4857.0
     },
-    "instagram": {
-     "posts": 28,
-     "reactions": 26.0,
-     "comments": 2.0,
-     "engagementRate": 118.16,
-     "views": 2192.0,
-     "shares": 2.0,
-     "saves": 5.0,
-     "totalTimeWatched": 417.41,
-     "averageTimeWatched": 296.91,
-     "reach": 1938.0
-    },
     "tiktok": {
-     "posts": 40,
+     "posts": 41,
      "reactions": 188.0,
      "comments": 5.0,
      "engagementRate": 129.39,
@@ -2699,19 +2751,41 @@
      "reach": 6771.0,
      "totalTimeWatched": 2060.67,
      "averageTimeWatched": 266.83
+    },
+    "instagram": {
+     "posts": 29,
+     "reactions": 31.0,
+     "comments": 2.0,
+     "engagementRate": 112.13,
+     "views": 2565.0,
+     "shares": 2.0,
+     "saves": 5.0,
+     "totalTimeWatched": 460.94,
+     "averageTimeWatched": 315.09,
+     "reach": 2258.0
+    },
+    "facebook": {
+     "posts": 23,
+     "reactions": 29.0,
+     "comments": 0.0,
+     "engagementRate": 16.0,
+     "impressions": 3657.0,
+     "reach": 3284.0,
+     "shares": 3.0,
+     "clicks": 1.0
     }
    },
    "youtube_channel": {
-    "subscribers": 19,
-    "views": 4160,
-    "videos": 22
+    "subscribers": 23,
+    "views": 6042,
+    "videos": 24
    }
   }
  ],
  "youtube_channel": {
-  "subscribers": 19,
-  "views": 4160,
-  "videos": 22
+  "subscribers": 23,
+  "views": 6042,
+  "videos": 24
  },
  "failed_posts": [
   {
