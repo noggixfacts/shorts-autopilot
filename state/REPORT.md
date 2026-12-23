@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 23 Dec 2026 01:21 UTC, written automatically after every run.
+Updated 23 Dec 2026 02:12 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -24,7 +24,8 @@ Drafts only. Automatic replies are off.
 
 ## Last 48 hours
 
-- **Posted**: The Christmas Eve Moon Hasn't Been This Close Since 1787 (12-23 01:21). Not published on youtube
+- **Posted**: Forever Chemicals Finally Broke. Here's the Light That Did It (12-23 02:12)
+- **Posted**: The Christmas Eve Moon Hasn't Been This Close Since 1787 (12-23 01:21)
 - **Held**: Forever Chemicals Finally Broke. Here's the Light That Did It (12-22 21:20). AI review: visual_match 4/10 (Frames 16 through 20 repeat the exact same composition of amber liquid vials five times in a row.; Frames 17 and 18 show vials ins
 - **Posted**: Plastic: Are we becoming synthetic? (Part 2) (12-22 17:59). Not published on youtube
 - **Posted**: 10 Experiments That Broke Reality (12-22 05:52)
@@ -40,3 +41,7 @@ Drafts only. Automatic replies are off.
 - 4,105: [Hot liquid and disposable linings interact in ways science is only beg](https://www.instagram.com/reel/DhOEX51ODHS/)
 - 1,203: [In 1957, one student calculated that reality splits every second. Do y](https://www.youtube.com/shorts/lLbBSi6-ZaU)
 - 746: [Why your car brakes before you blink. Share with someone who trusts th](https://www.youtube.com/shorts/Pbv1xQ7ppHw)
+
+## Upkeep this run
+
+- 4 replaced drafts removed from Buffer
