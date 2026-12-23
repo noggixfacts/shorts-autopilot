@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 23 Dec 2026 17:49 UTC, written automatically after every run.
+Updated 23 Dec 2026 20:59 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -11,10 +11,11 @@ Updated 23 Dec 2026 17:49 UTC, written automatically after every run.
 - **Tiktok**: 19,250 views (+727 in a day, +14,465 in a week), 201 likes (+109 in a week)
 - **Instagram**: 2,591 views (+399 in a day, +1,467 in a week), 31 likes (+11 in a week)
 - **Youtube**: 4,857 views (+0 in a day, +4,759 in a week), 123 likes (+120 in a week)
-- YouTube subscribers: 25
+- YouTube subscribers: 31
 
 ## Last 48 hours
 
+- **Posted**: Deer Glow: The Secret UV Light Discovery (12-23 20:59). Not published on youtube
 - **Posted**: What If the Moon Vanished Tonight? (12-23 17:48)
 - **Posted**: Forever Chemicals Finally Broke. Here's the Light That Did It (12-23 02:12)
 - **Posted**: The Christmas Eve Moon Hasn't Been This Close Since 1787 (12-23 01:21)
@@ -24,7 +25,6 @@ Updated 23 Dec 2026 17:49 UTC, written automatically after every run.
 - **Posted**: Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years (12-22 02:24)
 - **Held**: Christmas Eve Supermoon 2026: Closest Full Moon in 8 Years (12-22 01:52). AI review red flag (visual_match): frame 11: extra people/crowd of children not called for by the script; frame 12: extra people/crowd of children not called fo
 - **Posted**: Why Time Flies Faster As You Get Older (12-21 21:28)
-- **Posted**: Microplastics: What Heat Does to Your Cup (Part 1) (12-21 17:58)
 
 ## Best videos (views, all platforms)
 
