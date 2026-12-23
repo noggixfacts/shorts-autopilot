@@ -1,11 +1,11 @@
 """Drafts replies to new YouTube comments and, once switched on, posts the safe ones.
 
-Every run reads the channel's newest comments (YouTube Data API, free), skips the ones already answered, and writes a
+Runs by itself every hour (.github/workflows/replies.yml), apart from the videos. Every run reads the channel's newest comments (YouTube Data API, free), skips the ones already answered, and writes a
 short reply in the channel's voice, based only on that video's own description. Drafts wait in state/replies.json and
 state/REPORT.md.
 
-Posting needs `comments.auto_reply: true` in config.yaml AND the three YT_OAUTH_* secrets (README, "Automatic comment
-replies"). It uses YouTube's own API: free, 50 of the 10,000 daily units per reply. Only "reply" drafts that pass a plain
+Posting needs `comments.auto_reply: true` in config.yaml AND the YT_OAUTH secret (README, "Automatic comment
+replies"). Every posted reply ends with LABEL, so nobody is led to think a person typed it. It uses YouTube's own API: free, 50 of the 10,000 daily units per reply. Only "reply" drafts that pass a plain
 filter and a second AI check go out, a few a day. Corrections and fact questions ("check") always wait for Hamid.
 Commenters' names are never stored: the repository is public."""
 from __future__ import annotations
@@ -22,7 +22,9 @@ FILE = ROOT / "state" / "replies.json"
 API = "https://www.googleapis.com/youtube/v3/"
 KEEP_DAYS = 30
 STOP = re.compile(r"quotaExceeded|rateLimitExceeded|insufficientPermissions|authError|accessNotConfigured")
-OAUTH = ("YT_OAUTH_CLIENT_ID", "YT_OAUTH_CLIENT_SECRET", "YT_OAUTH_REFRESH_TOKEN")
+OAUTH = ("client_id", "client_secret", "refresh_token")
+LABEL = "\n\n🤖 Automatic reply"
+PAID = ("claude", "cerebras", "cloudflare")          # replies must never cost anything: only the free AI models write and check them
 NOT_ALLOWED = re.compile(r"https?:|www\.|\w\.(?:com|net|org|io|ly|me|gg|co)\b|[#@<>]|\bsubscribe\b|\bfollow (?:us|me|for)\b"
                          r"|\blike and\b|\bas an ai\b", re.I)
 
@@ -42,8 +44,9 @@ How a reply sounds:
 - 1 or 2 short sentences, under 35 words, like a friend who loves this stuff. Plain words. At most one emoji, usually none.
 - Answer what THIS person said. Never a stock line like "Thanks for watching!", and no two replies alike.
 - Facts only from the video's own text. If you don't know, say so or ask them back. Never invent a number.
-- End with a question only when you really want the answer. Never ask for likes or follows. No links or hashtags.
-- Never claim a personal experience or say who is writing.
+- Don't ask the viewer a question: replies are automatic, so nobody would answer them back. Never ask for likes or follows. No links or hashtags.
+- Never claim a personal experience or say who is writing. A label saying the reply is automatic is added
+  afterwards; don't write one.
 
 Comments (JSON): {comments}
 
@@ -93,18 +96,34 @@ def unanswered(items: list[dict], channel: str) -> list[dict]:
     return out
 
 
+def _signin() -> dict:
+    """The saved YouTube sign-in: one secret holding JSON. {} when it isn't set up."""
+    raw = env("YT_OAUTH", required=False)
+    try:
+        d = json.loads(raw) if raw else {}
+    except ValueError:
+        d = {}
+    return d if isinstance(d, dict) and all(d.get(k) for k in OAUTH) else {}
+
+
+class SignInBroken(RuntimeError):
+    pass
+
+
 def _token() -> str:
     """A one-hour YouTube token from the saved sign-in. The error text never contains the secrets."""
-    cid, secret, refresh = (env(k) for k in OAUTH)
+    d = _signin()
     r = requests.post("https://oauth2.googleapis.com/token", timeout=30, data={
-        "client_id": cid, "client_secret": secret, "refresh_token": refresh, "grant_type": "refresh_token"})
+        **{k: d[k] for k in OAUTH}, "grant_type": "refresh_token"})
+    if r.status_code in (400, 401, 403):
+        raise SignInBroken(f"YouTube sign-in refused (HTTP {r.status_code}). Run youtube-replies-signin.bat again")
     if r.status_code != 200:
-        raise RuntimeError(f"YouTube sign-in refused (HTTP {r.status_code}). Make a new YT_OAUTH_REFRESH_TOKEN (README)")
+        raise RuntimeError(f"YouTube sign-in not reachable (HTTP {r.status_code}); trying again next hour")
     return r.json()["access_token"]
 
 
 def auto_on(cfg: dict) -> bool:
-    return (cfg.get("comments") or {}).get("auto_reply") is True and all(env(k, required=False) for k in OAUTH)
+    return (cfg.get("comments") or {}).get("auto_reply") is True and bool(_signin())
 
 
 def _hold(item: dict, why: str) -> None:
@@ -142,7 +161,7 @@ def post(cfg: dict, data: dict) -> int:
     auth = {"Authorization": f"Bearer {_token()}"}
     me = requests.get(API + "channels", params={"part": "id", "mine": "true"}, headers=auth, timeout=30)
     if me.status_code != 200 or data["channel"] not in [c["id"] for c in me.json().get("items") or []]:
-        raise RuntimeError("the YouTube sign-in is not for this channel; nothing posted")
+        raise SignInBroken("the YouTube sign-in is not for this channel; nothing posted")
 
     sent = 0
     for r in todo:
@@ -157,7 +176,7 @@ def post(cfg: dict, data: dict) -> int:
         data["sent"] = count
         try:
             res = requests.post(API + "comments", params={"part": "snippet"}, headers=auth, timeout=30,
-                                json={"snippet": {"parentId": r["id"], "textOriginal": r["reply"]}})
+                                json={"snippet": {"parentId": r["id"], "textOriginal": r["reply"] + LABEL}})
         except requests.RequestException as e:
             log(f"Comment reply: no clear answer from YouTube ({type(e).__name__}); not sent again")
             continue
@@ -219,7 +238,6 @@ def collect(cfg: dict) -> dict:
                             note=str(d.get("note") or "").strip()[:200]))
     data = {"updated": dt.datetime.utcnow().isoformat(timespec="minutes") + "Z", "channel": channel, "auto": auto_on(cfg),
             "sent": before.get("sent") or {}, "done": done, "waiting": out}
-    FILE.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
     log(f"Comments: {len(items)} read, {len(out)} unanswered, {len(new)} new")
     return data
 
@@ -237,20 +255,44 @@ def report_lines(data: dict) -> list[str]:
     return L
 
 
-def run(cfg: dict) -> dict:
-    """Never raises: a comment problem must not stop a video."""
+def _free_only(cfg: dict) -> dict:
+    llm = dict(cfg["llm"], providers=[p for p in cfg["llm"].get("providers", []) if p.get("name") not in PAID])
+    return dict(cfg, llm=llm)
+
+
+def _save(data: dict, before: dict) -> None:
+    """Keep the file; upload it when something changed, or every 6 hours to show this is still alive."""
+    from . import host
+    FILE.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
+    same = {k: v for k, v in data.items() if k != "updated"} == {k: v for k, v in before.items() if k != "updated"}
+    old = (dt.datetime.utcnow() - dt.timedelta(hours=6)).isoformat()
+    if not same or str(before.get("updated", "")) < old:
+        host.save_file(FILE, "state/replies.json", "Comment replies [skip ci]")
+
+
+def main() -> int:
+    """The hourly run. Exit code 1 (GitHub then emails the owner) only when the sign-in needs renewing."""
+    from .common import load_config
+    cfg = _free_only(load_config())
+    before = _load()
+    data = collect(cfg)
+    if not data:
+        log("Comments: no YOUTUBE_API_KEY")
+        return 1
+    data["problem"] = ""
     try:
-        data = collect(cfg)
-        from . import host
-        if auto_on(cfg) and data.get("waiting"):
-            try:
-                post(cfg, data)
-            except Exception as e:  # noqa: BLE001
-                log(f"Comment replies not posted: {e}")
-            FILE.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
-        if FILE.exists():
-            host.save_file(FILE, "state/replies.json", "Comment reply drafts [skip ci]")
-        return data
+        if auto_on(cfg):
+            post(cfg, data)
+        else:
+            log("Comments: drafts only, the YT_OAUTH secret isn't set up")
+    except SignInBroken as e:
+        data["problem"] = str(e)
+        log(f"Comment replies not posted: {e}")
     except Exception as e:  # noqa: BLE001
-        log(f"Comment drafts skipped: {e}")
-        return _load()
+        log(f"Comment replies not posted this hour: {type(e).__name__} {str(e)[:200]}")
+    _save(data, before)
+    return 1 if data["problem"] else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

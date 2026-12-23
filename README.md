@@ -71,21 +71,19 @@ automation on day one get less reach.
 4. Back in Graph API Explorer, paste the long-lived token, run the query `me/accounts`, and copy your Page's
    **`id`** (→ `FB_PAGE_ID`) and **`access_token`** (→ `FB_PAGE_TOKEN`). A Page token made this way normally doesn't expire.
 
-**Automatic comment replies (optional, once, about 10 minutes, free)**
+**Automatic comment replies (once, about 10 minutes, free)**
+Every hour `.github/workflows/replies.yml` answers new YouTube comments. It uses YouTube's own API and free AI models, and every
+reply ends with "Automatic reply". Corrections and fact questions are never answered automatically.
 1. console.cloud.google.com → the project that has your YouTube key → **Google Auth Platform**. Fill in the app name and
    your email, choose **External**, then under **Audience** click **Publish app**. (Left in "Testing", the sign-in stops
    working after 7 days.)
-2. **Clients → Create client → Web application**. Under *Authorised redirect URIs* add
-   `https://developers.google.com/oauthplayground` → Create. Copy the client ID (→ `YT_OAUTH_CLIENT_ID`) and the
-   client secret (→ `YT_OAUTH_CLIENT_SECRET`).
-3. Open developers.google.com/oauthplayground → gear icon → tick **Use your own OAuth credentials** → paste both.
-4. In the "Input your own scopes" box enter `https://www.googleapis.com/auth/youtube.force-ssl` → **Authorize APIs** →
-   choose the **channel** (not your personal account). Google warns that the app isn't verified: it is your own app, so
-   **Advanced → Go to (app name)** → allow.
-5. **Exchange authorization code for tokens** → copy the **Refresh token** (→ `YT_OAUTH_REFRESH_TOKEN`).
+2. **Clients → Create client → Desktop app** → Create → **Download JSON** (it lands in Downloads).
+3. Run `tools/youtube-signin/youtube-replies-signin.bat` and choose the **channel**. Google warns that the app isn't verified: it
+   is your own app, so **Advanced → Go to (app name)** → allow. The result is copied to the clipboard and GitHub opens.
+4. On GitHub: name `YT_OAUTH`, paste as the secret, **Add secret**.
 
-Never paste these three into a chat or a file: only into GitHub Secrets. To stop the replies, set `comments.auto_reply: false`
-in `config.yaml`. To take the access away, remove the app at myaccount.google.com/connections.
+Never paste it into a chat or a file. To stop the replies, set `comments.auto_reply: false` in `config.yaml`. To take the
+access away, remove the app at myaccount.google.com/connections.
 
 **Add each key as a secret:** in your repo → **Settings → Secrets and variables → Actions → New repository secret**.
 Use exactly the names in the table.

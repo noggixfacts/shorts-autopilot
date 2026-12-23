@@ -213,7 +213,7 @@ def run(cfg: dict, state, data: dict) -> list[str]:
         log(f"Upkeep: {x}")
     try:
         from . import comments, host
-        write_report(state, data, notes, comments.run(cfg))
+        write_report(state, data, notes, comments._load())
         host.save_file(REPORT, "state/REPORT.md", "Daily report [skip ci]")
     except Exception as e:  # noqa: BLE001
         log(f"Report not written: {e}")
