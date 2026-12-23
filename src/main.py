@@ -470,7 +470,8 @@ def main() -> int:
         if already_posted(state, item) or key in made_now or clash:
             log(f"Dropping a held video that was already posted or made this run: {item.get('title', '')}")
             held.remove(item)
-    if held and not args.dry_run:
+    urgent = args.mode == "crafted" and os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"   # sent by hand: just this one
+    if held and not args.dry_run and not urgent:
         item = held.pop(0)
         try:
             log(f"Retrying a held video: {item.get('title', '')}")

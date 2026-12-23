@@ -61,6 +61,10 @@ def retry_candidate(posts: list[dict], failed: list[dict], now: dt.datetime) -> 
     tried = [max(_when(p), _when(p, "yt_retry")) for p in posts if _live(p) and _id(p, "youtube")]
     if tried and now - max(tried) < dt.timedelta(hours=RETRY_GAP_H):
         return None
+    fresh = [p for p in posts if _live(p) and _id(p, "youtube") and _id(p, "youtube") not in refused
+             and now - _when(p) < dt.timedelta(hours=20)]
+    if len(fresh) >= 2:                                  # keep YouTube's daily room for today's new videos
+        return None
     for p in sorted(posts, key=_when):
         if (_live(p) and p.get("kind") != "story" and _id(p, "youtube") in refused and now - _when(p) < dt.timedelta(days=RETRY_DAYS)
                 and int(p.get("yt_tries", 0)) < MAX_TRIES):

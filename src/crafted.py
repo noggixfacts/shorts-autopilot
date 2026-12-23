@@ -6,6 +6,7 @@ Written from what is breaking out on small channels right now and from this chan
 from __future__ import annotations
 
 import datetime as dt
+import os
 from pathlib import Path
 
 import yaml
@@ -19,6 +20,7 @@ FOLDER = ROOT / "scripts" / "shorts"
 def next_script(state) -> tuple[str, dict] | None:
     used = set(state.data.get("crafted_used") or [])
     today = dt.datetime.utcnow().date().isoformat()
+    evergreen = None
     for f in sorted(FOLDER.glob("*.yaml")):
         if f.stem in used:
             continue
@@ -27,8 +29,12 @@ def next_script(state) -> tuple[str, dict] | None:
         d["facts"] = raw.splitlines()[0].lstrip("# ") if raw.startswith("#") else ""
         if d.get("until") and str(d["until"]) < today:
             continue
-        return f.stem, d
-    return None
+        if d.get("from") and str(d["from"]) > today:
+            continue
+        if d.get("until"):                    # an event people are searching for right now beats everything else
+            return f.stem, d
+        evergreen = evergreen or (f.stem, d)
+    return evergreen
 
 
 def idea_of(d: dict) -> dict:
@@ -46,6 +52,10 @@ def idea_of(d: dict) -> dict:
 
 
 def make(cfg: dict, state, workdir: Path) -> dict | None:
+    last = str(state.data.get("crafted_last") or "")
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and last > (dt.datetime.utcnow() - dt.timedelta(hours=5)).isoformat():
+        log("A hand-written Short went out in the last 5 hours (started by hand); skipping this one")
+        return None
     picked = next_script(state)
     if not picked:
         log("No hand-written Shorts left")
@@ -55,5 +65,6 @@ def make(cfg: dict, state, workdir: Path) -> dict | None:
     c = dict(cfg, scratch=dict(cfg.get("scratch", {}), max_pictures=20))
     short = scratch.build(idea_of(d), None, c, workdir)
     state.data.setdefault("crafted_used", []).append(key)
+    state.data["crafted_last"] = dt.datetime.utcnow().isoformat()
     state.add_topic(d["topic"])
     return short
