@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T01:21Z",
+ "updated": "2026-12-23T02:12Z",
  "posts": [
   {
-   "id": "6b2b221be4cc67a486d69d46",
+   "id": "6b2b2e1ae4cc67a486db3ca7",
    "platform": "facebook",
    "channel": "Noggix Facts",
-   "sent": "2026-12-23T01:21",
-   "title": "The Christmas Eve Moon hasn't been this close to Earth on that date since 1787. Look east ",
-   "link": "https://facebook.com/1389127560959948_122106943497583838",
+   "sent": "2026-12-23T02:12",
+   "title": "PFAS 'forever chemicals' are in our blood, but a new Yale study shows they can be broken d",
+   "link": "https://facebook.com/1389127560959948_122106953907583838",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -17,7 +17,69 @@
     "shares": 0,
     "clicks": 0
    },
+   "updated": "2026-12-23T02:12"
+  },
+  {
+   "id": "6b2b2e0de4cc67a486db3464",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-23T02:12",
+   "title": "PFAS 'forever chemicals' are in our blood, but a new Yale study shows they can be broken d",
+   "link": "https://www.youtube.com/watch?v=pX_K85hHtSc",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-23T02:12"
+  },
+  {
+   "id": "6b2b2210e4cc67a486d69a3d",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-23T01:24",
+   "title": "The Christmas Eve Moon hasn't been this close to Earth on that date since 1787. Look east ",
+   "link": "https://www.instagram.com/reel/DhRb4XsTIr6/",
+   "metrics": {},
    "updated": "2026-12-23T01:21"
+  },
+  {
+   "id": "6b2b22040e2d6912ecc10ad0",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-23T01:22",
+   "title": "The Christmas Eve Moon hasn't been this close to Earth on that date since 1787. Look east ",
+   "link": "https://tiktok.com/@noggix.facts/video/7722303411340725524",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-23T01:21"
+  },
+  {
+   "id": "6b2b221be4cc67a486d69d46",
+   "platform": "facebook",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-23T01:21",
+   "title": "The Christmas Eve Moon hasn't been this close to Earth on that date since 1787. Look east ",
+   "link": "https://www.facebook.com/reel/1962946004677745/",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reach": 0,
+    "shares": 0,
+    "clicks": 0
+   },
+   "updated": "2026-12-23T01:23"
   },
   {
    "id": "6b2aba6bebb2a1830b5c3d65",
@@ -2599,7 +2661,7 @@
    "date": "2026-12-23",
    "totals": {
     "facebook": {
-     "posts": 22,
+     "posts": 23,
      "reactions": 17.0,
      "comments": 0.0,
      "engagementRate": 9.48,
@@ -2608,8 +2670,15 @@
      "shares": 0.0,
      "clicks": 0.0
     },
+    "youtube": {
+     "posts": 24,
+     "reactions": 123.0,
+     "comments": 5.0,
+     "engagementRate": 62.76,
+     "views": 4857.0
+    },
     "instagram": {
-     "posts": 27,
+     "posts": 28,
      "reactions": 26.0,
      "comments": 2.0,
      "engagementRate": 118.16,
@@ -2621,7 +2690,7 @@
      "reach": 1938.0
     },
     "tiktok": {
-     "posts": 39,
+     "posts": 40,
      "reactions": 188.0,
      "comments": 5.0,
      "engagementRate": 129.39,
@@ -2630,13 +2699,6 @@
      "reach": 6771.0,
      "totalTimeWatched": 2060.67,
      "averageTimeWatched": 266.83
-    },
-    "youtube": {
-     "posts": 23,
-     "reactions": 123.0,
-     "comments": 5.0,
-     "engagementRate": 62.76,
-     "views": 4857.0
     }
    },
    "youtube_channel": {
@@ -2652,13 +2714,6 @@
   "videos": 22
  },
  "failed_posts": [
-  {
-   "id": "6b2b220f26d3a0dbe555adcf",
-   "platform": "youtube",
-   "date": "2026-12-23T01:21",
-   "title": "The Christmas Eve Moon hasn't been this close to Earth on that date since 1787. Look east ",
-   "reason": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
-  },
   {
    "id": "6b2aba6a6fe4b730c8e8bbda",
    "platform": "youtube",
