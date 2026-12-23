@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 23 Dec 2026 09:57 UTC, written automatically after every run.
+Updated 23 Dec 2026 17:49 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -8,13 +8,14 @@ Updated 23 Dec 2026 09:57 UTC, written automatically after every run.
 
 ## Growth
 
-- **Tiktok**: 18,523 views (+0 in a day, +13,738 in a week), 188 likes (+96 in a week)
-- **Instagram**: 2,565 views (+373 in a day, +1,441 in a week), 31 likes (+11 in a week)
+- **Tiktok**: 19,250 views (+727 in a day, +14,465 in a week), 201 likes (+109 in a week)
+- **Instagram**: 2,591 views (+399 in a day, +1,467 in a week), 31 likes (+11 in a week)
 - **Youtube**: 4,857 views (+0 in a day, +4,759 in a week), 123 likes (+120 in a week)
-- YouTube subscribers: 23
+- YouTube subscribers: 25
 
 ## Last 48 hours
 
+- **Posted**: What If the Moon Vanished Tonight? (12-23 17:48)
 - **Posted**: Forever Chemicals Finally Broke. Here's the Light That Did It (12-23 02:12)
 - **Posted**: The Christmas Eve Moon Hasn't Been This Close Since 1787 (12-23 01:21)
 - **Held**: Forever Chemicals Finally Broke. Here's the Light That Did It (12-22 21:20). AI review: visual_match 4/10 (Frames 16 through 20 repeat the exact same composition of amber liquid vials five times in a row.; Frames 17 and 18 show vials ins
@@ -28,7 +29,7 @@ Updated 23 Dec 2026 09:57 UTC, written automatically after every run.
 ## Best videos (views, all platforms)
 
 - 6,052: [Ever wonder why years felt endless as a kid but disappear now? Here is](https://www.tiktok.com/@noggix.facts/video/7721872356792110344?utm_campaign=tt4d_open_api&utm_source=7103819247981182978)
-- 4,608: [The Christmas Eve supermoon is the closest full Moon since January 201](https://www.tiktok.com/@noggix.facts/video/7721948525361253653?utm_campaign=tt4d_open_api&utm_source=7103819247981182978)
-- 4,106: [Hot liquid and disposable linings interact in ways science is only beg](https://www.instagram.com/reel/DhOEX51ODHS/)
+- 4,711: [The Christmas Eve supermoon is the closest full Moon since January 201](https://www.tiktok.com/@noggix.facts/video/7721948525361253653?utm_campaign=tt4d_open_api&utm_source=7103819247981182978)
+- 4,107: [Hot liquid and disposable linings interact in ways science is only beg](https://www.instagram.com/reel/DhOEX51ODHS/)
 - 1,203: [In 1957, one student calculated that reality splits every second. Do y](https://www.youtube.com/shorts/lLbBSi6-ZaU)
 - 746: [Why your car brakes before you blink. Share with someone who trusts th](https://www.youtube.com/shorts/Pbv1xQ7ppHw)
