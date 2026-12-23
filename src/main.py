@@ -540,8 +540,10 @@ def main() -> int:
                     s.setdefault("fb_type", "post")
             except Exception:  # noqa: BLE001
                 pass
+            if not passed and not cfg.get("review_mode", True):   # drafts seem to use up Buffer's daily YouTube room
+                pcfg["platforms"] = {p: r for p, r in cfg["platforms"].items() if p != "youtube"}
             if s.get("only_platforms"):          # a video limited to some platforms
-                pcfg = dict(pcfg, platforms={p: r for p, r in cfg["platforms"].items() if p in s["only_platforms"]})
+                pcfg = dict(pcfg, platforms={p: r for p, r in pcfg["platforms"].items() if p in s["only_platforms"]})
             results = publish.post_everywhere(s, url, pcfg)
             state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": s["kind"],
                             "title": s["title"], "topic": s.get("topic", ""), "file": s["path"].name, "results": results, "voice": s.get("voice", ""),
