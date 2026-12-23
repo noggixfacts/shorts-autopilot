@@ -81,6 +81,7 @@ platforms:
   facebook: buffer     # Facebook Page connected in Buffer (paid plan, 20 Dec 2026). Instagram auto-share to Facebook must stay OFF or reels post twice.
 
 youtube:
+  daily_limit: 3          # Buffer's temporary cap per rolling 24 hours, refused tries included (support, 23 Dec 2026); raise it when they lift it
   category_id: "24"   # 27 = Education, 24 = Entertainment, 22 = People & Blogs
 
 llm:

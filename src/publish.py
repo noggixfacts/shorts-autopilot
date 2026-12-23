@@ -2,6 +2,8 @@
 Facebook Reels directly through Meta's Graph API."""
 from __future__ import annotations
 
+import datetime as dt
+import json
 import time
 
 import requests
@@ -46,6 +48,75 @@ def buffer_channels() -> dict[str, str]:
     return _channels
 
 
+RECENT = """query {
+  posts(first: 50%(after)s, input: {organizationId: %(org)s, filter: {status: [sent, sending, scheduled, error], channelIds: [%(ch)s]}}) {
+    edges { node { id status sentAt dueAt createdAt } }
+    pageInfo { endCursor hasNextPage }
+  }
+}"""
+DAY, MARGIN = dt.timedelta(hours=24), dt.timedelta(minutes=3)
+
+
+def youtube_times() -> list[dt.datetime]:
+    """When YouTube posts went out, were refused (a refusal uses up a slot too) or are booked, from 24 hours ago on."""
+    ch, out = buffer_channels().get("youtube"), []
+    since = dt.datetime.utcnow() - DAY - MARGIN
+    for org in _gql("query { account { organizations { id } } }")["account"]["organizations"]:
+        after = ""
+        for _ in range(10):
+            d = _gql(RECENT % {"org": json.dumps(org["id"]), "ch": json.dumps(ch), "after": after})["posts"]
+            for e in d["edges"]:
+                n = e["node"]
+                when = n.get("sentAt") or n.get("dueAt") or n.get("createdAt")
+                if when:
+                    t = dt.datetime.fromisoformat(when[:19])
+                    if t > since:
+                        out.append(t)
+            if not d["pageInfo"]["hasNextPage"]:
+                break
+            after = f', after: {json.dumps(d["pageInfo"]["endCursor"])}'
+    return sorted(out)
+
+
+def free_slot(times: list[dt.datetime], start: dt.datetime, limit: int) -> dt.datetime:
+    """The first moment from `start` on when one more post keeps every rolling 24 hours within the limit."""
+    span = DAY + MARGIN
+
+    def fits(c: dt.datetime) -> bool:
+        every = sorted(times + [c])
+        return all(sum(1 for x in every if e - span < x <= e) <= limit for e in every if c <= e < c + span)
+
+    for c in sorted([start] + [t + span for t in times if t + span > start]):
+        if fits(c):
+            return c
+    return max(times) + span
+
+
+class YouTubeFull(Exception):
+    pass
+
+
+def _plan_youtube(short: dict, cfg: dict) -> None:
+    """Buffer allows a paid channel 3 YouTube posts per rolling 24 hours (its support team, 23 Dec 2026): book the next free
+    slot instead of being refused. Raises when the wait is too long for this kind of video."""
+    limit = int((cfg.get("youtube") or {}).get("daily_limit", 3))
+    now = dt.datetime.utcnow()
+    start = now
+    if short.get("youtube_due"):
+        start = max(now, dt.datetime.fromisoformat(short["youtube_due"].replace("Z", "")[:19]))
+    slot = free_slot(youtube_times(), start, limit)
+    wait = (slot - now).total_seconds() / 3600
+    # the 1-minute trend video gives way: hand-written Shorts and the long video matter more on YouTube
+    most = 4 if short.get("kind") == "tiktok" else 26
+    if wait > most:
+        raise YouTubeFull(f"skipped: YouTube is full for the next {wait:.0f} hours (Buffer allows {limit} a day)")
+    if slot > now + dt.timedelta(minutes=1):
+        short["youtube_due"] = slot.strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        log(f"  youtube: booked for {slot:%d %b %H:%M} UTC ({limit} posts per 24 hours)")
+    else:
+        short.pop("youtube_due", None)
+
+
 def post_buffer(service: str, short: dict, url: str, cfg: dict) -> str:
     channel_id = buffer_channels().get(service)
     if not channel_id:
@@ -81,7 +152,7 @@ def post_buffer(service: str, short: dict, url: str, cfg: dict) -> str:
     if review:
         inp["saveToDraft"] = True
     elif service == "youtube" and short.get("youtube_due"):
-        # Buffer's free plan allows one YouTube post per channel per rolling 24 hours: schedule it
+        # the channel's YouTube room is used up for now: go out as soon as there is a free slot
         inp["mode"] = "customScheduled"
         inp["dueAt"] = short["youtube_due"]
     res = _gql(CREATE, {"input": inp})["createPost"]
@@ -123,6 +194,11 @@ def post_everywhere(short: dict, url: str, cfg: dict) -> dict:
             if route == "graph" and platform == "facebook":
                 pid = post_facebook(short, url, cfg)
             elif route == "buffer":
+                if platform == "youtube" and not cfg.get("review_mode", True):
+                    try:
+                        _plan_youtube(short, cfg)
+                    except (requests.RequestException, RuntimeError, KeyError, TypeError, ValueError) as e:
+                        log(f"  youtube: slots not checked ({type(e).__name__} {str(e)[:200]}); posting now")
                 pid = post_buffer(platform, short, url, cfg)
             else:
                 raise RuntimeError(f"Unknown route '{route}' for {platform}")

@@ -80,7 +80,9 @@ def retry_youtube(cfg: dict, state, failed: list[dict]) -> str:
         return ""
     import requests
     from .common import env
-    from .publish import _gql, post_buffer
+    from .publish import _gql, post_buffer, youtube_times
+    if len(youtube_times()) >= 2:                          # old videos never take a slot from a new one
+        return ""
     url = f"https://raw.githubusercontent.com/{env('GITHUB_REPOSITORY')}/media/{p['file']}"
     if requests.head(url, timeout=30).status_code != 200:
         p["yt_tries"] = MAX_TRIES                      # the file is gone: stop trying
@@ -200,6 +202,13 @@ def write_report(state, data: dict, notes: list[str], replies: dict | None = Non
 
 def run(cfg: dict, state, data: dict) -> list[str]:
     notes = []
+    try:
+        from .publish import free_slot, youtube_times
+        used = youtube_times()
+        nxt = free_slot(used, _now(), int((cfg.get("youtube") or {}).get("daily_limit", 3)))
+        log(f"YouTube: {len(used)} of the 3 posts per 24 hours used or booked; next free slot {nxt:%d %b %H:%M} UTC")
+    except Exception as e:  # noqa: BLE001
+        log(f"YouTube slots not read: {str(e)[:200]}")
     try:
         r = retry_youtube(cfg, state, data.get("failed_posts") or [])
         if r:
