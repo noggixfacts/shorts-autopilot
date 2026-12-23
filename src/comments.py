@@ -14,6 +14,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import re
+import time
 
 import requests
 
@@ -233,7 +234,10 @@ def _answer_questions(cfg: dict, data: dict, oldest: str) -> None:
     if not todo:
         return
     texts = _video_texts(todo)
+    start = time.monotonic()
     for r in todo:
+        if time.monotonic() - start > 360:         # the rest are looked up next hour
+            break
         try:
             ok = research(cfg, r, texts.get(r["video"], ""))
             log(f"Comment question looked up: {'answer ready' if ok else 'left for Hamid'}")
@@ -386,6 +390,8 @@ def report_lines(data: dict) -> list[str]:
 
 
 def _free_only(cfg: dict) -> dict:
+    from . import llm as ai
+    ai.TIMEOUT, ai.QUICK = 60, True      # an hourly job must finish: give up on a slow model and ask the next one
     llm = dict(cfg["llm"], providers=[p for p in cfg["llm"].get("providers", []) if p.get("name") not in PAID])
     return dict(cfg, llm=llm)
 

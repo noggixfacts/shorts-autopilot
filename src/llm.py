@@ -24,6 +24,10 @@ _GEMINI_OUT = False          # daily quota used up: skip Gemini for the rest of 
 _DEAD: set[str] = set()      # provider/model pairs that refused (retired, no access) this run
 
 
+TIMEOUT = 180      # seconds per request; the hourly comment replies lower it and switch model sooner
+QUICK = False      # True: a model that times out isn't asked again in this run
+
+
 def _parse(text: str):
     text = text.strip()
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
@@ -67,9 +71,13 @@ def _gemini(prompt: str, cfg: dict, temperature: float, images, search: bool):
                     {"contents": [{"role": "user", "parts": parts}],
                      "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"}})
             try:
-                r = requests.post(API.format(model=model), headers={"x-goog-api-key": key}, json=body, timeout=180)
+                r = requests.post(API.format(model=model), headers={"x-goog-api-key": key}, json=body, timeout=TIMEOUT)
             except requests.RequestException as e:
-                last = str(e)
+                last = f"{model}: {type(e).__name__}"
+                if QUICK:
+                    log(f"AI model slow, skipped: {last}")
+                    _DEAD.add(f"gemini/{model}")
+                    break
                 time.sleep(5)
                 continue
             if r.status_code == 200:
@@ -126,12 +134,16 @@ def _anthropic(p: dict, prompt: str, temperature: float, images):
             continue
         for attempt in range(2):
             try:
-                r = requests.post("https://api.anthropic.com/v1/messages", timeout=180, json={
+                r = requests.post("https://api.anthropic.com/v1/messages", timeout=TIMEOUT, json={
                     "model": model, "max_tokens": int(p.get("max_tokens", 4096)), "temperature": min(temperature, 1.0),
                     "messages": [{"role": "user", "content": content}]},
                     headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
             except requests.RequestException as e:
-                last = f"{tag}: {e}"
+                last = f"{tag}: {type(e).__name__}"
+                if QUICK:
+                    log(f"AI model slow, skipped: {last}")
+                    _DEAD.add(tag)
+                    break
                 time.sleep(5)
                 continue
             if r.status_code == 200:
@@ -163,11 +175,15 @@ def _google_open(p: dict, prompt: str, temperature: float, images):
             continue
         for attempt in range(2):
             try:
-                r = requests.post(API.format(model=model), headers={"x-goog-api-key": key}, timeout=180,
+                r = requests.post(API.format(model=model), headers={"x-goog-api-key": key}, timeout=TIMEOUT,
                                   json={"contents": [{"role": "user", "parts": parts}],
                                         "generationConfig": {"temperature": temperature}})
             except requests.RequestException as e:
-                last = f"{tag}: {e}"
+                last = f"{tag}: {type(e).__name__}"
+                if QUICK:
+                    log(f"AI model slow, skipped: {last}")
+                    _DEAD.add(tag)
+                    break
                 time.sleep(5)
                 continue
             if r.status_code == 200:
@@ -221,9 +237,13 @@ def _openai_compatible(p: dict, prompt: str, temperature: float, images):
         for attempt in range(2):
             try:
                 r = requests.post(url, headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-                                  json=body, timeout=180)
+                                  json=body, timeout=TIMEOUT)
             except requests.RequestException as e:
-                last = f"{tag}: {e}"
+                last = f"{tag}: {type(e).__name__}"
+                if QUICK:
+                    log(f"AI model slow, skipped: {last}")
+                    _DEAD.add(tag)
+                    break
                 time.sleep(5)
                 continue
             if r.status_code == 200:
