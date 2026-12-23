@@ -39,7 +39,8 @@
     "Christmas Eve supermoon 2026",
     "Forever chemicals broken down by light",
     "Christmas Eve Moon closest since 1787",
-    "What if the Moon vanished tonight"
+    "What if the Moon vanished tonight",
+    "Glowing Deer"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -1045,6 +1046,21 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-23T20:59",
+      "kind": "tiktok",
+      "title": "Deer Glow: The Secret UV Light Discovery",
+      "topic": "Glowing Deer",
+      "file": "20261223-2048-glowing-deer-tiktok.mp4",
+      "results": {
+        "tiktok": "ok:6b2c362aa67e7d5caa4d21da",
+        "youtube": "error:skipped: YouTube is full for the next 5 hours (Buffer allows 3 a day)",
+        "instagram": "ok:6b2c36352880381f19127a5f",
+        "facebook": "ok:6b2c36403503cc1080c88f67"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -1087,20 +1103,20 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-23T17:49",
-    "mode": "crafted",
+    "time": "2026-12-23T21:00",
+    "mode": "tiktok",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-23 17:48 UTC",
-      "• What If the Moon Vanished Tonight? (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261223-1738-what-if-the-moon-vanished-tonight.mp4",
-      "Paid pictures today: Cloudflare ~1,600 neurons (~$0.00), Pollinations ~$0.25"
+      "Shorts Autopilot run 2026-12-23 20:56 UTC",
+      "• Deer Glow: The Secret UV Light Discovery (tiktok)\n  posted: tiktok, instagram, facebook | failed: youtube\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261223-2048-glowing-deer-tiktok.mp4",
+      "Paid pictures today: Cloudflare ~33,600 neurons (~$0.26), Pollinations ~$0.25"
     ],
     "insights": [
-      "facebook: 24 posts, reactions 29, comments 0, engagementRate 16, impressions 3657, reach 3284, shares 3, clicks 1",
-      "instagram: 29 posts, reactions 31, comments 2, engagementRate 112.01, views 2591, shares 2, saves 5, totalTimeWatched 464.28, averageTimeWatched 315.16, reach 2283",
-      "tiktok: 41 posts, reactions 201, comments 5, engagementRate 134.07, views 19250, shares 17, reach 9366, totalTimeWatched 2192.85, averageTimeWatched 293.44",
-      "youtube: 25 posts, reactions 123, comments 5, engagementRate 62.76, views 4857",
+      "facebook: 25 posts, reactions 29, comments 0, engagementRate 16, impressions 3657, reach 3284, shares 3, clicks 1",
+      "instagram: 30 posts, reactions 31, comments 2, engagementRate 112.01, views 2591, shares 2, saves 5, totalTimeWatched 464.28, averageTimeWatched 315.16, reach 2283",
+      "tiktok: 42 posts, reactions 201, comments 5, engagementRate 134.07, views 19250, shares 17, reach 9366, totalTimeWatched 2192.85, averageTimeWatched 293.44",
+      "youtube: 26 posts, reactions 123, comments 5, engagementRate 62.76, views 4857",
       "top: tiktok 6052 views - Ever wonder why years felt endless as a kid but disappear no",
       "top: tiktok 3363 views - Hot liquid and disposable linings interact in ways science i",
       "top: tiktok 2374 views - The Christmas Eve supermoon is the closest full Moon since J",
@@ -1112,36 +1128,76 @@
       "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
     ],
     "log": [
-      "[17:38:44] Hand-written Short: What If the Moon Vanished Tonight? (02-moon-vanished)",
-      "[17:38:44] Laptop: switched off in config.yaml; everything is made in the cloud",
-      "[17:39:15] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[17:39:21] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[17:39:21] Gemini voice: word timings matched 98% of the script",
-      "[17:39:21] Voice pauses tightened: 12 cut, 2.4s shorter",
-      "[17:39:45] Picture came out blank or almost black; drawing it again",
-      "[17:40:32] Pollinations zimage: today's spending cap reached",
-      "[17:40:38] Pollinations zimage: today's spending cap reached",
-      "[17:40:38] Pollinations flux: today's spending cap reached",
-      "[17:40:41] Depth model loaded",
-      "[17:41:28] Standalone pictures: 14 drawn for 14 shots, animated",
-      "[17:45:30] Music: wonder (The cinematic science documentary aesthetic and cosmic scale of the topic call for a sense of awe at nature and space.)",
-      "[17:46:47] Speech check: 3.1 words/s (end 3.0), 2 missing, 0 extra words",
-      "[17:48:10] AI review: {'hook': 8, 'visual_match': 8, 'polish': 8, 'accuracy': 9} verdict=post problems=[]",
-      "[17:48:10] Quality check passed: What If the Moon Vanished Tonight?",
-      "[17:48:25] Posting: What If the Moon Vanished Tonight?",
-      "[17:48:26] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[17:48:37]   tiktok: posted (6b2c096ab3be36d863ac9ea9)",
-      "[17:48:37]   youtube: booked for 23 Dec 18:02 UTC (3 posts per 24 hours)",
-      "[17:48:38]   youtube: posted (6b2c09750dc2c75ea70e4f2a)",
-      "[17:48:48]   instagram: posted (6b2c09764b424460a1dbef06)",
-      "[17:48:58]   facebook: posted (6b2c09800dc2c75ea70e513c)",
-      "[17:48:58] Shorts Autopilot run 2026-12-23 17:48 UTC\n• What If the Moon Vanished Tonight? (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261223-1738-what-if-the-moon-vanished-tonight.mp4\nPaid pictures today: Cloudflare ~1,600 neurons (~$0.00), Pollinations ~$0.25",
-      "[17:48:59] Insights: 119 posts tracked; views by platform {'facebook': 0, 'youtube': 4857.0, 'tiktok': 19250.0, 'instagram': 2591.0}; YouTube {'subscribers': 25, 'views': 8439, 'videos': 24}",
-      "[17:48:59] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[17:48:59] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[17:48:59] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[17:48:59] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[17:49:01] YouTube: 4 of the 3 posts per 24 hours used or booked; next free slot 24 Dec 02:15 UTC"
+      "[20:47:54] Using the planned TikTok script",
+      "[20:47:54] TikTok video: Deer Glow: The Secret UV Light Discovery (trend: The Hidden Glow of Deer, 213 words)",
+      "[20:48:12] Hook text: 'Deer Have A Secret Glow' was weak (it only restates the topic like a label, with no claim, number, contradiction or question); now 'Deer are actually walking neon signs'",
+      "[20:48:12] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[20:48:31] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[20:48:41] Gemini voice: trimmed extra speech ('Synthesized speech for the transcript below, the audio profi' at the start, 0 words at the end)",
+      "[20:48:42] Gemini voice: word timings matched 99% of the script",
+      "[20:48:42] Voice pace evened: last quarter 3.0 -> 2.8 words/s (opening 2.8)",
+      "[20:48:42] Voice pauses tightened: 8 cut, 1.4s shorter",
+      "[20:48:42] Pollinations zimage: today's spending cap reached",
+      "[20:48:42] Pollinations flux: today's spending cap reached",
+      "[20:48:46] Pollinations zimage: today's spending cap reached",
+      "[20:48:46] Pollinations flux: today's spending cap reached",
+      "[20:48:49] Pollinations zimage: today's spending cap reached",
+      "[20:48:49] Pollinations flux: today's spending cap reached",
+      "[20:48:52] Pollinations zimage: today's spending cap reached",
+      "[20:48:52] Pollinations flux: today's spending cap reached",
+      "[20:48:55] Pollinations zimage: today's spending cap reached",
+      "[20:48:55] Pollinations flux: today's spending cap reached",
+      "[20:48:59] Pollinations zimage: today's spending cap reached",
+      "[20:48:59] Pollinations flux: today's spending cap reached",
+      "[20:49:03] Pollinations zimage: today's spending cap reached",
+      "[20:49:03] Pollinations flux: today's spending cap reached",
+      "[20:49:06] Pollinations zimage: today's spending cap reached",
+      "[20:49:06] Pollinations flux: today's spending cap reached",
+      "[20:49:10] Pollinations zimage: today's spending cap reached",
+      "[20:49:10] Pollinations flux: today's spending cap reached",
+      "[20:49:13] Pollinations zimage: today's spending cap reached",
+      "[20:49:13] Pollinations flux: today's spending cap reached",
+      "[20:49:16] Pollinations zimage: today's spending cap reached",
+      "[20:49:16] Pollinations flux: today's spending cap reached",
+      "[20:49:20] Pollinations zimage: today's spending cap reached",
+      "[20:49:20] Pollinations flux: today's spending cap reached",
+      "[20:49:23] Pollinations zimage: today's spending cap reached",
+      "[20:49:23] Pollinations flux: today's spending cap reached",
+      "[20:49:26] Pollinations zimage: today's spending cap reached",
+      "[20:49:26] Pollinations flux: today's spending cap reached",
+      "[20:49:31] Pollinations zimage: today's spending cap reached",
+      "[20:49:31] Pollinations flux: today's spending cap reached",
+      "[20:49:34] Pollinations zimage: today's spending cap reached",
+      "[20:49:34] Pollinations flux: today's spending cap reached",
+      "[20:49:37] Pollinations zimage: today's spending cap reached",
+      "[20:49:37] Pollinations flux: today's spending cap reached",
+      "[20:49:41] Pollinations zimage: today's spending cap reached",
+      "[20:49:41] Pollinations flux: today's spending cap reached",
+      "[20:49:45] Pollinations zimage: today's spending cap reached",
+      "[20:49:45] Pollinations flux: today's spending cap reached",
+      "[20:49:48] Pollinations zimage: today's spending cap reached",
+      "[20:49:48] Pollinations flux: today's spending cap reached",
+      "[20:49:51] Depth model loaded",
+      "[20:51:58] Standalone pictures: 20 drawn for 20 shots, animated",
+      "[20:52:06] Music: wonder (The script and cinematic visuals emphasize the awe-inspiring discovery of a hidden natural phenomenon, perfectly matching the definition of wonder as awe at nature and science.)",
+      "[20:56:00] Speech check: 2.8 words/s (end 2.9), 3 missing, 2 extra words",
+      "[20:56:24] AI review minor flags (not blocking): frame 7: caption says 'THE LEGS' but shows an eye; frame 14: creature is an AI hallucination with mixed animal parts (goat head, bird feet, reptilian skin); frame 17: garbled neon geometric shape in the background",
+      "[20:56:24] AI review: {'hook': 9, 'visual_match': 6, 'polish': 9, 'accuracy': 7} verdict=hold problems=[\"pictures don't match: 'OF THIS,' shows Glowing blue orbs floating in a misty forest.; 'THE LEGS;' shows A extreme close-up of a deer's eye reflecting purple light.\", \"Several frames use generic or unrelated sci-fi visuals that don't match the narration (DNA helix for glow-stick, human eye for reality).\", \"The 'distant ancestor' is a nonsensical AI-generated monster, not a real biological ancestor of a deer.\", 'Text-to-image mismatch in frame 7 (legs vs eye) and frame 19 (animals vs human ha",
+      "[20:56:24] Quality check passed: Deer Glow: The Secret UV Light Discovery",
+      "[20:59:03] 20261223-2048-glowing-deer-tiktok.mp4: 59 MB is too big to host; re-encoded at 4368 kbps",
+      "[20:59:21] Posting: Deer Glow: The Secret UV Light Discovery",
+      "[20:59:21] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[20:59:32]   tiktok: posted (6b2c362aa67e7d5caa4d21da)",
+      "[20:59:33]   youtube: FAILED - skipped: YouTube is full for the next 5 hours (Buffer allows 3 a day)",
+      "[20:59:43]   instagram: posted (6b2c36352880381f19127a5f)",
+      "[20:59:54]   facebook: posted (6b2c36403503cc1080c88f67)",
+      "[20:59:54] Shorts Autopilot run 2026-12-23 20:56 UTC\n• Deer Glow: The Secret UV Light Discovery (tiktok)\n  posted: tiktok, instagram, facebook | failed: youtube\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261223-2048-glowing-deer-tiktok.mp4\nPaid pictures today: Cloudflare ~33,600 neurons (~$0.26), Pollinations ~$0.25",
+      "[20:59:56] Insights: 123 posts tracked; views by platform {'facebook': 0, 'youtube': 4857.0, 'instagram': 2591.0, 'tiktok': 19250.0}; YouTube {'subscribers': 31, 'views': 8439, 'videos': 25}",
+      "[20:59:56] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[20:59:56] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[20:59:56] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[20:59:56] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[20:59:58] YouTube: 3 of the 3 posts per 24 hours used or booked; next free slot 24 Dec 02:15 UTC"
     ]
   },
   "standalone_count": 17,
@@ -1490,7 +1546,7 @@
   },
   "spend": {
     "date": "2026-12-23",
-    "cf_neurons": 1600,
+    "cf_neurons": 33600,
     "poll_usd": 0.25
   },
   "planned": {
@@ -1957,282 +2013,6 @@
         }
       },
       "ep": null,
-      "date": "2026-12-23T09:19"
-    },
-    "tiktok": {
-      "idea": {
-        "topic": "Glowing Deer",
-        "trend": "The Hidden Glow of Deer",
-        "hook_text": "Deer Have A Secret Glow",
-        "sentences": [
-          {
-            "text": "Six parts of a deer glow under UV light.",
-            "shots": [
-              {
-                "words": "Six parts of a deer glow under UV light",
-                "scene": "A close-up of a deer's leg in a dark forest, suddenly illuminated by a purple UV light, making the skin glow bright neon blue",
-                "camera": "macro",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "glowing deer UV"
-          },
-          {
-            "text": "By the end of this, you'll know why nature hid this neon secret in plain sight.",
-            "shots": [
-              {
-                "words": "By the end of this, you'll know why nature hid this neon secret",
-                "scene": "A wide shot of a dark, misty forest where several mysterious neon blue spots are pulsing between the trees",
-                "camera": "wide",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "dark neon forest"
-          },
-          {
-            "text": "For decades, we saw white-tailed deer as simple brown animals of the forest.",
-            "shots": [
-              {
-                "words": "For decades, we saw white-tailed deer as simple brown animals",
-                "scene": "A peaceful deer standing in a sun-drenched green meadow during the day",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "brown deer meadow"
-          },
-          {
-            "text": "But when researchers at the University of Georgia hit them with ultraviolet light, the forest changed.",
-            "shots": [
-              {
-                "words": "But when researchers at the University of Georgia hit them with ultraviolet light",
-                "scene": "A scientist's hand holding a professional UV flashlight in the dark, beaming a purple light forward",
-                "camera": "close-up",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "the forest changed",
-                "scene": "The purple light hitting a deer's fur, causing vibrant neon patterns to emerge instantly",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "UV flashlight forest"
-          },
-          {
-            "text": "Their hind leg glands started emitting a haunting, bright glow.",
-            "shots": [
-              {
-                "words": "Their hind leg glands started emitting a haunting, bright glow",
-                "scene": "Extreme close-up of the specific glands on a deer's ankle glowing with an intense, electric blue light",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "glowing animal glands"
-          },
-          {
-            "text": "It wasn't just the legs; their eyes and ears glowed too.",
-            "shots": [
-              {
-                "words": "It wasn't just the legs; their eyes",
-                "scene": "A macro shot of a deer's eye reflecting a neon purple and blue glow",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "and ears glowed too",
-                "scene": "A close-up of a deer's ear glowing vibrantly under a UV lamp",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "glowing animal eyes"
-          },
-          {
-            "text": "This isn't like a glow-stick; it's biological fluorescence.",
-            "shots": [
-              {
-                "words": "This isn't like a glow-stick; it's biological fluorescence",
-                "scene": "A 3D abstract representation of protein molecules shifting colors from purple to blue",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "fluorescence molecule"
-          },
-          {
-            "text": "The animal's skin absorbs invisible light and spits it back out as a visible color.",
-            "shots": [
-              {
-                "words": "The animal's skin absorbs invisible light",
-                "scene": "Animated invisible purple waves hitting a surface of fur",
-                "camera": "medium",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "and spits it back out as a visible color",
-                "scene": "The same fur suddenly erupting into a bright, visible blue light",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "light absorption animation"
-          },
-          {
-            "text": "Here is the twist: the deer themselves can't even see it.",
-            "shots": [
-              {
-                "words": "Here is the twist: the deer themselves can't even see it",
-                "scene": "A deer looking around a dark forest with a confused expression, unaware of its own glow",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "confused deer"
-          },
-          {
-            "text": "They are walking neon signs in a spectrum they are completely blind to.",
-            "shots": [
-              {
-                "words": "They are walking neon signs in a spectrum they are completely blind to",
-                "scene": "A wide shot of a deer walking through the dark, its entire silhouette outlined in pulsing neon blue",
-                "camera": "wide",
-                "fx": []
-              }
-            ],
-            "visual": "neon silhouette animal"
-          },
-          {
-            "text": "So why would evolution create a signal that the sender can't perceive?",
-            "shots": [
-              {
-                "words": "So why would evolution create a signal that the sender can't perceive?",
-                "scene": "An owl perched on a branch, looking down at a glowing deer with intense focus",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "owl watching prey"
-          },
-          {
-            "text": "Scientists suspect it's a secret language for predators or other species.",
-            "shots": [
-              {
-                "words": "Scientists suspect it's a secret language for predators or other species",
-                "scene": "Two glowing deer facing each other in the dark, their neon markings flashing",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "animals interacting dark"
-          },
-          {
-            "text": "Or perhaps it's a leftover biological glitch from a distant ancestor.",
-            "shots": [
-              {
-                "words": "Or perhaps it's a leftover biological glitch from a distant ancestor",
-                "scene": "A prehistoric, strange-looking ungulate animal in a primeval forest",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              }
-            ],
-            "visual": "prehistoric animal"
-          },
-          {
-            "text": "It means the world you see is only a tiny fraction of the actual reality.",
-            "shots": [
-              {
-                "words": "It means the world you see is only a tiny fraction of the actual reality",
-                "scene": "A human eye looking through a crystal prism that splits white light into a rainbow",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "eye prism light"
-          },
-          {
-            "text": "Every time you walk through the woods, there are invisible signals flashing all around you.",
-            "shots": [
-              {
-                "words": "Every time you walk through the woods, there are invisible signals flashing all around you",
-                "scene": "First-person perspective walking through a forest, where neon shapes suddenly flash in and out of existence",
-                "camera": "wide",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "forest POV neon"
-          },
-          {
-            "text": "Next time you see a deer, imagine it pulsing with neon light.",
-            "shots": [
-              {
-                "words": "Next time you see a deer, imagine it pulsing with neon light",
-                "scene": "A split screen: on the left, a normal deer in the sun; on the right, the same deer glowing neon in the dark",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "deer comparison"
-          },
-          {
-            "text": "If animals have hidden colors, what else about the human body are we blind to?",
-            "shots": [
-              {
-                "words": "If animals have hidden colors, what else about the human body are we blind to?",
-                "scene": "A close-up of a human hand under a UV light, revealing subtle, glowing patterns on the skin",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "human hand UV"
-          }
-        ],
-        "title": "Deer Glow: The Secret UV Light Discovery",
-        "caption": "Why do white-tailed deer glow under UV light? The science of biological fluorescence is wild. What else are we missing in nature?",
-        "hashtags": [
-          "#sciencefacts",
-          "#naturelovers",
-          "#didyouknow",
-          "#mindblown"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "#sciencefacts",
-            "#bioluminescence",
-            "#animalfacts",
-            "#learnontiktok",
-            "#sciencetok"
-          ],
-          "youtube": [
-            "#nature",
-            "#science"
-          ],
-          "instagram": [
-            "#biologicalfluorescence",
-            "#wildlifescience",
-            "#naturemystery",
-            "#animalbiology",
-            "#hiddenworld"
-          ],
-          "facebook": [
-            "#science",
-            "#wildlife"
-          ]
-        }
-      },
       "date": "2026-12-23T09:19"
     }
   },
