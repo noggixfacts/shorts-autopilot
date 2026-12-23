@@ -997,7 +997,8 @@
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": [
         "AI review: visual_match 4/10 (Frames 16 through 20 repeat the exact same composition of amber liquid vials five times in a row.; Frames 17 and 18 show vials instead of the rivers or ground mentioned in the text.; Frame 9 depicts a literal gothic cathedral spire underwater rather than a scientific framework.)"
-      ]
+      ],
+      "drafts_removed": true
     },
     {
       "date": "2026-12-23T01:21",
@@ -1010,6 +1011,21 @@
         "youtube": "ok:6b2b220f26d3a0dbe555adcf",
         "instagram": "ok:6b2b2210e4cc67a486d69a3d",
         "facebook": "ok:6b2b221be4cc67a486d69d46"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
+    },
+    {
+      "date": "2026-12-23T02:12",
+      "kind": "tiktok",
+      "title": "Forever Chemicals Finally Broke. Here's the Light That Did It",
+      "topic": "Forever chemicals broken down by light",
+      "file": "20261223-0156-forever-chemicals-broken-down-by-light-tiktok-r1.mp4",
+      "results": {
+        "tiktok": "ok:6b2b2e03a7f3c17585ae5fd7",
+        "youtube": "ok:6b2b2e0de4cc67a486db3464",
+        "instagram": "ok:6b2b2e10a7f3c17585ae6029",
+        "facebook": "ok:6b2b2e1ae4cc67a486db3ca7"
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
@@ -1053,317 +1069,78 @@
       ]
     }
   },
-  "held": [
-    {
-      "title": "Forever Chemicals Finally Broke. Here's the Light That Did It",
-      "tries": 0,
-      "recipe": {
-        "kind": "tiktok",
-        "idea": {
-          "locked": true,
-          "facts": "Yale (Fortner lab), Nature Water, Dec 2026: UV light plus platinum or palladium particles ~1 nm wide on porous silica removed nearly 100% of the fluorine from PFOA and PFOS in 72 hours at room temperature, in ultra-pure lab water; incineration needs over 1,000 C; ~15,000 PFAS exist; first use likely at firefighter training sites; CDC/ATSDR: nearly all people in the U.S. have PFAS in their blood.",
-          "topic": "Forever chemicals broken down by light",
-          "hook_text": "Indestructible chemicals are in your blood",
-          "sentences": [
-            {
-              "text": "Nearly every American ever tested has the same chemicals in their blood. And they were built never to break.",
-              "visual": "Forever chemicals broken down by light",
-              "shots": [
-                {
-                  "words": "Nearly every American ever tested has the same chemicals in",
-                  "scene": "a river of deep red blood cells flowing through a dark vessel with faint glowing green specks among them",
-                  "camera": "",
-                  "fx": []
-                },
-                {
-                  "words": "their blood. And they were built never to break.",
-                  "scene": "a chain of glowing green spheres locked tightly together, floating in darkness",
-                  "camera": "",
-                  "fx": []
-                }
-              ]
-            },
-            {
-              "text": "They're called PFAS. They make eggs slide off pans, and rain slide off jackets.",
-              "visual": "Forever chemicals broken down by light",
-              "shots": [
-                {
-                  "words": "They're called PFAS. They make eggs slide",
-                  "scene": "a fried egg sliding across a glossy black frying pan",
-                  "camera": "",
-                  "fx": []
-                },
-                {
-                  "words": "off pans, and rain slide off jackets.",
-                  "scene": "perfect round beads of rain on dark waterproof fabric, extreme close view",
-                  "camera": "",
-                  "fx": []
-                }
-              ]
-            },
-            {
-              "text": "They're held together by one of the strongest bonds in chemistry. Water can't split it. Bacteria mostly give up.",
-              "visual": "Forever chemicals broken down by light",
-              "shots": [
-                {
-                  "words": "They're held together by one of the strongest bonds in",
-                  "scene": "two glowing spheres joined by a thick bar of bright light in black space",
-                  "camera": "",
-                  "fx": []
-                },
-                {
-                  "words": "chemistry. Water can't split it. Bacteria mostly give up.",
-                  "scene": "a green glowing chain lying untouched on a dark riverbed under moving water",
-                  "camera": "",
-                  "fx": []
-                }
-              ]
-            },
-            {
-              "text": "So destroying them has usually meant fire. Over a thousand degrees of it.",
-              "visual": "Forever chemicals broken down by light",
-              "shots": [
-                {
-                  "words": "So destroying them has usually meant fire. Over a thousand degrees of it.",
-                  "scene": "the roaring white and orange inside of an industrial furnace",
-                  "camera": "",
-                  "fx": []
-                }
-              ]
-            },
-            {
-              "text": "Then, this month, a team at Yale showed another way. No furnace. Just water, light, and a powder.",
-              "visual": "Forever chemicals broken down by light",
-              "shots": [
-                {
-                  "words": "Then, this month, a team at Yale showed another",
-                  "scene": "a glass beaker of clear water glowing violet in a dark laboratory",
-                  "camera": "",
-                  "fx": []
-                },
-                {
-                  "words": "way. No furnace. Just water, light, and a powder.",
-                  "scene": "a small mound of fine pale powder on black glass lit by violet light",
-                  "camera": "",
-                  "fx": []
-                }
-              ]
-            },
-            {
-              "text": "Each grain is a tiny sponge, made of something like glass. Inside it sit specks of platinum, a millionth of a millimetre wide.",
-              "visual": "Forever chemicals broken down by light",
-              "shots": [
-                {
-                  "words": "Each grain is a tiny sponge, made of something like glass. Inside",
-                  "scene": "a perfectly round glassy sphere full of tiny holes like a sponge, extreme close view",
-                  "camera": "",
-                  "fx": []
-                },
-                {
-                  "words": "it sit specks of platinum, a millionth of a millimetre wide.",
-                  "scene": "tiny bright silver specks shining inside the tunnels of a glass sponge",
-                  "camera": "",
-                  "fx": []
-                }
-              ]
-            },
-            {
-              "text": "The sponge draws the chemical in. Ultraviolet light hits the metal, and shakes electrons loose.",
-              "visual": "Forever chemicals broken down by light",
-              "shots": [
-                {
-                  "words": "The sponge draws the chemical in. Ultraviolet light",
-                  "scene": "glowing green chains drifting towards a porous glass sphere in dark water",
-                  "camera": "",
-                  "fx": []
-                },
-                {
-                  "words": "hits the metal, and shakes electrons loose.",
-                  "scene": "a violet beam striking a silver speck and throwing off bright blue sparks",
-                  "camera": "",
-                  "fx": []
-                }
-              ]
-            },
-            {
-              "text": "And those electrons do what rain, rot and decades in the ground couldn't. They take the molecule apart, atom by atom.",
-              "visual": "Forever chemicals broken down by light",
-              "shots": [
-                {
-                  "words": "And those electrons do what rain, rot and decades in the ground couldn't. They take the molecule apart, atom by atom.",
-                  "scene": "a glowing green chain coming apart link by link in a shower of blue sparks",
-                  "camera": "",
-                  "fx": []
-                }
-              ]
-            },
-            {
-              "text": "After three days, nearly a hundred percent of the fluorine had come off. At room temperature.",
-              "visual": "Forever chemicals broken down by light",
-              "shots": [
-                {
-                  "words": "After three days, nearly a hundred percent of the fluorine had come off. At room temperature.",
-                  "scene": "clear still water in a glass beaker in soft morning light",
-                  "camera": "",
-                  "fx": []
-                }
-              ]
-            },
-            {
-              "text": "Now the catch. That was very pure water, in a lab. And it was two chemicals, out of about fifteen thousand.",
-              "visual": "Forever chemicals broken down by light",
-              "shots": [
-                {
-                  "words": "Now the catch. That was very pure water, in a",
-                  "scene": "a single small glass vial of clear water alone on a huge dark table",
-                  "camera": "",
-                  "fx": []
-                },
-                {
-                  "words": "lab. And it was two chemicals, out of about fifteen thousand.",
-                  "scene": "thousands of small glass vials in endless rows fading into darkness",
-                  "camera": "",
-                  "fx": []
-                }
-              ]
-            },
-            {
-              "text": "Nobody knows yet how it copes with a real river. So the first place could be where the stuff is thickest, like the ground where firefighters train.",
-              "visual": "Forever chemicals broken down by light",
-              "shots": [
-                {
-                  "words": "Nobody knows yet how it copes with a real river. So the first place",
-                  "scene": "a wide muddy river at dusk with mist over the water",
-                  "camera": "",
-                  "fx": []
-                },
-                {
-                  "words": "could be where the stuff is thickest, like the ground where firefighters train.",
-                  "scene": "thick white foam spread over dark ground at an empty training field at dusk",
-                  "camera": "",
-                  "fx": []
-                }
-              ]
-            },
-            {
-              "text": "We named them forever chemicals. Forever turned out to be about seventy two hours, and the right light.",
-              "visual": "Forever chemicals broken down by light",
-              "shots": [
-                {
-                  "words": "We named them forever chemicals. Forever turned out to be about seventy two hours, and the right light.",
-                  "scene": "a violet sunrise over a perfectly still clear lake",
-                  "camera": "",
-                  "fx": []
-                }
-              ]
-            }
-          ],
-          "title": "Forever Chemicals Finally Broke. Here's the Light That Did It",
-          "caption": "Forever chemicals (PFAS) can now be broken apart with light, at room temperature. There's a catch, and it's near the end. Where should they try it first?",
-          "hashtags": [
-            "pfas",
-            "foreverchemicals",
-            "chemistry",
-            "science"
-          ],
-          "platform_hashtags": {
-            "tiktok": [
-              "pfas",
-              "foreverchemicals",
-              "sciencetok",
-              "chemistry",
-              "learnontiktok"
-            ],
-            "youtube": [
-              "pfas",
-              "chemistry"
-            ],
-            "instagram": [
-              "pfas",
-              "foreverchemicals",
-              "chemistry",
-              "science",
-              "sciencenews"
-            ],
-            "facebook": [
-              "pfas",
-              "science"
-            ]
-          },
-          "trend": "Breaking 'Forever Chemicals' with UV Light",
-          "hook_checked": true
-        },
-        "ep": null,
-        "used": [],
-        "seed_shift": 0
-      },
-      "problems": [
-        "AI review: visual_match 4/10 (Frames 16 through 20 repeat the exact same composition of amber liquid vials five times in a row.; Frames 17 and 18 show vials instead of the rivers or ground mentioned in the text.; Frame 9 depicts a literal gothic cathedral spire underwater rather than a scientific framework.)"
-      ],
-      "bad_scenes": [
-        "tiny bright silver specks shining inside the tunnels of a glass sponge",
-        "a wide muddy river at dusk with mist over the water",
-        "thick white foam spread over dark ground at an empty training field at dusk",
-        "a violet sunrise over a perfectly still clear lake"
-      ],
-      "date": "2026-12-22T21:20"
-    }
-  ],
+  "held": [],
   "last_run": {
-    "time": "2026-12-23T01:21",
+    "time": "2026-12-23T02:12",
     "mode": "crafted",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-23 01:20 UTC",
-      "• The Christmas Eve Moon Hasn't Been This Close Since 1787 (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261223-0109-christmas-eve-moon-closest-since-1787.mp4",
-      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.05"
+      "Shorts Autopilot run 2026-12-23 02:06 UTC",
+      "• Forever Chemicals Finally Broke. Here's the Light That Did It (tiktok)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261223-0156-forever-chemicals-broken-down-by-light-tiktok-r1.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.20",
+      "4 replaced drafts removed from Buffer"
     ],
     "insights": [
-      "facebook: 22 posts, reactions 17, comments 0, engagementRate 9.48, impressions 3217, reach 2892, shares 0, clicks 0",
-      "instagram: 27 posts, reactions 26, comments 2, engagementRate 118.16, views 2192, shares 2, saves 5, totalTimeWatched 417.41, averageTimeWatched 296.91, reach 1938",
-      "tiktok: 39 posts, reactions 188, comments 5, engagementRate 129.39, views 18523, shares 14, reach 6771, totalTimeWatched 2060.67, averageTimeWatched 266.83",
-      "youtube: 23 posts, reactions 123, comments 5, engagementRate 62.76, views 4857",
+      "facebook: 23 posts, reactions 17, comments 0, engagementRate 9.48, impressions 3217, reach 2892, shares 0, clicks 0",
+      "instagram: 28 posts, reactions 26, comments 2, engagementRate 118.16, views 2192, shares 2, saves 5, totalTimeWatched 417.41, averageTimeWatched 296.91, reach 1938",
+      "tiktok: 40 posts, reactions 188, comments 5, engagementRate 129.39, views 18523, shares 14, reach 6771, totalTimeWatched 2060.67, averageTimeWatched 266.83",
+      "youtube: 24 posts, reactions 123, comments 5, engagementRate 62.76, views 4857",
       "top: tiktok 6052 views - Ever wonder why years felt endless as a kid but disappear no",
       "top: tiktok 3362 views - Hot liquid and disposable linings interact in ways science i",
       "top: youtube 2295 views - The Christmas Eve supermoon is the closest full Moon since J",
       "top: tiktok 2271 views - The Christmas Eve supermoon is the closest full Moon since J",
       "top: youtube 864 views - In 1957, one student calculated that reality splits every se",
-      "NOT PUBLISHED: youtube 2026-12-23T01:21 The Christmas Eve Moon hasn't been this close to E (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
       "NOT PUBLISHED: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
       "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
       "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
       "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
     ],
     "log": [
-      "[01:09:22] Hand-written Short: The Christmas Eve Moon Hasn't Been This Close Since 1787 (01b-supermoon-1787)",
-      "[01:09:22] Laptop: switched off in config.yaml; everything is made in the cloud",
-      "[01:09:42] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[01:09:50] Gemini voice: trimmed extra speech ('Synthesized speech for the transcript below. The audio profi' at the start, 0 words at the end)",
-      "[01:09:50] Gemini voice: word timings matched 95% of the script",
-      "[01:09:50] Voice pace evened: last quarter 3.3 -> 2.8 words/s (opening 2.7)",
-      "[01:09:50] Voice pauses tightened: 10 cut, 2.2s shorter",
-      "[01:09:54] Picture came out blank or almost black; drawing it again",
-      "[01:09:55] Depth model loaded",
-      "[01:11:32] Standalone pictures: 12 drawn for 12 shots, animated",
-      "[01:14:30] Music: wonder (The video focuses on astronomical awe and the magnificent scientific phenomenon of a rare lunar proximity.)",
-      "[01:16:58] Speech check: 2.8 words/s (end 2.8), 4 missing, 0 extra words",
-      "[01:20:59] AI review: {'hook': 6, 'visual_match': 6, 'polish': 6, 'accuracy': 7} verdict=post problems=[]",
-      "[01:20:59] Quality check passed: The Christmas Eve Moon Hasn't Been This Close Since 1787",
-      "[01:21:08] Posting: The Christmas Eve Moon Hasn't Been This Close Since 1787",
-      "[01:21:08] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[01:21:19]   tiktok: posted (6b2b22040e2d6912ecc10ad0)",
-      "[01:21:20]   youtube: posted (6b2b220f26d3a0dbe555adcf)",
-      "[01:21:31]   instagram: posted (6b2b2210e4cc67a486d69a3d)",
-      "[01:21:41]   facebook: posted (6b2b221be4cc67a486d69d46)",
-      "[01:21:41] Shorts Autopilot run 2026-12-23 01:20 UTC\n• The Christmas Eve Moon Hasn't Been This Close Since 1787 (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261223-0109-christmas-eve-moon-closest-since-1787.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.05",
-      "[01:21:42] Insights: 111 posts tracked; views by platform {'facebook': 0, 'instagram': 2192.0, 'tiktok': 18523.0, 'youtube': 4857.0}; YouTube {'subscribers': 19, 'views': 4160, 'videos': 22}",
-      "[01:21:42] NOT PUBLISHED by Buffer: youtube 2026-12-23T01:21 The Christmas Eve Moon hasn't been this close to Earth on th -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[01:21:42] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[01:21:42] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[01:21:42] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[01:21:42] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[01:21:44] Comments: 5 read, 2 unanswered, 0 new"
+      "[01:45:10] No hand-written Short: a hand-written Short went out in the last 5 hours",
+      "[01:45:10] Retrying a held video: Forever Chemicals Finally Broke. Here's the Light That Did It",
+      "[01:46:25] 4 rejected shot scenes rewritten",
+      "[01:46:25] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[01:46:44] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:46:54] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[01:46:54] Gemini voice: word timings matched 94% of the script",
+      "[01:46:55] Voice pace evened: last quarter 3.3 -> 2.9 words/s (opening 2.8)",
+      "[01:46:55] Voice pauses tightened: 13 cut, 3.1s shorter",
+      "[01:49:04] Depth model loaded",
+      "[01:51:12] Standalone pictures: 20 drawn for 20 shots, animated",
+      "[01:51:36] Music: wonder (The story centers on an inspiring scientific breakthrough solving an indestructible problem, perfectly matching the narrator's sense of awe and the cinematic documentary visuals.)",
+      "[01:55:01] Speech check: 2.9 words/s (end 3.1), 5 missing, 0 extra words",
+      "[01:55:51] AI review: {'hook': 8, 'visual_match': 6, 'polish': 9, 'accuracy': 5} verdict=hold problems=[\"Frame 10 contains a major factual error: the caption claims 'A MILLIMETRE WIDE', but the source research specifies the particles are ~1 nm wide. A millimeter is one million times larger than a nanometer.\", 'Frame 3 shows a fried egg which is a generic and unrelated scene to the surrounding context of blood and chemical bonds.']",
+      "[01:55:51] Quality check FAILED: Forever Chemicals Finally Broke. Here's the Light That Did It -> [\"AI review: accuracy 5/10 (Frame 10 contains a major factual error: the caption claims 'A MILLIMETRE WIDE', but the source research specifies the particles are ~1 nm wide. A millimeter is one million times larger than a nanometer.; Frame 3 shows a fried egg which is a generic and unrelated scene to the surrounding context of blood and chemical bonds.)\"]",
+      "[01:55:51] Repairing 'Forever Chemicals Finally Broke. Here's the Light That Did It' (attempt 1): [\"AI review: accuracy 5/10 (Frame 10 contains a major factual error: the caption claims 'A MILLIMETRE WIDE', but the source research specifies the particles are ~1 nm wide. A millimeter is one million times larger than a nanometer.; Frame 3 shows a fried egg which is a generic and unrelated scene to the surrounding context of blood and chemical bonds.)\"]",
+      "[01:56:50] Script repaired (183 words). Hook: Indestructible chemicals are likely hiding inside your blood. Known as PFAS, these substances were engineered to never break down.",
+      "[01:57:07] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:57:16] Gemini voice: trimmed extra speech ('Since the size speech for the transcript below, the audio pr' at the start, 0 words at the end)",
+      "[01:57:16] Gemini voice: word timings matched 90% of the script",
+      "[01:57:16] Voice pauses tightened: 1 cut, 0.0s shorter",
+      "[02:00:14] Standalone pictures: 16 drawn for 16 shots, animated",
+      "[02:00:18] Music: wonder (The script emphasizes the awe-inspiring scientific breakthrough of using light to break indestructible bonds, aligning with the narrator's sense of wonder and the cinematic documentary visual style.)",
+      "[02:03:26] Speech check: 2.8 words/s (end 2.8), 6 missing, 3 extra words",
+      "[02:06:55] AI review minor flags (not blocking): frame 11: garbled letters on the ruler (en, u10, e10, fv, aca); frame 15: garbled letters on the timer (P4 < RI); frame 16: garbled letters on the timer (P4 < RI)",
+      "[02:06:55] AI review: {'hook': 8, 'visual_match': 7, 'polish': 6, 'accuracy': 7} verdict=hold problems=['Garbled AI-generated text on the ruler, timer, and computer screen.', 'The timer in frames 15 and 16 shows 9.2 or 7.2, which contradicts the 72-hour fact in the script.', 'Frame 17 shows a computer screen with a moon instead of ultra-pure water.']",
+      "[02:06:55] Quality check passed: Forever Chemicals Finally Broke. Here's the Light That Did It",
+      "[02:09:10] 20261223-0156-forever-chemicals-broken-down-by-light-tiktok-r1.mp4: 52 MB is too big to host; re-encoded at 4949 kbps",
+      "[02:09:14] Hosting 20261223-0156-forever-chemicals-broken-down-by-light-tiktok-r1.mp4 (42 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
+      "[02:12:09] 20261223-0156-forever-chemicals-broken-down-by-light-tiktok-r1.mp4: 42 MB is too big to host; re-encoded at 3246 kbps",
+      "[02:12:18] Posting: Forever Chemicals Finally Broke. Here's the Light That Did It",
+      "[02:12:18] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[02:12:29]   tiktok: posted (6b2b2e03a7f3c17585ae5fd7)",
+      "[02:12:31]   youtube: posted (6b2b2e0de4cc67a486db3464)",
+      "[02:12:42]   instagram: posted (6b2b2e10a7f3c17585ae6029)",
+      "[02:12:50]   facebook: posted (6b2b2e1ae4cc67a486db3ca7)",
+      "[02:12:50] Shorts Autopilot run 2026-12-23 02:06 UTC\n• Forever Chemicals Finally Broke. Here's the Light That Did It (tiktok)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261223-0156-forever-chemicals-broken-down-by-light-tiktok-r1.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.20",
+      "[02:12:52] Insights: 115 posts tracked; views by platform {'facebook': 0, 'youtube': 4857.0, 'instagram': 2192.0, 'tiktok': 18523.0}; YouTube {'subscribers': 19, 'views': 4160, 'videos': 22}",
+      "[02:12:52] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[02:12:52] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[02:12:52] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[02:12:52] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[02:12:54] Upkeep: 4 replaced drafts removed from Buffer",
+      "[02:12:55] Comments: 5 read, 2 unanswered, 0 new"
     ]
   },
   "standalone_count": 17,
@@ -1723,7 +1500,7 @@
   "spend": {
     "date": "2026-12-23",
     "cf_neurons": 0,
-    "poll_usd": 0.052
+    "poll_usd": 0.196
   },
   "planned": {
     "episode": {
