@@ -77,7 +77,16 @@ def publish(paths: list[Path], cfg: dict) -> dict[str, str]:
         blob.raise_for_status()
         tree.append({"path": p.name, "mode": "100644", "type": "blob", "sha": blob.json()["sha"]})
 
-    t = _gh("POST", f"/repos/{repo}/git/trees", json={"tree": tree})
+    new = [t for t in tree if t["path"] in names]
+    for attempt in range(5):         # GitHub sometimes can't see a just-uploaded file yet, or trips over an old one
+        body = {"tree": tree}
+        if attempt >= 2 and branch_exists:      # keep the branch as it is and only add the new files
+            body = {"tree": new, "base_tree": r.json()["sha"]}
+        t = _gh("POST", f"/repos/{repo}/git/trees", json=body)
+        if t.status_code < 400:
+            break
+        log(f"Hosting: GitHub refused the file list (HTTP {t.status_code}): {t.text[:300]}")
+        time.sleep(15 * (attempt + 1))
     t.raise_for_status()
     c = _gh("POST", f"/repos/{repo}/git/commits", json={"message": "media", "tree": t.json()["sha"], "parents": []})
     c.raise_for_status()
