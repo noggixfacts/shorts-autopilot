@@ -1,0 +1,30 @@
+# Facts: Quadrantids peak night of 3-4 January 2027 (peak predicted between 03:30 and 05:47 UTC on 4 Jan), best in the Northern Hemisphere before dawn; peak lasts only ~6 hours; up to ~120 an hour under perfect skies, far fewer in practice; thin crescent Moon; named after Quadrans Muralis, a constellation dropped when the official list was made in 1922; parent object 2003 EH1, found 2003, thought to be a dead comet, possibly the one recorded in Asia in 1490-91 (EarthSky, Star Walk).
+topic: Quadrantid meteor shower January 2027
+from: "2027-01-01"
+until: "2027-01-03"
+hook: "Only 6 hours to see it"
+title: "January's Meteor Shower Comes From a Constellation That's Gone"
+caption: "The Quadrantid meteor shower peaks on the night of 3 to 4 January 2027, for about six hours. Look before dawn. Who are you waking up for it?"
+lines:
+- t: "One of the year's strongest meteor showers lasts about six hours. Most people sleep through it."
+  s: ["dozens of bright meteors streaking over a snowy mountain valley at night", "a dark sleeping village under a sky full of falling stars"]
+- t: "It's on the night of the third of January. And it comes from a constellation that doesn't exist."
+  s: ["a single brilliant blue meteor crossing a dense starry sky above black pine trees"]
+- t: "It used to. It was a set of stars shaped like an old measuring tool. Then astronomers made an official list, and left it out."
+  s: ["an antique brass quarter circle measuring instrument on a dark wooden desk by candlelight", "a dark patch of sky with a few faint stars slowly fading"]
+- t: "The stars are still there. The name is gone. Only the meteors kept it."
+  s: ["a bright shower of meteors spreading out from one point in a dark sky"]
+- t: "And what's making them is stranger still. It looks like an asteroid. It's probably the corpse of a comet."
+  s: ["a dark cratered lump of rock tumbling through black space with a faint trail of dust"]
+- t: "One that people may have watched burn across the sky over five hundred years ago."
+  s: ["a blazing comet with a long tail over an ancient wooden temple roof at night"]
+- t: "This year there's barely any Moon to spoil it. If you're in the north, go out in the dark hours before dawn on the fourth."
+  s: ["a lone person wrapped in a blanket on a snowy hill looking up at falling stars"]
+- t: "You'll be looking at pieces of something dead, falling from somewhere that was deleted."
+  s: ["one huge slow golden fireball breaking apart over a frozen lake"]
+hashtags: [meteorshower, quadrantids, astronomy, space]
+platform_hashtags:
+  tiktok: [meteorshower, quadrantids, spacetok, astronomy, stargazing]
+  youtube: [meteorshower, space]
+  instagram: [meteorshower, quadrantids, astronomy, stargazing, nightsky]
+  facebook: [meteorshower, stargazing]

@@ -1,0 +1,30 @@
+# Facts: Earth is closest to the Sun on 3 January 2027 (147.1 million km), farthest on 5 July (152.1 million km): 5 million km difference, about 13 times the distance to the Moon; sunlight ~7% stronger in January; seasons come from the 23.4 degree tilt; Earth moves fastest then, so northern winter is about 4-5 days shorter than northern summer.
+topic: Earth is closest to the Sun in January
+from: "2027-01-02"
+until: "2027-01-04"
+hook: "5 million km closer to the Sun"
+title: "Earth Is Closest to the Sun This Week. So Why Is It Freezing?"
+caption: "Earth is closest to the Sun on 3 January, five million kilometres closer than in July. So why is it winter? Is it hot or cold where you are?"
+lines:
+- t: "On the third of January, you're five million kilometres closer to the Sun than you were in July."
+  s: ["an enormous blazing sun filling the sky behind a frozen snowy forest", "the blue Earth close beside a huge glowing orange sun in black space"]
+- t: "That's thirteen times the distance to the Moon. And half the planet is freezing."
+  s: ["a row of many identical full moons stretching away into black space", "a frozen city street buried in deep snow at dawn"]
+- t: "So distance isn't what makes summer. It never was."
+  s: ["a cracked frozen lake shining under a low bright winter sun"]
+- t: "It's the lean. The Earth sits tilted, like a head on one side. In January, the north is leaning away."
+  s: ["the tilted Earth in space with its top half in shadow and its lower half in bright sunlight"]
+- t: "The sunlight arrives low and spread thin. Like a torch held sideways."
+  s: ["long low golden sunlight stretching shadows of bare trees across deep snow"]
+- t: "Meanwhile in Australia, they get the lean and the distance. Their January sun really is about seven percent stronger."
+  s: ["a blazing white sun over cracked red desert ground with shimmering heat"]
+- t: "And there's one kindness for the north. This close to the Sun, the Earth speeds up."
+  s: ["the blue Earth rushing past a huge sun with long streaks of light"]
+- t: "So northern winter is about four days shorter than northern summer. You're falling through it, faster than any other time of year."
+  s: ["the first green shoots pushing up through melting snow in golden light"]
+hashtags: [earth, sun, winter, science]
+platform_hashtags:
+  tiktok: [earth, space, winter, sciencetok, learnontiktok]
+  youtube: [earth, sun]
+  instagram: [earth, winter, science, astronomy, sun]
+  facebook: [winter, science]

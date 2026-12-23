@@ -1,0 +1,30 @@
+# Facts: first place to enter the new year is Kiritimati, Kiribati (UTC+14), the last are Baker and Howland Islands (UTC-12), uninhabited: 26 hours apart; American Samoa (UTC-11) is the last inhabited place, 25 hours after; Samoa (UTC+13) is ~130 km+ away across the date line and 24 hours ahead; Kiribati's eastern islands skipped a day at the turn of 1994/95 when it moved the date line.
+topic: New Year takes 26 hours to cross the Earth
+from: "2026-12-29"
+until: "2027-01-01"
+hook: "Midnight happens for 26 hours"
+title: "New Year's Midnight Lasts 26 Hours. Here's How"
+caption: "New Year's midnight takes 26 hours to cross the planet, and two islands a short flight apart are a whole day apart. What time does yours arrive?"
+lines:
+- t: "New Year's midnight lasts twenty six hours."
+  s: ["the Earth from space at night with a sharp bright line of sunrise crossing it", "fireworks exploding over a dark tropical lagoon at midnight"]
+- t: "It starts on a small island in the Pacific called Kiritimati. While they're cheering, most of the world is still in yesterday."
+  s: ["a tiny ring shaped coral island in a huge dark ocean seen from above at night", "the Earth from space with one side dark and glittering with city lights and the other in full daylight"]
+- t: "Then it moves west. Sydney. Tokyo. London. New York. City after city, going off like a slow fuse."
+  s: ["fireworks above a wide harbour with a steel arch bridge at night", "fireworks above a dense skyline of glass towers at night"]
+- t: "But here's the strange part. A day only has twenty four hours. So where do the other two come from?"
+  s: ["the inside of a huge old clock with giant brass gears in warm light"]
+- t: "Islands. In the nineties, Kiribati had one country split across two dates. So it bent the date line around itself."
+  s: ["a glowing thin line running down a dark ocean and bending sharply around a group of small islands"]
+- t: "To do it, some of its islands skipped an entire day. They went to bed, and a date never happened."
+  s: ["an empty beach at dawn with one row of palm trees and calm water"]
+- t: "The last people to get there are in American Samoa. They can fly to the islands next door, and land in tomorrow."
+  s: ["a small propeller plane flying low between two green volcanic islands at sunset"]
+- t: "So if you miss midnight, don't worry. Somewhere, it hasn't happened yet."
+  s: ["a lone person on a dark beach watching distant fireworks on the horizon"]
+hashtags: [newyearseve, newyear, geography, facts]
+platform_hashtags:
+  tiktok: [newyearseve, newyear, geography, timezones, learnontiktok]
+  youtube: [newyear, geography]
+  instagram: [newyearseve, newyear, geography, travel, facts]
+  facebook: [newyear, geography]

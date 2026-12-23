@@ -71,6 +71,10 @@ VIRAL_RULES = """WHAT MAKES THIS GO VIRAL (follow all of it):
   best item or biggest reveal comes last. A hook the video doesn't pay off makes people swipe and kills reach.
 - SEARCH: say the plain words people would type to find this topic (e.g. "why we yawn") out loud in sentence
   1 or 2, and use the same words in the title and caption (spoken + on screen + caption).
+- WHAT WORKED HERE (Dec 2026, this channel's own numbers): a real event happening THIS WEEK that viewers can go and
+  see or feel for themselves, one exact number or year, and a last act about the viewer. When such an event exists,
+  prefer it. What flopped: lecture topics, anything that only makes sense after another video, invented stories.
+- NOW: if it's timely, say the day out loud and give one plain instruction (where to look, when).
 - FRESH ANGLE: platforms now hold back look-alike content. Bring one angle a viewer has NOT seen in other
   videos on this topic, and don't reuse the opening shape of the channel's recent videos.
 - ONE call to action at most, about 2 seconds, tied to a reason (follow for part two / send this to someone

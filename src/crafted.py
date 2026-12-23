@@ -54,8 +54,7 @@ def idea_of(d: dict) -> dict:
 def make(cfg: dict, state, workdir: Path) -> dict | None:
     last = str(state.data.get("crafted_last") or "")
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and last > (dt.datetime.utcnow() - dt.timedelta(hours=5)).isoformat():
-        log("A hand-written Short went out in the last 5 hours (started by hand); skipping this one")
-        return None
+        raise scratch.SkipToday("a hand-written Short went out in the last 5 hours")
     picked = next_script(state)
     if not picked:
         log("No hand-written Shorts left")

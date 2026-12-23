@@ -394,6 +394,8 @@ def main() -> int:
                 shorts.append(one)
             else:
                 n_scratch += 1
+        except scratch.SkipToday as e:
+            log(f"No hand-written Short: {e}")
         except scratch.PicturesUnavailable as e:
             log(f"Hand-written Short waits for the next run: {e}")
         except Exception as e:  # noqa: BLE001

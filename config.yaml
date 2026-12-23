@@ -189,7 +189,7 @@ scratch:
   ai_pictures: true
   max_pictures: 16
   stock_fallback: false  # never post stock footage: without pictures the video waits for the next run
-  two_part_cycle: 3      # standalone days run Part 1, Part 2 (the answer), then a single video; 0 = off
+  two_part_cycle: 0      # standalone days run Part 1, Part 2 (the answer), then a single video; 0 = off
   # The look lives in src/look.py (three cinematic documentary styles, rotated by topic). To override, list styles here:
   # art_styles: ["..."]
 

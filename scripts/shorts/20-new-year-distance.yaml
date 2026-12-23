@@ -1,0 +1,30 @@
+# Facts: Earth's orbit is ~940 million km a year (~107,000 km/h); the Sun carries us round the galaxy at ~230 km/s = ~7.2 billion km a year; one lap of the galaxy ~230 million years, so the last time the Sun was here the first dinosaurs were appearing (~230-240 million years ago).
+topic: How far you travelled this year
+from: "2026-12-27"
+until: "2027-01-01"
+hook: "You moved 7 billion km this year"
+title: "How Far You Actually Travelled This Year"
+caption: "How far did you travel this year? About 7 billion kilometres, without leaving the sofa. Send this to someone who says they went nowhere."
+lines:
+- t: "You travelled seven billion kilometres this year. Even if you never left the sofa."
+  s: ["the blue Earth racing through space with long streaks of starlight behind it", "an empty sofa by a window with a huge starry galaxy filling the sky outside"]
+- t: "Start with the Earth. Since last New Year it's carried you all the way around the Sun. Nine hundred and forty million kilometres."
+  s: ["the small blue Earth on a thin glowing circular path around a blazing sun"]
+- t: "That's a hundred and seven thousand kilometres an hour. While you slept."
+  s: ["a dark quiet bedroom at night with bright star trails streaking past the window"]
+- t: "But the Sun is moving too. And it's dragging everything with it."
+  s: ["the blazing sun rushing through deep space with small planets trailing around it"]
+- t: "Two hundred and thirty kilometres, every second, around the centre of the galaxy."
+  s: ["a vast bright spiral galaxy seen from above with a glowing golden centre"]
+- t: "So at midnight on New Year's Eve, you won't be back where you started. You'll be somewhere nobody has ever been."
+  s: ["fireworks over a dark city skyline under an enormous Milky Way", "a tiny blue Earth alone in a wide dark empty stretch of space"]
+- t: "The last time the Sun passed through this part of its lap, the first dinosaurs were just appearing."
+  s: ["a small early dinosaur standing at the edge of a misty prehistoric lake at dawn under bright stars"]
+- t: "So if anyone asks what you did this year, tell them. You went seven billion kilometres."
+  s: ["a lone person on a hilltop at night looking up at an enormous bright Milky Way"]
+hashtags: [newyear, space, earth, universe]
+platform_hashtags:
+  tiktok: [newyear, space, spacetok, universe, learnontiktok]
+  youtube: [newyear, space]
+  instagram: [newyear, space, universe, earth, science]
+  facebook: [newyear, space]
