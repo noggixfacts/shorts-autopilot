@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T17:48Z",
+ "updated": "2026-12-23T20:59Z",
  "posts": [
   {
-   "id": "6b2c09800dc2c75ea70e513c",
+   "id": "6b2c36403503cc1080c88f67",
    "platform": "facebook",
    "channel": "Noggix Facts",
-   "sent": "2026-12-23T17:48",
-   "title": "What if the Moon vanished tonight? First the dark, then the tides, then the seasons. Would",
-   "link": "https://facebook.com/1389127560959948_122107243131583838",
+   "sent": "2026-12-23T20:59",
+   "title": "Why do white-tailed deer glow under UV light? The science of biological fluorescence is wi",
+   "link": "https://facebook.com/1389127560959948_122107299483583838",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -17,7 +17,69 @@
     "shares": 0,
     "clicks": 0
    },
+   "updated": "2026-12-23T20:59"
+  },
+  {
+   "id": "6b2c09750dc2c75ea70e4f2a",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-23T18:09",
+   "title": "What if the Moon vanished tonight? First the dark, then the tides, then the seasons. Would",
+   "link": "https://www.youtube.com/shorts/ACGEaP0ng8w",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-23T18:11"
+  },
+  {
+   "id": "6b2c09764b424460a1dbef06",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-23T17:51",
+   "title": "What if the Moon vanished tonight? First the dark, then the tides, then the seasons. Would",
+   "link": "https://www.instagram.com/reel/DhTM3hEJzVj/",
+   "metrics": {},
    "updated": "2026-12-23T17:48"
+  },
+  {
+   "id": "6b2c096ab3be36d863ac9ea9",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-23T17:50",
+   "title": "What if the Moon vanished tonight? First the dark, then the tides, then the seasons. Would",
+   "link": "https://tiktok.com/@noggix.facts/video/7722557784071490836",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-23T17:48"
+  },
+  {
+   "id": "6b2c09800dc2c75ea70e513c",
+   "platform": "facebook",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-23T17:48",
+   "title": "What if the Moon vanished tonight? First the dark, then the tides, then the seasons. Would",
+   "link": "https://www.facebook.com/reel/1899756747883947/",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reach": 0,
+    "shares": 0,
+    "clicks": 0
+   },
+   "updated": "2026-12-23T17:50"
   },
   {
    "id": "6b2b220f26d3a0dbe555adcf",
@@ -2753,7 +2815,7 @@
    "date": "2026-12-23",
    "totals": {
     "facebook": {
-     "posts": 24,
+     "posts": 25,
      "reactions": 29.0,
      "comments": 0.0,
      "engagementRate": 16.0,
@@ -2763,25 +2825,14 @@
      "clicks": 1.0
     },
     "youtube": {
-     "posts": 25,
+     "posts": 26,
      "reactions": 123.0,
      "comments": 5.0,
      "engagementRate": 62.76,
      "views": 4857.0
     },
-    "tiktok": {
-     "posts": 41,
-     "reactions": 201.0,
-     "comments": 5.0,
-     "engagementRate": 134.07,
-     "views": 19250.0,
-     "shares": 17.0,
-     "reach": 9366.0,
-     "totalTimeWatched": 2192.85,
-     "averageTimeWatched": 293.44
-    },
     "instagram": {
-     "posts": 29,
+     "posts": 30,
      "reactions": 31.0,
      "comments": 2.0,
      "engagementRate": 112.01,
@@ -2791,19 +2842,30 @@
      "totalTimeWatched": 464.28,
      "averageTimeWatched": 315.16,
      "reach": 2283.0
+    },
+    "tiktok": {
+     "posts": 42,
+     "reactions": 201.0,
+     "comments": 5.0,
+     "engagementRate": 134.07,
+     "views": 19250.0,
+     "shares": 17.0,
+     "reach": 9366.0,
+     "totalTimeWatched": 2192.85,
+     "averageTimeWatched": 293.44
     }
    },
    "youtube_channel": {
-    "subscribers": 25,
+    "subscribers": 31,
     "views": 8439,
-    "videos": 24
+    "videos": 25
    }
   }
  ],
  "youtube_channel": {
-  "subscribers": 25,
+  "subscribers": 31,
   "views": 8439,
-  "videos": 24
+  "videos": 25
  },
  "failed_posts": [
   {
