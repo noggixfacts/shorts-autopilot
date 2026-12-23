@@ -110,6 +110,20 @@ def _num(v) -> float:
         return 0.0
 
 
+def _by_age(p: dict, ages: dict) -> None:
+    """Remember a post's numbers when it was 1, 3 and 7 days old, so weeks can be compared fairly (src/weekly.py)."""
+    try:
+        age = (dt.datetime.fromisoformat(p["updated"][:16]) - dt.datetime.fromisoformat(p["sent"][:16])).total_seconds() / 3600
+    except (KeyError, ValueError):
+        age = -1
+    for mark, top in ((24, 54), (72, 102), (168, 216)):       # Buffer refreshes daily: allow a bit over a day's delay
+        if str(mark) not in ages and mark <= age < top and p.get("metrics"):
+            ages[str(mark)] = {k: p["metrics"].get(k) for k in ("views", "reactions", "comments", "shares", "saves", "averageTimeWatched")
+                               if p["metrics"].get(k) is not None}
+    if ages:
+        p["by_age"] = ages
+
+
 def collect(cfg: dict) -> dict:
     """Refresh state/insights.json. Never raises: insights must not stop a video from being made."""
     data: dict = {}
@@ -136,8 +150,10 @@ def collect(cfg: dict) -> dict:
 
     known = {p["id"]: p for p in data.get("posts", [])}
     for p in posts:                         # Buffer stops refreshing old posts: keep their last numbers
+        ages = (known.get(p["id"]) or {}).get("by_age") or {}
         if p["metrics"] or p["id"] not in known:
             known[p["id"]] = p
+        _by_age(known[p["id"]], ages)
     gone = [str(x) for x in ((cfg.get("insights") or {}).get("deleted_posts") or [])]
     allp = sorted((p for p in known.values()          # posts deleted from the platforms don't count
                    if not any(g and (g in p.get("link", "") or g == p.get("id")) for g in gone)),
