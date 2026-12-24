@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 24 Dec 2026 17:31 UTC, written automatically after every run.
+Updated 24 Dec 2026 21:11 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -11,10 +11,11 @@ Updated 24 Dec 2026 17:31 UTC, written automatically after every run.
 - **Tiktok**: 20,057 views (+807 in a day, +14,838 in a week), 219 likes (+117 in a week)
 - **Instagram**: 4,838 views (+2,247 in a day, +3,589 in a week), 56 likes (+36 in a week)
 - **Youtube**: 13,359 views (+8,502 in a day, +13,253 in a week), 336 likes (+333 in a week)
-- YouTube subscribers: 41
+- YouTube subscribers: 42
 
 ## Last 48 hours
 
+- **Posted**: How to learn instantly: The science of brain plasticity (12-24 21:11)
 - **Posted**: Point Nemo: Where Your Nearest Neighbour Is an Astronaut (12-24 17:31)
 - **Posted**: The Coldest Place in the Universe Is on Earth (12-24 01:59)
 - **Posted**: Deer Glow: The Secret UV Light Discovery (12-23 20:59). Not published on youtube
@@ -22,7 +23,6 @@ Updated 24 Dec 2026 17:31 UTC, written automatically after every run.
 - **Posted**: Forever Chemicals Finally Broke. Here's the Light That Did It (12-23 02:12)
 - **Posted**: The Christmas Eve Moon Hasn't Been This Close Since 1787 (12-23 01:21)
 - **Held**: Forever Chemicals Finally Broke. Here's the Light That Did It (12-22 21:20). AI review: visual_match 4/10 (Frames 16 through 20 repeat the exact same composition of amber liquid vials five times in a row.; Frames 17 and 18 show vials ins
-- **Posted**: Plastic: Are we becoming synthetic? (Part 2) (12-22 17:59). Not published on youtube
 
 ## Best videos (views, all platforms)
 
