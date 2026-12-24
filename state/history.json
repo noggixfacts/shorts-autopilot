@@ -42,7 +42,8 @@
     "What if the Moon vanished tonight",
     "Glowing Deer",
     "The coldest place in the universe is on Earth",
-    "Point Nemo the loneliest place on Earth"
+    "Point Nemo the loneliest place on Earth",
+    "Dendritic Plateau Potentials"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -1093,6 +1094,21 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-24T21:11",
+      "kind": "tiktok",
+      "title": "How to learn instantly: The science of brain plasticity",
+      "topic": "Dendritic Plateau Potentials",
+      "file": "20261224-2047-dendritic-plateau-potentials-tiktok.mp4",
+      "results": {
+        "tiktok": "ok:6b2d8a4b9b795f9a8dc6e326",
+        "youtube": "ok:6b2d8a5661e424a9f8bb365d",
+        "instagram": "ok:6b2d8a58bc1a406ff0c3f597",
+        "facebook": "ok:6b2d8a639b795f9a8dc6e6c1"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -1135,20 +1151,20 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-24T17:31",
-    "mode": "crafted",
+    "time": "2026-12-24T21:11",
+    "mode": "tiktok",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-24 17:30 UTC",
-      "• Point Nemo: Where Your Nearest Neighbour Is an Astronaut (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261224-1723-point-nemo-the-loneliest-place-on-earth.mp4",
-      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.15"
+      "Shorts Autopilot run 2026-12-24 21:03 UTC",
+      "• How to learn instantly: The science of brain plasticity (tiktok)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261224-2047-dendritic-plateau-potentials-tiktok.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.24"
     ],
     "insights": [
-      "facebook: 27 posts, reactions 64, comments 0, engagementRate 18.39, impressions 5650, reach 4980, shares 10, clicks 1",
-      "instagram: 32 posts, reactions 56, comments 2, engagementRate 116.88, views 4838, shares 3, saves 8, totalTimeWatched 1385.52, averageTimeWatched 371.33, reach 3945",
-      "tiktok: 44 posts, reactions 219, comments 5, engagementRate 139.51, views 20057, shares 17, reach 18484, totalTimeWatched 2363.79, averageTimeWatched 326.27",
-      "youtube: 28 posts, reactions 336, comments 18, engagementRate 66.34, views 13359",
+      "facebook: 28 posts, reactions 64, comments 0, engagementRate 18.39, impressions 5650, reach 4980, shares 10, clicks 1",
+      "instagram: 33 posts, reactions 56, comments 2, engagementRate 116.88, views 4838, shares 3, saves 8, totalTimeWatched 1385.52, averageTimeWatched 371.33, reach 3945",
+      "tiktok: 45 posts, reactions 219, comments 5, engagementRate 139.51, views 20057, shares 17, reach 18484, totalTimeWatched 2363.79, averageTimeWatched 326.27",
+      "youtube: 29 posts, reactions 336, comments 18, engagementRate 66.34, views 13359",
       "top: tiktok 6053 views - Ever wonder why years felt endless as a kid but disappear no",
       "top: youtube 5205 views - The Christmas Eve Moon hasn't been this close to Earth on th",
       "top: youtube 4650 views - The Christmas Eve supermoon is the closest full Moon since J",
@@ -1160,32 +1176,36 @@
       "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
     ],
     "log": [
-      "[17:23:30] Hand-written Short: Point Nemo: Where Your Nearest Neighbour Is an Astronaut (04-point-nemo)",
-      "[17:23:30] Laptop: switched off in config.yaml; everything is made in the cloud",
-      "[17:23:55] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[17:24:01] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[17:24:01] Gemini voice: word timings matched 96% of the script",
-      "[17:24:01] Voice pace evened: last quarter 3.0 -> 2.8 words/s (opening 2.7)",
-      "[17:24:02] Voice pauses tightened: 11 cut, 2.2s shorter",
-      "[17:24:53] Depth model loaded",
-      "[17:25:39] Standalone pictures: 11 drawn for 11 shots, animated",
-      "[17:26:37] Music: wonder (The script explores the poetic awe of space, geography, and oceanic isolation, perfectly aligning with the narrator's sense of wonder.)",
-      "[17:27:57] Speech check: 2.8 words/s (end 2.8), 2 missing, 0 extra words",
-      "[17:30:15] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 10} verdict=post problems=[]",
-      "[17:30:15] Quality check passed: Point Nemo: Where Your Nearest Neighbour Is an Astronaut",
-      "[17:30:31] Posting: Point Nemo: Where Your Nearest Neighbour Is an Astronaut",
-      "[17:30:31] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[17:30:42]   tiktok: posted (6b2d56b817c09749fe0cb29f)",
-      "[17:30:45]   youtube: posted (6b2d56c361e424a9f8a927e5)",
-      "[17:30:56]   instagram: posted (6b2d56c6bc1a406ff0b1ad9c)",
-      "[17:31:06]   facebook: posted (6b2d56d161e424a9f8a928a3)",
-      "[17:31:06] Shorts Autopilot run 2026-12-24 17:30 UTC\n• Point Nemo: Where Your Nearest Neighbour Is an Astronaut (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261224-1723-point-nemo-the-loneliest-place-on-earth.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.15",
-      "[17:31:08] Insights: 131 posts tracked; views by platform {'facebook': 0, 'youtube': 13359.0, 'instagram': 4838.0, 'tiktok': 20057.0}; YouTube {'subscribers': 41, 'views': 18316, 'videos': 26}",
-      "[17:31:08] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[17:31:08] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[17:31:08] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[17:31:08] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[17:31:10] YouTube: 3 of the 3 posts per 24 hours used or booked; next free slot 24 Dec 18:12 UTC"
+      "[20:47:25] Using the planned TikTok script",
+      "[20:47:25] TikTok video: How to learn instantly: The science of brain plasticity (trend: The Secret to Rapid Learning, 193 words)",
+      "[20:47:25] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[20:47:44] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[20:47:57] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[20:47:58] Gemini voice: word timings matched 99% of the script",
+      "[20:47:58] Voice pace evened: last quarter 2.7 -> 2.6 words/s (opening 2.5)",
+      "[20:47:59] Voice pauses tightened: 6 cut, 0.9s shorter",
+      "[20:49:35] Depth model loaded",
+      "[20:52:16] Standalone pictures: 22 drawn for 22 shots, animated",
+      "[20:53:04] Music: wonder (The script explores the fascinating science of rapid neuroplasticity with an awe-inspiring, documentary tone.)",
+      "[20:57:34] Speech check: 2.6 words/s (end 2.7), 1 missing, 1 extra words",
+      "[21:03:37] AI review: {'hook': 8, 'visual_match': 8, 'polish': 9, 'accuracy': 8} verdict=post problems=[]",
+      "[21:03:37] Quality check passed: How to learn instantly: The science of brain plasticity",
+      "[21:06:44] 20261224-2047-dendritic-plateau-potentials-tiktok.mp4: 59 MB is too big to host; re-encoded at 4368 kbps",
+      "[21:06:48] Hosting 20261224-2047-dendritic-plateau-potentials-tiktok.mp4 (43 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
+      "[21:10:21] 20261224-2047-dendritic-plateau-potentials-tiktok.mp4: 43 MB is too big to host; re-encoded at 2859 kbps",
+      "[21:10:34] Posting: How to learn instantly: The science of brain plasticity",
+      "[21:10:34] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[21:10:45]   tiktok: posted (6b2d8a4b9b795f9a8dc6e326)",
+      "[21:10:48]   youtube: posted (6b2d8a5661e424a9f8bb365d)",
+      "[21:10:59]   instagram: posted (6b2d8a58bc1a406ff0c3f597)",
+      "[21:11:06]   facebook: posted (6b2d8a639b795f9a8dc6e6c1)",
+      "[21:11:06] Shorts Autopilot run 2026-12-24 21:03 UTC\n• How to learn instantly: The science of brain plasticity (tiktok)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261224-2047-dendritic-plateau-potentials-tiktok.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.24",
+      "[21:11:07] Insights: 135 posts tracked; views by platform {'facebook': 0, 'youtube': 13359.0, 'instagram': 4838.0, 'tiktok': 20057.0}; YouTube {'subscribers': 42, 'views': 18316, 'videos': 27}",
+      "[21:11:07] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[21:11:07] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[21:11:07] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[21:11:07] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[21:11:09] YouTube: 3 of the 3 posts per 24 hours used or booked; next free slot 25 Dec 02:18 UTC"
     ]
   },
   "standalone_count": 17,
@@ -1537,7 +1557,7 @@
   "spend": {
     "date": "2026-12-24",
     "cf_neurons": 0,
-    "poll_usd": 0.148
+    "poll_usd": 0.236
   },
   "planned": {
     "episode": {
@@ -2004,315 +2024,6 @@
       },
       "ep": null,
       "date": "2026-12-23T09:19"
-    },
-    "tiktok": {
-      "idea": {
-        "topic": "Dendritic Plateau Potentials",
-        "trend": "The Secret to Rapid Learning",
-        "hook_text": "Your brain rewires itself instantly",
-        "sentences": [
-          {
-            "text": "Your brain can rewire itself in a flash, thanks to rapid neural mechanisms.",
-            "shots": [
-              {
-                "words": "Your brain",
-                "scene": "A translucent human head showing a glowing neural network of electric blue veins",
-                "camera": "close-up",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "rewire itself in a flash",
-                "scene": "Two neural synapses snapping together with a bright white burst of energy",
-                "camera": "macro",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "neural network firing"
-          },
-          {
-            "text": "Soon you'll learn about a cellular event that helps the brain strengthen connections quickly.",
-            "shots": [
-              {
-                "words": "cellular event",
-                "scene": "A microscopic view of a single neuron with a glowing golden core",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "strengthen connections quickly",
-                "scene": "A person's hands suddenly mastering a complex puzzle with speed",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "learning fast"
-          },
-          {
-            "text": "Most of the time, neurons talk by brief electrical spikes called action potentials.",
-            "shots": [
-              {
-                "words": "Most of the time",
-                "scene": "A wide shot of a vast forest of neurons in a dark void",
-                "camera": "extreme wide",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "brief electrical spikes",
-                "scene": "Small, isolated blue sparks jumping between nerve endings",
-                "camera": "close-up",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "brain activity"
-          },
-          {
-            "text": "These spikes underlie everyday learning, like memorizing a phone number or a grocery list.",
-            "shots": [
-              {
-                "words": "slow process",
-                "scene": "A drop of water falling slowly into a still pool",
-                "camera": "close-up",
-                "fx": []
-              },
-              {
-                "words": "memorize a phone number",
-                "scene": "A person staring intensely at a floating holographic string of digits",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "slow motion water"
-          },
-          {
-            "text": "Researchers have identified a phenomenon called a dendritic plateau potential that can boost signal integration.",
-            "shots": [
-              {
-                "words": "different mechanism",
-                "scene": "A sudden shift in color from blue to a deep, vibrating purple in the brain",
-                "camera": "wide",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "dendritic plateau potential",
-                "scene": "A wave of golden light flooding an entire branch of a neuron",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "glowing neuron"
-          },
-          {
-            "text": "Instead of a brief spike, a plateau potential creates a prolonged depolarization that lasts tens to hundreds of milliseconds.",
-            "shots": [
-              {
-                "words": "like a floodgate opening",
-                "scene": "A massive concrete dam bursting open with a wall of glowing liquid light",
-                "camera": "wide",
-                "fx": [
-                  "storm"
-                ]
-              },
-              {
-                "words": "saturating the neuron in electricity",
-                "scene": "A single cell being completely engulfed in a bright golden aura",
-                "camera": "close-up",
-                "fx": [
-                  "sparks"
-                ]
-              }
-            ],
-            "visual": "dam breaking"
-          },
-          {
-            "text": "During this window, active synapses can undergo stronger plasticity, sometimes within seconds.",
-            "shots": [
-              {
-                "words": "surge allows the brain",
-                "scene": "A lightning bolt striking a metallic structure",
-                "camera": "wide",
-                "fx": [
-                  "sparks"
-                ]
-              },
-              {
-                "words": "forge a permanent connection in seconds",
-                "scene": "Two glowing neural fibers fusing together like molten glass",
-                "camera": "macro",
-                "fx": []
-              }
-            ],
-            "visual": "molten glass fusing"
-          },
-          {
-            "text": "That may explain why some concepts seem to ‘click’ suddenly after focused practice.",
-            "shots": [
-              {
-                "words": "neuroscience behind those moments",
-                "scene": "An extreme close-up of a human eye dilating",
-                "camera": "extreme close-up",
-                "fx": []
-              },
-              {
-                "words": "concept suddenly just clicks",
-                "scene": "A complex 3D geometric puzzle assembling itself instantly",
-                "camera": "medium",
-                "fx": []
-              }
-            ],
-            "visual": "eye pupil dilating"
-          },
-          {
-            "text": "The twist is that this state doesn’t happen randomly.",
-            "shots": [
-              {
-                "words": "But the real twist",
-                "scene": "A camera spinning rapidly around a glowing brain",
-                "camera": "wide",
-                "fx": [
-                  "flicker"
-                ]
-              },
-              {
-                "words": "doesn't happen by accident",
-                "scene": "A hand adjusting a dial on a futuristic metallic machine",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "spinning camera"
-          },
-          {
-            "text": "The neocortex needs a certain level of attention and arousal for plateau potentials to emerge.",
-            "shots": [
-              {
-                "words": "Your neocortex requires",
-                "scene": "A cross-section of the human brain with the outer layer glowing red",
-                "camera": "medium",
-                "fx": []
-              },
-              {
-                "words": "specific level of arousal and attention",
-                "scene": "A person in deep focus, sweat on their brow, eyes locked on a target",
-                "camera": "close-up",
-                "fx": []
-              }
-            ],
-            "visual": "focused person"
-          },
-          {
-            "text": "When attention wanes, the conditions for these events are less likely, slowing learning.",
-            "shots": [
-              {
-                "words": "If you are bored or distracted",
-                "scene": "A person leaning their head on a hand, looking at a grey wall",
-                "camera": "medium",
-                "fx": [
-                  "dust"
-                ]
-              },
-              {
-                "words": "floodgates stay closed",
-                "scene": "A heavy iron gate slamming shut in a dark tunnel",
-                "camera": "low angle",
-                "fx": []
-              }
-            ],
-            "visual": "iron gate closing"
-          },
-          {
-            "text": "In moments of deep focus, the brain can enter a high‑plasticity mode.",
-            "shots": [
-              {
-                "words": "when you hit that state of intense flow",
-                "scene": "A swimmer gliding through a tunnel of liquid light",
-                "camera": "wide",
-                "fx": []
-              },
-              {
-                "words": "your brain enters a high-plasticity mode",
-                "scene": "The brain's neural pathways shifting and rearranging like a Rubik's cube",
-                "camera": "medium",
-                "fx": [
-                  "flicker"
-                ]
-              }
-            ],
-            "visual": "swimming in light"
-          },
-          {
-            "text": "At the cellular level, dendrites can grow new branches or strengthen existing ones in real time.",
-            "shots": [
-              {
-                "words": "physical anatomy is literally changing",
-                "scene": "A microscopic view of a neuron growing a new branch like a time-lapse plant",
-                "camera": "macro",
-                "fx": []
-              },
-              {
-                "words": "accommodate new information in real time",
-                "scene": "A stream of binary golden particles flowing into the neuron",
-                "camera": "close-up",
-                "fx": [
-                  "stars"
-                ]
-              }
-            ],
-            "visual": "plant growing timelapse"
-          },
-          {
-            "text": "So the gap between not knowing and mastering can sometimes be shorter than we expect.",
-            "shots": [
-              {
-                "words": "gap between not knowing",
-                "scene": "A"
-              }
-            ]
-          }
-        ],
-        "title": "How to learn instantly: The science of brain plasticity",
-        "caption": "Why some things just 'click' in your brain. This is the science of rapid learning and dendritic plateau potentials. Have you ever had a sudden 'aha!' moment?",
-        "hashtags": [
-          "#neuroscience",
-          "#learninghacks",
-          "#brainpower",
-          "#psychologyfacts"
-        ],
-        "platform_hashtags": {
-          "tiktok": [
-            "#rapidlearning",
-            "#brainplasticity",
-            "#learnontiktok",
-            "#sciencetok",
-            "#psychology"
-          ],
-          "youtube": [
-            "#Neuroscience",
-            "#RapidLearning"
-          ],
-          "instagram": [
-            "#BrainHealth",
-            "#CognitiveScience",
-            "#MindsetMatters",
-            "#LearningStrategies",
-            "#Neuroplasticity"
-          ],
-          "facebook": [
-            "#Science",
-            "#Education"
-          ]
-        }
-      },
-      "date": "2026-12-24T09:19"
     }
   },
   "laptop_job": {
