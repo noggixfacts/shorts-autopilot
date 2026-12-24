@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24T17:31Z",
+ "updated": "2026-12-24T21:11Z",
  "posts": [
   {
-   "id": "6b2d56d161e424a9f8a928a3",
+   "id": "6b2d8a639b795f9a8dc6e6c1",
    "platform": "facebook",
    "channel": "Noggix Facts",
-   "sent": "2026-12-24T17:31",
-   "title": "Point Nemo is so remote that the closest people to you are often astronauts. Could you spe",
-   "link": "https://facebook.com/1389127560959948_122107660737583838",
+   "sent": "2026-12-24T21:11",
+   "title": "Why some things just 'click' in your brain. This is the science of rapid learning and dend",
+   "link": "https://facebook.com/1389127560959948_122107719021583838",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -17,7 +17,69 @@
     "shares": 0,
     "clicks": 0
    },
+   "updated": "2026-12-24T21:10"
+  },
+  {
+   "id": "6b2d8a5661e424a9f8bb365d",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-24T21:10",
+   "title": "Why some things just 'click' in your brain. This is the science of rapid learning and dend",
+   "link": "https://www.youtube.com/watch?v=-fT2vdxRJQQ",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-24T21:10"
+  },
+  {
+   "id": "6b2d56c6bc1a406ff0b1ad9c",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-24T17:32",
+   "title": "Point Nemo is so remote that the closest people to you are often astronauts. Could you spe",
+   "link": "https://www.instagram.com/reel/DhVvrRDBAke/",
+   "metrics": {},
    "updated": "2026-12-24T17:30"
+  },
+  {
+   "id": "6b2d56b817c09749fe0cb29f",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-24T17:32",
+   "title": "Point Nemo is so remote that the closest people to you are often astronauts. Could you spe",
+   "link": "https://tiktok.com/@noggix.facts/video/7722924300470177045",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-24T17:30"
+  },
+  {
+   "id": "6b2d56d161e424a9f8a928a3",
+   "platform": "facebook",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-24T17:31",
+   "title": "Point Nemo is so remote that the closest people to you are often astronauts. Could you spe",
+   "link": "https://www.facebook.com/reel/1800055721090979/",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reach": 0,
+    "shares": 0,
+    "clicks": 0
+   },
+   "updated": "2026-12-24T17:32"
   },
   {
    "id": "6b2d56c361e424a9f8a927e5",
@@ -25,14 +87,14 @@
    "channel": "Noggix Facts",
    "sent": "2026-12-24T17:30",
    "title": "Point Nemo is so remote that the closest people to you are often astronauts. Could you spe",
-   "link": "https://www.youtube.com/watch?v=NOAml5Bi0ak",
+   "link": "https://www.youtube.com/shorts/NOAml5Bi0ak",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-24T17:30"
+   "updated": "2026-12-24T17:33"
   },
   {
    "id": "6b2c7c7719ced2050a8627b5",
@@ -3449,7 +3511,7 @@
    "date": "2026-12-24",
    "totals": {
     "facebook": {
-     "posts": 27,
+     "posts": 28,
      "reactions": 64.0,
      "comments": 0.0,
      "engagementRate": 18.39,
@@ -3459,14 +3521,14 @@
      "clicks": 1.0
     },
     "youtube": {
-     "posts": 28,
+     "posts": 29,
      "reactions": 336.0,
      "comments": 18.0,
      "engagementRate": 66.34,
      "views": 13359.0
     },
     "instagram": {
-     "posts": 32,
+     "posts": 33,
      "reactions": 56.0,
      "comments": 2.0,
      "engagementRate": 116.88,
@@ -3478,7 +3540,7 @@
      "reach": 3945.0
     },
     "tiktok": {
-     "posts": 44,
+     "posts": 45,
      "reactions": 219.0,
      "comments": 5.0,
      "engagementRate": 139.51,
@@ -3490,16 +3552,16 @@
     }
    },
    "youtube_channel": {
-    "subscribers": 41,
+    "subscribers": 42,
     "views": 18316,
-    "videos": 26
+    "videos": 27
    }
   }
  ],
  "youtube_channel": {
-  "subscribers": 41,
+  "subscribers": 42,
   "views": 18316,
-  "videos": 26
+  "videos": 27
  },
  "failed_posts": [
   {
