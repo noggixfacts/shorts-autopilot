@@ -1119,414 +1119,398 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-24T01:59",
-    "mode": "crafted",
+    "time": "2026-12-24T09:50",
+    "mode": "plan",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-24 01:58 UTC",
-      "• The Coldest Place in the Universe Is on Earth (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261224-0153-the-coldest-place-in-the-universe-is-on--r1.mp4",
-      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.10"
-    ],
-    "insights": [
-      "facebook: 26 posts, reactions 64, comments 0, engagementRate 18.39, impressions 5650, reach 4980, shares 10, clicks 1",
-      "instagram: 31 posts, reactions 31, comments 2, engagementRate 112.01, views 2591, shares 2, saves 5, totalTimeWatched 464.28, averageTimeWatched 315.16, reach 2283",
-      "tiktok: 43 posts, reactions 201, comments 5, engagementRate 134.07, views 19250, shares 17, reach 9366, totalTimeWatched 2192.85, averageTimeWatched 293.44",
-      "youtube: 26 posts, reactions 336, comments 18, engagementRate 66.34, views 13359",
-      "top: tiktok 6052 views - Ever wonder why years felt endless as a kid but disappear no",
-      "top: youtube 5205 views - The Christmas Eve Moon hasn't been this close to Earth on th",
-      "top: youtube 4650 views - The Christmas Eve supermoon is the closest full Moon since J",
-      "top: tiktok 3363 views - Hot liquid and disposable linings interact in ways science i",
-      "top: tiktok 2374 views - The Christmas Eve supermoon is the closest full Moon since J",
-      "NOT PUBLISHED: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
-      "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
-      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
-      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
+      "standalone (single): Tongue Taste Map Myth: How Your Taste Buds Really Work",
+      "tiktok: How to learn instantly: The science of brain plasticity",
+      "laptop job: 40 shots"
     ],
     "log": [
-      "[01:45:30] Hand-written Short: The Coldest Place in the Universe Is on Earth (03-coldest-place)",
-      "[01:45:30] Laptop: switched off in config.yaml; everything is made in the cloud",
-      "[01:45:47] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[01:45:53] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[01:45:53] Gemini voice: word timings matched 95% of the script",
-      "[01:45:53] Voice pauses tightened: 6 cut, 1.1s shorter",
-      "[01:46:09] Picture came out blank or almost black; drawing it again",
-      "[01:46:52] Depth model loaded",
-      "[01:48:19] Standalone pictures: 12 drawn for 12 shots, animated",
-      "[01:49:09] Music: wonder (The script and visual style focus on scientific breakthroughs, deep space, and the awe-inspiring achievement of reaching near absolute zero.)",
-      "[01:51:36] Speech check: 2.5 words/s (end 2.6), 2 missing, 1 extra words",
-      "[01:52:43] AI review: {'hook': 7, 'visual_match': 4, 'polish': 5, 'accuracy': 7} verdict=hold problems=[\"pictures don't match: '' shows A small isolated flame or ember glowing in a dark void without caption text.; '' shows A sparkling firework fountain shooting sparks into the night sky.\", 'Frames 3 and 7 have missing captions and show unrelated visuals (a flame and fireworks).', 'Frames 9 and 10 show generic weather clouds instead of illustrating picokelvin temperatures or duration.', 'Frames 11 and 12 display a generic telecommunication tower rather than the Bremen Drop Tower (Fallturm Breme",
-      "[01:52:43] Quality check FAILED: The Coldest Place in the Universe Is on Earth -> [\"AI review: visual_match 4/10, polish 5/10 (pictures don't match: '' shows A small isolated flame or ember glowing in a dark void without caption text.; '' shows A sparkling firework fountain shooting sparks into the night sky.; Frames 3 and 7 have missing captions and show unrelated visuals (a flame and fireworks).; Frames 9 and 10 show generic weather clouds instead of illustrating picokelvin temperatures or duration.)\"]",
-      "[01:52:43] Repairing 'The Coldest Place in the Universe Is on Earth' (attempt 1): [\"AI review: visual_match 4/10, polish 5/10 (pictures don't match: '' shows A small isolated flame or ember glowing in a dark void without caption text.; '' shows A sparkling firework fountain shooting sparks into the night sky.; Frames 3 and 7 have missing captions and show unrelated visuals (a flame and fireworks).; Frames 9 and 10 show generic weather clouds instead of illustrating picokelvin temperatures or duration.)\"]",
-      "[01:53:06] 5 rejected shot scenes rewritten",
-      "[01:53:30] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[01:53:37] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[01:53:37] Gemini voice: word timings matched 95% of the script",
-      "[01:53:37] Voice pace evened: last quarter 2.9 -> 2.7 words/s (opening 2.6)",
-      "[01:53:38] Voice pauses tightened: 11 cut, 2.1s shorter",
-      "[01:53:50] Picture came out blank or almost black; drawing it again",
-      "[01:55:50] Standalone pictures: 12 drawn for 12 shots, animated",
-      "[01:55:53] Music: wonder (The script reveals an astonishing cosmic record achieved through science, aligning seamlessly with the narrator's sense of awe and prestige documentary visuals.)",
-      "[01:58:13] Speech check: 2.7 words/s (end 2.8), 1 missing, 0 extra words",
-      "[01:58:53] AI review: {'hook': 9, 'visual_match': 8, 'polish': 10, 'accuracy': 10} verdict=post problems=[\"Frame 3 shows a bright galaxy for 'fully cold', which is visually contradictory as galaxies are centers of heat/stars.\", \"Frame 2 shows a TV tower (likely Berlin) instead of the actual Bremen Drop Tower, though it is technically a 'tower in Germany'.\"]",
-      "[01:58:53] Quality check passed: The Coldest Place in the Universe Is on Earth",
-      "[01:59:08] Posting: The Coldest Place in the Universe Is on Earth",
-      "[01:59:08] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[01:59:19]   tiktok: posted (6b2c7c6dcf4001168b492f67)",
-      "[01:59:19]   youtube: booked for 24 Dec 02:15 UTC (3 posts per 24 hours)",
-      "[01:59:20]   youtube: posted (6b2c7c7719ced2050a8627b5)",
-      "[01:59:30]   instagram: posted (6b2c7c78fd474052d296f1d1)",
-      "[01:59:40]   facebook: posted (6b2c7c8219ced2050a862835)",
-      "[01:59:40] Shorts Autopilot run 2026-12-24 01:58 UTC\n• The Coldest Place in the Universe Is on Earth (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261224-0153-the-coldest-place-in-the-universe-is-on--r1.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.10",
-      "[01:59:41] Insights: 126 posts tracked; views by platform {'facebook': 0, 'tiktok': 19250.0, 'instagram': 2591.0, 'youtube': 13359.0}; YouTube {'subscribers': 35, 'views': 8439, 'videos': 25}",
-      "[01:59:41] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[01:59:41] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[01:59:41] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[01:59:41] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[01:59:43] YouTube: 4 of the 3 posts per 24 hours used or booked; next free slot 24 Dec 02:35 UTC"
+      "[09:19:25] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:19:25] Reddit explainlikeimfive unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:19:25] Reddit NoStupidQuestions unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:19:25] Reddit popular unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:19:25] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30, news_headlines_today 20, science_news_today 15, technology_news_today 15, season_and_calendar 5",
+      "[09:20:39] Gemini daily quota used up on the first key; switching to the backup key",
+      "[09:21:52] Gemini daily quota used up; using the other AI providers for the rest of this run",
+      "[09:21:52] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
+      "[09:24:45] AI answer from groq",
+      "[09:24:45] Trends on YouTube Shorts (today's real trend data): ['Supermoon breaking three records on December 23‑24', 'Voyager\\u202f1 starts sending science data again after a 45‑year‑old fix', 'Dendritic plateau potentials: how the brain learns instantly', 'NASA’s Christmas‑Eve spacewalk to repair the ISS cooling system', 'AI voice era: how ChatGPT, Anthropic and Meta are racing to dominate our ears', 'iPhone\\u202f20\\u202fPro: three rumored features that could change smartphones', 'Why power outages spike in winter – the science behind the blackout surge', 'Tonight’s Northern Lights forecast:",
+      "[09:24:45] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[09:26:50] AI answer from gemma",
+      "[09:26:50] Trends on TikTok (today's real trend data): ['The Resurrection of Voyager 1', \"Mars' Longest-Serving Resident\", 'The Christmas Tree Star Cluster', 'Lost Birds of the Dinosaur Age', 'The Secret to Rapid Learning', 'The Evolution of AI Voices', 'The Supermoon Phenomenon', 'The Cinematic Legacy of Clint Eastwood']",
+      "[09:26:50] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[09:29:20] AI answer from gemma",
+      "[09:29:20] Trends on Instagram Reels (today's real trend data): ['The 45-Year-Old Space Miracle', 'The Deep-Sea Resilience Experiment', 'The Marathon Rover', 'The Plasticity of the Human Brain', 'The Cosmic Christmas Tree', 'Lost Worlds: The Ground Birds', 'The Future of Space Security', 'The Supermoon Phenomenon']",
+      "[09:32:39] AI answer from gemma",
+      "[09:32:39] Cross-platform picks: The Science of Winter Power Outages (YT 8/TT 7/IG 6); The AI Voice Race (YT 9/TT 9/IG 8); The iPhone Screen Protector Warning (YT 9/TT 10/IG 8); The Physics of Winter Twilight (YT 7/TT 6/IG 9); Voyager 1's 45-Year Resurrection (YT 10/TT 7/IG 8); The 'Instant Learning' Superpower (YT 8/TT 8/IG 7)",
+      "[09:32:44] Writers' room: groq's TikTok draft unusable",
+      "[09:33:14] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
+      "[09:37:07] Writers' room: only gemma answered; using its TikTok",
+      "[09:40:01] AI answer from groq",
+      "[09:40:01] TikTok fact-check: reject ['Voyager 1 has not been silent for months; the recent communication issue lasted only a few weeks in 2022, not months.', 'The spacecraft was not \"woken up\" by engineers hunting through \"millions of digital patterns\" or fixing a broken memory chip; engineers simply sent a reset command to the flight computer.', 'The claim that engineers \"patched the software\" from billions of miles away is inaccurate; they performed a reset, not a software patch.', 'The description of a 22‑hour delay is slightly off; the one‑way light‑time delay for Voyager 1 is about 21‑22",
+      "[09:40:21] Writers' room: groq's TikTok draft unusable",
+      "[09:40:52] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
+      "[09:41:42] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
+      "[09:45:24] AI answer from openrouter",
+      "[09:49:58] AI answer from groq",
+      "[09:49:58] TikTok fact-check: fix ['Overstated claims that dendritic plateau potentials allow instant skill acquisition and permanent connections in seconds were removed or qualified.', 'Removed unverified statements about “floodgates” and “high‑plasticity mode” that implied guaranteed rapid learning.', 'Added accurate descriptions of dendritic plateau potentials as prolonged depolarizations lasting tens to hundreds of milliseconds that facilitate synaptic plasticity.', 'Qualified statements about attention, arousal, and flow states to reflect that they increase the likelihood of plateau poten",
+      "[09:49:58] Planned: standalone (single): Tongue Taste Map Myth: How Your Taste Buds Really Work; tiktok: How to learn instantly: The science of brain plasticity; laptop job: 40 shots",
+      "[09:49:59] Insights: 129 posts tracked; views by platform {'youtube': 13359.0, 'instagram': 4734.0, 'tiktok': 19250.0, 'facebook': 0}; YouTube {'subscribers': 41, 'views': 14737, 'videos': 26}",
+      "[09:49:59] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:49:59] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:49:59] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:49:59] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:50:01] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[09:50:01] YouTube: 2 of the 3 posts per 24 hours used or booked; next free slot 24 Dec 09:50 UTC"
     ]
   },
   "standalone_count": 17,
   "trends": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "common": [
       {
-        "topic": "The Physics of a Power Outage",
-        "angle": "The invisible chain reaction of the electric grid that happens when a single component fails.",
-        "relatable": "Everyone has experienced the sudden darkness of a blackout or a sudden loss of internet.",
+        "topic": "The Science of Winter Power Outages",
+        "angle": "The physics of thermal contraction and grid stress during extreme cold.",
+        "relatable": "Connecting the 'power outage near me' trend to the actual science of why wires snap or grids fail in winter.",
         "emotion": "tension",
-        "format": "Narrated infographic with kinetic typography",
-        "hook": "When the lights go out, it's not just a switch flipping—it's a massive physics chain reaction.",
-        "scores": {
-          "youtube": 9,
-          "tiktok": 9,
-          "instagram": 8
-        },
-        "why": "Taps into current power outage trends and explains a common, slightly stressful daily occurrence.",
-        "hashtags": {
-          "youtube": [
-            "#science",
-            "#electricity",
-            "#explained"
-          ],
-          "tiktok": [
-            "#physics",
-            "#learnontiktok",
-            "#poweroutage"
-          ],
-          "instagram": [
-            "#sciencefacts",
-            "#howitworks",
-            "#tech"
-          ]
-        }
-      },
-      {
-        "topic": "The Flash Point Mystery of Crude Oil",
-        "angle": "Why crude oil can boil at extreme temperatures without instantly turning into a massive fireball.",
-        "relatable": "Relates to the energy and fuel that powers our cars, heating, and daily lives.",
-        "emotion": "surprise",
-        "format": "Myth-busting experiment animation",
-        "hook": "Why doesn't boiling crude oil catch fire instantly? The answer is all about the 'flash point.'",
-        "scores": {
-          "youtube": 10,
-          "tiktok": 8,
-          "instagram": 7
-        },
-        "why": "High-performing science experiment format that leverages trending oil price discussions.",
-        "hashtags": {
-          "youtube": [
-            "#chemistry",
-            "#scienceexperiment",
-            "#oil"
-          ],
-          "tiktok": [
-            "#sciencefacts",
-            "#chemistryclass",
-            "#mindblown"
-          ],
-          "instagram": [
-            "#science",
-            "#didyouknow",
-            "#experiment"
-          ]
-        }
-      },
-      {
-        "topic": "SpaceX's 'Chopstick' Catch",
-        "angle": "The incredible engineering behind using mechanical arms to catch a returning rocket.",
-        "relatable": "Turning science fiction into a real-world news event that people are seeing on their feeds.",
-        "emotion": "awe",
-        "format": "Side-by-side visual comparison",
-        "hook": "Everyone is losing their minds over SpaceX catching a rocket—but the real magic is in the mechanical arms.",
-        "scores": {
-          "youtube": 9,
-          "tiktok": 9,
-          "instagram": 8
-        },
-        "why": "Directly utilizes breaking technology news to explain high-level aerospace engineering.",
-        "hashtags": {
-          "youtube": [
-            "#spacex",
-            "#starship",
-            "#space"
-          ],
-          "tiktok": [
-            "#spacex",
-            "#engineering",
-            "#futuretech"
-          ],
-          "instagram": [
-            "#spaceexploration",
-            "#techupdates",
-            "#nasa"
-          ]
-        }
-      },
-      {
-        "topic": "How Tornado Warnings Actually Work",
-        "angle": "The Doppler radar physics that allow meteorologists to 'see' a tornado before it hits.",
-        "relatable": "Connects to the high-frequency weather alerts people receive on their smartphones.",
-        "emotion": "tension",
-        "format": "Quick Fact Countdown",
-        "hook": "Your phone just warned you about a tornado—but how did the tech actually see it coming?",
+        "format": "Quick-cut montage of real footage + on-screen facts",
+        "hook": "Everyone is worried about the winter storms, but do you know the real reason your power actually cuts out?",
         "scores": {
           "youtube": 8,
+          "tiktok": 7,
+          "instagram": 6
+        },
+        "why": "High relevance to current seasonal weather and Google search trends; creates immediate survival-based curiosity.",
+        "hashtags": {
+          "youtube": [
+            "#Science",
+            "#Winter",
+            "#Explained"
+          ],
+          "tiktok": [
+            "#Weather",
+            "#Physics",
+            "#LearnOnTikTok"
+          ],
+          "instagram": [
+            "#ScienceFacts",
+            "#WinterVibes",
+            "#DidYouKnow"
+          ]
+        }
+      },
+      {
+        "topic": "The AI Voice Race",
+        "angle": "How neural networks are learning to mimic the human vocal tract perfectly.",
+        "relatable": "The shift from robotic voices to the hyper-realistic AI voices people use in ChatGPT and Meta every day.",
+        "emotion": "awe",
+        "format": "Voice-over with stock video clips and simple graphics",
+        "hook": "The AI you're talking to sounds more human every day—but how is it actually mimicking your brain?",
+        "scores": {
+          "youtube": 9,
+          "tiktok": 9,
+          "instagram": 8
+        },
+        "why": "Tech is a massive driver on all platforms; the 'uncanny valley' aspect drives high engagement and comments.",
+        "hashtags": {
+          "youtube": [
+            "#AI",
+            "#Tech",
+            "#Future"
+          ],
+          "tiktok": [
+            "#ArtificialIntelligence",
+            "#TechTok",
+            "#ChatGPT"
+          ],
+          "instagram": [
+            "#Technology",
+            "#Innovation",
+            "#AIArt"
+          ]
+        }
+      },
+      {
+        "topic": "The iPhone Screen Protector Warning",
+        "angle": "The science of capacitive touch and how extra layers interfere with electrical signals.",
+        "relatable": "Almost every smartphone user uses a screen protector, making this a direct 'check your phone' moment.",
+        "emotion": "surprise",
+        "format": "Split-screen before-after visual comparison",
+        "hook": "Apple just issued a warning about your iPhone, and it might be something you're doing right now.",
+        "scores": {
+          "youtube": 9,
           "tiktok": 10,
           "instagram": 8
         },
-        "why": "High-arousal weather trends combined with the science of radar technology.",
+        "why": "High 'fear of breaking things' factor which is a massive click driver on TikTok and Shorts.",
         "hashtags": {
           "youtube": [
-            "#weather",
-            "#science",
-            "#tornado"
+            "#iPhone",
+            "#Apple",
+            "#TechTips"
           ],
           "tiktok": [
-            "#weatheralert",
-            "#physics",
-            "#learnontiktok"
+            "#iPhoneHack",
+            "#TechNews",
+            "#AppleEvent"
           ],
           "instagram": [
-            "#meteorology",
-            "#sciencefacts",
-            "#nature"
+            "#Smartphone",
+            "#TechGadgets",
+            "#LifeHacks"
           ]
         }
       },
       {
-        "topic": "The Secret World of Uncontacted Tribes",
-        "angle": "The anthropological science of how isolated societies maintain unique biological and cultural ecosystems.",
-        "relatable": "Satisfies the deep human curiosity about 'the unknown' and places far away from modern life.",
+        "topic": "The Physics of Winter Twilight",
+        "angle": "How atmospheric refraction bends light to make winter sunsets last longer.",
+        "relatable": "Relates to the 'twilight' search trend and the specific visual experience of the December solstice.",
         "emotion": "awe",
-        "format": "“What if?” scenario with fast-draw illustrations",
-        "hook": "Deep in the Amazon, there are people who have never seen a camera—here is the science of their isolation.",
+        "format": "Animated 2-D explainer with sound effects",
+        "hook": "Ever wonder why the sun seems to linger in the sky even when it's freezing outside?",
         "scores": {
           "youtube": 7,
-          "tiktok": 8,
-          "instagram": 8
+          "tiktok": 6,
+          "instagram": 9
         },
-        "why": "Strong evergreen curiosity topic that performs well with visual storytelling and 'hidden history' vibes.",
+        "why": "Highly aesthetic and visual; performs exceptionally well on Instagram Reels where 'vibe' and beauty drive shares.",
         "hashtags": {
           "youtube": [
-            "#history",
-            "#anthropology",
-            "#amazon"
+            "#Space",
+            "#Science",
+            "#Sunset"
           ],
           "tiktok": [
-            "#mystery",
-            "#historyfacts",
-            "rhythm"
+            "#Nature",
+            "#ScienceFacts",
+            "#Atmosphere"
           ],
           "instagram": [
-            "#exploration",
-            "#unsolved",
-            "#worldculture"
+            "#GoldenHour",
+            "#NatureLovers",
+            "#ScienceIsBeautiful"
           ]
         }
       },
       {
-        "topic": "Water Jet vs. Bullet",
-        "angle": "The physics battle between high-pressure fluid dynamics and kinetic projectile energy.",
-        "relatable": "A visually satisfying 'versus' scenario that appeals to the human love for high-stakes testing.",
-        "emotion": "surprise",
-        "format": "Side-by-side visual comparison",
-        "hook": "Can a high-pressure water jet actually stop a bullet? Let's look at the physics.",
+        "topic": "Voyager 1's 45-Year Resurrection",
+        "angle": "The incredible engineering feat of fixing a computer 15 billion miles away.",
+        "relatable": "The concept of 'old tech' surviving against all odds, connecting human legacy to the vastness of space.",
+        "emotion": "awe",
+        "format": "Fast-paced kinetic-typography narration",
+        "hook": "What if I told you a machine 15 billion miles away just woke up from a 45-year nap?",
         "scores": {
           "youtube": 10,
-          "tiktok": 9,
+          "tiktok": 7,
           "instagram": 8
         },
-        "why": "Proven viral format in the research that works across all short-form video algorithms.",
+        "why": "Space stories are evergreen 'wonder' content that performs consistently well on YouTube Shorts.",
         "hashtags": {
           "youtube": [
-            "#physics",
-            "#experiment",
-            "#science"
+            "#NASA",
+            "#Space",
+            "#Voyager"
           ],
           "tiktok": [
-            "#physicsfacts",
-            "#experiment",
-            "#satisfying"
+            "#SpaceTok",
+            "#Astronomy",
+            "#Universe"
           ],
           "instagram": [
-            "#scienceexperiment",
-            "#physics",
-            "#visuals"
+            "#SpaceExploration",
+            "#NASA",
+            "#Cosmos"
+          ]
+        }
+      },
+      {
+        "topic": "The 'Instant Learning' Superpower",
+        "angle": "The science of Dendritic Plateau Potentials and how the brain rewires itself.",
+        "relatable": "Connects to the universal human experience of trying to learn a new skill or 'getting' a concept instantly.",
+        "emotion": "surprise",
+        "format": "Animated 2-D explainer with sound effects",
+        "hook": "Your brain can actually rewire itself in a single flash—here's the science of how you learn instantly.",
+        "scores": {
+          "youtube": 8,
+          "tiktok": 8,
+          "instagram": 7
+        },
+        "why": "Psychology and human biology are high-retention topics that encourage viewers to save the video for later.",
+        "hashtags": {
+          "youtube": [
+            "#Psychology",
+            "#Brain",
+            "#Learning"
+          ],
+          "tiktok": [
+            "#BrainPower",
+            "#PsychologyFacts",
+            "#StudyTips"
+          ],
+          "instagram": [
+            "#Neuroscience",
+            "#Mindset",
+            "#HumanBody"
           ]
         }
       }
     ],
     "formats": [
-      "Side-by-side visual comparison",
-      "Narrated infographic with kinetic typography",
-      "Myth-busting experiment animation",
-      "Quick Fact Countdown",
-      "“What if?” scenario with fast-draw illustrations"
+      "Fast-paced kinetic-typography narration",
+      "Animated 2-D explainer with sound effects",
+      "Split-screen before-after visual comparison",
+      "Quick-cut montage of real footage + on-screen facts",
+      "Voice-over with stock video clips and simple graphics"
     ],
     "hook_styles": [
-      "The 'News-to-Science' Bridge (Everyone is talking about X; here is the real science)",
-      "The 'Immediate Relatability' Hook (Ever wondered why your [daily object] does X?)",
-      "The 'High-Stakes Versus' (X vs Y: Which one wins?)",
-      "The 'Hidden Mechanism' (The secret physics behind the thing in your hand)"
+      "The 'Everyone is talking about X' hook",
+      "The 'What if I told you' curiosity hook",
+      "The 'Apple/NASA just warned' authority hook",
+      "The 'Ever wonder why' relatability hook"
     ],
     "platform_notes": {
-      "youtube": "Focus on high-quality visual assets and search-friendly topics like SpaceX and Physics to trigger the algorithm.",
-      "tiktok": "Prioritize high-tension hooks and rapid-fire information delivery to maximize watch time and loopability.",
-      "instagram": "Lean into high-aesthetic visuals and 'mind-blowing' facts that are highly shareable to Stories."
+      "youtube": "Focus on high-quality visual storytelling and 'wonder' to capture the search-driven audience.",
+      "tiktok": "Prioritize fast pacing, trending tech topics, and 'life hack' style tension to trigger the algorithm.",
+      "instagram": "Lean into high-aesthetic, beautiful visuals (space, nature, light) to encourage shares and saves."
     },
     "youtube_top": [
       {
-        "title": "The Christmas Moon Is Tricking You! 🌕 #space #moon #christmas",
-        "views": 3031017,
-        "views_per_day": 3410861,
-        "likes": 0,
-        "comments": 30726,
-        "channel": "Starlapse Void"
+        "title": "This Calculator Slides Up to Reveal a Smartphone 📱🧮",
+        "views": 5285992,
+        "views_per_day": 1420397,
+        "likes": 33772,
+        "comments": 343,
+        "channel": "History Seeker"
       },
       {
         "title": "400°C की भट्टी में उबलता Crude Oil आग क्यों नहीं पकड़ता? 😱 #shorts #shortsfeed",
-        "views": 7632549,
-        "views_per_day": 1298604,
-        "likes": 238826,
-        "comments": 467,
+        "views": 9354268,
+        "views_per_day": 1362296,
+        "likes": 281374,
+        "comments": 547,
         "channel": "ADZEN"
       },
       {
+        "title": "🌕 Don't Miss The Rare Supermoon On December 23 😱",
+        "views": 2908783,
+        "views_per_day": 1291499,
+        "likes": 0,
+        "comments": 224,
+        "channel": "Sahan Explains"
+      },
+      {
+        "title": "Parents Design a Smart Luxury Bedroom for Their Two Daughters || 3D Animation || #shorts",
+        "views": 2197441,
+        "views_per_day": 1166290,
+        "likes": 0,
+        "comments": 298,
+        "channel": "Historical Grade"
+      },
+      {
         "title": "Why He Nailed Firewood To The Bottom Of A Space Capsule",
-        "views": 3469530,
-        "views_per_day": 1202643,
-        "likes": 45283,
-        "comments": 244,
+        "views": 4196513,
+        "views_per_day": 1083260,
+        "likes": 54048,
+        "comments": 270,
         "channel": "InsanityInteractions"
       },
       {
         "title": "Salt + Lemon + Chilli Paper Burning Experiment 🌶️😱🔥#shorts #experiment #science #viral",
-        "views": 1985000,
-        "views_per_day": 849449,
-        "likes": 13023,
-        "comments": 114,
+        "views": 3359390,
+        "views_per_day": 1010084,
+        "likes": 23286,
+        "comments": 207,
         "channel": "Rahul Experiment Lab 0.1"
       },
       {
-        "title": "What If You Combined All the Gold on Earth? 🪙😳 #facts #shorts",
-        "views": 1700106,
-        "views_per_day": 760626,
-        "likes": 0,
-        "comments": 19,
-        "channel": "The Lake facto"
+        "title": "How to Design a Blue Whale Bigger Than a Dinosaur #Shorts",
+        "views": 1567659,
+        "views_per_day": 845586,
+        "likes": 9387,
+        "comments": 48,
+        "channel": "nature engineering "
       },
       {
-        "title": "3 Unique & Useful Stationery Items You Didn't Know Existed! | TIRLA ACADEMY",
-        "views": 2070868,
-        "views_per_day": 533951,
-        "likes": 7419,
-        "comments": 12,
-        "channel": "TIRLA ACADEMY"
-      },
-      {
-        "title": "Why Do Fighter Jets Use Full Power During Landing? 😱✈️ | Amazing Facts#shorts",
-        "views": 1138300,
-        "views_per_day": 509588,
+        "title": "This Christmas Supermoon Is Breaking 3 Records! 🌕",
+        "views": 2346772,
+        "views_per_day": 821601,
         "likes": 0,
-        "comments": 4,
-        "channel": "FactvibesSeven"
-      },
-      {
-        "title": "#core",
-        "views": 1236967,
-        "views_per_day": 452961,
-        "likes": 0,
-        "comments": 6,
-        "channel": "NOYON Fact-s !! "
+        "comments": 1772,
+        "channel": "Beyond Omniverse"
       }
     ],
     "tiktok": {
       "platform": "TikTok",
       "topics": [
         {
-          "topic": "The Hidden Glow of Deer",
-          "why": "Highly visual and surprising biological fact that fits the 'animals' and 'science' niche perfectly for a faceless channel.",
-          "evidence": "University of Georgia researcher found 6 parts of white-tailed deer glow under ultraviolet light, especially hind leg glands (science_news_today)"
+          "topic": "The Resurrection of Voyager 1",
+          "why": "A fascinating story of space technology overcoming age and distance through a 45-year-old fix.",
+          "evidence": "Voyager 1 is sending science data again, thanks to a 45-year-old fix (science_news_today)"
         },
         {
-          "topic": "SpaceX's Double Starship Catch",
-          "why": "A massive engineering milestone in space exploration that provides great 'how it works' explanation potential.",
-          "evidence": "SpaceX scored its first double catch of Starship for full rocket reusability (news_headlines_today)"
+          "topic": "Mars' Longest-Serving Resident",
+          "why": "An exploration of the incredible engineering and longevity of the Curiosity rover on the Red Planet.",
+          "evidence": "NASA's Curiosity rover is now the longest-serving rover on Mars (science_news_today)"
         },
         {
-          "topic": "Living Fish Lasers",
-          "why": "A 'mind-blowing' science fact that blends biology and technology, ideal for high-retention hooks.",
-          "evidence": "Fluorescent dye turns fish cells into biocompatible lasers (science_news_today)"
+          "topic": "The Christmas Tree Star Cluster",
+          "why": "Visual and scientific wonder regarding X-ray star clusters that look like holiday decorations.",
+          "evidence": "APOD: 2026 December 24 - A Christmas Tree Star Cluster in X-Rays (science_news_today)"
         },
         {
-          "topic": "The 25-Year Journey of Odyssey",
-          "why": "A poignant story about the longevity of human invention and the exploration of Mars.",
-          "evidence": "Odyssey beams back final Mars images after 25-year mission ends (science_news_today)"
+          "topic": "Lost Birds of the Dinosaur Age",
+          "why": "Surprising biological history about a lost lineage of ground birds discovered through fossils.",
+          "evidence": "Fossils Reveal Lost Line of Ground Birds from the Age of Dinosaurs (science_news_today)"
         },
         {
-          "topic": "The Mystery of Uncontacted Tribes",
-          "why": "Fits the 'history' and 'anthropology' angle, sparking curiosity about isolated human societies.",
-          "evidence": "uncontacted tribe amazon (google_trends_today)"
+          "topic": "The Secret to Rapid Learning",
+          "why": "Explaining the complex neuroscience of how the neocortex uses dendritic plateaus to learn quickly.",
+          "evidence": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex (science_news_today)"
         },
         {
-          "topic": "The 2026 Christmas Eve Supermoon",
-          "why": "Timely, seasonal content that explains the science of lunar orbits and visibility.",
-          "evidence": "Rise times for the Christmas Eve Supermoon... biggest, brightest full Moon of 2026 (science_news_today)"
+          "topic": "The Evolution of AI Voices",
+          "why": "A look at the technological leap as AI moves into a highly sophisticated 'voice era'.",
+          "evidence": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users (technology_news_today)"
         },
         {
-          "topic": "NASA's Celestial Art",
-          "why": "Visually stunning content that combines astronomy with a festive theme, making it highly shareable.",
-          "evidence": "NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars (science_news_today)"
+          "topic": "The Supermoon Phenomenon",
+          "why": "Explaining the science behind why the moon appears larger and brighter during specific cycles.",
+          "evidence": "Year’s closest supermoon rises tonight: What to know and how to see it (science_news_today)"
         },
         {
-          "topic": "The Legacy of Gene Kranz and Moon Bases",
-          "why": "Connects the history of the Apollo missions to the future of human habitation on the Moon.",
-          "evidence": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control (science_news_today)"
+          "topic": "The Cinematic Legacy of Clint Eastwood",
+          "why": "A historical look at one of the most enduring figures in film history and his massive filmography.",
+          "evidence": "Clint Eastwood (wikipedia_most_read_yesterday)"
         }
       ],
       "formats": [
-        "Visual Evidence Loop: Start with the surprising image (e.g., glowing deer) and loop back to the explanation.",
-        "The 'How it Works' Breakdown: Using stock footage to explain a complex feat like the SpaceX double catch.",
-        "Comparison Video: Comparing the 2026 Supermoon to a standard full moon.",
-        "Listicle: '3 Scientific Breakthroughs of 2026 You Missed'."
+        "Visual 'Did You Know' slideshows with high-quality space/nature imagery",
+        "Deep-dive storytelling with stock footage and dramatic background music",
+        "Fast-paced 'Science Fact of the Day' with text overlays",
+        "Comparison videos (e.g., Old Tech vs. New Tech)"
       ],
       "hooks": [
-        "You won't believe what happens when you put a deer under UV light...",
-        "SpaceX just did something that was thought to be impossible.",
-        "There are still people on Earth who have never seen another human from the outside world.",
-        "Scientists just turned a living fish into a laser, and here is why."
+        "They thought this mission was lost forever, but then...",
+        "Your brain is doing something incredible right now...",
+        "Scientists just found something hidden in the dinosaur era...",
+        "This is the oldest thing currently traveling through deep space...",
+        "Ever wonder why the moon looks different tonight?"
       ],
       "hashtags": [
+        "#spacefacts",
         "#sciencefacts",
-        "#spacetok",
-        "#naturelovers",
+        "#historytok",
         "#didyouknow",
-        "#mindblown",
-        "#educational",
-        "#astronomy"
+        "#astronomy",
+        "#naturelovers",
+        "#techhistory",
+        "#mindblowingfacts"
       ],
-      "notes": "Since it is December 23rd, prioritize the Supermoon and NASA star-art topics for immediate seasonal virality. Use high-contrast visuals for the UV deer and fish laser topics to stop the scroll.",
+      "notes": "There is a strong seasonal trend toward 'Year in Review' content (e.g., '26 Coolest Scientific Achievements'). Using the Christmas Eve/Winter theme for space and science content will likely increase engagement due to the current date.",
       "researched_with": "today's real trend data"
     }
   },
@@ -2000,10 +1984,319 @@
       },
       "ep": null,
       "date": "2026-12-23T09:19"
+    },
+    "tiktok": {
+      "idea": {
+        "topic": "Dendritic Plateau Potentials",
+        "trend": "The Secret to Rapid Learning",
+        "hook_text": "Your brain rewires itself instantly",
+        "sentences": [
+          {
+            "text": "Your brain can rewire itself in a flash, thanks to rapid neural mechanisms.",
+            "shots": [
+              {
+                "words": "Your brain",
+                "scene": "A translucent human head showing a glowing neural network of electric blue veins",
+                "camera": "close-up",
+                "fx": [
+                  "sparks"
+                ]
+              },
+              {
+                "words": "rewire itself in a flash",
+                "scene": "Two neural synapses snapping together with a bright white burst of energy",
+                "camera": "macro",
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ],
+            "visual": "neural network firing"
+          },
+          {
+            "text": "Soon you'll learn about a cellular event that helps the brain strengthen connections quickly.",
+            "shots": [
+              {
+                "words": "cellular event",
+                "scene": "A microscopic view of a single neuron with a glowing golden core",
+                "camera": "macro",
+                "fx": []
+              },
+              {
+                "words": "strengthen connections quickly",
+                "scene": "A person's hands suddenly mastering a complex puzzle with speed",
+                "camera": "medium",
+                "fx": []
+              }
+            ],
+            "visual": "learning fast"
+          },
+          {
+            "text": "Most of the time, neurons talk by brief electrical spikes called action potentials.",
+            "shots": [
+              {
+                "words": "Most of the time",
+                "scene": "A wide shot of a vast forest of neurons in a dark void",
+                "camera": "extreme wide",
+                "fx": [
+                  "dust"
+                ]
+              },
+              {
+                "words": "brief electrical spikes",
+                "scene": "Small, isolated blue sparks jumping between nerve endings",
+                "camera": "close-up",
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ],
+            "visual": "brain activity"
+          },
+          {
+            "text": "These spikes underlie everyday learning, like memorizing a phone number or a grocery list.",
+            "shots": [
+              {
+                "words": "slow process",
+                "scene": "A drop of water falling slowly into a still pool",
+                "camera": "close-up",
+                "fx": []
+              },
+              {
+                "words": "memorize a phone number",
+                "scene": "A person staring intensely at a floating holographic string of digits",
+                "camera": "medium",
+                "fx": []
+              }
+            ],
+            "visual": "slow motion water"
+          },
+          {
+            "text": "Researchers have identified a phenomenon called a dendritic plateau potential that can boost signal integration.",
+            "shots": [
+              {
+                "words": "different mechanism",
+                "scene": "A sudden shift in color from blue to a deep, vibrating purple in the brain",
+                "camera": "wide",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "dendritic plateau potential",
+                "scene": "A wave of golden light flooding an entire branch of a neuron",
+                "camera": "macro",
+                "fx": []
+              }
+            ],
+            "visual": "glowing neuron"
+          },
+          {
+            "text": "Instead of a brief spike, a plateau potential creates a prolonged depolarization that lasts tens to hundreds of milliseconds.",
+            "shots": [
+              {
+                "words": "like a floodgate opening",
+                "scene": "A massive concrete dam bursting open with a wall of glowing liquid light",
+                "camera": "wide",
+                "fx": [
+                  "storm"
+                ]
+              },
+              {
+                "words": "saturating the neuron in electricity",
+                "scene": "A single cell being completely engulfed in a bright golden aura",
+                "camera": "close-up",
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ],
+            "visual": "dam breaking"
+          },
+          {
+            "text": "During this window, active synapses can undergo stronger plasticity, sometimes within seconds.",
+            "shots": [
+              {
+                "words": "surge allows the brain",
+                "scene": "A lightning bolt striking a metallic structure",
+                "camera": "wide",
+                "fx": [
+                  "sparks"
+                ]
+              },
+              {
+                "words": "forge a permanent connection in seconds",
+                "scene": "Two glowing neural fibers fusing together like molten glass",
+                "camera": "macro",
+                "fx": []
+              }
+            ],
+            "visual": "molten glass fusing"
+          },
+          {
+            "text": "That may explain why some concepts seem to ‘click’ suddenly after focused practice.",
+            "shots": [
+              {
+                "words": "neuroscience behind those moments",
+                "scene": "An extreme close-up of a human eye dilating",
+                "camera": "extreme close-up",
+                "fx": []
+              },
+              {
+                "words": "concept suddenly just clicks",
+                "scene": "A complex 3D geometric puzzle assembling itself instantly",
+                "camera": "medium",
+                "fx": []
+              }
+            ],
+            "visual": "eye pupil dilating"
+          },
+          {
+            "text": "The twist is that this state doesn’t happen randomly.",
+            "shots": [
+              {
+                "words": "But the real twist",
+                "scene": "A camera spinning rapidly around a glowing brain",
+                "camera": "wide",
+                "fx": [
+                  "flicker"
+                ]
+              },
+              {
+                "words": "doesn't happen by accident",
+                "scene": "A hand adjusting a dial on a futuristic metallic machine",
+                "camera": "close-up",
+                "fx": []
+              }
+            ],
+            "visual": "spinning camera"
+          },
+          {
+            "text": "The neocortex needs a certain level of attention and arousal for plateau potentials to emerge.",
+            "shots": [
+              {
+                "words": "Your neocortex requires",
+                "scene": "A cross-section of the human brain with the outer layer glowing red",
+                "camera": "medium",
+                "fx": []
+              },
+              {
+                "words": "specific level of arousal and attention",
+                "scene": "A person in deep focus, sweat on their brow, eyes locked on a target",
+                "camera": "close-up",
+                "fx": []
+              }
+            ],
+            "visual": "focused person"
+          },
+          {
+            "text": "When attention wanes, the conditions for these events are less likely, slowing learning.",
+            "shots": [
+              {
+                "words": "If you are bored or distracted",
+                "scene": "A person leaning their head on a hand, looking at a grey wall",
+                "camera": "medium",
+                "fx": [
+                  "dust"
+                ]
+              },
+              {
+                "words": "floodgates stay closed",
+                "scene": "A heavy iron gate slamming shut in a dark tunnel",
+                "camera": "low angle",
+                "fx": []
+              }
+            ],
+            "visual": "iron gate closing"
+          },
+          {
+            "text": "In moments of deep focus, the brain can enter a high‑plasticity mode.",
+            "shots": [
+              {
+                "words": "when you hit that state of intense flow",
+                "scene": "A swimmer gliding through a tunnel of liquid light",
+                "camera": "wide",
+                "fx": []
+              },
+              {
+                "words": "your brain enters a high-plasticity mode",
+                "scene": "The brain's neural pathways shifting and rearranging like a Rubik's cube",
+                "camera": "medium",
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ],
+            "visual": "swimming in light"
+          },
+          {
+            "text": "At the cellular level, dendrites can grow new branches or strengthen existing ones in real time.",
+            "shots": [
+              {
+                "words": "physical anatomy is literally changing",
+                "scene": "A microscopic view of a neuron growing a new branch like a time-lapse plant",
+                "camera": "macro",
+                "fx": []
+              },
+              {
+                "words": "accommodate new information in real time",
+                "scene": "A stream of binary golden particles flowing into the neuron",
+                "camera": "close-up",
+                "fx": [
+                  "stars"
+                ]
+              }
+            ],
+            "visual": "plant growing timelapse"
+          },
+          {
+            "text": "So the gap between not knowing and mastering can sometimes be shorter than we expect.",
+            "shots": [
+              {
+                "words": "gap between not knowing",
+                "scene": "A"
+              }
+            ]
+          }
+        ],
+        "title": "How to learn instantly: The science of brain plasticity",
+        "caption": "Why some things just 'click' in your brain. This is the science of rapid learning and dendritic plateau potentials. Have you ever had a sudden 'aha!' moment?",
+        "hashtags": [
+          "#neuroscience",
+          "#learninghacks",
+          "#brainpower",
+          "#psychologyfacts"
+        ],
+        "platform_hashtags": {
+          "tiktok": [
+            "#rapidlearning",
+            "#brainplasticity",
+            "#learnontiktok",
+            "#sciencetok",
+            "#psychology"
+          ],
+          "youtube": [
+            "#Neuroscience",
+            "#RapidLearning"
+          ],
+          "instagram": [
+            "#BrainHealth",
+            "#CognitiveScience",
+            "#MindsetMatters",
+            "#LearningStrategies",
+            "#Neuroplasticity"
+          ],
+          "facebook": [
+            "#Science",
+            "#Education"
+          ]
+        }
+      },
+      "date": "2026-12-24T09:19"
     }
   },
   "laptop_job": {
-    "date": "2026-12-23T09:19",
+    "date": "2026-12-24T09:19",
     "width": 544,
     "height": 960,
     "videos": [
@@ -2133,184 +2426,247 @@
         "name": "tiktok",
         "shots": [
           {
-            "key": "71276306dfb411",
-            "words": "Six parts of a deer glow under UV light",
-            "picture": "A close-up of a deer's leg in a dark forest, suddenly illuminated by a purple UV light, making the skin glow bright neon blue. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A close-up of a deer's leg in a dark forest, suddenly illuminated by a purple UV light, making the skin glow bright neon blue. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
+            "key": "867e3076982ef8",
+            "words": "Your brain",
+            "picture": "A translucent human head showing a glowing neural network of electric blue veins. close-up shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A translucent human head showing a glowing neural network of electric blue veins. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 37,
             "seed": 4100,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A close-up of a deer's leg in a dark forest, suddenly illuminated by a purple UV light, making the skin glow bright neon blue. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A translucent human head showing a glowing neural network of electric blue veins. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "eb833f6726fb9b",
-            "words": "By the end of this, you'll know why nature hid this neon secret",
-            "picture": "A wide shot of a dark, misty forest where several mysterious neon blue spots are pulsing between the trees. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A wide shot of a dark, misty forest where several mysterious neon blue spots are pulsing between the trees. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "key": "713fed5cbaaf1a",
+            "words": "rewire itself in a flash",
+            "picture": "Two neural synapses snapping together with a bright white burst of energy. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Two neural synapses snapping together with a bright white burst of energy. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4101,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A wide shot of a dark, misty forest where several mysterious neon blue spots are pulsing between the trees. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Two neural synapses snapping together with a bright white burst of energy. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "cbbf4e41e642c4",
-            "words": "For decades, we saw white-tailed deer as simple brown animals",
-            "picture": "A peaceful deer standing in a sun-drenched green meadow during the day. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A peaceful deer standing in a sun-drenched green meadow during the day. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4102,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A peaceful deer standing in a sun-drenched green meadow during the day. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "5ebc325502e636",
-            "words": "But when researchers at the University of Georgia hit them with ultraviolet light",
-            "picture": "A scientist's hand holding a professional UV flashlight in the dark, beaming a purple light forward. close-up shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A scientist's hand holding a professional UV flashlight in the dark, beaming a purple light forward. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4103,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A scientist's hand holding a professional UV flashlight in the dark, beaming a purple light forward. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "f74a1165230f7c",
-            "words": "the forest changed",
-            "picture": "The purple light hitting a deer's fur, causing vibrant neon patterns to emerge instantly. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. The purple light hitting a deer's fur, causing vibrant neon patterns to emerge instantly. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "key": "8696ec3c281d51",
+            "words": "cellular event",
+            "picture": "A microscopic view of a single neuron with a glowing golden core. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A microscopic view of a single neuron with a glowing golden core. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 37,
+            "seed": 4102,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A microscopic view of a single neuron with a glowing golden core. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "118ef089c773e4",
+            "words": "strengthen connections quickly",
+            "picture": "A person's hands suddenly mastering a complex puzzle with speed. medium shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person's hands suddenly mastering a complex puzzle with speed. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 37,
+            "seed": 4103,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person's hands suddenly mastering a complex puzzle with speed. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "d915fbd9bb1acc",
+            "words": "Most of the time",
+            "picture": "A wide shot of a vast forest of neurons in a dark void. extreme wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A wide shot of a vast forest of neurons in a dark void. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: sweeping aerial fly-through. Smooth and cinematic, no text.",
+            "frames": 41,
             "seed": 4104,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. The purple light hitting a deer's fur, causing vibrant neon patterns to emerge instantly. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A wide shot of a vast forest of neurons in a dark void. An empty place with no people or animals unless the scene names them. Camera: sweeping aerial fly-through. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "36018168c1ae64",
-            "words": "Their hind leg glands started emitting a haunting, bright glow",
-            "picture": "Extreme close-up of the specific glands on a deer's ankle glowing with an intense, electric blue light. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Extreme close-up of the specific glands on a deer's ankle glowing with an intense, electric blue light. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
+            "key": "4983ae36f03b11",
+            "words": "brief electrical spikes",
+            "picture": "Small, isolated blue sparks jumping between nerve endings. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Small, isolated blue sparks jumping between nerve endings. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 37,
             "seed": 4105,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Extreme close-up of the specific glands on a deer's ankle glowing with an intense, electric blue light. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Small, isolated blue sparks jumping between nerve endings. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "c214b1dab87970",
-            "words": "It wasn't just the legs; their eyes",
-            "picture": "A macro shot of a deer's eye reflecting a neon purple and blue glow. macro shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A macro shot of a deer's eye reflecting a neon purple and blue glow. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
+            "key": "bccc7dd4872f51",
+            "words": "slow process",
+            "picture": "A drop of water falling slowly into a still pool. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A drop of water falling slowly into a still pool. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 37,
             "seed": 4106,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A macro shot of a deer's eye reflecting a neon purple and blue glow. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A drop of water falling slowly into a still pool. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "16a362212884f8",
-            "words": "and ears glowed too",
-            "picture": "A close-up of a deer's ear glowing vibrantly under a UV lamp. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A close-up of a deer's ear glowing vibrantly under a UV lamp. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "key": "1e8b18d991a9a3",
+            "words": "memorize a phone number",
+            "picture": "A person staring intensely at a floating holographic string of digits. medium shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person staring intensely at a floating holographic string of digits. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4107,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A close-up of a deer's ear glowing vibrantly under a UV lamp. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person staring intensely at a floating holographic string of digits. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "2b6d89e5b64921",
-            "words": "This isn't like a glow-stick; it's biological fluorescence",
-            "picture": "A 3D abstract representation of protein molecules shifting colors from purple to blue. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A 3D abstract representation of protein molecules shifting colors from purple to blue. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
+            "key": "e0946285aa349f",
+            "words": "different mechanism",
+            "picture": "A sudden shift in color from blue to a deep, vibrating purple in the brain. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A sudden shift in color from blue to a deep, vibrating purple in the brain. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "frames": 37,
             "seed": 4108,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A 3D abstract representation of protein molecules shifting colors from purple to blue. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A sudden shift in color from blue to a deep, vibrating purple in the brain. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "b6765b9149eb52",
-            "words": "The animal's skin absorbs invisible light",
-            "picture": "Animated invisible purple waves hitting a surface of fur. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Animated invisible purple waves hitting a surface of fur. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 41,
+            "key": "f8181960b62469",
+            "words": "dendritic plateau potential",
+            "picture": "A wave of golden light flooding an entire branch of a neuron. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A wave of golden light flooding an entire branch of a neuron. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 37,
             "seed": 4109,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Animated invisible purple waves hitting a surface of fur. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A wave of golden light flooding an entire branch of a neuron. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "0ceae78d158864",
-            "words": "and spits it back out as a visible color",
-            "picture": "The same fur suddenly erupting into a bright, visible blue light. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. The same fur suddenly erupting into a bright, visible blue light. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "key": "a881fe61219517",
+            "words": "like a floodgate opening",
+            "picture": "A massive concrete dam bursting open with a wall of glowing liquid light. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A massive concrete dam bursting open with a wall of glowing liquid light. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4110,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. The same fur suddenly erupting into a bright, visible blue light. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A massive concrete dam bursting open with a wall of glowing liquid light. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "c4e11632b78812",
-            "words": "Here is the twist: the deer themselves can't even see it",
-            "picture": "A deer looking around a dark forest with a confused expression, unaware of its own glow. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A deer looking around a dark forest with a confused expression, unaware of its own glow. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "key": "b6fe260243da2e",
+            "words": "saturating the neuron in electricity",
+            "picture": "A single cell being completely engulfed in a bright golden aura. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A single cell being completely engulfed in a bright golden aura. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4111,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A deer looking around a dark forest with a confused expression, unaware of its own glow. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A single cell being completely engulfed in a bright golden aura. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "aed53ee02404cc",
-            "words": "They are walking neon signs in a spectrum they are completely blind to",
-            "picture": "A wide shot of a deer walking through the dark, its entire silhouette outlined in pulsing neon blue. wide shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A wide shot of a deer walking through the dark, its entire silhouette outlined in pulsing neon blue. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "key": "b1f06f4c061165",
+            "words": "surge allows the brain",
+            "picture": "A lightning bolt striking a metallic structure. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A lightning bolt striking a metallic structure. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4112,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A wide shot of a deer walking through the dark, its entire silhouette outlined in pulsing neon blue. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A lightning bolt striking a metallic structure. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "28c60d6f007217",
-            "words": "So why would evolution create a signal that the sender can't perceive?",
-            "picture": "An owl perched on a branch, looking down at a glowing deer with intense focus. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. An owl perched on a branch, looking down at a glowing deer with intense focus. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "key": "095523e6e53454",
+            "words": "forge a permanent connection in seconds",
+            "picture": "Two glowing neural fibers fusing together like molten glass. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Two glowing neural fibers fusing together like molten glass. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4113,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. An owl perched on a branch, looking down at a glowing deer with intense focus. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Two glowing neural fibers fusing together like molten glass. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "73c46cfd6a28b1",
-            "words": "Scientists suspect it's a secret language for predators or other species",
-            "picture": "Two glowing deer facing each other in the dark, their neon markings flashing. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Two glowing deer facing each other in the dark, their neon markings flashing. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "key": "3a5e0421d351a6",
+            "words": "neuroscience behind those moments",
+            "picture": "An extreme close-up of a human eye dilating. extreme close-up shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. An extreme close-up of a human eye dilating. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4114,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Two glowing deer facing each other in the dark, their neon markings flashing. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. An extreme close-up of a human eye dilating. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "2316c888e41fc4",
-            "words": "Or perhaps it's a leftover biological glitch from a distant ancestor",
-            "picture": "A prehistoric, strange-looking ungulate animal in a primeval forest. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A prehistoric, strange-looking ungulate animal in a primeval forest. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "key": "b16faeed0d5de9",
+            "words": "concept suddenly just clicks",
+            "picture": "A complex 3D geometric puzzle assembling itself instantly. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A complex 3D geometric puzzle assembling itself instantly. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4115,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A prehistoric, strange-looking ungulate animal in a primeval forest. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A complex 3D geometric puzzle assembling itself instantly. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "28d6d4adf98f47",
-            "words": "It means the world you see is only a tiny fraction of the actual reality",
-            "picture": "A human eye looking through a crystal prism that splits white light into a rainbow. close-up shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A human eye looking through a crystal prism that splits white light into a rainbow. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "key": "830bae520b9405",
+            "words": "But the real twist",
+            "picture": "A camera spinning rapidly around a glowing brain. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A camera spinning rapidly around a glowing brain. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4116,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A human eye looking through a crystal prism that splits white light into a rainbow. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A camera spinning rapidly around a glowing brain. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "cbecde8555b17d",
-            "words": "Every time you walk through the woods, there are invisible signals flashing all around you",
-            "picture": "First-person perspective walking through a forest, where neon shapes suddenly flash in and out of existence. wide shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. First-person perspective walking through a forest, where neon shapes suddenly flash in and out of existence. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "key": "49b09f155a009c",
+            "words": "doesn't happen by accident",
+            "picture": "A hand adjusting a dial on a futuristic metallic machine. close-up shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A hand adjusting a dial on a futuristic metallic machine. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4117,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. First-person perspective walking through a forest, where neon shapes suddenly flash in and out of existence. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A hand adjusting a dial on a futuristic metallic machine. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "9fc9b3b33ab2cc",
-            "words": "Next time you see a deer, imagine it pulsing with neon light",
-            "picture": "A side-by-side view of : on the left, a normal deer in the sun; on the right, the same deer glowing neon in the dark. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A split screen: on the left, a normal deer in the sun; on the right, the same deer glowing neon in the dark. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 41,
+            "key": "5dba5753a9e36d",
+            "words": "Your neocortex requires",
+            "picture": "A cross-section of the human brain with the outer layer glowing red. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A cross-section of the human brain with the outer layer glowing red. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 37,
             "seed": 4118,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A split screen: on the left, a normal deer in the sun; on the right, the same deer glowing neon in the dark. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A cross-section of the human brain with the outer layer glowing red. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "bb54fa281b25e7",
-            "words": "If animals have hidden colors, what else about the human body are we blind to?",
-            "picture": "A close-up of a human hand under a UV light, revealing subtle, glowing patterns on the skin. macro shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A close-up of a human hand under a UV light, revealing subtle, glowing patterns on the skin. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "key": "7e0722cc168c7a",
+            "words": "specific level of arousal and attention",
+            "picture": "A person in deep focus, sweat on their brow, eyes locked on a target. close-up shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person in deep focus, sweat on their brow, eyes locked on a target. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4119,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A close-up of a human hand under a UV light, revealing subtle, glowing patterns on the skin. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person in deep focus, sweat on their brow, eyes locked on a target. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "31e9f73376dc43",
+            "words": "If you are bored or distracted",
+            "picture": "A person leaning their head on a hand, looking at a grey wall. medium shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person leaning their head on a hand, looking at a grey wall. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4120,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person leaning their head on a hand, looking at a grey wall. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "6f3ad69eeb0e0d",
+            "words": "floodgates stay closed",
+            "picture": "A heavy iron gate slamming shut in a dark tunnel. low angle shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A heavy iron gate slamming shut in a dark tunnel. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow upward tilt. Smooth and cinematic, no text.",
+            "frames": 37,
+            "seed": 4121,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A heavy iron gate slamming shut in a dark tunnel. An empty place with no people or animals unless the scene names them. Camera: slow upward tilt. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "8da14a1195650b",
+            "words": "when you hit that state of intense flow",
+            "picture": "A swimmer gliding through a tunnel of liquid light. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A swimmer gliding through a tunnel of liquid light. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4122,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A swimmer gliding through a tunnel of liquid light. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "d61f416a7e5c5a",
+            "words": "your brain enters a high-plasticity mode",
+            "picture": "The brains cube. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. The brain's neural pathways shifting and rearranging like a Rubik's cube. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4123,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. The brain's neural pathways shifting and rearranging like a Rubik's cube. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "81a2078ca5e7cd",
+            "words": "physical anatomy is literally changing",
+            "picture": "A microscopic view of a neuron growing a new branch like a time-lapse plant. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A microscopic view of a neuron growing a new branch like a time-lapse plant. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4124,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A microscopic view of a neuron growing a new branch like a time-lapse plant. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "1e734b95573c34",
+            "words": "accommodate new information in real time",
+            "picture": "A stream of binary golden particles flowing into the neuron. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A stream of binary golden particles flowing into the neuron. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4125,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A stream of binary golden particles flowing into the neuron. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+          },
+          {
+            "key": "6dcd4ce23d88e2",
+            "words": "gap between not knowing",
+            "picture": "A. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 41,
+            "seed": 4126,
+            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           }
         ]
       }
@@ -2327,8 +2683,8 @@
       },
       {
         "name": "tiktok",
-        "key": "531ccfc6f5ede2",
-        "text": "Six parts of a deer glow under UV light. By the end of this, you'll know why nature hid this neon secret in plain sight. For decades, we saw white-tailed deer as simple brown animals of the forest. But when researchers at the University of Georgia hit them with ultraviolet light, the forest changed. Their hind leg glands started emitting a haunting, bright glow. It wasn't just the legs; their eyes and ears glowed too. This isn't like a glow-stick; it's biological fluorescence. The animal's skin absorbs invisible light and spits it back out as a visible color. Here is the twist: the deer themselves can't even see it. They are walking neon signs in a spectrum they are completely blind to. So why would evolution create a signal that the sender can't perceive? Scientists suspect it's a secret language for predators or other species. Or perhaps it's a leftover biological glitch from a distant ancestor. It means the world you see is only a tiny fraction of the actual reality. Every time you walk through the woods, there are invisible signals flashing all around you. Next time you see a deer, imagine it pulsing with neon light. If animals have hidden colors, what else about the human body are we blind to?"
+        "key": "b9b34c379c4b63",
+        "text": "Your brain can rewire itself in a flash, thanks to rapid neural mechanisms. Soon you'll learn about a cellular event that helps the brain strengthen connections quickly. Most of the time, neurons talk by brief electrical spikes called action potentials. These spikes underlie everyday learning, like memorizing a phone number or a grocery list. Researchers have identified a phenomenon called a dendritic plateau potential that can boost signal integration. Instead of a brief spike, a plateau potential creates a prolonged depolarization that lasts tens to hundreds of milliseconds. During this window, active synapses can undergo stronger plasticity, sometimes within seconds. That may explain why some concepts seem to ‘click’ suddenly after focused practice. The twist is that this state doesn’t happen randomly. The neocortex needs a certain level of attention and arousal for plateau potentials to emerge. When attention wanes, the conditions for these events are less likely, slowing learning. In moments of deep focus, the brain can enter a high‑plasticity mode. At the cellular level, dendrites can grow new branches or strengthen existing ones in real time. So the gap between not knowing and mastering can sometimes be shorter than we expect."
       }
     ]
   },
