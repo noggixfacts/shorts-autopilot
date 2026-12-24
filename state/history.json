@@ -41,7 +41,8 @@
     "Christmas Eve Moon closest since 1787",
     "What if the Moon vanished tonight",
     "Glowing Deer",
-    "The coldest place in the universe is on Earth"
+    "The coldest place in the universe is on Earth",
+    "Point Nemo the loneliest place on Earth"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -1077,6 +1078,21 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-24T17:31",
+      "kind": "scratch",
+      "title": "Point Nemo: Where Your Nearest Neighbour Is an Astronaut",
+      "topic": "Point Nemo the loneliest place on Earth",
+      "file": "20261224-1723-point-nemo-the-loneliest-place-on-earth.mp4",
+      "results": {
+        "tiktok": "ok:6b2d56b817c09749fe0cb29f",
+        "youtube": "ok:6b2d56c361e424a9f8a927e5",
+        "instagram": "ok:6b2d56c6bc1a406ff0b1ad9c",
+        "facebook": "ok:6b2d56d161e424a9f8a928a3"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
     }
   ],
   "story": {
@@ -1119,53 +1135,57 @@
   },
   "held": [],
   "last_run": {
-    "time": "2026-12-24T09:50",
-    "mode": "plan",
+    "time": "2026-12-24T17:31",
+    "mode": "crafted",
     "dry_run": false,
     "errors": [],
     "report": [
-      "standalone (single): Tongue Taste Map Myth: How Your Taste Buds Really Work",
-      "tiktok: How to learn instantly: The science of brain plasticity",
-      "laptop job: 40 shots"
+      "Shorts Autopilot run 2026-12-24 17:30 UTC",
+      "• Point Nemo: Where Your Nearest Neighbour Is an Astronaut (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261224-1723-point-nemo-the-loneliest-place-on-earth.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.15"
+    ],
+    "insights": [
+      "facebook: 27 posts, reactions 64, comments 0, engagementRate 18.39, impressions 5650, reach 4980, shares 10, clicks 1",
+      "instagram: 32 posts, reactions 56, comments 2, engagementRate 116.88, views 4838, shares 3, saves 8, totalTimeWatched 1385.52, averageTimeWatched 371.33, reach 3945",
+      "tiktok: 44 posts, reactions 219, comments 5, engagementRate 139.51, views 20057, shares 17, reach 18484, totalTimeWatched 2363.79, averageTimeWatched 326.27",
+      "youtube: 28 posts, reactions 336, comments 18, engagementRate 66.34, views 13359",
+      "top: tiktok 6053 views - Ever wonder why years felt endless as a kid but disappear no",
+      "top: youtube 5205 views - The Christmas Eve Moon hasn't been this close to Earth on th",
+      "top: youtube 4650 views - The Christmas Eve supermoon is the closest full Moon since J",
+      "top: tiktok 3363 views - Hot liquid and disposable linings interact in ways science i",
+      "top: tiktok 2427 views - The Christmas Eve supermoon is the closest full Moon since J",
+      "NOT PUBLISHED: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
     ],
     "log": [
-      "[09:19:25] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:19:25] Reddit explainlikeimfive unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:19:25] Reddit NoStupidQuestions unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:19:25] Reddit popular unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:19:25] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30, news_headlines_today 20, science_news_today 15, technology_news_today 15, season_and_calendar 5",
-      "[09:20:39] Gemini daily quota used up on the first key; switching to the backup key",
-      "[09:21:52] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[09:21:52] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[09:24:45] AI answer from groq",
-      "[09:24:45] Trends on YouTube Shorts (today's real trend data): ['Supermoon breaking three records on December 23‑24', 'Voyager\\u202f1 starts sending science data again after a 45‑year‑old fix', 'Dendritic plateau potentials: how the brain learns instantly', 'NASA’s Christmas‑Eve spacewalk to repair the ISS cooling system', 'AI voice era: how ChatGPT, Anthropic and Meta are racing to dominate our ears', 'iPhone\\u202f20\\u202fPro: three rumored features that could change smartphones', 'Why power outages spike in winter – the science behind the blackout surge', 'Tonight’s Northern Lights forecast:",
-      "[09:24:45] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:26:50] AI answer from gemma",
-      "[09:26:50] Trends on TikTok (today's real trend data): ['The Resurrection of Voyager 1', \"Mars' Longest-Serving Resident\", 'The Christmas Tree Star Cluster', 'Lost Birds of the Dinosaur Age', 'The Secret to Rapid Learning', 'The Evolution of AI Voices', 'The Supermoon Phenomenon', 'The Cinematic Legacy of Clint Eastwood']",
-      "[09:26:50] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:29:20] AI answer from gemma",
-      "[09:29:20] Trends on Instagram Reels (today's real trend data): ['The 45-Year-Old Space Miracle', 'The Deep-Sea Resilience Experiment', 'The Marathon Rover', 'The Plasticity of the Human Brain', 'The Cosmic Christmas Tree', 'Lost Worlds: The Ground Birds', 'The Future of Space Security', 'The Supermoon Phenomenon']",
-      "[09:32:39] AI answer from gemma",
-      "[09:32:39] Cross-platform picks: The Science of Winter Power Outages (YT 8/TT 7/IG 6); The AI Voice Race (YT 9/TT 9/IG 8); The iPhone Screen Protector Warning (YT 9/TT 10/IG 8); The Physics of Winter Twilight (YT 7/TT 6/IG 9); Voyager 1's 45-Year Resurrection (YT 10/TT 7/IG 8); The 'Instant Learning' Superpower (YT 8/TT 8/IG 7)",
-      "[09:32:44] Writers' room: groq's TikTok draft unusable",
-      "[09:33:14] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[09:37:07] Writers' room: only gemma answered; using its TikTok",
-      "[09:40:01] AI answer from groq",
-      "[09:40:01] TikTok fact-check: reject ['Voyager 1 has not been silent for months; the recent communication issue lasted only a few weeks in 2022, not months.', 'The spacecraft was not \"woken up\" by engineers hunting through \"millions of digital patterns\" or fixing a broken memory chip; engineers simply sent a reset command to the flight computer.', 'The claim that engineers \"patched the software\" from billions of miles away is inaccurate; they performed a reset, not a software patch.', 'The description of a 22‑hour delay is slightly off; the one‑way light‑time delay for Voyager 1 is about 21‑22",
-      "[09:40:21] Writers' room: groq's TikTok draft unusable",
-      "[09:40:52] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[09:41:42] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
-      "[09:45:24] AI answer from openrouter",
-      "[09:49:58] AI answer from groq",
-      "[09:49:58] TikTok fact-check: fix ['Overstated claims that dendritic plateau potentials allow instant skill acquisition and permanent connections in seconds were removed or qualified.', 'Removed unverified statements about “floodgates” and “high‑plasticity mode” that implied guaranteed rapid learning.', 'Added accurate descriptions of dendritic plateau potentials as prolonged depolarizations lasting tens to hundreds of milliseconds that facilitate synaptic plasticity.', 'Qualified statements about attention, arousal, and flow states to reflect that they increase the likelihood of plateau poten",
-      "[09:49:58] Planned: standalone (single): Tongue Taste Map Myth: How Your Taste Buds Really Work; tiktok: How to learn instantly: The science of brain plasticity; laptop job: 40 shots",
-      "[09:49:59] Insights: 129 posts tracked; views by platform {'youtube': 13359.0, 'instagram': 4734.0, 'tiktok': 19250.0, 'facebook': 0}; YouTube {'subscribers': 41, 'views': 14737, 'videos': 26}",
-      "[09:49:59] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:49:59] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:49:59] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:49:59] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:50:01] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[09:50:01] YouTube: 2 of the 3 posts per 24 hours used or booked; next free slot 24 Dec 09:50 UTC"
+      "[17:23:30] Hand-written Short: Point Nemo: Where Your Nearest Neighbour Is an Astronaut (04-point-nemo)",
+      "[17:23:30] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[17:23:55] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:24:01] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[17:24:01] Gemini voice: word timings matched 96% of the script",
+      "[17:24:01] Voice pace evened: last quarter 3.0 -> 2.8 words/s (opening 2.7)",
+      "[17:24:02] Voice pauses tightened: 11 cut, 2.2s shorter",
+      "[17:24:53] Depth model loaded",
+      "[17:25:39] Standalone pictures: 11 drawn for 11 shots, animated",
+      "[17:26:37] Music: wonder (The script explores the poetic awe of space, geography, and oceanic isolation, perfectly aligning with the narrator's sense of wonder.)",
+      "[17:27:57] Speech check: 2.8 words/s (end 2.8), 2 missing, 0 extra words",
+      "[17:30:15] AI review: {'hook': 8, 'visual_match': 9, 'polish': 9, 'accuracy': 10} verdict=post problems=[]",
+      "[17:30:15] Quality check passed: Point Nemo: Where Your Nearest Neighbour Is an Astronaut",
+      "[17:30:31] Posting: Point Nemo: Where Your Nearest Neighbour Is an Astronaut",
+      "[17:30:31] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[17:30:42]   tiktok: posted (6b2d56b817c09749fe0cb29f)",
+      "[17:30:45]   youtube: posted (6b2d56c361e424a9f8a927e5)",
+      "[17:30:56]   instagram: posted (6b2d56c6bc1a406ff0b1ad9c)",
+      "[17:31:06]   facebook: posted (6b2d56d161e424a9f8a928a3)",
+      "[17:31:06] Shorts Autopilot run 2026-12-24 17:30 UTC\n• Point Nemo: Where Your Nearest Neighbour Is an Astronaut (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261224-1723-point-nemo-the-loneliest-place-on-earth.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.15",
+      "[17:31:08] Insights: 131 posts tracked; views by platform {'facebook': 0, 'youtube': 13359.0, 'instagram': 4838.0, 'tiktok': 20057.0}; YouTube {'subscribers': 41, 'views': 18316, 'videos': 26}",
+      "[17:31:08] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:31:08] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:31:08] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:31:08] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[17:31:10] YouTube: 3 of the 3 posts per 24 hours used or booked; next free slot 24 Dec 18:12 UTC"
     ]
   },
   "standalone_count": 17,
@@ -1517,7 +1537,7 @@
   "spend": {
     "date": "2026-12-24",
     "cf_neurons": 0,
-    "poll_usd": 0.104
+    "poll_usd": 0.148
   },
   "planned": {
     "episode": {
@@ -2700,10 +2720,11 @@
     "01-christmas-eve-supermoon",
     "01b-supermoon-1787",
     "02-moon-vanished",
-    "03-coldest-place"
+    "03-coldest-place",
+    "04-point-nemo"
   ],
   "long_used": [
     "01-experiments-that-broke-reality"
   ],
-  "crafted_last": "2026-12-24T01:51:28.531885"
+  "crafted_last": "2026-12-24T17:27:52.597543"
 }
