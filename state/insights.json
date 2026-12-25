@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:33Z",
+ "updated": "2026-12-25T18:21Z",
  "posts": [
   {
    "id": "6b2d8a58bc1a406ff0c3f597",
@@ -9,17 +9,17 @@
    "title": "Why some things just 'click' in your brain. This is the science of rapid learning and dend",
    "link": "https://www.instagram.com/reel/DhWIy7AMKb4/",
    "metrics": {
-    "reactions": 1,
+    "reactions": 2,
     "comments": 0,
-    "engagementRate": 4.04,
-    "views": 121,
+    "engagementRate": 4.81,
+    "views": 122,
     "shares": 0,
     "saves": 3,
-    "totalTimeWatched": 25.69,
-    "averageTimeWatched": 14.96,
-    "reach": 99
+    "totalTimeWatched": 28.41,
+    "averageTimeWatched": 16.39,
+    "reach": 104
    },
-   "updated": "2026-12-25T05:42"
+   "updated": "2026-12-25T11:02"
   },
   {
    "id": "6b2d8a4b9b795f9a8dc6e326",
@@ -32,13 +32,13 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0,
+    "views": 201,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
+    "totalTimeWatched": 24.2,
+    "averageTimeWatched": 6.76
    },
-   "updated": "2026-12-24T21:10"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b2d8a639b795f9a8dc6e6c1",
@@ -81,17 +81,17 @@
    "title": "Point Nemo is so remote that the closest people to you are often astronauts. Could you spe",
    "link": "https://www.instagram.com/reel/DhVvrRDBAke/",
    "metrics": {
-    "reactions": 2,
+    "reactions": 3,
     "comments": 0,
-    "engagementRate": 1.16,
-    "views": 216,
+    "engagementRate": 2.09,
+    "views": 237,
     "shares": 0,
-    "saves": 0,
-    "totalTimeWatched": 40.92,
-    "averageTimeWatched": 14.03,
-    "reach": 172
+    "saves": 1,
+    "totalTimeWatched": 44.61,
+    "averageTimeWatched": 13.8,
+    "reach": 191
    },
-   "updated": "2026-12-25T05:42"
+   "updated": "2026-12-25T11:02"
   },
   {
    "id": "6b2d56b817c09749fe0cb29f",
@@ -101,16 +101,16 @@
    "title": "Point Nemo is so remote that the closest people to you are often astronauts. Could you spe",
    "link": "https://tiktok.com/@noggix.facts/video/7722924300470177045",
    "metrics": {
-    "reactions": 0,
+    "reactions": 3,
     "comments": 0,
-    "engagementRate": 0,
-    "views": 0,
+    "engagementRate": 1.3,
+    "views": 231,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
+    "totalTimeWatched": 86.5,
+    "averageTimeWatched": 19.96
    },
-   "updated": "2026-12-24T17:30"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b2d56d161e424a9f8a928a3",
@@ -171,14 +171,14 @@
     "reactions": 23,
     "comments": 0,
     "engagementRate": 1.69,
-    "views": 2109,
+    "views": 2114,
     "shares": 1,
     "saves": 2,
-    "totalTimeWatched": 922.87,
+    "totalTimeWatched": 923.55,
     "averageTimeWatched": 35.7,
-    "reach": 1535
+    "reach": 1537
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "24": {
      "views": 2109,
@@ -200,14 +200,23 @@
    "metrics": {
     "reactions": 13,
     "comments": 0,
-    "engagementRate": 4.45,
-    "views": 292,
+    "engagementRate": 4.32,
+    "views": 301,
     "shares": 0,
     "reach": 0,
-    "totalTimeWatched": 79.25,
-    "averageTimeWatched": 15
+    "totalTimeWatched": 82.13,
+    "averageTimeWatched": 14.89
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48",
+   "by_age": {
+    "24": {
+     "views": 301,
+     "reactions": 13,
+     "comments": 0,
+     "shares": 0,
+     "averageTimeWatched": 14.89
+    }
+   }
   },
   {
    "id": "6b2c7c8219ced2050a862835",
@@ -237,14 +246,23 @@
    "metrics": {
     "reactions": 2,
     "comments": 0,
-    "engagementRate": 1.01,
-    "views": 199,
+    "engagementRate": 0.99,
+    "views": 203,
     "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 33.23,
-    "averageTimeWatched": 9.11
+    "reach": 103,
+    "totalTimeWatched": 33.33,
+    "averageTimeWatched": 8.97
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48",
+   "by_age": {
+    "24": {
+     "views": 203,
+     "reactions": 2,
+     "comments": 0,
+     "shares": 0,
+     "averageTimeWatched": 8.97
+    }
+   }
   },
   {
    "id": "6b2c36352880381f19127a5f",
@@ -264,7 +282,7 @@
     "averageTimeWatched": 7.74,
     "reach": 104
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "24": {
      "views": 112,
@@ -341,7 +359,7 @@
     "averageTimeWatched": 11.33,
     "reach": 134
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "24": {
      "views": 164,
@@ -366,11 +384,20 @@
     "engagementRate": 0,
     "views": 224,
     "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 49.05,
-    "averageTimeWatched": 11.73
+    "reach": 214,
+    "totalTimeWatched": 49.53,
+    "averageTimeWatched": 11.8
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48",
+   "by_age": {
+    "24": {
+     "views": 224,
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0,
+     "averageTimeWatched": 11.8
+    }
+   }
   },
   {
    "id": "6b2c09800dc2c75ea70e513c",
@@ -432,11 +459,11 @@
     "engagementRate": 1.01,
     "views": 199,
     "shares": 0,
-    "reach": 0,
+    "reach": 199,
     "totalTimeWatched": 45.78,
     "averageTimeWatched": 12.16
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "24": {
      "views": 199,
@@ -465,7 +492,7 @@
     "averageTimeWatched": 5.02,
     "reach": 101
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "24": {
      "views": 109,
@@ -542,7 +569,7 @@
     "averageTimeWatched": 13.01,
     "reach": 121
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "24": {
      "views": 148,
@@ -564,14 +591,14 @@
    "metrics": {
     "reactions": 10,
     "comments": 0,
-    "engagementRate": 4.42,
-    "views": 294,
+    "engagementRate": 4.28,
+    "views": 304,
     "shares": 3,
-    "reach": 0,
-    "totalTimeWatched": 53.42,
-    "averageTimeWatched": 9.89
+    "reach": 281,
+    "totalTimeWatched": 54.17,
+    "averageTimeWatched": 9.7
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "24": {
      "views": 294,
@@ -625,7 +652,7 @@
     "averageTimeWatched": 6.28,
     "reach": 99
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "24": {
      "views": 113,
@@ -675,11 +702,11 @@
     "engagementRate": 0.99,
     "views": 203,
     "shares": 0,
-    "reach": 192,
+    "reach": 203,
     "totalTimeWatched": 28.77,
     "averageTimeWatched": 7.35
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "24": {
      "views": 203,
@@ -720,16 +747,16 @@
    "title": "The Christmas Eve supermoon is the closest full Moon since January 2018. Look east just af",
    "link": "https://www.tiktok.com/@noggix.facts/video/7721948525361253653?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
    "metrics": {
-    "reactions": 45,
+    "reactions": 46,
     "comments": 1,
-    "engagementRate": 2.47,
-    "views": 2427,
+    "engagementRate": 2.49,
+    "views": 2445,
     "shares": 14,
-    "reach": 2251,
-    "totalTimeWatched": 448.68,
-    "averageTimeWatched": 10.49
+    "reach": 2379,
+    "totalTimeWatched": 452.15,
+    "averageTimeWatched": 10.47
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "24": {
      "views": 2374,
@@ -737,6 +764,13 @@
      "comments": 1,
      "shares": 14,
      "averageTimeWatched": 10.63
+    },
+    "72": {
+     "views": 2445,
+     "reactions": 46,
+     "comments": 1,
+     "shares": 14,
+     "averageTimeWatched": 10.47
     }
    }
   },
@@ -758,7 +792,7 @@
     "averageTimeWatched": 7.39,
     "reach": 36
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "24": {
      "views": 42,
@@ -863,16 +897,23 @@
     "reactions": 11,
     "comments": 0,
     "engagementRate": 0.18,
-    "views": 6053,
+    "views": 6056,
     "shares": 0,
     "reach": 5943,
-    "totalTimeWatched": 375.05,
+    "totalTimeWatched": 375.23,
     "averageTimeWatched": 3.44
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "24": {
      "views": 6052,
+     "reactions": 11,
+     "comments": 0,
+     "shares": 0,
+     "averageTimeWatched": 3.44
+    },
+    "72": {
+     "views": 6056,
      "reactions": 11,
      "comments": 0,
      "shares": 0,
@@ -898,7 +939,7 @@
     "averageTimeWatched": 5.72,
     "reach": 102
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "24": {
      "views": 120,
@@ -932,10 +973,10 @@
     "views": 3363,
     "shares": 0,
     "reach": 3311,
-    "totalTimeWatched": 199.83,
+    "totalTimeWatched": 199.88,
     "averageTimeWatched": 3.22
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "24": {
      "views": 3363,
@@ -943,6 +984,13 @@
      "comments": 0,
      "shares": 0,
      "averageTimeWatched": 3.23
+    },
+    "72": {
+     "views": 3363,
+     "reactions": 10,
+     "comments": 0,
+     "shares": 0,
+     "averageTimeWatched": 3.22
     }
    }
   },
@@ -1030,14 +1078,14 @@
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 1.11,
-    "views": 90,
+    "engagementRate": 1.1,
+    "views": 91,
     "shares": 0,
     "reach": 90,
-    "totalTimeWatched": 3.3,
-    "averageTimeWatched": 2.07
+    "totalTimeWatched": 3.32,
+    "averageTimeWatched": 2.05
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "72": {
      "views": 90,
@@ -1091,7 +1139,7 @@
     "averageTimeWatched": 3.76,
     "reach": 45
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "72": {
      "views": 48,
@@ -1251,7 +1299,7 @@
     "averageTimeWatched": 7.69,
     "reach": 82
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "72": {
      "views": 87,
@@ -1274,13 +1322,13 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 128,
+    "views": 130,
     "shares": 0,
-    "reach": 124,
-    "totalTimeWatched": 10.08,
-    "averageTimeWatched": 4.12
+    "reach": 125,
+    "totalTimeWatched": 10.1,
+    "averageTimeWatched": 4.07
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "72": {
      "views": 128,
@@ -1308,7 +1356,7 @@
     "totalTimeWatched": 51.18,
     "averageTimeWatched": 13.36
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "72": {
      "views": 200,
@@ -1337,7 +1385,7 @@
     "averageTimeWatched": 95.75,
     "reach": 114
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "72": {
      "views": 133,
@@ -1366,7 +1414,7 @@
     "totalTimeWatched": 33.07,
     "averageTimeWatched": 8.52
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "72": {
      "views": 201,
@@ -1446,7 +1494,7 @@
     "averageTimeWatched": 5.57,
     "reach": 21
    },
-   "updated": "2026-12-25T05:42"
+   "updated": "2026-12-25T11:02"
   },
   {
    "id": "6b25e4800f5247b3d5a64ead",
@@ -1465,7 +1513,7 @@
     "totalTimeWatched": 35.57,
     "averageTimeWatched": 8.86
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b25e48df769fff1151db8f8",
@@ -1485,7 +1533,7 @@
     "averageTimeWatched": 6.37,
     "reach": 108
    },
-   "updated": "2026-12-25T05:42"
+   "updated": "2026-12-25T11:02"
   },
   {
    "id": "6b25e46af769fff1151db001",
@@ -1504,7 +1552,7 @@
     "totalTimeWatched": 6.17,
     "averageTimeWatched": 3.46
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b25a68454df89886e6466a3",
@@ -1523,7 +1571,7 @@
     "totalTimeWatched": 27.55,
     "averageTimeWatched": 7.58
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b2502fc56e670e556ca2019",
@@ -1557,7 +1605,16 @@
     "totalTimeWatched": 8.55,
     "averageTimeWatched": 4.43
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48",
+   "by_age": {
+    "168": {
+     "views": 98,
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0,
+     "averageTimeWatched": 4.43
+    }
+   }
   },
   {
    "id": "6b2499f151188606e60a9eb2",
@@ -1577,7 +1634,7 @@
     "averageTimeWatched": 5.59,
     "reach": 55
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "168": {
      "views": 66,
@@ -1606,7 +1663,16 @@
     "totalTimeWatched": 16.38,
     "averageTimeWatched": 5.82
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48",
+   "by_age": {
+    "168": {
+     "views": 155,
+     "reactions": 1,
+     "comments": 0,
+     "shares": 0,
+     "averageTimeWatched": 5.82
+    }
+   }
   },
   {
    "id": "6b24504a4487d8c969fea3e3",
@@ -1626,7 +1692,7 @@
     "averageTimeWatched": 8.72,
     "reach": 229
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "168": {
      "views": 262,
@@ -1649,13 +1715,22 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 196,
+    "views": 199,
     "shares": 0,
     "reach": 195,
     "totalTimeWatched": 27.97,
     "averageTimeWatched": 7.88
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48",
+   "by_age": {
+    "168": {
+     "views": 199,
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0,
+     "averageTimeWatched": 7.88
+    }
+   }
   },
   {
    "id": "6b2765f7e61f4fa77bef62e5",
@@ -1715,13 +1790,13 @@
     "reactions": 3,
     "comments": 0,
     "engagementRate": 1.69,
-    "views": 177,
+    "views": 178,
     "shares": 0,
     "reach": 177,
     "totalTimeWatched": 35.37,
     "averageTimeWatched": 10.11
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "168": {
      "views": 177,
@@ -1750,7 +1825,7 @@
     "averageTimeWatched": 7.73,
     "reach": 112
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "168": {
      "views": 121,
@@ -1772,14 +1847,14 @@
    "metrics": {
     "reactions": 7,
     "comments": 0,
-    "engagementRate": 3.45,
-    "views": 203,
+    "engagementRate": 3.3,
+    "views": 212,
     "shares": 0,
-    "reach": 201,
+    "reach": 202,
     "totalTimeWatched": 44.6,
     "averageTimeWatched": 12.17
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "168": {
      "views": 203,
@@ -1833,7 +1908,7 @@
     "averageTimeWatched": 8.04,
     "reach": 13
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "168": {
      "views": 13,
@@ -1859,10 +1934,10 @@
     "views": 76,
     "shares": 0,
     "reach": 76,
-    "totalTimeWatched": 5.83,
-    "averageTimeWatched": 3.77
+    "totalTimeWatched": 4.67,
+    "averageTimeWatched": 2.98
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "168": {
      "views": 76,
@@ -1909,10 +1984,10 @@
     "views": 199,
     "shares": 0,
     "reach": 199,
-    "totalTimeWatched": 35.17,
-    "averageTimeWatched": 9.86
+    "totalTimeWatched": 32.98,
+    "averageTimeWatched": 9
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "168": {
      "views": 199,
@@ -1941,7 +2016,7 @@
     "averageTimeWatched": 9.36,
     "reach": 120
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "168": {
      "views": 140,
@@ -1966,11 +2041,11 @@
     "engagementRate": 1.95,
     "views": 205,
     "shares": 0,
-    "reach": 200,
-    "totalTimeWatched": 35.88,
-    "averageTimeWatched": 9.7
+    "reach": 201,
+    "totalTimeWatched": 32.2,
+    "averageTimeWatched": 8.51
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "168": {
      "views": 203,
@@ -1999,7 +2074,7 @@
     "averageTimeWatched": 8.06,
     "reach": 110
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "168": {
      "views": 128,
@@ -2025,10 +2100,10 @@
     "views": 213,
     "shares": 0,
     "reach": 213,
-    "totalTimeWatched": 42.57,
-    "averageTimeWatched": 10.87
+    "totalTimeWatched": 38.42,
+    "averageTimeWatched": 9.56
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "168": {
      "views": 213,
@@ -2107,7 +2182,7 @@
     "averageTimeWatched": 10.37,
     "reach": 6
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "168": {
      "views": 9,
@@ -2136,7 +2211,7 @@
     "totalTimeWatched": 4.45,
     "averageTimeWatched": 2.26
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "168": {
      "views": 96,
@@ -2186,7 +2261,7 @@
     "totalTimeWatched": 14.83,
     "averageTimeWatched": 5.49
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "168": {
      "views": 140,
@@ -2214,7 +2289,7 @@
     "totalTimeWatched": 24.22,
     "averageTimeWatched": 6.85
    },
-   "updated": "2026-12-24T12:45",
+   "updated": "2026-12-25T11:48",
    "by_age": {
     "168": {
      "views": 193,
@@ -2243,7 +2318,7 @@
     "averageTimeWatched": 5.37,
     "reach": 121
    },
-   "updated": "2026-12-25T05:42",
+   "updated": "2026-12-25T11:02",
    "by_age": {
     "168": {
      "views": 123,
@@ -2283,11 +2358,11 @@
     "engagementRate": 2.48,
     "views": 161,
     "shares": 0,
-    "reach": 160,
+    "reach": 161,
     "totalTimeWatched": 31.87,
-    "averageTimeWatched": 10.12
+    "averageTimeWatched": 10.06
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b1eda284e5641fbccd854f0",
@@ -2307,7 +2382,7 @@
     "averageTimeWatched": 6.69,
     "reach": 105
    },
-   "updated": "2026-12-25T05:42"
+   "updated": "2026-12-25T11:02"
   },
   {
    "id": "6b1eda26bee0e9daaef58a11",
@@ -2341,7 +2416,7 @@
     "totalTimeWatched": 25.42,
     "averageTimeWatched": 7.63
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b1e04412efac0defcf00020",
@@ -2360,7 +2435,7 @@
     "totalTimeWatched": 8.4,
     "averageTimeWatched": 3.52
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b1e044d74fb13340928ecdc",
@@ -2380,7 +2455,7 @@
     "averageTimeWatched": 6.62,
     "reach": 107
    },
-   "updated": "2026-12-25T05:42"
+   "updated": "2026-12-25T11:02"
   },
   {
    "id": "6b1dbfc7466ad54a0790a797",
@@ -2400,7 +2475,7 @@
     "averageTimeWatched": 5.58,
     "reach": 117
    },
-   "updated": "2026-12-25T05:42"
+   "updated": "2026-12-25T11:02"
   },
   {
    "id": "6b1dbfba466ad54a0790a00d",
@@ -2419,7 +2494,7 @@
     "totalTimeWatched": 6.6,
     "averageTimeWatched": 3.22
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b1dbfaf669944ad5ff99fc0",
@@ -2432,13 +2507,13 @@
     "reactions": 5,
     "comments": 0,
     "engagementRate": 0.9,
-    "views": 554,
+    "views": 555,
     "shares": 0,
     "reach": 554,
     "totalTimeWatched": 138.73,
     "averageTimeWatched": 13.58
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b1dbfc4466ad54a0790a792",
@@ -2545,7 +2620,7 @@
     "averageTimeWatched": 8.99,
     "reach": 115
    },
-   "updated": "2026-12-25T05:42"
+   "updated": "2026-12-25T11:02"
   },
   {
    "id": "6b1cb358eb81417f37e6491e",
@@ -2564,7 +2639,7 @@
     "totalTimeWatched": 83.15,
     "averageTimeWatched": 8.1
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b1cb3626424bceeb2f24ac0",
@@ -2591,14 +2666,14 @@
    "metrics": {
     "reactions": 6,
     "comments": 0,
-    "engagementRate": 3.37,
-    "views": 178,
+    "engagementRate": 3.35,
+    "views": 179,
     "shares": 0,
-    "reach": 177,
-    "totalTimeWatched": 22.13,
-    "averageTimeWatched": 6.61
+    "reach": 178,
+    "totalTimeWatched": 22.37,
+    "averageTimeWatched": 6.64
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b1c4433b64bd9c0f1de3a42",
@@ -2618,7 +2693,7 @@
     "averageTimeWatched": 7.79,
     "reach": 110
    },
-   "updated": "2026-12-25T05:42"
+   "updated": "2026-12-25T11:02"
   },
   {
    "id": "6b1c443e8f298016c6581939",
@@ -2637,7 +2712,7 @@
     "totalTimeWatched": 30.95,
     "averageTimeWatched": 4.51
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b1c4426493a6639d48cbd89",
@@ -2652,11 +2727,11 @@
     "engagementRate": 2.43,
     "views": 535,
     "shares": 0,
-    "reach": 534,
-    "totalTimeWatched": 79.28,
-    "averageTimeWatched": 7.57
+    "reach": 535,
+    "totalTimeWatched": 79.3,
+    "averageTimeWatched": 7.56
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b1c44302db604a5089793cd",
@@ -2709,7 +2784,7 @@
     "averageTimeWatched": 9.9,
     "reach": 16
    },
-   "updated": "2026-12-25T05:42"
+   "updated": "2026-12-25T11:02"
   },
   {
    "id": "6b1aee537ff66efb3694edb0",
@@ -2728,7 +2803,7 @@
     "totalTimeWatched": 56.38,
     "averageTimeWatched": 6.41
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b1aee5e3fbcff3fb6ce823b",
@@ -2798,7 +2873,7 @@
     "totalTimeWatched": 71.83,
     "averageTimeWatched": 16.58
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b1a1588bb66ce25c467265a",
@@ -2818,7 +2893,7 @@
     "averageTimeWatched": 10.58,
     "reach": 15
    },
-   "updated": "2026-12-25T05:42"
+   "updated": "2026-12-25T11:02"
   },
   {
    "id": "6b1a157b40c646cba9885942",
@@ -2837,7 +2912,7 @@
     "totalTimeWatched": 9.2,
     "averageTimeWatched": 4.31
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b1a1586033b52d9fd760631",
@@ -2871,7 +2946,7 @@
     "totalTimeWatched": 23.22,
     "averageTimeWatched": 4.54
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b19d3b661ea0ae765d0aee1",
@@ -2891,7 +2966,7 @@
     "averageTimeWatched": 19.71,
     "reach": 19
    },
-   "updated": "2026-12-25T05:42"
+   "updated": "2026-12-25T11:02"
   },
   {
    "id": "6b19d3b4658bb36a5f6a52a0",
@@ -2987,7 +3062,7 @@
     "totalTimeWatched": 0.83,
     "averageTimeWatched": 10
    },
-   "updated": "2026-12-24T12:45"
+   "updated": "2026-12-25T11:48"
   },
   {
    "id": "6b165a3ed51de05ba65fc544",
@@ -3007,7 +3082,7 @@
     "averageTimeWatched": 10.75,
     "reach": 22
    },
-   "updated": "2026-12-25T05:42"
+   "updated": "2026-12-25T11:02"
   },
   {
    "id": "6b165a3d85735df213a1b1eb",
@@ -3757,26 +3832,26 @@
    "totals": {
     "instagram": {
      "posts": 34,
-     "reactions": 60.0,
+     "reactions": 62.0,
      "comments": 2.0,
-     "engagementRate": 121.98,
-     "views": 5321.0,
+     "engagementRate": 123.68,
+     "views": 5348.0,
      "shares": 3.0,
-     "saves": 11.0,
-     "totalTimeWatched": 1494.17,
-     "averageTimeWatched": 398.99,
-     "reach": 4335.0
+     "saves": 12.0,
+     "totalTimeWatched": 1501.26,
+     "averageTimeWatched": 400.19,
+     "reach": 4361.0
     },
     "tiktok": {
      "posts": 46,
-     "reactions": 219.0,
+     "reactions": 223.0,
      "comments": 5.0,
-     "engagementRate": 139.51,
-     "views": 20057.0,
+     "engagementRate": 140.36,
+     "views": 20551.0,
      "shares": 17.0,
-     "reach": 18484.0,
-     "totalTimeWatched": 2363.79,
-     "averageTimeWatched": 326.27
+     "reach": 19426.0,
+     "totalTimeWatched": 2471.52,
+     "averageTimeWatched": 348.34
     },
     "facebook": {
      "posts": 28,
@@ -3797,15 +3872,15 @@
     }
    },
    "youtube_channel": {
-    "subscribers": 48,
-    "views": 20287,
+    "subscribers": 47,
+    "views": 20963,
     "videos": 28
    }
   }
  ],
  "youtube_channel": {
-  "subscribers": 48,
-  "views": 20287,
+  "subscribers": 47,
+  "views": 20963,
   "videos": 28
  },
  "failed_posts": [
