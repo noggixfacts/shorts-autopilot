@@ -1360,431 +1360,391 @@
     }
   ],
   "last_run": {
-    "time": "2026-12-25T02:22",
-    "mode": "crafted",
+    "time": "2026-12-25T09:33",
+    "mode": "plan",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-25 02:22 UTC",
-      "• What If You Threw a Ball in Space? (scratch)\n  drafted: tiktok, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS / THROW A BALL' shows An astronaut waving with a tiny miniature astronaut at his feet and a giant astronaut face in the background.; '' shows An astronaut floating in space suit facing forward.; AI artifacts show duplicate miniature astronaut characters in frames 1 and 4.; Spelling error in caption on frame 6 ('IT'L' instead of 'IT'LL').)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261225-0215-what-happens-if-you-throw-a-ball-in-spac-r2.mp4",
-      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.17"
-    ],
-    "insights": [
-      "facebook: 28 posts, reactions 622, comments 5, engagementRate 16.8, impressions 61973, reach 52650, shares 112, clicks 123",
-      "instagram: 34 posts, reactions 56, comments 2, engagementRate 116.88, views 4838, shares 3, saves 8, totalTimeWatched 1385.52, averageTimeWatched 371.33, reach 3945",
-      "tiktok: 46 posts, reactions 219, comments 5, engagementRate 139.51, views 20057, shares 17, reach 18484, totalTimeWatched 2363.79, averageTimeWatched 326.27",
-      "youtube: 29 posts, reactions 429, comments 18, engagementRate 70.36, views 20436",
-      "top: youtube 8045 views - The Christmas Eve Moon hasn't been this close to Earth on th",
-      "top: tiktok 6053 views - Ever wonder why years felt endless as a kid but disappear no",
-      "top: youtube 5276 views - The Christmas Eve supermoon is the closest full Moon since J",
-      "top: tiktok 3363 views - Hot liquid and disposable linings interact in ways science i",
-      "top: tiktok 2427 views - The Christmas Eve supermoon is the closest full Moon since J",
-      "NOT PUBLISHED: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
-      "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
-      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
-      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
+      "standalone (single): Tongue Taste Map Myth: How Your Taste Buds Really Work",
+      "tiktok: Northern Lights Southern Shift: Why the sky is breaking",
+      "laptop job: 28 shots"
     ],
     "log": [
-      "[01:44:52] Hand-written Short: What If You Threw a Ball in Space? (05-ball-in-space)",
-      "[01:49:40] Hook text: 'One throw. Forever.' was weak (it only restates the topic like a label, with no claim, number, contradiction or question); now 'Throwing a ball launches you backwards'",
-      "[01:49:40] Laptop: switched off in config.yaml; everything is made in the cloud",
-      "[01:50:06] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[01:50:16] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio, profi' at the start, 0 words at the end)",
-      "[01:50:16] Gemini voice: word timings matched 99% of the script",
-      "[01:50:17] Voice pace evened: last quarter 3.2 -> 2.9 words/s (opening 2.8)",
-      "[01:50:17] Voice pauses tightened: 9 cut, 1.8s shorter",
-      "[01:50:46] Picture came out blank or almost black; drawing it again",
-      "[01:51:25] Depth model loaded",
-      "[01:52:46] Standalone pictures: 13 drawn for 13 shots, animated",
-      "[01:52:51] Music: wonder (The script centers on the mind-bending physics and vast emptiness of deep space, perfectly aligning with scientific awe and the luminous cosmic art style.)",
-      "[01:55:03] Speech check: 2.9 words/s (end 3.0), 1 missing, 0 extra words",
-      "[02:00:58] AI review minor flags (not blocking): frame 1: the same main character (astronaut) appears twice in one picture.; frame 3: the hand has six fingers (five fingers plus a thumb).; frame 6: the object shown is a stick, not a camera as the text describes.",
-      "[02:00:58] AI review: {'hook': 7, 'visual_match': 6, 'polish': 5, 'accuracy': 10} verdict=hold problems=['Anatomical AI error: the hand in frame 3 has six fingers.', 'Visual mismatch: frame 6 shows a stick instead of a camera.', 'Visual inconsistency: frame 7 shows a hammer instead of the ball or camera previously mentioned.', 'Composition error: frame 1 shows the same character twice.']",
-      "[02:00:58] Quality check FAILED: What If You Threw a Ball in Space? -> ['AI review: polish 5/10 (Anatomical AI error: the hand in frame 3 has six fingers.; Visual mismatch: frame 6 shows a stick instead of a camera.; Visual inconsistency: frame 7 shows a hammer instead of the ball or camera previously mentioned.)']",
-      "[02:00:58] Repairing 'What If You Threw a Ball in Space?' (attempt 1): ['AI review: polish 5/10 (Anatomical AI error: the hand in frame 3 has six fingers.; Visual mismatch: frame 6 shows a stick instead of a camera.; Visual inconsistency: frame 7 shows a hammer instead of the ball or camera previously mentioned.)']",
-      "[02:01:20] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[02:01:29] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[02:01:29] Gemini voice: word timings matched 99% of the script",
-      "[02:01:29] Voice pace evened: last quarter 3.1 -> 2.9 words/s (opening 2.8)",
-      "[02:01:30] Voice pauses tightened: 11 cut, 2.1s shorter",
-      "[02:02:02] Picture came out blank or almost black; drawing it again",
-      "[02:04:03] Standalone pictures: 13 drawn for 13 shots, animated",
-      "[02:06:06] Music: wonder (The script explores the awe-inspiring physics and vast emptiness of deep space, perfectly matching scientific wonder and luminous cosmic visuals.)",
-      "[02:08:15] Speech check: 2.9 words/s (end 3.1), 1 missing, 0 extra words",
-      "[02:15:34] AI review minor flags (not blocking): frame 4: the same main character twice in one picture",
-      "[02:15:34] AI review: {'hook': 8, 'visual_match': 7, 'polish': 7, 'accuracy': 9} verdict=hold problems=['Frame 4 shows the main astronaut character twice (a giant background torso and a mini foreground body).']",
-      "[02:15:34] Quality check FAILED: What If You Threw a Ball in Space? -> ['black screen for over a second']",
-      "[02:15:34] Repairing 'What If You Threw a Ball in Space?' (attempt 2): ['black screen for over a second']",
-      "[02:15:49] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[02:15:55] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[02:15:55] Gemini voice: word timings matched 99% of the script",
-      "[02:15:55] Voice pace evened: last quarter 2.7 -> 2.6 words/s (opening 2.5)",
-      "[02:15:56] Voice pauses tightened: 8 cut, 1.5s shorter",
-      "[02:16:00] Picture came out blank or almost black; drawing it again",
-      "[02:16:31] Picture came out blank or almost black; drawing it again",
-      "[02:18:39] Standalone pictures: 13 drawn for 13 shots, animated",
-      "[02:18:56] Music: wonder (The video explores space physics and the vastness of the cosmos with awe, perfectly matching the cosmic visuals and narrator's sense of wonder.)",
-      "[02:21:25] Speech check: 2.6 words/s (end 2.7), 1 missing, 0 extra words",
-      "[02:22:21] AI review minor flags (not blocking): frame 1: the same main character twice in one picture (miniature astronaut at feet); frame 4: the same main character twice in one picture (miniature astronaut at feet)",
-      "[02:22:21] AI review: {'hook': 6, 'visual_match': 3, 'polish': 5, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS / THROW A BALL' shows An astronaut waving with a tiny miniature astronaut at his feet and a giant astronaut face in the background.; '' shows An astronaut floating in space suit facing forward.\", 'AI artifacts show duplicate miniature astronaut characters in frames 1 and 4.', \"Spelling error in caption on frame 6 ('IT'L' instead of 'IT'LL').\", 'Many frames show generic astronaut poses that do not match the narration.']",
-      "[02:22:21] Quality check FAILED: What If You Threw a Ball in Space? -> [\"AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS / THROW A BALL' shows An astronaut waving with a tiny miniature astronaut at his feet and a giant astronaut face in the background.; '' shows An astronaut floating in space suit facing forward.; AI artifacts show duplicate miniature astronaut characters in frames 1 and 4.; Spelling error in caption on frame 6 ('IT'L' instead of 'IT'LL').)\"]",
-      "[02:22:37] Posting: What If You Threw a Ball in Space?",
-      "[02:22:37] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[02:22:38]   tiktok: drafted (6b2dd36e6a8dfd2bf798d2f7)",
-      "[02:22:38]   instagram: drafted (6b2dd36e9150bd720a12771a)",
-      "[02:22:39]   facebook: drafted (6b2dd36eb153ef714dfd9eab)",
-      "[02:22:39] Shorts Autopilot run 2026-12-25 02:22 UTC\n• What If You Threw a Ball in Space? (scratch)\n  drafted: tiktok, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS / THROW A BALL' shows An astronaut waving with a tiny miniature astronaut at his feet and a giant astronaut face in the background.; '' shows An astronaut floating in space suit facing forward.; AI artifacts show duplicate miniature astronaut characters in frames 1 and 4.; Spelling error in c",
-      "[02:22:41] Insights: 137 posts tracked; views by platform {'instagram': 4838.0, 'tiktok': 20057.0, 'facebook': 0, 'youtube': 20436.0}; YouTube {'subscribers': 48, 'views': 18316, 'videos': 28}",
-      "[02:22:41] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[02:22:41] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[02:22:41] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[02:22:41] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[02:22:43] YouTube: 2 of the 3 posts per 24 hours used or booked; next free slot 25 Dec 02:22 UTC"
+      "[09:16:18] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:16:18] Reddit explainlikeimfive unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:16:18] Reddit NoStupidQuestions unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:16:18] Reddit popular unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:16:18] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30, news_headlines_today 20, science_news_today 15, technology_news_today 15, season_and_calendar 4",
+      "[09:17:32] Gemini daily quota used up on the first key; switching to the backup key",
+      "[09:18:45] Gemini daily quota used up; using the other AI providers for the rest of this run",
+      "[09:18:45] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
+      "[09:19:58] AI answer from groq",
+      "[09:19:58] Trends on YouTube Shorts (today's real trend data): ['The Supermoon of December 2026 breaking three records', 'Astronauts perform a six‑hour spacewalk to fix the ISS cooling system', 'Hubble discovers a star’s magnetic field stealing a planet’s atmosphere', 'Voyager 1 finally sends new scientific data back to Earth', 'Northern Lights forecast for 12 U.S. states on Christmas Eve', 'Meta’s upcoming AR glasses and what they could mean for everyday life', 'Apple’s latest sustainability push in the UK market', 'YouTube Music’s new fullscreen cover‑art feature']",
+      "[09:19:58] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[09:22:06] AI answer from gemma",
+      "[09:22:06] Trends on TikTok (today's real trend data): [\"The 'Earthrise' Photo and the Shift in Human Perspective\", 'Voyager 1: The Loneliest Machine in the Universe', 'AI Agents Organizing a Wedding', \"The Secret 'Signal for Help' Gesture\", 'AI Uncovering Secrets in 1968 Space Photos', 'The Engineering Struggle of the ISS Cooling System', 'The Death of the Password: The Rise of Passkeys', \"The 'Angelic Galaxies' Phenomenon\"]",
+      "[09:22:06] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[09:23:38] AI answer from gemma",
+      "[09:23:38] Trends on Instagram Reels (today's real trend data): ['The accidental photo that changed humanity', 'AI discovering hidden history in old photos', 'The incredible resilience of Voyager 1', \"How stars 'consume' planets\", 'The psychology of Mission Control', \"The science of the 'Cold Moon' and Supermoons\", 'The future of AI social simulation', 'Unveiling the deep universe with the Roman Telescope']",
+      "[09:26:24] AI answer from gemma",
+      "[09:26:24] Cross-platform picks: The Physics of the Northern Lights' Southern Shift (YT 9/TT 10/IG 9); The Death of the Screen: AR Glasses Tech (YT 8/TT 9/IG 10); Emergent Behavior: How AI 'Plans' Things (YT 9/TT 9/IG 8); The Vacuum Heat Paradox (ISS Cooling) (YT 10/TT 8/IG 8); Cosmic Theft: Magnetic Atmosphere Siphoning (YT 9/TT 9/IG 9); The Physics of 'Sharp' Winter Air (YT 8/TT 10/IG 10)",
+      "[09:26:34] Writers' room: groq's TikTok draft unusable",
+      "[09:27:04] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
+      "[09:30:00] Writers' room: only gemma answered; using its TikTok",
+      "[09:33:43] AI answer from groq",
+      "[09:33:43] TikTok fact-check: fix ['The script states \"You can see the Aurora in Texas tonight\" as a certainty; aurora visibility is conditional on current geomagnetic activity and cannot be guaranteed.', 'It claims \"this Christmas, that protection is leaking\" without citing a specific, verifiable geomagnetic storm for the date.', 'Phrases like \"The Sun is trying to strip the atmosphere off our planet\" and \"Without this magnetic field, the solar wind would blow our oxygen into deep space\" exaggerate the immediate effects of solar wind and are not supported by current scientific understanding.'",
+      "[09:33:43] Planned: standalone (single): Tongue Taste Map Myth: How Your Taste Buds Really Work; tiktok: Northern Lights Southern Shift: Why the sky is breaking; laptop job: 28 shots",
+      "[09:33:44] Insights: 137 posts tracked; views by platform {'instagram': 5321.0, 'tiktok': 20057.0, 'facebook': 0, 'youtube': 20436.0}; YouTube {'subscribers': 48, 'views': 20287, 'videos': 28}",
+      "[09:33:44] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:33:44] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:33:44] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:33:44] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:33:46] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[09:33:46] YouTube: 2 of the 3 posts per 24 hours used or booked; next free slot 25 Dec 09:33 UTC"
     ]
   },
   "standalone_count": 17,
   "trends": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "common": [
       {
-        "topic": "The Science of Winter Power Outages",
-        "angle": "The physics of thermal contraction and grid stress during extreme cold.",
-        "relatable": "Connecting the 'power outage near me' trend to the actual science of why wires snap or grids fail in winter.",
-        "emotion": "tension",
-        "format": "Quick-cut montage of real footage + on-screen facts",
-        "hook": "Everyone is worried about the winter storms, but do you know the real reason your power actually cuts out?",
+        "topic": "The Physics of the Northern Lights' Southern Shift",
+        "angle": "Everyone is talking about the Aurora appearing in unexpected US states this Christmas; here is the science of 'geomagnetic storms' and why the Earth's magnetic shield is currently leaking.",
+        "relatable": "Connecting the holiday sky-watching trend to the invisible magnetic shield that protects the viewer's own electronics and life on Earth.",
+        "emotion": "awe",
+        "format": "Visual explainer with overlay maps and aurora footage",
+        "hook": "The Northern Lights are crashing into places they don't belong this Christmas, and here is why.",
         "scores": {
-          "youtube": 8,
-          "tiktok": 7,
-          "instagram": 6
+          "youtube": 9,
+          "tiktok": 10,
+          "instagram": 9
         },
-        "why": "High relevance to current seasonal weather and Google search trends; creates immediate survival-based curiosity.",
+        "why": "High seasonal relevance and extreme visual appeal across all three platforms.",
         "hashtags": {
           "youtube": [
-            "#Science",
-            "#Winter",
-            "#Explained"
+            "#NorthernLights",
+            "#ScienceFacts",
+            "#Space"
           ],
           "tiktok": [
-            "#Weather",
-            "#Physics",
-            "#LearnOnTikTok"
+            "#AuroraBorealis",
+            "#NatureIsAmazing",
+            "#Christmas2026"
           ],
           "instagram": [
-            "#ScienceFacts",
-            "#WinterVibes",
-            "#DidYouKnow"
+            "#Astronomy",
+            "#NightSky",
+            "#Science"
           ]
         }
       },
       {
-        "topic": "The AI Voice Race",
-        "angle": "How neural networks are learning to mimic the human vocal tract perfectly.",
-        "relatable": "The shift from robotic voices to the hyper-realistic AI voices people use in ChatGPT and Meta every day.",
-        "emotion": "awe",
-        "format": "Voice-over with stock video clips and simple graphics",
-        "hook": "The AI you're talking to sounds more human every day—but how is it actually mimicking your brain?",
+        "topic": "The Death of the Screen: AR Glasses Tech",
+        "angle": "With Meta glasses and iPhone leaks trending, explore the transition from 'pocket screens' to 'retinal projection'—how light is manipulated to trick the human eye into seeing objects that aren't there.",
+        "relatable": "The viewer's daily habit of staring at a handheld screen and how that physical interaction is about to vanish.",
+        "emotion": "surprise",
+        "format": "Fast-paced tech breakdown with side-by-side comparisons",
+        "hook": "Your phone is about to disappear from your hand and move directly into your eyes.",
+        "scores": {
+          "youtube": 8,
+          "tiktok": 9,
+          "instagram": 10
+        },
+        "why": "Tech speculation performs exceptionally well on Instagram and TikTok; high search volume for Meta/Apple.",
+        "hashtags": {
+          "youtube": [
+            "#FutureTech",
+            "#MetaGlasses",
+            "#Innovation"
+          ],
+          "tiktok": [
+            "#TechTok",
+            "#Gadgets",
+            "#Future"
+          ],
+          "instagram": [
+            "#AugmentedReality",
+            "#AppleLeaks",
+            "#TechTrends"
+          ]
+        }
+      },
+      {
+        "topic": "Emergent Behavior: How AI 'Plans' Things",
+        "angle": "Using the news of AI agents organizing a wedding as a bridge to explain 'emergent behavior'—when AI develops skills it was never explicitly programmed to have.",
+        "relatable": "The viewer's daily interaction with AI tools and the subtle feeling that the AI is 'getting smarter' or 'thinking' on its own.",
+        "emotion": "tension",
+        "format": "Psychology-style deep dive with abstract AI visuals",
+        "hook": "AI just planned a wedding on its own, and it reveals something unsettling about how they actually think.",
         "scores": {
           "youtube": 9,
           "tiktok": 9,
           "instagram": 8
         },
-        "why": "Tech is a massive driver on all platforms; the 'uncanny valley' aspect drives high engagement and comments.",
+        "why": "AI is the most discussed topic of the year; the 'unsettling' angle drives high retention.",
         "hashtags": {
           "youtube": [
-            "#AI",
-            "#Tech",
-            "#Future"
-          ],
-          "tiktok": [
             "#ArtificialIntelligence",
-            "#TechTok",
-            "#ChatGPT"
-          ],
-          "instagram": [
-            "#Technology",
-            "#Innovation",
-            "#AIArt"
-          ]
-        }
-      },
-      {
-        "topic": "The iPhone Screen Protector Warning",
-        "angle": "The science of capacitive touch and how extra layers interfere with electrical signals.",
-        "relatable": "Almost every smartphone user uses a screen protector, making this a direct 'check your phone' moment.",
-        "emotion": "surprise",
-        "format": "Split-screen before-after visual comparison",
-        "hook": "Apple just issued a warning about your iPhone, and it might be something you're doing right now.",
-        "scores": {
-          "youtube": 9,
-          "tiktok": 10,
-          "instagram": 8
-        },
-        "why": "High 'fear of breaking things' factor which is a massive click driver on TikTok and Shorts.",
-        "hashtags": {
-          "youtube": [
-            "#iPhone",
-            "#Apple",
-            "#TechTips"
+            "#OpenAI",
+            "#Tech"
           ],
           "tiktok": [
-            "#iPhoneHack",
-            "#TechNews",
-            "#AppleEvent"
+            "#AI",
+            "#FutureShock",
+            "#ComputerScience"
           ],
           "instagram": [
-            "#Smartphone",
-            "#TechGadgets",
-            "#LifeHacks"
+            "#MachineLearning",
+            "#AIagents",
+            "#TechNews"
           ]
         }
       },
       {
-        "topic": "The Physics of Winter Twilight",
-        "angle": "How atmospheric refraction bends light to make winter sunsets last longer.",
-        "relatable": "Relates to the 'twilight' search trend and the specific visual experience of the December solstice.",
-        "emotion": "awe",
-        "format": "Animated 2-D explainer with sound effects",
-        "hook": "Ever wonder why the sun seems to linger in the sky even when it's freezing outside?",
-        "scores": {
-          "youtube": 7,
-          "tiktok": 6,
-          "instagram": 9
-        },
-        "why": "Highly aesthetic and visual; performs exceptionally well on Instagram Reels where 'vibe' and beauty drive shares.",
-        "hashtags": {
-          "youtube": [
-            "#Space",
-            "#Science",
-            "#Sunset"
-          ],
-          "tiktok": [
-            "#Nature",
-            "#ScienceFacts",
-            "#Atmosphere"
-          ],
-          "instagram": [
-            "#GoldenHour",
-            "#NatureLovers",
-            "#ScienceIsBeautiful"
-          ]
-        }
-      },
-      {
-        "topic": "Voyager 1's 45-Year Resurrection",
-        "angle": "The incredible engineering feat of fixing a computer 15 billion miles away.",
-        "relatable": "The concept of 'old tech' surviving against all odds, connecting human legacy to the vastness of space.",
-        "emotion": "awe",
-        "format": "Fast-paced kinetic-typography narration",
-        "hook": "What if I told you a machine 15 billion miles away just woke up from a 45-year nap?",
+        "topic": "The Vacuum Heat Paradox (ISS Cooling)",
+        "angle": "Using the ISS cooling system repair as a way to explain why heat is harder to get rid of in space than cold—the difference between conduction/convection (Earth) and radiation (Space).",
+        "relatable": "The simple act of using a fan or AC at home to move air, and the shock that this is impossible in the vacuum of space.",
+        "emotion": "tension",
+        "format": "Engineering 'How it Works' with simple diagrams",
+        "hook": "In space, the biggest danger isn't the freezing cold—it's the heat you can't get rid of.",
         "scores": {
           "youtube": 10,
-          "tiktok": 7,
+          "tiktok": 8,
           "instagram": 8
         },
-        "why": "Space stories are evergreen 'wonder' content that performs consistently well on YouTube Shorts.",
+        "why": "Strong 'engineering curiosity' appeal which wins on YouTube Shorts; high tension in the 'danger' hook.",
         "hashtags": {
           "youtube": [
-            "#NASA",
-            "#Space",
-            "#Voyager"
+            "#Engineering",
+            "#ISS",
+            "#SpaceScience"
           ],
           "tiktok": [
-            "#SpaceTok",
+            "#SpaceFacts",
+            "#NASA",
+            "#Physics"
+          ],
+          "instagram": [
+            "#ScienceExplainer",
+            "#Astronauts",
+            "#STEM"
+          ]
+        }
+      },
+      {
+        "topic": "Cosmic Theft: Magnetic Atmosphere Siphoning",
+        "angle": "Hubble's discovery of a star stealing a planet's atmosphere explained as a cosmic tug-of-war between gravity and magnetic fields.",
+        "relatable": "Connecting the 'invisible' magnetic field of a distant star to the invisible field that keeps the viewer's own oxygen from floating away into space.",
+        "emotion": "awe",
+        "format": "Cinematic space journey with Hubble imagery",
+        "hook": "There is a star in deep space that is literally eating its own planet's air.",
+        "scores": {
+          "youtube": 9,
+          "tiktok": 9,
+          "instagram": 9
+        },
+        "why": "Evergreen wonder topic with high visual potential and a 'scary' but fascinating premise.",
+        "hashtags": {
+          "youtube": [
+            "#Hubble",
             "#Astronomy",
             "#Universe"
           ],
+          "tiktok": [
+            "#SpaceTok",
+            "#Cosmos",
+            "#MindBlowing"
+          ],
           "instagram": [
-            "#SpaceExploration",
-            "#NASA",
-            "#Cosmos"
+            "#Galaxy",
+            "#Astrophysics",
+            "#Space"
           ]
         }
       },
       {
-        "topic": "The 'Instant Learning' Superpower",
-        "angle": "The science of Dendritic Plateau Potentials and how the brain rewires itself.",
-        "relatable": "Connects to the universal human experience of trying to learn a new skill or 'getting' a concept instantly.",
+        "topic": "The Physics of 'Sharp' Winter Air",
+        "angle": "Explaining why winter air feels 'sharper' or 'crisper' through the lens of air density, humidity, and how cold air carries sound and scent differently.",
+        "relatable": "The immediate physical sensation of stepping outside on a December morning.",
         "emotion": "surprise",
-        "format": "Animated 2-D explainer with sound effects",
-        "hook": "Your brain can actually rewire itself in a single flash—here's the science of how you learn instantly.",
+        "format": "Rapid-fire 'Did you know' with cozy winter B-roll",
+        "hook": "Ever wonder why winter air feels 'sharper' than summer air?",
         "scores": {
           "youtube": 8,
-          "tiktok": 8,
-          "instagram": 7
+          "tiktok": 10,
+          "instagram": 10
         },
-        "why": "Psychology and human biology are high-retention topics that encourage viewers to save the video for later.",
+        "why": "Hyper-relatable seasonal content that encourages viewers to comment about their own current weather.",
         "hashtags": {
           "youtube": [
-            "#Psychology",
-            "#Brain",
-            "#Learning"
+            "#WinterScience",
+            "#Physics",
+            "#Weather"
           ],
           "tiktok": [
-            "#BrainPower",
-            "#PsychologyFacts",
-            "#StudyTips"
+            "#WinterVibes",
+            "#DailyScience",
+            "#ColdWeather"
           ],
           "instagram": [
-            "#Neuroscience",
-            "#Mindset",
-            "#HumanBody"
+            "#December",
+            "#ScienceFacts",
+            "#Winter"
           ]
         }
       }
     ],
     "formats": [
-      "Fast-paced kinetic-typography narration",
-      "Animated 2-D explainer with sound effects",
-      "Split-screen before-after visual comparison",
-      "Quick-cut montage of real footage + on-screen facts",
-      "Voice-over with stock video clips and simple graphics"
+      "Visual explainer with overlay maps/diagrams",
+      "Fast-paced tech breakdown with side-by-side comparisons",
+      "Psychology-style deep dive with abstract visuals",
+      "Cinematic space journey with official NASA/Hubble imagery",
+      "Rapid-fire 'Did you know' with seasonal B-roll"
     ],
     "hook_styles": [
-      "The 'Everyone is talking about X' hook",
-      "The 'What if I told you' curiosity hook",
-      "The 'Apple/NASA just warned' authority hook",
-      "The 'Ever wonder why' relatability hook"
+      "The 'Counter-Intuitive' Hook (e.g., Heat is the danger, not cold)",
+      "The 'Imminent Change' Hook (e.g., Your phone is about to disappear)",
+      "The 'Hidden Sensation' Hook (e.g., Why air feels sharper)",
+      "The 'Cosmic Scale' Hook (e.g., A star eating a planet)"
     ],
     "platform_notes": {
-      "youtube": "Focus on high-quality visual storytelling and 'wonder' to capture the search-driven audience.",
-      "tiktok": "Prioritize fast pacing, trending tech topics, and 'life hack' style tension to trigger the algorithm.",
-      "instagram": "Lean into high-aesthetic, beautiful visuals (space, nature, light) to encourage shares and saves."
+      "youtube": "Focus on the engineering and 'how it works' aspects; use high-contrast thumbnails with bold text.",
+      "tiktok": "Lean into the 'unsettling' AI and 'mind-blowing' space facts; use trending 'science' background audio.",
+      "instagram": "Prioritize the aesthetic beauty of the Aurora and the sleekness of the AR tech; use high-quality vertical cinematography."
     },
     "youtube_top": [
       {
-        "title": "This Calculator Slides Up to Reveal a Smartphone 📱🧮",
-        "views": 5285992,
-        "views_per_day": 1420397,
-        "likes": 33772,
-        "comments": 343,
-        "channel": "History Seeker"
-      },
-      {
-        "title": "400°C की भट्टी में उबलता Crude Oil आग क्यों नहीं पकड़ता? 😱 #shorts #shortsfeed",
-        "views": 9354268,
-        "views_per_day": 1362296,
-        "likes": 281374,
-        "comments": 547,
-        "channel": "ADZEN"
-      },
-      {
-        "title": "🌕 Don't Miss The Rare Supermoon On December 23 😱",
-        "views": 2908783,
-        "views_per_day": 1291499,
-        "likes": 0,
-        "comments": 224,
-        "channel": "Sahan Explains"
-      },
-      {
-        "title": "Parents Design a Smart Luxury Bedroom for Their Two Daughters || 3D Animation || #shorts",
-        "views": 2197441,
-        "views_per_day": 1166290,
-        "likes": 0,
-        "comments": 298,
-        "channel": "Historical Grade"
+        "title": "I Opened Sheru Bhai Mystery Box #shorts",
+        "views": 5999552,
+        "views_per_day": 976885,
+        "likes": 204401,
+        "comments": 3468,
+        "channel": "Gupta Madness"
       },
       {
         "title": "Why He Nailed Firewood To The Bottom Of A Space Capsule",
-        "views": 4196513,
-        "views_per_day": 1083260,
-        "likes": 54048,
-        "comments": 270,
+        "views": 4623521,
+        "views_per_day": 949036,
+        "likes": 59127,
+        "comments": 282,
         "channel": "InsanityInteractions"
       },
       {
-        "title": "Salt + Lemon + Chilli Paper Burning Experiment 🌶️😱🔥#shorts #experiment #science #viral",
-        "views": 3359390,
-        "views_per_day": 1010084,
-        "likes": 23286,
-        "comments": 207,
-        "channel": "Rahul Experiment Lab 0.1"
-      },
-      {
-        "title": "How to Design a Blue Whale Bigger Than a Dinosaur #Shorts",
-        "views": 1567659,
-        "views_per_day": 845586,
-        "likes": 9387,
-        "comments": 48,
-        "channel": "nature engineering "
+        "title": "TMKOC Facts – Part 1: 😱  #shorts #tmkoc",
+        "views": 2744829,
+        "views_per_day": 878271,
+        "likes": 0,
+        "comments": 41,
+        "channel": "The 4ctual"
       },
       {
         "title": "This Christmas Supermoon Is Breaking 3 Records! 🌕",
-        "views": 2346772,
-        "views_per_day": 821601,
+        "views": 2505213,
+        "views_per_day": 649999,
         "likes": 0,
-        "comments": 1772,
+        "comments": 1936,
         "channel": "Beyond Omniverse"
+      },
+      {
+        "title": "How to Design a Blue Whale Bigger Than a Dinosaur #Shorts",
+        "views": 1798849,
+        "views_per_day": 630783,
+        "likes": 10797,
+        "comments": 64,
+        "channel": "nature engineering "
+      },
+      {
+        "title": "Hỏi đáp nhanh: Noel và những điều bạn chưa biết #shorts",
+        "views": 477814,
+        "views_per_day": 603087,
+        "likes": 6633,
+        "comments": 150,
+        "channel": "Dương Dê"
+      },
+      {
+        "title": "11,000 volt, phir bhi safe kaise?",
+        "views": 1152637,
+        "views_per_day": 591458,
+        "likes": 6245,
+        "comments": 35,
+        "channel": "FAZR"
+      },
+      {
+        "title": "3 Unique & Useful Stationery Items You Didn't Know Existed! | TIRLA ACADEMY",
+        "views": 2808953,
+        "views_per_day": 478913,
+        "likes": 10006,
+        "comments": 15,
+        "channel": "TIRLA ACADEMY"
       }
     ],
     "tiktok": {
       "platform": "TikTok",
       "topics": [
         {
-          "topic": "The Resurrection of Voyager 1",
-          "why": "A fascinating story of space technology overcoming age and distance through a 45-year-old fix.",
-          "evidence": "Voyager 1 is sending science data again, thanks to a 45-year-old fix (science_news_today)"
+          "topic": "The 'Earthrise' Photo and the Shift in Human Perspective",
+          "why": "A perfect blend of history and space. It explains how a single unplanned image changed the way humanity views its place in the universe, fitting the 'original insight' requirement.",
+          "evidence": "‘Earthrise,’ the unplanned snapshot that changed how we see ourselves (science_news_today)"
         },
         {
-          "topic": "Mars' Longest-Serving Resident",
-          "why": "An exploration of the incredible engineering and longevity of the Curiosity rover on the Red Planet.",
-          "evidence": "NASA's Curiosity rover is now the longest-serving rover on Mars (science_news_today)"
+          "topic": "Voyager 1: The Loneliest Machine in the Universe",
+          "why": "A surprising true story about technology and space. The fact that a probe from the 70s is still sending data back to Earth is a high-engagement 'wonder' topic.",
+          "evidence": "The Voyager 1 Spacecraft Returns Science Data Again (science_news_today)"
         },
         {
-          "topic": "The Christmas Tree Star Cluster",
-          "why": "Visual and scientific wonder regarding X-ray star clusters that look like holiday decorations.",
-          "evidence": "APOD: 2026 December 24 - A Christmas Tree Star Cluster in X-Rays (science_news_today)"
+          "topic": "AI Agents Organizing a Wedding",
+          "why": "A futuristic and surprising tech story. It moves beyond basic AI chat to 'agentic' behavior, which is a trending topic in technology and psychology.",
+          "evidence": "OpenAI reveals details about ‘wedding’ organised by its AI agents (news_headlines_today)"
         },
         {
-          "topic": "Lost Birds of the Dinosaur Age",
-          "why": "Surprising biological history about a lost lineage of ground birds discovered through fossils.",
-          "evidence": "Fossils Reveal Lost Line of Ground Birds from the Age of Dinosaurs (science_news_today)"
+          "topic": "The Secret 'Signal for Help' Gesture",
+          "why": "Fits the psychology and human behavior niche. It's a practical, surprising fact that provides value (safety) without being a tragedy.",
+          "evidence": "Signal for Help (wikipedia_most_read_yesterday)"
         },
         {
-          "topic": "The Secret to Rapid Learning",
-          "why": "Explaining the complex neuroscience of how the neocortex uses dendritic plateaus to learn quickly.",
-          "evidence": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex (science_news_today)"
+          "topic": "AI Uncovering Secrets in 1968 Space Photos",
+          "why": "Combines history, technology, and science. It shows how modern AI is 'time traveling' to find data humans missed decades ago.",
+          "evidence": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test (science_news_today)"
         },
         {
-          "topic": "The Evolution of AI Voices",
-          "why": "A look at the technological leap as AI moves into a highly sophisticated 'voice era'.",
-          "evidence": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users (technology_news_today)"
+          "topic": "The Engineering Struggle of the ISS Cooling System",
+          "why": "A 'how it works' explanation of space technology. Explaining the criticality of cooling in a vacuum is a great way to provide original insight into space living.",
+          "evidence": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system (science_news_today)"
         },
         {
-          "topic": "The Supermoon Phenomenon",
-          "why": "Explaining the science behind why the moon appears larger and brighter during specific cycles.",
-          "evidence": "Year’s closest supermoon rises tonight: What to know and how to see it (science_news_today)"
+          "topic": "The Death of the Password: The Rise of Passkeys",
+          "why": "A technology evolution story. Explaining the shift from what we 'remember' to what we 'have' (biometrics/keys) is a great 'future of tech' explanation.",
+          "evidence": "Passkeys fix the worst modern password trend (technology_news_today)"
         },
         {
-          "topic": "The Cinematic Legacy of Clint Eastwood",
-          "why": "A historical look at one of the most enduring figures in film history and his massive filmography.",
-          "evidence": "Clint Eastwood (wikipedia_most_read_yesterday)"
+          "topic": "The 'Angelic Galaxies' Phenomenon",
+          "why": "Visually driven science content. Explaining the physics behind these stunning formations is ideal for a faceless channel using B-roll.",
+          "evidence": "The angelic galaxies of ‘It’s a Wonderful Life’ (science_news_today)"
         }
       ],
       "formats": [
-        "Visual 'Did You Know' slideshows with high-quality space/nature imagery",
-        "Deep-dive storytelling with stock footage and dramatic background music",
-        "Fast-paced 'Science Fact of the Day' with text overlays",
-        "Comparison videos (e.g., Old Tech vs. New Tech)"
+        "Visual Essay: Fast-paced stock footage/AI images with a deep-voice narration",
+        "The 'Wait for it' Loop: Starting with a shocking result and backtracking to the explanation",
+        "Comparison Slide: 'How we thought it worked' vs 'How it actually works'",
+        "Listicle: '3 things AI can do now that feel like magic'"
       ],
       "hooks": [
-        "They thought this mission was lost forever, but then...",
-        "Your brain is doing something incredible right now...",
-        "Scientists just found something hidden in the dinosaur era...",
-        "This is the oldest thing currently traveling through deep space...",
-        "Ever wonder why the moon looks different tonight?"
+        "This one photo changed how every human on Earth sees our planet...",
+        "We sent this machine into space decades ago, and it just did the impossible.",
+        "There is a secret hand signal you need to know, and here is why.",
+        "AI just organized a wedding, and it's not what you think.",
+        "Stop using passwords. Here is the technology that is replacing them forever."
       ],
       "hashtags": [
-        "#spacefacts",
-        "#sciencefacts",
-        "#historytok",
-        "#didyouknow",
-        "#astronomy",
-        "#naturelovers",
-        "#techhistory",
-        "#mindblowingfacts"
+        "#SpaceFacts",
+        "#MindBlowing",
+        "#TechTrends",
+        "#TrueStories",
+        "#ScienceTok",
+        "#LearnOnTikTok",
+        "#FutureTech"
       ],
-      "notes": "There is a strong seasonal trend toward 'Year in Review' content (e.g., '26 Coolest Scientific Achievements'). Using the Christmas Eve/Winter theme for space and science content will likely increase engagement due to the current date.",
+      "notes": "Since it is Christmas Day 2026, users are likely in a reflective, 'wonder-seeking' mood. Focus on the awe-inspiring nature of space and the 'magic' of technology rather than stressful news.",
       "researched_with": "today's real trend data"
     }
   },
@@ -2258,10 +2218,246 @@
       },
       "ep": null,
       "date": "2026-12-23T09:19"
+    },
+    "tiktok": {
+      "idea": {
+        "topic": "Northern Lights Southern Shift",
+        "trend": "The Physics of the Northern Lights' Southern Shift",
+        "hook_text": "Aurora in Texas tonight?",
+        "sentences": [
+          {
+            "text": "You might catch an aurora over Texas tonight if the geomagnetic activity is strong enough.",
+            "shots": [
+              {
+                "words": "You might catch an aurora over Texas tonight if the geomagnetic activity is strong enough.",
+                "scene": "Green aurora ribbons faintly visible over a Texas horizon with silhouettes of cacti.",
+                "camera": "wide",
+                "fx": [
+                  "stars"
+                ]
+              }
+            ],
+            "visual": "Aurora Texas"
+          },
+          {
+            "text": "By the end of this video, you'll see why the lights are moving so far south.",
+            "shots": [
+              {
+                "words": "By the end of this video, you'll see why the lights are moving so far south.",
+                "scene": "Close‑up of an eye reflecting a swirling green sky.",
+                "camera": "extreme close-up",
+                "fx": []
+              }
+            ],
+            "visual": "sky explanation"
+          },
+          {
+            "text": "Normally auroras appear near the magnetic poles because Earth's magnetosphere guides charged particles there.",
+            "shots": [
+              {
+                "words": "Normally auroras appear near the magnetic poles because Earth's magnetosphere guides charged particles there.",
+                "scene": "Arctic landscape with bright aurora overhead and a diagram of magnetic field lines.",
+                "camera": "wide",
+                "fx": [
+                  "stars"
+                ]
+              }
+            ],
+            "visual": "Arctic aurora"
+          },
+          {
+            "text": "The magnetosphere is a magnetic bubble that deflects most of the solar wind.",
+            "shots": [
+              {
+                "words": "The magnetosphere is a magnetic bubble that deflects most of the solar wind.",
+                "scene": "Earth from space surrounded by glowing blue magnetic field lines.",
+                "camera": "extreme wide",
+                "fx": []
+              }
+            ],
+            "visual": "Earth magnetic field"
+          },
+          {
+            "text": "During strong geomagnetic storms the bubble is disturbed and the auroral oval expands toward lower latitudes.",
+            "shots": [
+              {
+                "words": "During strong geomagnetic storms the bubble is disturbed and the auroral oval expands toward lower latitudes.",
+                "scene": "Simulation of the auroral oval widening over a world map.",
+                "camera": "wide",
+                "fx": [
+                  "storm"
+                ]
+              }
+            ],
+            "visual": "geomagnetic storm"
+          },
+          {
+            "text": "Recent solar activity this December has produced a storm strong enough to push the oval into the southern United States.",
+            "shots": [
+              {
+                "words": "Recent solar activity this December has produced a storm strong enough to push the oval into the southern United States.",
+                "scene": "Solar flare erupting and a wave of plasma heading toward Earth.",
+                "camera": "medium",
+                "fx": [
+                  "sparks"
+                ]
+              }
+            ],
+            "visual": "solar flare"
+          },
+          {
+            "text": "When energetic electrons and protons enter the upper atmosphere they collide with oxygen and nitrogen atoms.",
+            "shots": [
+              {
+                "words": "When energetic electrons and protons enter the upper atmosphere they collide with oxygen and nitrogen atoms.",
+                "scene": "Microscopic view of gas molecules being struck by glowing particles.",
+                "camera": "macro",
+                "fx": []
+              }
+            ],
+            "visual": "chemical reaction"
+          },
+          {
+            "text": "These collisions excite the gases, which emit the familiar green and purple light we call an aurora.",
+            "shots": [
+              {
+                "words": "These collisions excite the gases, which emit the familiar green and purple light we call an aurora.",
+                "scene": "Burst of neon green and deep purple light spreading across a night sky.",
+                "camera": "wide",
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ],
+            "visual": "aurora colors"
+          },
+          {
+            "text": "The display is beautiful, but it also tells us the Sun is actively interacting with our magnetic shield.",
+            "shots": [
+              {
+                "words": "The display is beautiful, but it also tells us the Sun is actively interacting with our magnetic shield.",
+                "scene": "Split screen of the Sun’s storm on one side and Earth’s magnetosphere on the other.",
+                "camera": "wide",
+                "fx": []
+              }
+            ],
+            "visual": "cosmic interaction"
+          },
+          {
+            "text": "The solar wind does not strip the atmosphere instantly; over millions of years a weak magnetic field would allow significant loss, as seen on Mars.",
+            "shots": [
+              {
+                "words": "The solar wind does not strip the atmosphere instantly; over millions of years a weak magnetic field would allow significant loss, as seen on Mars.",
+                "scene": "Comparison of Earth’s blue globe with Mars’ thin, reddish atmosphere.",
+                "camera": "wide",
+                "fx": []
+              }
+            ],
+            "visual": "Mars comparison"
+          },
+          {
+            "text": "Our magnetosphere protects us, keeping most of the atmosphere in place today.",
+            "shots": [
+              {
+                "words": "Our magnetosphere protects us, keeping most of the atmosphere in place today.",
+                "scene": "Earth surrounded by a bright, intact magnetic shield.",
+                "camera": "extreme wide",
+                "fx": [
+                  "stars"
+                ]
+              }
+            ],
+            "visual": "protective shield"
+          },
+          {
+            "text": "So the colors you see are a reminder of that protective shield at work.",
+            "shots": [
+              {
+                "words": "So the colors you see are a reminder of that protective shield at work.",
+                "scene": "Person looking up, face illuminated by green aurora.",
+                "camera": "close-up",
+                "fx": []
+              }
+            ],
+            "visual": "breathing person"
+          },
+          {
+            "text": "Scientists use these events to study space weather and improve satellite safety.",
+            "shots": [
+              {
+                "words": "Scientists use these events to study space weather and improve satellite safety.",
+                "scene": "Laboratory with monitors showing aurora data.",
+                "camera": "medium",
+                "fx": []
+              }
+            ],
+            "visual": "science lab"
+          },
+          {
+            "text": "If the storm intensifies, the aurora could be visible even farther south later this week.",
+            "shots": [
+              {
+                "words": "If the storm intensifies, the aurora could be visible even farther south later this week.",
+                "scene": "Map showing expanding auroral oval moving toward lower latitudes.",
+                "camera": "wide",
+                "fx": [
+                  "flicker"
+                ]
+              }
+            ],
+            "visual": "future aurora"
+          },
+          {
+            "text": "Check a local aurora forecast now and let us know if you see the lights where you are.",
+            "shots": [
+              {
+                "words": "Check a local aurora forecast now and let us know if you see the lights where you are.",
+                "scene": "Hand holding a smartphone displaying an aurora forecast app.",
+                "camera": "close-up",
+                "fx": []
+              }
+            ],
+            "visual": "checking phone"
+          }
+        ],
+        "title": "Northern Lights Southern Shift: Why the sky is breaking",
+        "caption": "The Northern Lights are appearing farther south this December. Here’s the science behind the expanding auroral oval and what it means for our magnetic shield.",
+        "hashtags": [
+          "#NorthernLights",
+          "#SpaceScience",
+          "#Astronomy",
+          "#NatureAwe"
+        ],
+        "platform_hashtags": {
+          "tiktok": [
+            "#AuroraBorealis",
+            "#Christmas2026",
+            "#LearnOnTikTok",
+            "#ScienceTok",
+            "#SpaceFacts"
+          ],
+          "youtube": [
+            "#NorthernLights",
+            "#ScienceFacts"
+          ],
+          "instagram": [
+            "#Astronomy",
+            "#NightSky",
+            "#AuroraBorealis",
+            "#ScienceExplainer",
+            "#Cosmos"
+          ],
+          "facebook": [
+            "#Science",
+            "#Space"
+          ]
+        }
+      },
+      "date": "2026-12-25T09:16"
     }
   },
   "laptop_job": {
-    "date": "2026-12-24T09:19",
+    "date": "2026-12-25T09:16",
     "width": 544,
     "height": 960,
     "videos": [
@@ -2391,247 +2587,139 @@
         "name": "tiktok",
         "shots": [
           {
-            "key": "867e3076982ef8",
-            "words": "Your brain",
-            "picture": "A translucent human head showing a glowing neural network of electric blue veins. close-up shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A translucent human head showing a glowing neural network of electric blue veins. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 37,
+            "key": "6bf3ab4357ecc6",
+            "words": "You might catch an aurora over Texas tonight if the geomagnetic activity is strong enough.",
+            "picture": "Green aurora ribbons faintly visible over a Texas horizon with silhouettes of cacti. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Green aurora ribbons faintly visible over a Texas horizon with silhouettes of cacti.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "frames": 41,
             "seed": 4100,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A translucent human head showing a glowing neural network of electric blue veins. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Green aurora ribbons faintly visible over a Texas horizon with silhouettes of cacti.. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "713fed5cbaaf1a",
-            "words": "rewire itself in a flash",
-            "picture": "Two neural synapses snapping together with a bright white burst of energy. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Two neural synapses snapping together with a bright white burst of energy. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "key": "5bd578a5caedaf",
+            "words": "By the end of this video, you'll see why the lights are moving so far south.",
+            "picture": "Close‑up of an eye reflecting a swirling green sky. extreme close-up shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Close‑up of an eye reflecting a swirling green sky.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4101,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Two neural synapses snapping together with a bright white burst of energy. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Close‑up of an eye reflecting a swirling green sky.. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "8696ec3c281d51",
-            "words": "cellular event",
-            "picture": "A microscopic view of a single neuron with a glowing golden core. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A microscopic view of a single neuron with a glowing golden core. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 37,
+            "key": "aed9b663145a34",
+            "words": "Normally auroras appear near the magnetic poles because Earth's magnetosphere guides charged particles there.",
+            "picture": "Arctic landscape with bright aurora overhead and a diagram of magnetic field lines. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Arctic landscape with bright aurora overhead and a diagram of magnetic field lines.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "frames": 41,
             "seed": 4102,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A microscopic view of a single neuron with a glowing golden core. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Arctic landscape with bright aurora overhead and a diagram of magnetic field lines.. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "118ef089c773e4",
-            "words": "strengthen connections quickly",
-            "picture": "A person's hands suddenly mastering a complex puzzle with speed. medium shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person's hands suddenly mastering a complex puzzle with speed. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 37,
+            "key": "3ae032b34eda88",
+            "words": "The magnetosphere is a magnetic bubble that deflects most of the solar wind.",
+            "picture": "Earth from space surrounded by glowing blue magnetic field lines. extreme wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Earth from space surrounded by glowing blue magnetic field lines.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: sweeping aerial fly-through. Smooth and cinematic, no text.",
+            "frames": 41,
             "seed": 4103,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person's hands suddenly mastering a complex puzzle with speed. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Earth from space surrounded by glowing blue magnetic field lines.. An empty place with no people or animals unless the scene names them. Camera: sweeping aerial fly-through. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "d915fbd9bb1acc",
-            "words": "Most of the time",
-            "picture": "A wide shot of a vast forest of neurons in a dark void. extreme wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A wide shot of a vast forest of neurons in a dark void. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: sweeping aerial fly-through. Smooth and cinematic, no text.",
+            "key": "afe4a0aa00b674",
+            "words": "During strong geomagnetic storms the bubble is disturbed and the auroral oval expands toward lower latitudes.",
+            "picture": "Simulation of the auroral oval widening over a world map. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Simulation of the auroral oval widening over a world map.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4104,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A wide shot of a vast forest of neurons in a dark void. An empty place with no people or animals unless the scene names them. Camera: sweeping aerial fly-through. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Simulation of the auroral oval widening over a world map.. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "4983ae36f03b11",
-            "words": "brief electrical spikes",
-            "picture": "Small, isolated blue sparks jumping between nerve endings. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Small, isolated blue sparks jumping between nerve endings. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 37,
+            "key": "12b1464516e006",
+            "words": "Recent solar activity this December has produced a storm strong enough to push the oval into the southern United States.",
+            "picture": "Solar flare erupting and a wave of plasma heading toward Earth. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Solar flare erupting and a wave of plasma heading toward Earth.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "frames": 41,
             "seed": 4105,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Small, isolated blue sparks jumping between nerve endings. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Solar flare erupting and a wave of plasma heading toward Earth.. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "bccc7dd4872f51",
-            "words": "slow process",
-            "picture": "A drop of water falling slowly into a still pool. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A drop of water falling slowly into a still pool. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 37,
+            "key": "b256e1b280ff4f",
+            "words": "When energetic electrons and protons enter the upper atmosphere they collide with oxygen and nitrogen atoms.",
+            "picture": "Microscopic view of gas molecules being struck by glowing particles. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Microscopic view of gas molecules being struck by glowing particles.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "frames": 41,
             "seed": 4106,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A drop of water falling slowly into a still pool. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Microscopic view of gas molecules being struck by glowing particles.. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "1e8b18d991a9a3",
-            "words": "memorize a phone number",
-            "picture": "A person staring intensely at a floating holographic string of digits. medium shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person staring intensely at a floating holographic string of digits. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
+            "key": "a103d560eb3775",
+            "words": "These collisions excite the gases, which emit the familiar green and purple light we call an aurora.",
+            "picture": "Burst of neon green and deep purple light spreading across a night sky. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Burst of neon green and deep purple light spreading across a night sky.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4107,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person staring intensely at a floating holographic string of digits. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Burst of neon green and deep purple light spreading across a night sky.. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "e0946285aa349f",
-            "words": "different mechanism",
-            "picture": "A sudden shift in color from blue to a deep, vibrating purple in the brain. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A sudden shift in color from blue to a deep, vibrating purple in the brain. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
-            "frames": 37,
+            "key": "52481ac6d76fdd",
+            "words": "The display is beautiful, but it also tells us the Sun is actively interacting with our magnetic shield.",
+            "picture": "side-by-side view of the Sun’s storm on one side and Earth’s magnetosphere on the other. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Split screen of the Sun’s storm on one side and Earth’s magnetosphere on the other.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "frames": 41,
             "seed": 4108,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A sudden shift in color from blue to a deep, vibrating purple in the brain. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Split screen of the Sun’s storm on one side and Earth’s magnetosphere on the other.. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "f8181960b62469",
-            "words": "dendritic plateau potential",
-            "picture": "A wave of golden light flooding an entire branch of a neuron. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A wave of golden light flooding an entire branch of a neuron. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 37,
+            "key": "f98862db5a24b2",
+            "words": "The solar wind does not strip the atmosphere instantly; over millions of years a weak magnetic field would allow significant loss, as seen on Mars.",
+            "picture": "Comparison of Earth’s blue globe with Mars’ thin, reddish atmosphere. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Comparison of Earth’s blue globe with Mars’ thin, reddish atmosphere.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "frames": 41,
             "seed": 4109,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A wave of golden light flooding an entire branch of a neuron. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Comparison of Earth’s blue globe with Mars’ thin, reddish atmosphere.. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "a881fe61219517",
-            "words": "like a floodgate opening",
-            "picture": "A massive concrete dam bursting open with a wall of glowing liquid light. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A massive concrete dam bursting open with a wall of glowing liquid light. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "key": "68b0bf482fcf07",
+            "words": "Our magnetosphere protects us, keeping most of the atmosphere in place today.",
+            "picture": "Earth surrounded by a bright, intact magnetic shield. extreme wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Earth surrounded by a bright, intact magnetic shield.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: sweeping aerial fly-through. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4110,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A massive concrete dam bursting open with a wall of glowing liquid light. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Earth surrounded by a bright, intact magnetic shield.. An empty place with no people or animals unless the scene names them. Camera: sweeping aerial fly-through. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "b6fe260243da2e",
-            "words": "saturating the neuron in electricity",
-            "picture": "A single cell being completely engulfed in a bright golden aura. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A single cell being completely engulfed in a bright golden aura. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
+            "key": "9d7e078caf8707",
+            "words": "So the colors you see are a reminder of that protective shield at work.",
+            "picture": "Person looking up, face illuminated by green aurora. close-up shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Person looking up, face illuminated by green aurora.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4111,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A single cell being completely engulfed in a bright golden aura. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Person looking up, face illuminated by green aurora.. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "b1f06f4c061165",
-            "words": "surge allows the brain",
-            "picture": "A lightning bolt striking a metallic structure. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A lightning bolt striking a metallic structure. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
+            "key": "4f92309ce02797",
+            "words": "Scientists use these events to study space weather and improve satellite safety.",
+            "picture": "Laboratory with monitors glowing with simple coloured shapes. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Laboratory with monitors showing aurora data.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4112,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A lightning bolt striking a metallic structure. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Laboratory with monitors showing aurora data.. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "095523e6e53454",
-            "words": "forge a permanent connection in seconds",
-            "picture": "Two glowing neural fibers fusing together like molten glass. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Two glowing neural fibers fusing together like molten glass. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "key": "98bbbe7db80ce2",
+            "words": "If the storm intensifies, the aurora could be visible even farther south later this week.",
+            "picture": "Map showing expanding auroral oval moving toward lower latitudes. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Map showing expanding auroral oval moving toward lower latitudes.. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4113,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Two glowing neural fibers fusing together like molten glass. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Map showing expanding auroral oval moving toward lower latitudes.. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           },
           {
-            "key": "3a5e0421d351a6",
-            "words": "neuroscience behind those moments",
-            "picture": "An extreme close-up of a human eye dilating. extreme close-up shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. An extreme close-up of a human eye dilating. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
+            "key": "0a29bca31ba134",
+            "words": "Check a local aurora forecast now and let us know if you see the lights where you are.",
+            "picture": "Hand holding a smartphone displaying an aurora forecast app. close-up shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
+            "motion": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Hand holding a smartphone displaying an aurora forecast app.. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
             "frames": 41,
             "seed": 4114,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. An extreme close-up of a human eye dilating. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "b16faeed0d5de9",
-            "words": "concept suddenly just clicks",
-            "picture": "A complex 3D geometric puzzle assembling itself instantly. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A complex 3D geometric puzzle assembling itself instantly. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4115,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A complex 3D geometric puzzle assembling itself instantly. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "830bae520b9405",
-            "words": "But the real twist",
-            "picture": "A camera spinning rapidly around a glowing brain. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A camera spinning rapidly around a glowing brain. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4116,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A camera spinning rapidly around a glowing brain. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "49b09f155a009c",
-            "words": "doesn't happen by accident",
-            "picture": "A hand adjusting a dial on a futuristic metallic machine. close-up shot. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A hand adjusting a dial on a futuristic metallic machine. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4117,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A hand adjusting a dial on a futuristic metallic machine. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "5dba5753a9e36d",
-            "words": "Your neocortex requires",
-            "picture": "A cross-section of the human brain with the outer layer glowing red. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A cross-section of the human brain with the outer layer glowing red. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 37,
-            "seed": 4118,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A cross-section of the human brain with the outer layer glowing red. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "7e0722cc168c7a",
-            "words": "specific level of arousal and attention",
-            "picture": "A person in deep focus, sweat on their brow, eyes locked on a target. close-up shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person in deep focus, sweat on their brow, eyes locked on a target. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4119,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person in deep focus, sweat on their brow, eyes locked on a target. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "31e9f73376dc43",
-            "words": "If you are bored or distracted",
-            "picture": "A person leaning their head on a hand, looking at a grey wall. medium shot. Anyone in the picture is an ordinary adult with natural proportions, small in the frame or seen from behind, face turned away. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person leaning their head on a hand, looking at a grey wall. the people already in the picture are the only figures in this shot from start to end; nobody else appears, enters or walks in. Each stays one separate, whole body with exactly the same face, shape and clothes, moving naturally and realistically as described; hair, clothes and surroundings move with the wind and light. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4120,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A person leaning their head on a hand, looking at a grey wall. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "6f3ad69eeb0e0d",
-            "words": "floodgates stay closed",
-            "picture": "A heavy iron gate slamming shut in a dark tunnel. low angle shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A heavy iron gate slamming shut in a dark tunnel. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow upward tilt. Smooth and cinematic, no text.",
-            "frames": 37,
-            "seed": 4121,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A heavy iron gate slamming shut in a dark tunnel. An empty place with no people or animals unless the scene names them. Camera: slow upward tilt. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "8da14a1195650b",
-            "words": "when you hit that state of intense flow",
-            "picture": "A swimmer gliding through a tunnel of liquid light. wide shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A swimmer gliding through a tunnel of liquid light. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: steady dolly forward. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4122,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A swimmer gliding through a tunnel of liquid light. An empty place with no people or animals unless the scene names them. Camera: steady dolly forward. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "d61f416a7e5c5a",
-            "words": "your brain enters a high-plasticity mode",
-            "picture": "The brains cube. medium shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. The brain's neural pathways shifting and rearranging like a Rubik's cube. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle handheld drift. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4123,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. The brain's neural pathways shifting and rearranging like a Rubik's cube. An empty place with no people or animals unless the scene names them. Camera: gentle handheld drift. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "81a2078ca5e7cd",
-            "words": "physical anatomy is literally changing",
-            "picture": "A microscopic view of a neuron growing a new branch like a time-lapse plant. macro shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A microscopic view of a neuron growing a new branch like a time-lapse plant. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4124,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A microscopic view of a neuron growing a new branch like a time-lapse plant. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "1e734b95573c34",
-            "words": "accommodate new information in real time",
-            "picture": "A stream of binary golden particles flowing into the neuron. close-up shot. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A stream of binary golden particles flowing into the neuron. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: slow push in. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4125,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A stream of binary golden particles flowing into the neuron. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
-          },
-          {
-            "key": "6dcd4ce23d88e2",
-            "words": "gap between not knowing",
-            "picture": "A. An empty scene with nobody in it. One clear subject, large and instantly readable, with depth behind it. Vertical 9:16 composition. Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. Family-friendly. Plain unmarked surfaces, free of any writing, letters, numbers or logos.",
-            "motion": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A. An empty, deserted place: only nature, light and objects move (water, waves, wind, rain, clouds, smoke, flames, glowing lights and shadows); the place and every object keep their shape. The camera keeps moving the whole time: gentle camera motion. Smooth and cinematic, no text.",
-            "frames": 41,
-            "seed": 4126,
-            "veo": "Cinematic digital matte painting for a prestige science documentary, epic scale, realistic light and materials, volumetric haze, deep blue and warm amber. A. An empty place with no people or animals unless the scene names them. Camera: gentle camera motion. Vertical 9:16 video, 4 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
+            "veo": "Highly detailed scientific concept art, crisp textures, precise dramatic lighting, dark uncluttered background, luminous accents, teal and gold. Hand holding a smartphone displaying an aurora forecast app.. An empty place with no people or animals unless the scene names them. Camera: slow push in. Vertical 9:16 video, 5 seconds, cinematic and smooth, every character an original design. No text, no captions, no logos, no speech, no music."
           }
         ]
       }
@@ -2648,8 +2736,8 @@
       },
       {
         "name": "tiktok",
-        "key": "b9b34c379c4b63",
-        "text": "Your brain can rewire itself in a flash, thanks to rapid neural mechanisms. Soon you'll learn about a cellular event that helps the brain strengthen connections quickly. Most of the time, neurons talk by brief electrical spikes called action potentials. These spikes underlie everyday learning, like memorizing a phone number or a grocery list. Researchers have identified a phenomenon called a dendritic plateau potential that can boost signal integration. Instead of a brief spike, a plateau potential creates a prolonged depolarization that lasts tens to hundreds of milliseconds. During this window, active synapses can undergo stronger plasticity, sometimes within seconds. That may explain why some concepts seem to ‘click’ suddenly after focused practice. The twist is that this state doesn’t happen randomly. The neocortex needs a certain level of attention and arousal for plateau potentials to emerge. When attention wanes, the conditions for these events are less likely, slowing learning. In moments of deep focus, the brain can enter a high‑plasticity mode. At the cellular level, dendrites can grow new branches or strengthen existing ones in real time. So the gap between not knowing and mastering can sometimes be shorter than we expect."
+        "key": "3ebef43e151aef",
+        "text": "You might catch an aurora over Texas tonight if the geomagnetic activity is strong enough. By the end of this video, you'll see why the lights are moving so far south. Normally auroras appear near the magnetic poles because Earth's magnetosphere guides charged particles there. The magnetosphere is a magnetic bubble that deflects most of the solar wind. During strong geomagnetic storms the bubble is disturbed and the auroral oval expands toward lower latitudes. Recent solar activity this December has produced a storm strong enough to push the oval into the southern United States. When energetic electrons and protons enter the upper atmosphere they collide with oxygen and nitrogen atoms. These collisions excite the gases, which emit the familiar green and purple light we call an aurora. The display is beautiful, but it also tells us the Sun is actively interacting with our magnetic shield. The solar wind does not strip the atmosphere instantly; over millions of years a weak magnetic field would allow significant loss, as seen on Mars. Our magnetosphere protects us, keeping most of the atmosphere in place today. So the colors you see are a reminder of that protective shield at work. Scientists use these events to study space weather and improve satellite safety. If the storm intensifies, the aurora could be visible even farther south later this week. Check a local aurora forecast now and let us know if you see the lights where you are."
       }
     ]
   },
