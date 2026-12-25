@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-25T18:21Z",
+ "updated": "2026-12-25T21:14Z",
  "posts": [
+  {
+   "id": "6b2edcc873b72b98a4d60954",
+   "platform": "facebook",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-25T21:14",
+   "title": "What if Earth stopped spinning for just one second? You wouldn't stop with it. Where on Ea",
+   "link": "https://facebook.com/1389127560959948_122108081247583838",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reach": 0,
+    "shares": 0,
+    "clicks": 0
+   },
+   "updated": "2026-12-25T21:14"
+  },
+  {
+   "id": "6b2edcbb73b72b98a4d60559",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-25T21:14",
+   "title": "What if Earth stopped spinning for just one second? You wouldn't stop with it. Where on Ea",
+   "link": "https://www.youtube.com/watch?v=vk3v3zgKilw",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-25T21:14"
+  },
+  {
+   "id": "6b2edca620526577bb80c017",
+   "platform": "facebook",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-25T21:14",
+   "title": "The Northern Lights are appearing farther south this December. Here’s the science behind t",
+   "link": "https://facebook.com/1389127560959948_122108081157583838",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "impressions": 0,
+    "reach": 0,
+    "shares": 0,
+    "clicks": 0
+   },
+   "updated": "2026-12-25T21:14"
+  },
+  {
+   "id": "6b2edc989150bd720a676eed",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-25T21:14",
+   "title": "The Northern Lights are appearing farther south this December. Here’s the science behind t",
+   "link": "https://www.youtube.com/watch?v=xhbtRNOtHk8",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-25T21:14"
+  },
+  {
+   "id": "6b2eb413b153ef714d455d07",
+   "platform": "youtube",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-25T18:21",
+   "title": "The science of polymer leaching is changing how we look at our drinks. Do you still use pl",
+   "link": "https://www.youtube.com/shorts/TaVQ7efc-6w",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "updated": "2026-12-25T18:22"
+  },
   {
    "id": "6b2d8a58bc1a406ff0c3f597",
    "platform": "instagram",
@@ -3830,6 +3911,23 @@
   {
    "date": "2026-12-25",
    "totals": {
+    "facebook": {
+     "posts": 30,
+     "reactions": 622.0,
+     "comments": 5.0,
+     "engagementRate": 16.8,
+     "impressions": 61973.0,
+     "reach": 52650.0,
+     "shares": 112.0,
+     "clicks": 123.0
+    },
+    "youtube": {
+     "posts": 32,
+     "reactions": 429.0,
+     "comments": 18.0,
+     "engagementRate": 70.36,
+     "views": 20436.0
+    },
     "instagram": {
      "posts": 34,
      "reactions": 62.0,
@@ -3852,45 +3950,21 @@
      "reach": 19426.0,
      "totalTimeWatched": 2471.52,
      "averageTimeWatched": 348.34
-    },
-    "facebook": {
-     "posts": 28,
-     "reactions": 622.0,
-     "comments": 5.0,
-     "engagementRate": 16.8,
-     "impressions": 61973.0,
-     "reach": 52650.0,
-     "shares": 112.0,
-     "clicks": 123.0
-    },
-    "youtube": {
-     "posts": 29,
-     "reactions": 429.0,
-     "comments": 18.0,
-     "engagementRate": 70.36,
-     "views": 20436.0
     }
    },
    "youtube_channel": {
     "subscribers": 47,
     "views": 20963,
-    "videos": 28
+    "videos": 31
    }
   }
  ],
  "youtube_channel": {
   "subscribers": 47,
   "views": 20963,
-  "videos": 28
+  "videos": 31
  },
  "failed_posts": [
-  {
-   "id": "6b2aba6a6fe4b730c8e8bbda",
-   "platform": "youtube",
-   "date": "2026-12-22T17:59",
-   "title": "The science of polymer leaching is changing how we look at our drinks. Do you still use pl",
-   "reason": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
-  },
   {
    "id": "6b26be59544619e160adf7f9",
    "platform": "youtube",
