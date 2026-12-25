@@ -43,7 +43,8 @@
     "Glowing Deer",
     "The coldest place in the universe is on Earth",
     "Point Nemo the loneliest place on Earth",
-    "Dendritic Plateau Potentials"
+    "Dendritic Plateau Potentials",
+    "What happens if you throw a ball in space"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -1109,6 +1110,22 @@
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
+    },
+    {
+      "date": "2026-12-25T02:22",
+      "kind": "scratch",
+      "title": "What If You Threw a Ball in Space?",
+      "topic": "What happens if you throw a ball in space",
+      "file": "20261225-0215-what-happens-if-you-throw-a-ball-in-spac-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b2dd36e6a8dfd2bf798d2f7",
+        "instagram": "ok:6b2dd36e9150bd720a12771a",
+        "facebook": "ok:6b2dd36eb153ef714dfd9eab"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS / THROW A BALL' shows An astronaut waving with a tiny miniature astronaut at his feet and a giant astronaut face in the background.; '' shows An astronaut floating in space suit facing forward.; AI artifacts show duplicate miniature astronaut characters in frames 1 and 4.; Spelling error in caption on frame 6 ('IT'L' instead of 'IT'LL').)"
+      ]
     }
   ],
   "story": {
@@ -1149,25 +1166,217 @@
       ]
     }
   },
-  "held": [],
+  "held": [
+    {
+      "title": "What If You Threw a Ball in Space?",
+      "tries": 0,
+      "recipe": {
+        "kind": "scratch",
+        "idea": {
+          "locked": true,
+          "facts": "Facts: Newton's third law; star collisions in galaxy mergers are vanishingly rare (NASA, Andromeda-Milky Way).",
+          "topic": "What happens if you throw a ball in space",
+          "hook_text": "Throwing a ball launches you backwards",
+          "sentences": [
+            {
+              "text": "Throw a ball in deep space, and you'll never stop moving again.",
+              "visual": "What happens if you throw a ball in space",
+              "shots": [
+                {
+                  "words": "Throw a ball in deep space,",
+                  "scene": "a faceless astronaut throwing a small glowing red ball into deep space",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "and you'll never stop moving again.",
+                  "scene": "an astronaut drifting slowly backwards through the stars",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "Not the ball. You.",
+              "visual": "What happens if you throw a ball in space",
+              "shots": [
+                {
+                  "words": "Not the ball. You.",
+                  "scene": "close-up of a faceless mirrored astronaut helmet drifting backwards",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "The moment it leaves your hand, it pushes back on you just as hard. You drift away, slowly, backwards.",
+              "visual": "What happens if you throw a ball in space",
+              "shots": [
+                {
+                  "words": "The moment it leaves your hand, it pushes back on",
+                  "scene": "a gloved hand letting go of a glowing red ball with a soft burst of light",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "you just as hard. You drift away, slowly, backwards.",
+                  "scene": "an astronaut and a red ball moving apart in opposite directions",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "There's no air to slow you down. No ground. So you just keep going.",
+              "visual": "What happens if you throw a ball in space",
+              "shots": [
+                {
+                  "words": "There's no air to slow you down. No ground. So you just keep going.",
+                  "scene": "an endless empty black space with one tiny astronaut",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "And the ball? It'll outlive you. It could drift for millions of years without ever touching anything.",
+              "visual": "What happens if you throw a ball in space",
+              "shots": [
+                {
+                  "words": "And the ball? It'll outlive you. It could",
+                  "scene": "a small red ball gliding past a giant ringed planet",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "drift for millions of years without ever touching anything.",
+                  "scene": "a tiny red ball drifting past a spiral galaxy",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "Because space is far emptier than you think. When two whole galaxies collide, almost none of their stars actually hit each other.",
+              "visual": "What happens if you throw a ball in space",
+              "shots": [
+                {
+                  "words": "Because space is far emptier than you think. When two whole",
+                  "scene": "two spiral galaxies passing through each other in a blaze of light",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "galaxies collide, almost none of their stars actually hit each other.",
+                  "scene": "two bright stars sliding past each other with a vast gap between them",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "So if you're ever out there, stuck, a few metres from your ship, don't swim. Grab a tool, a camera, anything you can spare.",
+              "visual": "What happens if you throw a ball in space",
+              "shots": [
+                {
+                  "words": "So if you're ever out there, stuck, a few metres from your",
+                  "scene": "an astronaut reaching towards a spaceship just out of reach",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "ship, don't swim. Grab a tool, a camera, anything you can spare.",
+                  "scene": "an astronaut holding up a small metal tool",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "And throw it the other way.",
+              "visual": "What happens if you throw a ball in space",
+              "shots": [
+                {
+                  "words": "And throw it the other way.",
+                  "scene": "an astronaut throwing a tool away and drifting towards a glowing spaceship door",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            }
+          ],
+          "title": "What If You Threw a Ball in Space?",
+          "caption": "What if you threw a ball in deep space? It never slows down, and neither do you. How far do you think it gets?",
+          "hashtags": [
+            "space",
+            "whatif",
+            "physics",
+            "astronaut"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "whatif",
+              "space",
+              "physics",
+              "spacetok",
+              "learnontiktok"
+            ],
+            "youtube": [
+              "whatif",
+              "space"
+            ],
+            "instagram": [
+              "whatif",
+              "space",
+              "physics",
+              "astronaut",
+              "science"
+            ],
+            "facebook": [
+              "space",
+              "science"
+            ]
+          },
+          "hook_checked": true
+        },
+        "ep": null,
+        "used": [],
+        "seed_shift": 3000
+      },
+      "problems": [
+        "AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS / THROW A BALL' shows An astronaut waving with a tiny miniature astronaut at his feet and a giant astronaut face in the background.; '' shows An astronaut floating in space suit facing forward.; AI artifacts show duplicate miniature astronaut characters in frames 1 and 4.; Spelling error in caption on frame 6 ('IT'L' instead of 'IT'LL').)"
+      ],
+      "bad_scenes": [
+        "a faceless astronaut throwing a small glowing red ball into deep space",
+        "close-up of a faceless mirrored astronaut helmet drifting backwards",
+        "an astronaut and a red ball moving apart in opposite directions",
+        "an endless empty black space with one tiny astronaut",
+        "two bright stars sliding past each other with a vast gap between them",
+        "an astronaut reaching towards a spaceship just out of reach",
+        "an astronaut holding up a small metal tool",
+        "an astronaut throwing a tool away and drifting towards a glowing spaceship door"
+      ],
+      "date": "2026-12-25T02:22"
+    }
+  ],
   "last_run": {
-    "time": "2026-12-24T21:11",
-    "mode": "tiktok",
+    "time": "2026-12-25T02:22",
+    "mode": "crafted",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-24 21:03 UTC",
-      "• How to learn instantly: The science of brain plasticity (tiktok)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261224-2047-dendritic-plateau-potentials-tiktok.mp4",
-      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.24"
+      "Shorts Autopilot run 2026-12-25 02:22 UTC",
+      "• What If You Threw a Ball in Space? (scratch)\n  drafted: tiktok, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS / THROW A BALL' shows An astronaut waving with a tiny miniature astronaut at his feet and a giant astronaut face in the background.; '' shows An astronaut floating in space suit facing forward.; AI artifacts show duplicate miniature astronaut characters in frames 1 and 4.; Spelling error in caption on frame 6 ('IT'L' instead of 'IT'LL').)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261225-0215-what-happens-if-you-throw-a-ball-in-spac-r2.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.17"
     ],
     "insights": [
-      "facebook: 28 posts, reactions 64, comments 0, engagementRate 18.39, impressions 5650, reach 4980, shares 10, clicks 1",
-      "instagram: 33 posts, reactions 56, comments 2, engagementRate 116.88, views 4838, shares 3, saves 8, totalTimeWatched 1385.52, averageTimeWatched 371.33, reach 3945",
-      "tiktok: 45 posts, reactions 219, comments 5, engagementRate 139.51, views 20057, shares 17, reach 18484, totalTimeWatched 2363.79, averageTimeWatched 326.27",
-      "youtube: 29 posts, reactions 336, comments 18, engagementRate 66.34, views 13359",
+      "facebook: 28 posts, reactions 622, comments 5, engagementRate 16.8, impressions 61973, reach 52650, shares 112, clicks 123",
+      "instagram: 34 posts, reactions 56, comments 2, engagementRate 116.88, views 4838, shares 3, saves 8, totalTimeWatched 1385.52, averageTimeWatched 371.33, reach 3945",
+      "tiktok: 46 posts, reactions 219, comments 5, engagementRate 139.51, views 20057, shares 17, reach 18484, totalTimeWatched 2363.79, averageTimeWatched 326.27",
+      "youtube: 29 posts, reactions 429, comments 18, engagementRate 70.36, views 20436",
+      "top: youtube 8045 views - The Christmas Eve Moon hasn't been this close to Earth on th",
       "top: tiktok 6053 views - Ever wonder why years felt endless as a kid but disappear no",
-      "top: youtube 5205 views - The Christmas Eve Moon hasn't been this close to Earth on th",
-      "top: youtube 4650 views - The Christmas Eve supermoon is the closest full Moon since J",
+      "top: youtube 5276 views - The Christmas Eve supermoon is the closest full Moon since J",
       "top: tiktok 3363 views - Hot liquid and disposable linings interact in ways science i",
       "top: tiktok 2427 views - The Christmas Eve supermoon is the closest full Moon since J",
       "NOT PUBLISHED: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
@@ -1176,36 +1385,61 @@
       "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
     ],
     "log": [
-      "[20:47:25] Using the planned TikTok script",
-      "[20:47:25] TikTok video: How to learn instantly: The science of brain plasticity (trend: The Secret to Rapid Learning, 193 words)",
-      "[20:47:25] Laptop: switched off in config.yaml; everything is made in the cloud",
-      "[20:47:44] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[20:47:57] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[20:47:58] Gemini voice: word timings matched 99% of the script",
-      "[20:47:58] Voice pace evened: last quarter 2.7 -> 2.6 words/s (opening 2.5)",
-      "[20:47:59] Voice pauses tightened: 6 cut, 0.9s shorter",
-      "[20:49:35] Depth model loaded",
-      "[20:52:16] Standalone pictures: 22 drawn for 22 shots, animated",
-      "[20:53:04] Music: wonder (The script explores the fascinating science of rapid neuroplasticity with an awe-inspiring, documentary tone.)",
-      "[20:57:34] Speech check: 2.6 words/s (end 2.7), 1 missing, 1 extra words",
-      "[21:03:37] AI review: {'hook': 8, 'visual_match': 8, 'polish': 9, 'accuracy': 8} verdict=post problems=[]",
-      "[21:03:37] Quality check passed: How to learn instantly: The science of brain plasticity",
-      "[21:06:44] 20261224-2047-dendritic-plateau-potentials-tiktok.mp4: 59 MB is too big to host; re-encoded at 4368 kbps",
-      "[21:06:48] Hosting 20261224-2047-dendritic-plateau-potentials-tiktok.mp4 (43 MB) refused: {\"message\":\"Sorry, your input was too large to process. Consider creating the blob in a local clone of the repository and then pushing it to GitHub.\",\"documentation_url\":\"https://docs.github.com/rest/",
-      "[21:10:21] 20261224-2047-dendritic-plateau-potentials-tiktok.mp4: 43 MB is too big to host; re-encoded at 2859 kbps",
-      "[21:10:34] Posting: How to learn instantly: The science of brain plasticity",
-      "[21:10:34] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[21:10:45]   tiktok: posted (6b2d8a4b9b795f9a8dc6e326)",
-      "[21:10:48]   youtube: posted (6b2d8a5661e424a9f8bb365d)",
-      "[21:10:59]   instagram: posted (6b2d8a58bc1a406ff0c3f597)",
-      "[21:11:06]   facebook: posted (6b2d8a639b795f9a8dc6e6c1)",
-      "[21:11:06] Shorts Autopilot run 2026-12-24 21:03 UTC\n• How to learn instantly: The science of brain plasticity (tiktok)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261224-2047-dendritic-plateau-potentials-tiktok.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.24",
-      "[21:11:07] Insights: 135 posts tracked; views by platform {'facebook': 0, 'youtube': 13359.0, 'instagram': 4838.0, 'tiktok': 20057.0}; YouTube {'subscribers': 42, 'views': 18316, 'videos': 27}",
-      "[21:11:07] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[21:11:07] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[21:11:07] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[21:11:07] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[21:11:09] YouTube: 3 of the 3 posts per 24 hours used or booked; next free slot 25 Dec 02:18 UTC"
+      "[01:44:52] Hand-written Short: What If You Threw a Ball in Space? (05-ball-in-space)",
+      "[01:49:40] Hook text: 'One throw. Forever.' was weak (it only restates the topic like a label, with no claim, number, contradiction or question); now 'Throwing a ball launches you backwards'",
+      "[01:49:40] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[01:50:06] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:50:16] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio, profi' at the start, 0 words at the end)",
+      "[01:50:16] Gemini voice: word timings matched 99% of the script",
+      "[01:50:17] Voice pace evened: last quarter 3.2 -> 2.9 words/s (opening 2.8)",
+      "[01:50:17] Voice pauses tightened: 9 cut, 1.8s shorter",
+      "[01:50:46] Picture came out blank or almost black; drawing it again",
+      "[01:51:25] Depth model loaded",
+      "[01:52:46] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[01:52:51] Music: wonder (The script centers on the mind-bending physics and vast emptiness of deep space, perfectly aligning with scientific awe and the luminous cosmic art style.)",
+      "[01:55:03] Speech check: 2.9 words/s (end 3.0), 1 missing, 0 extra words",
+      "[02:00:58] AI review minor flags (not blocking): frame 1: the same main character (astronaut) appears twice in one picture.; frame 3: the hand has six fingers (five fingers plus a thumb).; frame 6: the object shown is a stick, not a camera as the text describes.",
+      "[02:00:58] AI review: {'hook': 7, 'visual_match': 6, 'polish': 5, 'accuracy': 10} verdict=hold problems=['Anatomical AI error: the hand in frame 3 has six fingers.', 'Visual mismatch: frame 6 shows a stick instead of a camera.', 'Visual inconsistency: frame 7 shows a hammer instead of the ball or camera previously mentioned.', 'Composition error: frame 1 shows the same character twice.']",
+      "[02:00:58] Quality check FAILED: What If You Threw a Ball in Space? -> ['AI review: polish 5/10 (Anatomical AI error: the hand in frame 3 has six fingers.; Visual mismatch: frame 6 shows a stick instead of a camera.; Visual inconsistency: frame 7 shows a hammer instead of the ball or camera previously mentioned.)']",
+      "[02:00:58] Repairing 'What If You Threw a Ball in Space?' (attempt 1): ['AI review: polish 5/10 (Anatomical AI error: the hand in frame 3 has six fingers.; Visual mismatch: frame 6 shows a stick instead of a camera.; Visual inconsistency: frame 7 shows a hammer instead of the ball or camera previously mentioned.)']",
+      "[02:01:20] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[02:01:29] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[02:01:29] Gemini voice: word timings matched 99% of the script",
+      "[02:01:29] Voice pace evened: last quarter 3.1 -> 2.9 words/s (opening 2.8)",
+      "[02:01:30] Voice pauses tightened: 11 cut, 2.1s shorter",
+      "[02:02:02] Picture came out blank or almost black; drawing it again",
+      "[02:04:03] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[02:06:06] Music: wonder (The script explores the awe-inspiring physics and vast emptiness of deep space, perfectly matching scientific wonder and luminous cosmic visuals.)",
+      "[02:08:15] Speech check: 2.9 words/s (end 3.1), 1 missing, 0 extra words",
+      "[02:15:34] AI review minor flags (not blocking): frame 4: the same main character twice in one picture",
+      "[02:15:34] AI review: {'hook': 8, 'visual_match': 7, 'polish': 7, 'accuracy': 9} verdict=hold problems=['Frame 4 shows the main astronaut character twice (a giant background torso and a mini foreground body).']",
+      "[02:15:34] Quality check FAILED: What If You Threw a Ball in Space? -> ['black screen for over a second']",
+      "[02:15:34] Repairing 'What If You Threw a Ball in Space?' (attempt 2): ['black screen for over a second']",
+      "[02:15:49] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[02:15:55] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[02:15:55] Gemini voice: word timings matched 99% of the script",
+      "[02:15:55] Voice pace evened: last quarter 2.7 -> 2.6 words/s (opening 2.5)",
+      "[02:15:56] Voice pauses tightened: 8 cut, 1.5s shorter",
+      "[02:16:00] Picture came out blank or almost black; drawing it again",
+      "[02:16:31] Picture came out blank or almost black; drawing it again",
+      "[02:18:39] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[02:18:56] Music: wonder (The video explores space physics and the vastness of the cosmos with awe, perfectly matching the cosmic visuals and narrator's sense of wonder.)",
+      "[02:21:25] Speech check: 2.6 words/s (end 2.7), 1 missing, 0 extra words",
+      "[02:22:21] AI review minor flags (not blocking): frame 1: the same main character twice in one picture (miniature astronaut at feet); frame 4: the same main character twice in one picture (miniature astronaut at feet)",
+      "[02:22:21] AI review: {'hook': 6, 'visual_match': 3, 'polish': 5, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS / THROW A BALL' shows An astronaut waving with a tiny miniature astronaut at his feet and a giant astronaut face in the background.; '' shows An astronaut floating in space suit facing forward.\", 'AI artifacts show duplicate miniature astronaut characters in frames 1 and 4.', \"Spelling error in caption on frame 6 ('IT'L' instead of 'IT'LL').\", 'Many frames show generic astronaut poses that do not match the narration.']",
+      "[02:22:21] Quality check FAILED: What If You Threw a Ball in Space? -> [\"AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS / THROW A BALL' shows An astronaut waving with a tiny miniature astronaut at his feet and a giant astronaut face in the background.; '' shows An astronaut floating in space suit facing forward.; AI artifacts show duplicate miniature astronaut characters in frames 1 and 4.; Spelling error in caption on frame 6 ('IT'L' instead of 'IT'LL').)\"]",
+      "[02:22:37] Posting: What If You Threw a Ball in Space?",
+      "[02:22:37] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[02:22:38]   tiktok: drafted (6b2dd36e6a8dfd2bf798d2f7)",
+      "[02:22:38]   instagram: drafted (6b2dd36e9150bd720a12771a)",
+      "[02:22:39]   facebook: drafted (6b2dd36eb153ef714dfd9eab)",
+      "[02:22:39] Shorts Autopilot run 2026-12-25 02:22 UTC\n• What If You Threw a Ball in Space? (scratch)\n  drafted: tiktok, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS / THROW A BALL' shows An astronaut waving with a tiny miniature astronaut at his feet and a giant astronaut face in the background.; '' shows An astronaut floating in space suit facing forward.; AI artifacts show duplicate miniature astronaut characters in frames 1 and 4.; Spelling error in c",
+      "[02:22:41] Insights: 137 posts tracked; views by platform {'instagram': 4838.0, 'tiktok': 20057.0, 'facebook': 0, 'youtube': 20436.0}; YouTube {'subscribers': 48, 'views': 18316, 'videos': 28}",
+      "[02:22:41] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[02:22:41] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[02:22:41] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[02:22:41] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[02:22:43] YouTube: 2 of the 3 posts per 24 hours used or booked; next free slot 25 Dec 02:22 UTC"
     ]
   },
   "standalone_count": 17,
@@ -1555,9 +1789,9 @@
     }
   },
   "spend": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "cf_neurons": 0,
-    "poll_usd": 0.236
+    "poll_usd": 0.172
   },
   "planned": {
     "episode": {
@@ -2432,10 +2666,11 @@
     "01b-supermoon-1787",
     "02-moon-vanished",
     "03-coldest-place",
-    "04-point-nemo"
+    "04-point-nemo",
+    "05-ball-in-space"
   ],
   "long_used": [
     "01-experiments-that-broke-reality"
   ],
-  "crafted_last": "2026-12-24T17:27:52.597543"
+  "crafted_last": "2026-12-25T01:54:55.597810"
 }
