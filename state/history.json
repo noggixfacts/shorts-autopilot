@@ -44,7 +44,8 @@
     "The coldest place in the universe is on Earth",
     "Point Nemo the loneliest place on Earth",
     "Dendritic Plateau Potentials",
-    "What happens if you throw a ball in space"
+    "What happens if you throw a ball in space",
+    "What if Earth stopped spinning for one second"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -981,12 +982,14 @@
       "file": "20261222-1754-polymer-leaching-in-plastic-cups-r2.mp4",
       "results": {
         "tiktok": "ok:6b2aba5ffa9d6c9e0497fbce",
-        "youtube": "ok:6b2aba6a6fe4b730c8e8bbda",
+        "youtube": "ok:6b2eb413b153ef714d455d07",
         "instagram": "ok:6b2aba6bebb2a1830b5c3d65",
         "facebook": "ok:6b2aba75c97acf3c10c611f8"
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
-      "quality": "passed"
+      "quality": "passed",
+      "yt_retry": "2026-12-25T18:21",
+      "yt_tries": 1
     },
     {
       "date": "2026-12-22T21:20",
@@ -1125,6 +1128,40 @@
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": [
         "AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS / THROW A BALL' shows An astronaut waving with a tiny miniature astronaut at his feet and a giant astronaut face in the background.; '' shows An astronaut floating in space suit facing forward.; AI artifacts show duplicate miniature astronaut characters in frames 1 and 4.; Spelling error in caption on frame 6 ('IT'L' instead of 'IT'LL').)"
+      ],
+      "drafts_removed": true
+    },
+    {
+      "date": "2026-12-25T18:21",
+      "kind": "scratch",
+      "title": "What If Earth Stopped Spinning for One Second?",
+      "topic": "What if Earth stopped spinning for one second",
+      "file": "20261225-1801-what-if-earth-stopped-spinning-for-one-s-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b2eb40b6a8dfd2bf7e191ff",
+        "instagram": "ok:6b2eb40d20526577bb728ecc",
+        "facebook": "ok:6b2eb40d2b0a871074eb1ef9"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "AI review red flag (visual_match): frame 3: garbled brand text on airplane fuselage",
+        "AI review: verdict hold (Frame 3 contains garbled branding text on the aircraft.)"
+      ]
+    },
+    {
+      "date": "2026-12-25T18:21",
+      "kind": "scratch",
+      "title": "What If You Threw a Ball in Space?",
+      "topic": "What happens if you throw a ball in space",
+      "file": "20261225-1732-what-happens-if-you-throw-a-ball-in-spac-r3.mp4",
+      "results": {
+        "tiktok": "ok:6b2eb40e6a8dfd2bf7e19203",
+        "instagram": "ok:6b2eb40e1190b2fe84b18be0",
+        "facebook": "ok:6b2eb40fb153ef714d455b3c"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS IN DEEP SPACE,' shows A gloved astronaut hand pointing up at a glowing red ball in space, with people in everyday clothes visible floating in the background.; 'HIT EACH OTHER.' shows First-person perspective of black robotic/spacesuit gloves reaching for a futuristic metal disc.; Frame 1 contains people in casual clothing floating in deep space.; Frame 11 shows garbled text drawn on the wrench.)"
       ]
     }
   ],
@@ -1168,8 +1205,193 @@
   },
   "held": [
     {
-      "title": "What If You Threw a Ball in Space?",
+      "title": "What If Earth Stopped Spinning for One Second?",
       "tries": 0,
+      "recipe": {
+        "kind": "scratch",
+        "idea": {
+          "locked": true,
+          "facts": "Facts: equatorial surface speed ~1,670 km/h; you, air and oceans share it.",
+          "topic": "What if Earth stopped spinning for one second",
+          "hook_text": "What if Earth stopped?",
+          "sentences": [
+            {
+              "text": "If Earth stopped spinning for one second, you wouldn't.",
+              "visual": "What if Earth stopped spinning for one second",
+              "shots": [
+                {
+                  "words": "If Earth stopped spinning",
+                  "scene": "a glowing blue Earth jolting to a stop in space",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "for one second, you wouldn't.",
+                  "scene": "cars and umbrellas flung sideways through the air in a city street",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "Right now, at the equator, you're moving at almost seventeen hundred kilometres an hour. Faster than a passenger jet.",
+              "visual": "What if Earth stopped spinning for one second",
+              "shots": [
+                {
+                  "words": "Right now, at the equator, you're moving at almost seventeen",
+                  "scene": "the Earth from space turning fast with long streaks of light at its equator",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "hundred kilometres an hour. Faster than a passenger jet.",
+                  "scene": "a passenger jet being overtaken by the spinning ground below",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "You don't feel it, because the ground, the air and the sea are all moving with you.",
+              "visual": "What if Earth stopped spinning for one second",
+              "shots": [
+                {
+                  "words": "You don't feel it, because the ground, the air and the sea are all moving with you.",
+                  "scene": "a cutaway diagram of Earth showing the rocky ground, ocean water, and atmosphere all sweeping forward together in lockstep",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "Until the ground stops.",
+              "visual": "What if Earth stopped spinning for one second",
+              "shots": [
+                {
+                  "words": "Until the ground stops.",
+                  "scene": "a city street cracking as everything on it slides forward",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "Then everything that isn't bolted to the rock keeps going. The cars. The trees. The people.",
+              "visual": "What if Earth stopped spinning for one second",
+              "shots": [
+                {
+                  "words": "Then everything that isn't bolted to the rock",
+                  "scene": "unbolted boulders, metal fences, and roadside gravel tearing loose and flying horizontally across the terrain",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "keeps going. The cars. The trees. The people.",
+                  "scene": "automobiles tumbling sideways, uprooted oak trees, and silhouettes of people hurtling through the air across a highway",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "The air keeps going too, as a wind faster than any storm ever measured. And behind it, the oceans.",
+              "visual": "What if Earth stopped spinning for one second",
+              "shots": [
+                {
+                  "words": "The air keeps going too, as a wind faster than",
+                  "scene": "a wall of brown dust and wind racing over a landscape",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "any storm ever measured. And behind it, the oceans.",
+                  "scene": "a gigantic wall of water rising above a coastline",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "The safest place? The North or South Pole. There, you'd barely be moving at all.",
+              "visual": "What if Earth stopped spinning for one second",
+              "shots": [
+                {
+                  "words": "The safest place? The North or South Pole. There, you'd barely be moving at all.",
+                  "scene": "a single faceless figure in a heavy winter parka seen from behind, standing completely still on flat polar ice at the center of the North Pole",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "One second later, Earth starts again. But nothing on it is where it was. So when it feels like you're sitting still, you're really just moving with everything else.",
+              "visual": "What if Earth stopped spinning for one second",
+              "shots": [
+                {
+                  "words": "One second later, Earth starts again. But nothing on it is where it was.",
+                  "scene": "a blue Earth beginning to turn again with swirling brown clouds",
+                  "camera": "",
+                  "fx": []
+                },
+                {
+                  "words": "So when it feels like you're sitting still, you're really just moving with everything else.",
+                  "scene": "first-person view of hands resting quietly on the arms of an outdoor wooden chair, with the grassy yard, trees, and sky all drifting peacefully together",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            }
+          ],
+          "title": "What If Earth Stopped Spinning for One Second?",
+          "caption": "What if Earth stopped spinning for just one second? You wouldn't stop with it. Where on Earth would you want to be standing?",
+          "hashtags": [
+            "whatif",
+            "earth",
+            "physics",
+            "space"
+          ],
+          "platform_hashtags": {
+            "tiktok": [
+              "whatif",
+              "earth",
+              "physics",
+              "sciencetok",
+              "learnontiktok"
+            ],
+            "youtube": [
+              "whatif",
+              "earth"
+            ],
+            "instagram": [
+              "whatif",
+              "earth",
+              "physics",
+              "science",
+              "space"
+            ],
+            "facebook": [
+              "earth",
+              "science"
+            ]
+          },
+          "hook_checked": true
+        },
+        "ep": null,
+        "used": [],
+        "seed_shift": 3000
+      },
+      "problems": [
+        "AI review red flag (visual_match): frame 3: garbled brand text on airplane fuselage",
+        "AI review: verdict hold (Frame 3 contains garbled branding text on the aircraft.)"
+      ],
+      "bad_scenes": [
+        "a passenger jet being overtaken by the spinning ground below"
+      ],
+      "date": "2026-12-25T18:21"
+    },
+    {
+      "title": "What If You Threw a Ball in Space?",
+      "tries": 1,
       "recipe": {
         "kind": "scratch",
         "idea": {
@@ -1184,7 +1406,7 @@
               "shots": [
                 {
                   "words": "Throw a ball in deep space,",
-                  "scene": "a faceless astronaut throwing a small glowing red ball into deep space",
+                  "scene": "first-person POV looking past a thick pressurized space glove launching a solid red ball forward into black starry space",
                   "camera": "",
                   "fx": []
                 },
@@ -1202,7 +1424,7 @@
               "shots": [
                 {
                   "words": "Not the ball. You.",
-                  "scene": "close-up of a faceless mirrored astronaut helmet drifting backwards",
+                  "scene": "first-person POV looking down at one's own space-suit boots and chest drifting backwards through empty space",
                   "camera": "",
                   "fx": []
                 }
@@ -1220,7 +1442,7 @@
                 },
                 {
                   "words": "you just as hard. You drift away, slowly, backwards.",
-                  "scene": "an astronaut and a red ball moving apart in opposite directions",
+                  "scene": "wide side view of a single astronaut floating backwards in one direction while the red ball floats in the exact opposite direction",
                   "camera": "",
                   "fx": []
                 }
@@ -1232,7 +1454,7 @@
               "shots": [
                 {
                   "words": "There's no air to slow you down. No ground. So you just keep going.",
-                  "scene": "an endless empty black space with one tiny astronaut",
+                  "scene": "a lone faceless astronaut seen from behind drifting across vast empty space without any planets or obstacles nearby",
                   "camera": "",
                   "fx": []
                 }
@@ -1268,7 +1490,7 @@
                 },
                 {
                   "words": "galaxies collide, almost none of their stars actually hit each other.",
-                  "scene": "two bright stars sliding past each other with a vast gap between them",
+                  "scene": "two glowing stellar points gliding past one another separated by an enormous span of dark emptiness",
                   "camera": "",
                   "fx": []
                 }
@@ -1280,13 +1502,13 @@
               "shots": [
                 {
                   "words": "So if you're ever out there, stuck, a few metres from your",
-                  "scene": "an astronaut reaching towards a spaceship just out of reach",
+                  "scene": "first-person POV of gloved hands reaching out toward a sleek spaceship airlock hovering several meters away",
                   "camera": "",
                   "fx": []
                 },
                 {
                   "words": "ship, don't swim. Grab a tool, a camera, anything you can spare.",
-                  "scene": "an astronaut holding up a small metal tool",
+                  "scene": "first-person POV looking down at a heavy metal wrench held tightly in a gloved space hand",
                   "camera": "",
                   "fx": []
                 }
@@ -1298,7 +1520,7 @@
               "shots": [
                 {
                   "words": "And throw it the other way.",
-                  "scene": "an astronaut throwing a tool away and drifting towards a glowing spaceship door",
+                  "scene": "a single faceless astronaut seen from behind throwing the wrench away into the void and recoiling backwards toward the open hatch of the spaceship",
                   "camera": "",
                   "fx": []
                 }
@@ -1341,66 +1563,185 @@
         },
         "ep": null,
         "used": [],
-        "seed_shift": 3000
+        "seed_shift": 6000
       },
       "problems": [
-        "AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS / THROW A BALL' shows An astronaut waving with a tiny miniature astronaut at his feet and a giant astronaut face in the background.; '' shows An astronaut floating in space suit facing forward.; AI artifacts show duplicate miniature astronaut characters in frames 1 and 4.; Spelling error in caption on frame 6 ('IT'L' instead of 'IT'LL').)"
+        "AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS IN DEEP SPACE,' shows A gloved astronaut hand pointing up at a glowing red ball in space, with people in everyday clothes visible floating in the background.; 'HIT EACH OTHER.' shows First-person perspective of black robotic/spacesuit gloves reaching for a futuristic metal disc.; Frame 1 contains people in casual clothing floating in deep space.; Frame 11 shows garbled text drawn on the wrench.)"
       ],
       "bad_scenes": [
-        "a faceless astronaut throwing a small glowing red ball into deep space",
-        "close-up of a faceless mirrored astronaut helmet drifting backwards",
-        "an astronaut and a red ball moving apart in opposite directions",
-        "an endless empty black space with one tiny astronaut",
-        "two bright stars sliding past each other with a vast gap between them",
-        "an astronaut reaching towards a spaceship just out of reach",
-        "an astronaut holding up a small metal tool",
-        "an astronaut throwing a tool away and drifting towards a glowing spaceship door"
+        "first-person POV looking past a thick pressurized space glove launching a solid red ball forward into black starry space",
+        "two glowing stellar points gliding past one another separated by an enormous span of dark emptiness",
+        "first-person POV of gloved hands reaching out toward a sleek spaceship airlock hovering several meters away",
+        "first-person POV looking down at a heavy metal wrench held tightly in a gloved space hand"
       ],
-      "date": "2026-12-25T02:22"
+      "date": "2026-12-25T18:21"
     }
   ],
   "last_run": {
-    "time": "2026-12-25T09:33",
-    "mode": "plan",
+    "time": "2026-12-25T18:21",
+    "mode": "crafted",
     "dry_run": false,
     "errors": [],
     "report": [
-      "standalone (single): Tongue Taste Map Myth: How Your Taste Buds Really Work",
-      "tiktok: Northern Lights Southern Shift: Why the sky is breaking",
-      "laptop job: 28 shots"
+      "Shorts Autopilot run 2026-12-25 18:20 UTC",
+      "• What If Earth Stopped Spinning for One Second? (scratch)\n  drafted: tiktok, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review red flag (visual_match): frame 3: garbled brand text on airplane fuselage; AI review: verdict hold (Frame 3 contains garbled branding text on the aircraft.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261225-1801-what-if-earth-stopped-spinning-for-one-s-r2.mp4",
+      "• What If You Threw a Ball in Space? (scratch)\n  drafted: tiktok, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS IN DEEP SPACE,' shows A gloved astronaut hand pointing up at a glowing red ball in space, with people in everyday clothes visible floating in the background.; 'HIT EACH OTHER.' shows First-person perspective of black robotic/spacesuit gloves reaching for a futuristic metal disc.; Frame 1 contains people in casual clothing floating in deep space.; Frame 11 shows garbled text drawn on the wrench.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261225-1732-what-happens-if-you-throw-a-ball-in-spac-r3.mp4",
+      "Paid pictures today: Cloudflare ~52,800 neurons (~$0.47), Pollinations ~$0.25",
+      "YouTube retry 1: Plastic: Are we becoming synthetic? (Part 2)",
+      "3 replaced drafts removed from Buffer"
+    ],
+    "insights": [
+      "facebook: 28 posts, reactions 622, comments 5, engagementRate 16.8, impressions 61973, reach 52650, shares 112, clicks 123",
+      "instagram: 34 posts, reactions 62, comments 2, engagementRate 123.68, views 5348, shares 3, saves 12, totalTimeWatched 1501.26, averageTimeWatched 400.19, reach 4361",
+      "tiktok: 46 posts, reactions 223, comments 5, engagementRate 140.36, views 20551, shares 17, reach 19426, totalTimeWatched 2471.52, averageTimeWatched 348.34",
+      "youtube: 29 posts, reactions 429, comments 18, engagementRate 70.36, views 20436",
+      "top: youtube 8045 views - The Christmas Eve Moon hasn't been this close to Earth on th",
+      "top: tiktok 6056 views - Ever wonder why years felt endless as a kid but disappear no",
+      "top: youtube 5276 views - The Christmas Eve supermoon is the closest full Moon since J",
+      "top: tiktok 3363 views - Hot liquid and disposable linings interact in ways science i",
+      "top: tiktok 2445 views - The Christmas Eve supermoon is the closest full Moon since J",
+      "NOT PUBLISHED: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
     ],
     "log": [
-      "[09:16:18] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:16:18] Reddit explainlikeimfive unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:16:18] Reddit NoStupidQuestions unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:16:18] Reddit popular unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:16:18] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30, news_headlines_today 20, science_news_today 15, technology_news_today 15, season_and_calendar 4",
-      "[09:17:32] Gemini daily quota used up on the first key; switching to the backup key",
-      "[09:18:45] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[09:18:45] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[09:19:58] AI answer from groq",
-      "[09:19:58] Trends on YouTube Shorts (today's real trend data): ['The Supermoon of December 2026 breaking three records', 'Astronauts perform a six‑hour spacewalk to fix the ISS cooling system', 'Hubble discovers a star’s magnetic field stealing a planet’s atmosphere', 'Voyager 1 finally sends new scientific data back to Earth', 'Northern Lights forecast for 12 U.S. states on Christmas Eve', 'Meta’s upcoming AR glasses and what they could mean for everyday life', 'Apple’s latest sustainability push in the UK market', 'YouTube Music’s new fullscreen cover‑art feature']",
-      "[09:19:58] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:22:06] AI answer from gemma",
-      "[09:22:06] Trends on TikTok (today's real trend data): [\"The 'Earthrise' Photo and the Shift in Human Perspective\", 'Voyager 1: The Loneliest Machine in the Universe', 'AI Agents Organizing a Wedding', \"The Secret 'Signal for Help' Gesture\", 'AI Uncovering Secrets in 1968 Space Photos', 'The Engineering Struggle of the ISS Cooling System', 'The Death of the Password: The Rise of Passkeys', \"The 'Angelic Galaxies' Phenomenon\"]",
-      "[09:22:06] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:23:38] AI answer from gemma",
-      "[09:23:38] Trends on Instagram Reels (today's real trend data): ['The accidental photo that changed humanity', 'AI discovering hidden history in old photos', 'The incredible resilience of Voyager 1', \"How stars 'consume' planets\", 'The psychology of Mission Control', \"The science of the 'Cold Moon' and Supermoons\", 'The future of AI social simulation', 'Unveiling the deep universe with the Roman Telescope']",
-      "[09:26:24] AI answer from gemma",
-      "[09:26:24] Cross-platform picks: The Physics of the Northern Lights' Southern Shift (YT 9/TT 10/IG 9); The Death of the Screen: AR Glasses Tech (YT 8/TT 9/IG 10); Emergent Behavior: How AI 'Plans' Things (YT 9/TT 9/IG 8); The Vacuum Heat Paradox (ISS Cooling) (YT 10/TT 8/IG 8); Cosmic Theft: Magnetic Atmosphere Siphoning (YT 9/TT 9/IG 9); The Physics of 'Sharp' Winter Air (YT 8/TT 10/IG 10)",
-      "[09:26:34] Writers' room: groq's TikTok draft unusable",
-      "[09:27:04] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[09:30:00] Writers' room: only gemma answered; using its TikTok",
-      "[09:33:43] AI answer from groq",
-      "[09:33:43] TikTok fact-check: fix ['The script states \"You can see the Aurora in Texas tonight\" as a certainty; aurora visibility is conditional on current geomagnetic activity and cannot be guaranteed.', 'It claims \"this Christmas, that protection is leaking\" without citing a specific, verifiable geomagnetic storm for the date.', 'Phrases like \"The Sun is trying to strip the atmosphere off our planet\" and \"Without this magnetic field, the solar wind would blow our oxygen into deep space\" exaggerate the immediate effects of solar wind and are not supported by current scientific understanding.'",
-      "[09:33:43] Planned: standalone (single): Tongue Taste Map Myth: How Your Taste Buds Really Work; tiktok: Northern Lights Southern Shift: Why the sky is breaking; laptop job: 28 shots",
-      "[09:33:44] Insights: 137 posts tracked; views by platform {'instagram': 5321.0, 'tiktok': 20057.0, 'facebook': 0, 'youtube': 20436.0}; YouTube {'subscribers': 48, 'views': 20287, 'videos': 28}",
-      "[09:33:44] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:33:44] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:33:44] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:33:44] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:33:46] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[09:33:46] YouTube: 2 of the 3 posts per 24 hours used or booked; next free slot 25 Dec 09:33 UTC"
+      "[17:19:49] Hand-written Short: What If Earth Stopped Spinning for One Second? (06-earth-stops)",
+      "[17:19:49] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[17:20:18] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:20:27] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[17:20:28] Gemini voice: word timings matched 98% of the script",
+      "[17:20:28] Voice pauses tightened: 13 cut, 3.0s shorter",
+      "[17:21:24] Depth model loaded",
+      "[17:22:54] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[17:24:15] Music: epic (The catastrophic planetary scale of the scenario and the grand visual style of a prestige documentary call for an epic musical backdrop.)",
+      "[17:26:45] Retrying a held video: What If You Threw a Ball in Space?",
+      "[17:32:38] 8 rejected shot scenes rewritten",
+      "[17:33:02] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:33:11] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[17:33:11] Gemini voice: word timings matched 99% of the script",
+      "[17:33:11] Voice pace evened: last quarter 2.8 -> 2.6 words/s (opening 2.5)",
+      "[17:33:12] Voice pauses tightened: 18 cut, 7.9s shorter",
+      "[17:33:38] Picture came out blank or almost black; drawing it again",
+      "[17:33:38] Pollinations zimage: today's spending cap reached",
+      "[17:33:44] Pollinations zimage: today's spending cap reached",
+      "[17:33:44] Pollinations flux: today's spending cap reached",
+      "[17:33:47] Pollinations zimage: today's spending cap reached",
+      "[17:33:47] Pollinations flux: today's spending cap reached",
+      "[17:33:50] Pollinations zimage: today's spending cap reached",
+      "[17:33:50] Pollinations flux: today's spending cap reached",
+      "[17:33:53] Pollinations zimage: today's spending cap reached",
+      "[17:33:53] Pollinations flux: today's spending cap reached",
+      "[17:33:55] Pollinations zimage: today's spending cap reached",
+      "[17:33:55] Pollinations flux: today's spending cap reached",
+      "[17:33:57] Pollinations zimage: today's spending cap reached",
+      "[17:33:57] Pollinations flux: today's spending cap reached",
+      "[17:34:00] Pollinations zimage: today's spending cap reached",
+      "[17:34:00] Pollinations flux: today's spending cap reached",
+      "[17:35:26] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[17:36:28] Music: wonder (The script explores the vast, awe-inspiring scale of deep space and physics with a sense of cosmic curiosity and discovery.)",
+      "[17:38:39] Speech check: 2.9 words/s (end 3.1), 0 missing, 0 extra words",
+      "[17:43:39] AI review: {'hook': 6, 'visual_match': 5, 'polish': 6, 'accuracy': 6} verdict=hold problems=[\"pictures don't match: 'BECAUSE THE GROUND,' shows A coffee cup on a table before a window with Earth visible; '' shows A wooden bench floating in a dark, empty space\", \"Multiple abstract filler frames (floating bench, empty armchair) do not clearly depict the script's scientific explanations.\"]",
+      "[17:43:39] Quality check FAILED: What If Earth Stopped Spinning for One Second? -> [\"AI review: visual_match 5/10 (pictures don't match: 'BECAUSE THE GROUND,' shows A coffee cup on a table before a window with Earth visible; '' shows A wooden bench floating in a dark, empty space; Multiple abstract filler frames (floating bench, empty armchair) do not clearly depict the script's scientific explanations.)\"]",
+      "[17:43:39] Repairing 'What If Earth Stopped Spinning for One Second?' (attempt 1): [\"AI review: visual_match 5/10 (pictures don't match: 'BECAUSE THE GROUND,' shows A coffee cup on a table before a window with Earth visible; '' shows A wooden bench floating in a dark, empty space; Multiple abstract filler frames (floating bench, empty armchair) do not clearly depict the script's scientific explanations.)\"]",
+      "[17:45:48] 3 rejected shot scenes rewritten",
+      "[17:46:15] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[17:46:25] Gemini voice: trimmed extra speech ('But synthesize speech for the transcript below. The audio pr' at the start, 0 words at the end)",
+      "[17:46:25] Gemini voice: word timings matched 97% of the script",
+      "[17:46:26] Voice pace evened: last quarter 3.0 -> 2.7 words/s (opening 2.7)",
+      "[17:46:26] Voice pauses tightened: 14 cut, 2.1s shorter",
+      "[17:46:26] Pollinations zimage: today's spending cap reached",
+      "[17:46:26] Pollinations flux: today's spending cap reached",
+      "[17:46:29] Pollinations zimage: today's spending cap reached",
+      "[17:46:29] Pollinations flux: today's spending cap reached",
+      "[17:46:32] Pollinations zimage: today's spending cap reached",
+      "[17:46:32] Pollinations flux: today's spending cap reached",
+      "[17:46:35] Pollinations zimage: today's spending cap reached",
+      "[17:46:35] Pollinations flux: today's spending cap reached",
+      "[17:46:38] Pollinations zimage: today's spending cap reached",
+      "[17:46:38] Pollinations flux: today's spending cap reached",
+      "[17:46:41] Pollinations zimage: today's spending cap reached",
+      "[17:46:41] Pollinations flux: today's spending cap reached",
+      "[17:46:44] Pollinations zimage: today's spending cap reached",
+      "[17:46:44] Pollinations flux: today's spending cap reached",
+      "[17:46:46] Pollinations zimage: today's spending cap reached",
+      "[17:46:46] Pollinations flux: today's spending cap reached",
+      "[17:46:50] Pollinations zimage: today's spending cap reached",
+      "[17:46:50] Pollinations flux: today's spending cap reached",
+      "[17:46:52] Pollinations zimage: today's spending cap reached",
+      "[17:46:52] Pollinations flux: today's spending cap reached",
+      "[17:46:54] Pollinations zimage: today's spending cap reached",
+      "[17:46:54] Pollinations flux: today's spending cap reached",
+      "[17:46:57] Pollinations zimage: today's spending cap reached",
+      "[17:46:57] Pollinations flux: today's spending cap reached",
+      "[17:47:00] Pollinations zimage: today's spending cap reached",
+      "[17:47:00] Pollinations flux: today's spending cap reached",
+      "[17:48:34] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[17:49:23] Music: epic (The script deals with colossal planetary forces on a massive global scale, perfectly matching the grand cinematic matte-painting aesthetic.)",
+      "[17:52:01] Speech check: 2.8 words/s (end 2.9), 0 missing, 0 extra words",
+      "[17:57:07] AI review: {'hook': 7, 'visual_match': 4, 'polish': 5, 'accuracy': 9} verdict=hold problems=[\"pictures don't match: '' shows Multiple cars parked in a dusty lot near trees; '' shows A person standing on top of a giant cracked transparent sphere\", 'Frames 11 and 12 use identical repetitive imagery.', 'Frames 5, 8, and 9 are missing subtitle captions.', 'Frames 9, 11, and 12 feature irrelevant visuals (bare feet in grass, glass sphere) that do not match the physics/Earth narrative.']",
+      "[17:57:07] Quality check FAILED: What If Earth Stopped Spinning for One Second? -> [\"AI review: visual_match 4/10, polish 5/10 (pictures don't match: '' shows Multiple cars parked in a dusty lot near trees; '' shows A person standing on top of a giant cracked transparent sphere; Frames 11 and 12 use identical repetitive imagery.; Frames 5, 8, and 9 are missing subtitle captions.)\"]",
+      "[17:57:07] Repairing 'What If Earth Stopped Spinning for One Second?' (attempt 2): [\"AI review: visual_match 4/10, polish 5/10 (pictures don't match: '' shows Multiple cars parked in a dusty lot near trees; '' shows A person standing on top of a giant cracked transparent sphere; Frames 11 and 12 use identical repetitive imagery.; Frames 5, 8, and 9 are missing subtitle captions.)\"]",
+      "[18:01:51] 3 rejected shot scenes rewritten",
+      "[18:02:18] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[18:02:27] Gemini voice: trimmed extra speech ('Symphasize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[18:02:28] Gemini voice: word timings matched 96% of the script",
+      "[18:02:28] Voice pace evened: last quarter 3.0 -> 2.6 words/s (opening 2.5)",
+      "[18:02:28] Voice pauses tightened: 11 cut, 2.7s shorter",
+      "[18:02:28] Pollinations zimage: today's spending cap reached",
+      "[18:02:28] Pollinations flux: today's spending cap reached",
+      "[18:02:31] Pollinations zimage: today's spending cap reached",
+      "[18:02:31] Pollinations flux: today's spending cap reached",
+      "[18:02:34] Pollinations zimage: today's spending cap reached",
+      "[18:02:34] Pollinations flux: today's spending cap reached",
+      "[18:02:36] Pollinations zimage: today's spending cap reached",
+      "[18:02:36] Pollinations flux: today's spending cap reached",
+      "[18:02:39] Pollinations zimage: today's spending cap reached",
+      "[18:02:39] Pollinations flux: today's spending cap reached",
+      "[18:02:42] Pollinations zimage: today's spending cap reached",
+      "[18:02:42] Pollinations flux: today's spending cap reached",
+      "[18:02:44] Pollinations zimage: today's spending cap reached",
+      "[18:02:44] Pollinations flux: today's spending cap reached",
+      "[18:02:47] Pollinations zimage: today's spending cap reached",
+      "[18:02:47] Pollinations flux: today's spending cap reached",
+      "[18:02:49] Pollinations zimage: today's spending cap reached",
+      "[18:02:49] Pollinations flux: today's spending cap reached",
+      "[18:02:52] Pollinations zimage: today's spending cap reached",
+      "[18:02:52] Pollinations flux: today's spending cap reached",
+      "[18:02:54] Pollinations zimage: today's spending cap reached",
+      "[18:02:54] Pollinations flux: today's spending cap reached",
+      "[18:02:57] Pollinations zimage: today's spending cap reached",
+      "[18:02:57] Pollinations flux: today's spending cap reached",
+      "[18:02:59] Pollinations zimage: today's spending cap reached",
+      "[18:02:59] Pollinations flux: today's spending cap reached",
+      "[18:04:35] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[18:05:57] Music: tension (The script centers on the catastrophic suspense and imminent danger of a sudden planetary halt hurtling everything into chaos.)",
+      "[18:08:40] Speech check: 2.6 words/s (end 2.8), 2 missing, 0 extra words",
+      "[18:10:03] AI review: {'hook': 6, 'visual_match': 6, 'polish': 6, 'accuracy': 7} verdict=hold problems=['Frame 3 contains garbled branding text on the aircraft.']",
+      "[18:10:03] Quality check FAILED: What If Earth Stopped Spinning for One Second? -> ['AI review red flag (visual_match): frame 3: garbled brand text on airplane fuselage', 'AI review: verdict hold (Frame 3 contains garbled branding text on the aircraft.)']",
+      "[18:10:11] Speech check: 2.9 words/s (end 2.9), 3 missing, 0 extra words",
+      "[18:20:38] AI review minor flags (not blocking): frame 1: extra people in casual clothing standing in deep space background; frame 11: garbled letters or fake words drawn on the wrench",
+      "[18:20:38] AI review: {'hook': 6, 'visual_match': 4, 'polish': 5, 'accuracy': 8} verdict=hold problems=[\"pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS IN DEEP SPACE,' shows A gloved astronaut hand pointing up at a glowing red ball in space, with people in everyday clothes visible floating in the background.; 'HIT EACH OTHER.' shows First-person perspective of black robotic/spacesuit gloves reaching for a futuristic metal disc.\", 'Frame 1 contains people in casual clothing floating in deep space.', 'Frame 11 shows garbled text drawn on the wrench.', 'Visuals in frames 9-11 abrup",
+      "[18:20:38] Quality check FAILED: What If You Threw a Ball in Space? -> [\"AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS IN DEEP SPACE,' shows A gloved astronaut hand pointing up at a glowing red ball in space, with people in everyday clothes visible floating in the background.; 'HIT EACH OTHER.' shows First-person perspective of black robotic/spacesuit gloves reaching for a futuristic metal disc.; Frame 1 contains people in casual clothing floating in deep space.; Frame 11 shows garbled text drawn on the wrench.)\"]",
+      "[18:20:38] No time left for another repair in this run; keeping the video as a draft",
+      "[18:20:59] Posting: What If Earth Stopped Spinning for One Second?",
+      "[18:20:59] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[18:21:00]   tiktok: drafted (6b2eb40b6a8dfd2bf7e191ff)",
+      "[18:21:01]   instagram: drafted (6b2eb40d20526577bb728ecc)",
+      "[18:21:02]   facebook: drafted (6b2eb40d2b0a871074eb1ef9)",
+      "[18:21:02] Posting: What If You Threw a Ball in Space?",
+      "[18:21:02]   tiktok: drafted (6b2eb40e6a8dfd2bf7e19203)",
+      "[18:21:02]   instagram: drafted (6b2eb40e1190b2fe84b18be0)",
+      "[18:21:03]   facebook: drafted (6b2eb40fb153ef714d455b3c)",
+      "[18:21:03] Shorts Autopilot run 2026-12-25 18:20 UTC\n• What If Earth Stopped Spinning for One Second? (scratch)\n  drafted: tiktok, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review red flag (visual_match): frame 3: garbled brand text on airplane fuselage; AI review: verdict hold (Frame 3 contains garbled branding text on the aircraft.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261225-1801-what-if-earth-stopped-spinning-for-one-s-r2.mp4\n• What If You Threw a Ball in Spac",
+      "[18:21:04] Insights: 137 posts tracked; views by platform {'instagram': 5348.0, 'tiktok': 20551.0, 'facebook': 0, 'youtube': 20436.0}; YouTube {'subscribers': 47, 'views': 20963, 'videos': 28}",
+      "[18:21:04] NOT PUBLISHED by Buffer: youtube 2026-12-22T17:59 The science of polymer leaching is changing how we look at o -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[18:21:04] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[18:21:04] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[18:21:04] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[18:21:06] YouTube: 1 of the 3 posts per 24 hours used or booked; next free slot 25 Dec 18:21 UTC",
+      "[18:21:10] Upkeep: YouTube retry 1: Plastic: Are we becoming synthetic? (Part 2)",
+      "[18:21:10] Upkeep: 3 replaced drafts removed from Buffer"
     ]
   },
   "standalone_count": 17,
@@ -1750,8 +2091,8 @@
   },
   "spend": {
     "date": "2026-12-25",
-    "cf_neurons": 0,
-    "poll_usd": 0.172
+    "cf_neurons": 52800,
+    "poll_usd": 0.25
   },
   "planned": {
     "episode": {
@@ -2755,10 +3096,11 @@
     "02-moon-vanished",
     "03-coldest-place",
     "04-point-nemo",
-    "05-ball-in-space"
+    "05-ball-in-space",
+    "06-earth-stops"
   ],
   "long_used": [
     "01-experiments-that-broke-reality"
   ],
-  "crafted_last": "2026-12-25T01:54:55.597810"
+  "crafted_last": "2026-12-25T17:26:45.946181"
 }
