@@ -14,7 +14,7 @@ hashtags: ["moon", "space", "astronomy"]
 # The guide is only mentioned (this text on top of the description, and the line marked `needs`) once it is published.
 guide:
   key: moon-guide
-  url: "https://github.com/noggixfacts/shorts-autopilot/releases/download/moon-guide/Noggix-Moon-Guide-2027.pdf"
+  url: "https://drive.google.com/file/d/1F8zjzJInKDyWrBAE7-DZnHOAkvKpiqbd/view"
   text: "Free 2027 Moon guide (every full Moon, what to look for, and a quiz):"
 chapters:
 - name: "The oldest thing you've ever seen"

@@ -73,7 +73,8 @@ def with_guide(sc: dict) -> dict:
         return sc
     live = False
     try:
-        live = requests.get(g["url"], stream=True, timeout=30).status_code == 200
+        r = requests.get(g["url"], stream=True, timeout=30)
+        live = r.status_code == 200 and "accounts.google.com" not in r.url    # a file that isn't shared leads to a sign-in page
     except requests.RequestException:
         pass
     log(f"Free guide {g['key']}: {'online, mentioned' if live else 'not published, left out'}")
