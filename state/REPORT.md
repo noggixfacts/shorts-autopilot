@@ -1,6 +1,6 @@
 # Noggix Facts: daily report
 
-Updated 25 Dec 2026 21:15 UTC, written automatically after every run.
+Updated 26 Dec 2026 02:14 UTC, written automatically after every run.
 
 ## Needs you
 
@@ -8,13 +8,15 @@ Nothing.
 
 ## Growth
 
-- **Tiktok**: 20,551 views (+494 in a day, +14,921 in a week), 223 likes (+121 in a week)
-- **Instagram**: 5,348 views (+510 in a day, +3,774 in a week), 62 likes (+40 in a week)
-- **Youtube**: 20,436 views (+7,077 in a day, +20,330 in a week), 429 likes (+426 in a week)
+- **Tiktok**: 20,551 views (+0 in a day, +14,411 in a week), 223 likes (+109 in a week)
+- **Instagram**: 5,348 views (+0 in a day, +3,629 in a week), 62 likes (+39 in a week)
+- **Youtube**: 20,436 views (+0 in a day, +20,289 in a week), 429 likes (+426 in a week)
 - YouTube subscribers: 47
 
 ## Last 48 hours
 
+- **Posted**: What If You Threw a Ball in Space? (12-26 02:14)
+- **Held**: What If You Could Drive Straight Up? (12-26 02:14). AI review red flag (visual_match): frame 5: recognizable Porsche brand logo on the hood of the car; frame 6: recognizable BMW brand logo on the hood of the car
 - **Posted**: What If Earth Stopped Spinning for One Second? (12-25 21:14)
 - **Posted**: Northern Lights Southern Shift: Why the sky is breaking (12-25 21:14)
 - **Held**: What If You Threw a Ball in Space? (12-25 18:21). AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS IN DEEP SPACE,' shows A gloved astronaut hand pointing 
@@ -22,7 +24,6 @@ Nothing.
 - **Held**: What If You Threw a Ball in Space? (12-25 02:22). AI review: visual_match 3/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS / THROW A BALL' shows An astronaut waving with a tiny m
 - **Posted**: How to learn instantly: The science of brain plasticity (12-24 21:11)
 - **Posted**: Point Nemo: Where Your Nearest Neighbour Is an Astronaut (12-24 17:31)
-- **Posted**: The Coldest Place in the Universe Is on Earth (12-24 01:59)
 
 ## Best videos (views, all platforms)
 
