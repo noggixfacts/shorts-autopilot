@@ -52,7 +52,7 @@ Return JSON only:
 
 def current_path(cfg: dict, state: State) -> str:
     cur = (state.data.get("series_current") or {}).get("bible")
-    return cur if cur and (ROOT / cur).exists() else cfg.get("story", {}).get("bible", "series/signal_from_tomorrow.yaml")
+    return cur if cur and (ROOT / cur).exists() else cfg.get("story", {}).get("bible", "")
 
 
 def use_current(cfg: dict, state: State) -> None:

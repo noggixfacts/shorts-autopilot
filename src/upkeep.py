@@ -11,11 +11,12 @@ Nothing here may stop a run: every step catches its own errors."""
 from __future__ import annotations
 
 import datetime as dt
+import os
 
 from .common import ROOT, log
 
 REPORT = ROOT / "state" / "REPORT.md"
-REPORT_URL = "https://github.com/noggixfacts/shorts-autopilot/blob/main/state/REPORT.md"
+REPORT_URL = f"https://github.com/{os.environ.get('DATA_REPO') or os.environ.get('GITHUB_REPOSITORY', '')}/blob/main/state/REPORT.md"
 GET = "query($i: PostInput!) { post(input: $i) { id status } }"
 DELETE = "mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename ... on VoidMutationError { message } } }"
 RETRY_DAYS = 6        # older videos are no longer worth sending
@@ -163,7 +164,7 @@ def write_report(state, data: dict, notes: list[str], replies: dict | None = Non
     errs = (state.data.get("last_run") or {}).get("errors") or []
     if errs:
         todo.append("The last run had errors: " + " | ".join(str(e)[:200] for e in errs[:3]))
-    L = ["# Noggix Facts: daily report", "", f"Updated {now:%d %b %Y %H:%M} UTC, written automatically after every run.", "",
+    L = ["# Daily report", "", f"Updated {now:%d %b %Y %H:%M} UTC, written automatically after every run.", "",
          "## Needs you", ""] + ([f"- {t}" for t in todo] or ["Nothing."]) + ["", "## Growth", ""]
     for plat in ("tiktok", "instagram", "youtube") if hist else ():
         v, d1 = _change(hist, plat, "views", 1)

@@ -91,7 +91,7 @@ def _youtube_channel(cfg: dict) -> dict:
     key = env("YOUTUBE_API_KEY", required=False)
     if not key:
         return {}
-    handle = (cfg.get("insights") or {}).get("youtube_handle", "noggixfacts")
+    handle = (cfg.get("insights") or {}).get("youtube_handle", "")
     r = requests.get("https://www.googleapis.com/youtube/v3/channels", timeout=30,
                      params={"part": "statistics,snippet", "forHandle": handle},
                      headers={"X-Goog-Api-Key": key})

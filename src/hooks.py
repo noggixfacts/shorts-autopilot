@@ -43,6 +43,8 @@ def prompt_list() -> str:
 # What decides reach on Shorts / TikTok / Reels, distilled from research (Berger & Milkman 2012 on
 # high-arousal emotion and sharing; Loewenstein's information-gap theory of curiosity) and the
 # platforms' ranking signals (viewed-vs-swiped-away, watch time / completion, rewatches, shares, saves).
+from .common import ROOT
+
 VIRAL_RULES = """WHAT MAKES THIS GO VIRAL (follow all of it):
 - The first 2 seconds decide whether people swipe away: open on the most surprising concrete detail,
   never on context or set-up. The on-screen hook_text and sentence 1 must make a promise the video keeps.
@@ -71,9 +73,6 @@ VIRAL_RULES = """WHAT MAKES THIS GO VIRAL (follow all of it):
   best item or biggest reveal comes last. A hook the video doesn't pay off makes people swipe and kills reach.
 - SEARCH: say the plain words people would type to find this topic (e.g. "why we yawn") out loud in sentence
   1 or 2, and use the same words in the title and caption (spoken + on screen + caption).
-- WHAT WORKED HERE (Dec 2026, this channel's own numbers): a real event happening THIS WEEK that viewers can go and
-  see or feel for themselves, one exact number or year, and a last act about the viewer. When such an event exists,
-  prefer it. What flopped: lecture topics, anything that only makes sense after another video, invented stories.
 - NOW: if it's timely, say the day out loud and give one plain instruction (where to look, when).
 - FRESH ANGLE: platforms now hold back look-alike content. Bring one angle a viewer has NOT seen in other
   videos on this topic, and don't reuse the opening shape of the channel's recent videos.
@@ -84,6 +83,12 @@ VIRAL_RULES = """WHAT MAKES THIS GO VIRAL (follow all of it):
 - Plain human words. Never use: delve, unleash, unlock, journey, testament, tapestry, realm, game-changer,
   "in today's world", "let's dive in", "buckle up", "mind-blowing", "it's not X, it's Y" constructions or
   stacks of three adjectives."""
+
+# What worked on this channel lives with the private files: brand/what-worked.txt (the weekly review keeps it up to date).
+try:
+    VIRAL_RULES += "\n" + (ROOT / "brand" / "what-worked.txt").read_text(encoding="utf-8").strip()
+except OSError:
+    pass
 
 # Hook mechanisms (from the hook-writer skill, social-media-skills by Frank Heijdenrijk, MIT): generate across
 # several, score, keep one. Truth and pull are pass/fail.
@@ -124,7 +129,6 @@ ANGLES = [
 
 
 # Openers that read as filler: the viewer has learned nothing in the first 2 seconds, so they swipe.
-# (TikTok numbers on this channel: ~5 s average watch on a 44 s video = the opener is losing people.)
 _WEAK_OPENERS = (
     r"(do|did|have) you (ever )?(know|wonder|heard|think|thought|realise|realize)",
     r"ever (wonder|wondered|thought|heard)", r"what if i told you", r"you won'?t believe",

@@ -22,7 +22,7 @@ import numpy as np
 
 from .common import log
 
-MODEL = Path(os.environ.get("DEPTH_MODEL", "~/.cache/noggix-models/depth_anything_v2_small.onnx")).expanduser()
+MODEL = Path(os.environ.get("DEPTH_MODEL", "~/.cache/video-models/depth_anything_v2_small.onnx")).expanduser()
 FX = ("dust", "storm", "stars", "flicker", "alarm", "smoke", "sparks", "rain", "snow", "bubbles", "mist", "glow")
 KEYWORDS = {
     "storm": ("storm", "wall of dust", "dust wall", "sandstorm", "gust", "whirlwind", "dust devil"),
@@ -393,9 +393,8 @@ def selftest(cfg: dict, work: Path) -> Path:
 
     import requests
 
-    from .common import run
-    url = os.environ.get("MOTION_TEST_VIDEO") or (
-        "https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261208-0322-stranded-on-mars-ep001.mp4")
+    from .common import env, run
+    url = env("MOTION_TEST_VIDEO")
     work.mkdir(parents=True, exist_ok=True)
     src = work / "motion_src.mp4"
     src.write_bytes(requests.get(url, timeout=120).content)

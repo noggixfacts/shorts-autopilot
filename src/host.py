@@ -22,8 +22,8 @@ DATE_PREFIX = re.compile(r"^(\d{8})-")
 CODED = re.compile(r"^\d{8}-(plan-)?[0-9a-f]{14,16}\.\w+$")
 
 
-def _gh(method: str, path: str, **kw) -> requests.Response:
-    headers = {"Authorization": f"Bearer {env('GITHUB_TOKEN')}",
+def _gh(method: str, path: str, token: str = "", **kw) -> requests.Response:
+    headers = {"Authorization": f"Bearer {token or env('GITHUB_TOKEN')}",
                "Accept": "application/vnd.github+json"}
     return requests.request(method, f"{API}{path}", headers=headers, timeout=300, **kw)
 
@@ -158,18 +158,21 @@ def publish_release(path: Path, tag: str = "longform", keep_days: int = 30) -> s
 
 
 def save_file(path: Path, repo_path: str, message: str) -> None:
-    """Commit one small file (e.g. state/history.json) to the main branch through the API."""
-    repo = env("GITHUB_REPOSITORY", required=False)
-    if not repo or not env("GITHUB_TOKEN", required=False):
+    """Commit one small file (e.g. state/history.json) to the main branch through the API: of the private project
+    (DATA_REPO) when this code runs apart from its files, otherwise of this one."""
+    data = env("DATA_REPO", required=False)
+    repo = data or env("GITHUB_REPOSITORY", required=False)
+    token = env("DATA_TOKEN" if data else "GITHUB_TOKEN", required=False)
+    if not repo or not token:
         return
-    branch = env("GITHUB_REF_NAME", required=False) or "main"
+    branch = "main" if data else env("GITHUB_REF_NAME", required=False) or "main"
     for attempt in range(4):             # another run may be saving at the same moment
-        cur = _gh("GET", f"/repos/{repo}/contents/{repo_path}", params={"ref": branch})
+        cur = _gh("GET", f"/repos/{repo}/contents/{repo_path}", token, params={"ref": branch})
         body = {"message": message, "branch": branch,
                 "content": base64.b64encode(path.read_bytes()).decode()}
         if cur.status_code == 200:
             body["sha"] = cur.json()["sha"]
-        r = _gh("PUT", f"/repos/{repo}/contents/{repo_path}", json=body)
+        r = _gh("PUT", f"/repos/{repo}/contents/{repo_path}", token, json=body)
         if r.status_code in (200, 201):
             break
         time.sleep(3 * (attempt + 1))

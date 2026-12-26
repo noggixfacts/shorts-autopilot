@@ -110,7 +110,7 @@ Return JSON only:
 
 
 def _bible(cfg: dict) -> dict:
-    path = ROOT / cfg.get("story", {}).get("bible", "series/stranded_on_mars.yaml")
+    path = ROOT / cfg.get("story", {})["bible"]
     return yaml.safe_load(path.read_text(encoding="utf-8"))
 
 
@@ -441,16 +441,14 @@ def _blank(data: bytes) -> bool:
         return False
 
 
-REF_PATH = "series/art/reference.png"     # the Mars series; other series keep their own (ref_path)
 
 
 def _ref_chars(b: dict) -> list[str]:
-    return list(b.get("ref_characters") or ["maya", "bolt"])
+    return list(b.get("ref_characters") or [])
 
 
 def ref_path(b: dict) -> str:
-    return b.get("reference_path") or (REF_PATH if slug(b["title"]) == "stranded-on-mars"
-                                       else f"series/art/{slug(b['title'])}-reference.png")
+    return b.get("reference_path") or f"series/art/{slug(b['title'])}-reference.png"
 
 
 def character_reference(b: dict, cfg: dict) -> bytes | None:

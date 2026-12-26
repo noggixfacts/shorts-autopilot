@@ -10,7 +10,8 @@ from pathlib import Path
 
 import yaml
 
-ROOT = Path(__file__).resolve().parent.parent
+# Settings, scripts and results can live in a separate folder (DATA_DIR), apart from this code.
+ROOT = Path(os.environ.get("DATA_DIR") or Path(__file__).resolve().parent.parent).resolve()
 STATE_FILE = ROOT / "state" / "history.json"
 FONTS_DIR = ROOT / "assets" / "fonts"
 MUSIC_DIR = ROOT / "assets" / "music"
@@ -24,7 +25,7 @@ _SECRET = re.compile(r"(?i)((?:key|token|api_key|access_token|secret)=)[^&\s'\"]
 
 
 def _scrub(text: str) -> str:
-    """Logs are public (public repo): never let a key or token through, whatever printed it."""
+    """Never let a key or token through, whatever printed it."""
     return _SECRET.sub(lambda m: (m.group(1) or m.group(2) or "") + "[hidden]", text)
 
 
@@ -37,6 +38,16 @@ def log(msg: str) -> None:
 def load_config() -> dict:
     with open(ROOT / "config.yaml", encoding="utf-8") as f:
         return yaml.safe_load(f)
+
+
+def my_turn(cfg: dict) -> bool:
+    """Two copies of this project can exist while it moves. Only the one named in config.yaml (run_from) works on
+    the timetable, so nothing is ever posted twice. Runs started by hand always work."""
+    here = "public" if os.environ.get("DATA_REPO") else "original"
+    if os.environ.get("GITHUB_EVENT_NAME") != "schedule" or cfg.get("run_from", "original") == here:
+        return True
+    log("Nothing to do: the other copy runs the timetable")
+    return False
 
 
 def env(name: str, required: bool = True) -> str:

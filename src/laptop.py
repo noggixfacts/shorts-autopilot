@@ -8,7 +8,7 @@ import hashlib
 import subprocess
 from pathlib import Path
 
-from .common import log, run
+from .common import ROOT, log, run
 
 _FETCHED: bool | None = None
 # Clips the quality check rejected in this run. Before 17 Dec 2026 a repair rebuilt the video from the very
@@ -68,7 +68,7 @@ def _fetch() -> bool:
         log("Laptop: switched off in config.yaml; everything is made in the cloud")
     if _FETCHED is None:
         r = subprocess.run(["git", "fetch", "--depth", "1", "origin", "+refs/heads/laptop:refs/remotes/origin/laptop"],
-                           capture_output=True, text=True)
+                           cwd=ROOT, capture_output=True, text=True)
         _FETCHED = r.returncode == 0
         if not _FETCHED:
             log("Laptop clips: none available (no laptop branch)")
@@ -80,7 +80,7 @@ def has_clip(scene: str) -> bool:
         if not scene or key(scene) in _REJECTED or not _fetch():
             return False
         return any(subprocess.run(["git", "cat-file", "-e", f"origin/laptop:clips/{key(scene)}.{ext}"],
-                                  capture_output=True).returncode == 0 for ext in ("mp4", "webp"))
+                                  cwd=ROOT, capture_output=True).returncode == 0 for ext in ("mp4", "webp"))
     except Exception:  # noqa: BLE001
         return False
 
@@ -90,7 +90,7 @@ def has_picture(scene: str) -> bool:
         if not scene or key(scene) in _REJECTED or not _fetch():
             return False
         return subprocess.run(["git", "cat-file", "-e", f"origin/laptop:pictures/{key(scene)}.png"],
-                              capture_output=True).returncode == 0
+                              cwd=ROOT, capture_output=True).returncode == 0
     except Exception:  # noqa: BLE001
         return False
 
@@ -101,7 +101,7 @@ def picture_for(scene: str, out: Path) -> Path | None:
     try:
         if not scene or key(scene) in _REJECTED or not _fetch():
             return None
-        data = subprocess.run(["git", "show", f"origin/laptop:pictures/{key(scene)}.png"], capture_output=True)
+        data = subprocess.run(["git", "show", f"origin/laptop:pictures/{key(scene)}.png"], cwd=ROOT, capture_output=True)
         if data.returncode != 0 or len(data.stdout) < 20000:
             return None
         out.write_bytes(data.stdout)
@@ -116,7 +116,7 @@ def too_still(clip: Path) -> bool:
     try:
         import numpy as np
         raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(clip), "-vf", "fps=4,scale=96:170,format=gray",
-                              "-f", "rawvideo", "-"], capture_output=True).stdout
+                              "-f", "rawvideo", "-"], cwd=ROOT, capture_output=True).stdout
         f = np.frombuffer(raw, np.uint8).reshape(-1, 170, 96).astype(np.float32)
         if len(f) < 3:
             return True
@@ -131,7 +131,7 @@ def clip_for(scene: str, job: Path) -> Path | None:
         if not scene or key(scene) in _REJECTED or not _fetch():
             return None
         for ext in ("mp4", "webp"):      # the laptop pushes animated WebP; mp4 also accepted
-            data = subprocess.run(["git", "show", f"origin/laptop:clips/{key(scene)}.{ext}"], capture_output=True)
+            data = subprocess.run(["git", "show", f"origin/laptop:clips/{key(scene)}.{ext}"], cwd=ROOT, capture_output=True)
             if data.returncode != 0 or len(data.stdout) < 20000:
                 continue
             out = job / f"laptop_{key(scene)}.mp4"
@@ -164,7 +164,7 @@ def voice_for(text: str, job: Path) -> Path | None:
     try:
         if not text or not _fetch():
             return None
-        data = subprocess.run(["git", "show", f"origin/laptop:voice/{key(text)}.wav"], capture_output=True)
+        data = subprocess.run(["git", "show", f"origin/laptop:voice/{key(text)}.wav"], cwd=ROOT, capture_output=True)
         if data.returncode != 0 or len(data.stdout) < 50000:
             return None
         out = job / f"laptop_voice_{key(text)}.wav"

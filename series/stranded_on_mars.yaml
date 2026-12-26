@@ -3,6 +3,8 @@
 # a betrayal, a mystery box that deepens every episode, a lovable companion, a cold open in the first
 # 2 seconds, one reversal mid-episode, and a cliffhanger cut one beat before the answer.
 title: "Stranded on Mars"
+reference_path: "series/art/reference.png"
+ref_characters: ["maya", "bolt"]
 short_name: "STRANDED ON MARS"
 logline: >
   Astronaut Maya Okafor wakes up alone on Mars. Her crew has launched for home without her, and the

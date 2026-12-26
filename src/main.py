@@ -20,7 +20,7 @@ from pathlib import Path
 import requests
 
 from . import clip, compile, crafted, host, laptop, longform, publish, qc, scratch, story, tiktok
-from .common import ROOT, State, load_config, log
+from .common import ROOT, State, load_config, log, my_turn
 
 OUT = ROOT / "out"
 STARTED = time.time()
@@ -224,6 +224,8 @@ def main() -> int:
     args = ap.parse_args()
 
     cfg = load_config()
+    if not my_turn(cfg):
+        return 0
     if args.dry_run or args.test:
         cfg.setdefault("comments", {})["auto_reply"] = False    # a practice run never posts replies
     state = State()
@@ -322,7 +324,7 @@ def main() -> int:
                 idata = insights.collect(cfg)
                 host.save_file(insights.FILE, "state/insights.json", "Update insights [skip ci]")
                 report += upkeep.run(cfg, state, idata)
-                notify(["Noggix Facts daily report", upkeep.REPORT_URL] + insights.summary(idata).splitlines())
+                notify([f"{cfg['channel'].get('name', '')} daily report", upkeep.REPORT_URL] + insights.summary(idata).splitlines())
             except Exception as e:  # noqa: BLE001
                 log(f"Upkeep skipped: {e}")
         state.data["last_run"] = {"time": dt.datetime.utcnow().isoformat(timespec="minutes"), "mode": args.mode,

@@ -1,6 +1,6 @@
 """Plan the next videos ahead of time so the owner's laptop can animate their shots overnight.
 
-"--mode plan" (daily 08:31 UTC = 7:31 pm Melbourne, right after Gemini's free quota resets) writes the next
+"--mode plan" (daily 08:31 UTC right after Gemini's free quota resets) writes the next
 standalone and TikTok scripts exactly as the posting runs would, stores them in state "planned", and
 stores a "laptop_job": every shot's picture prompt, motion prompt and clip length. The laptop
 (nightly.ps1 there) reads it from main, draws and animates the shots with Wan 2.2 and pushes
@@ -37,7 +37,7 @@ def motion_prompt(style: str, scene: str, cam: str, who: list[str] | None = None
     """What the laptop's video model (Wan 2.2) is told to animate. It adds whatever the words ask for,
     so it is only ever asked to move what is already in the picture. The old wording ("people walk,
     move, gesture...", "birds fly") filled empty landscapes with crowds and made the cat and Ivy melt
-    into one creature (Signal from Tomorrow ep 1)."""
+    into one creature."""
     if who:
         names = " and ".join(who)
         one = len(who) == 1 and not who[0].startswith("the people")
