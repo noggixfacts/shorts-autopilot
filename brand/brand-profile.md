@@ -7,8 +7,8 @@
   gripping multi-part stories, made with AI, posted twice a day on TikTok, YouTube Shorts, Instagram
   Reels and Facebook Reels.
 - **Category:** short-form "did-you-know" facts + serialized AI-animated story series.
-- **Run by:** Hamid (owner); content written and posted by the Shorts Autopilot automation, plus
-  Gemini/Flow videos Hamid makes by hand.
+- **Run by:** the owner; content written and posted by the Shorts Autopilot automation, plus
+  Gemini/Flow videos the owner makes by hand.
 
 ## Positioning
 - **What's different:** every fact comes with one original insight (a connection, a comparison, or why it
@@ -76,7 +76,7 @@
 ## Channels
 - **Active platforms:** TikTok, YouTube (Shorts), Instagram (Reels), Facebook Page (Reels) — all @noggixfacts.
 - **Posting cadence:** several posts a day: a standalone fact video, a series episode, a 1-minute trend video,
-  plus Hamid's Gemini fact video and story part on days he makes them.
+  plus the owner's Gemini fact video and story part on days they are made.
 - **Languages / markets:** English, worldwide.
 
 ## Operational defaults (tool skills read these)

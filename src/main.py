@@ -532,7 +532,7 @@ def main() -> int:
             url = urls[s["path"].name]
             log(f"Posting: {s['title']}")
             passed, problems = verdicts.get(id(s), (True, []))
-            pcfg = cfg if passed else dict(cfg, review_mode=True)   # failed check -> draft for Hamid
+            pcfg = cfg if passed else dict(cfg, review_mode=True)   # failed check -> draft for the owner
             try:                                  # Facebook Reels take up to 90 s; longer goes up as a video post
                 d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                           str(s["path"])], capture_output=True, text=True, timeout=60).stdout.strip())

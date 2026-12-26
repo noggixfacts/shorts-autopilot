@@ -1,9 +1,9 @@
-"""Plan the next videos ahead of time so Hamid's laptop can animate their shots overnight.
+"""Plan the next videos ahead of time so the owner's laptop can animate their shots overnight.
 
 "--mode plan" (daily 08:31 UTC = 7:31 pm Melbourne, right after Gemini's free quota resets) writes the next
 standalone and TikTok scripts exactly as the posting runs would, stores them in state "planned", and
 stores a "laptop_job": every shot's picture prompt, motion prompt and clip length. The laptop
-(D:\\NoggixStudio\\nightly.ps1) reads it from main, draws and animates the shots with Wan 2.2 and pushes
+(nightly.ps1 there) reads it from main, draws and animates the shots with Wan 2.2 and pushes
 the clips to the "laptop" branch; the posting runs then use the planned script and the clips (src/laptop.py).
 If the laptop is off, the posting runs simply use the planned scripts with animated pictures."""
 import datetime as dt
@@ -53,8 +53,8 @@ def motion_prompt(style: str, scene: str, cam: str, who: list[str] | None = None
 
 
 def veo_prompt(style: str, scene: str, cam: str, frames: int, cast: list[str] | None = None) -> str:
-    """A self-contained prompt for Google Veo (Gemini app or Flow), for Hamid to paste by hand. The laptop
-    lists these each night in D:\\NoggixStudio\\inbox; a clip saved there replaces the laptop's own clip."""
+    """A self-contained prompt for Google Veo (Gemini app or Flow), for the owner to paste by hand. The laptop
+    lists these each night in its inbox folder; a clip saved there replaces the laptop's own clip."""
     secs = max(4, min(8, round(frames / 16 + 1)))
     style = " ".join(str(style).split()).rstrip(". ")
     who = (" Characters (draw them exactly like this): " + " | ".join(cast) + ". Nobody else appears."

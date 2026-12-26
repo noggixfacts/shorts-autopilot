@@ -8,7 +8,7 @@ Posting needs `comments.auto_reply: true` in config.yaml AND the YT_OAUTH secret
 replies"). Every posted reply ends with LABEL, so nobody is led to think a person typed it. It uses YouTube's own API: free, 50 of the 10,000 daily units per reply. Reactions go out after a plain filter
 and a second AI check. Fact questions and corrections ("check") are answered from the video's checked facts and
 Wikipedia, checked again against those sources, and go out only when both agree; what that can't settle is researched by Claude's
-daily check, which puts its answer in state/answers.json. Anything personal, upset, medical, legal, about money, or still unsure ("hold") waits for Hamid.
+daily check, which puts its answer in state/answers.json. Anything personal, upset, medical, legal, about money, or still unsure ("hold") waits for the owner.
 Commenters' names are never stored: the repository is public."""
 from __future__ import annotations
 
@@ -221,7 +221,7 @@ def _write(cfg: dict, ask: list[dict]) -> dict:
 
 
 WIKI = "https://en.wikipedia.org/w/api.php"
-UA = {"User-Agent": "NoggixReplies/1.0 (https://github.com/noggixfacts/shorts-autopilot; noggixfacts@gmail.com)"}
+UA = {"User-Agent": "FactLookup/1.0 (python-requests)"}
 
 
 def _evidence(item: dict) -> str:
@@ -305,7 +305,7 @@ def _answer_questions(cfg: dict, data: dict, oldest: str) -> None:
             break
         try:
             ok = research(cfg, r, texts.get(r["video"], ""))
-            log(f"Comment question looked up: {'answer ready' if ok else 'left for Hamid'}")
+            log(f"Comment question looked up: {'answer ready' if ok else 'left for the owner'}")
         except Exception as e:  # noqa: BLE001
             r["tries"] = int(r.get("tries", 0)) + 1       # usually the free search quota: try again next hour
             log(f"Comment question not looked up yet: {type(e).__name__} {str(e)[:150]}")
@@ -386,7 +386,7 @@ def post(cfg: dict, data: dict) -> int:
             continue
         if res.status_code == 200:
             sent += 1
-            if r.get("viewer") == "right":        # a real mistake in a video: Hamid should know
+            if r.get("viewer") == "right":        # a real mistake in a video: the owner should know
                 data["mistakes"] = (data.get("mistakes") or [])[-19:] + [
                     {k: r.get(k, "") for k in ("video", "title", "comment", "reply", "fact", "sources", "date")}]
         elif res.status_code in (401, 429) or (res.status_code == 403 and STOP.search(res.text)):

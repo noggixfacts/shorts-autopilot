@@ -1,4 +1,4 @@
-"""Posts finished reels Hamid makes himself (Gemini / Flow videos prepared by ReelPrep on the laptop).
+"""Posts finished reels the owner makes by hand (Gemini / Flow videos prepared by ReelPrep on the laptop).
 
 The laptop's "Prep Reels.bat" captions each video, adds the end card and pushes every reel not yet posted
 to the repo's `reels` branch (one force-pushed commit): <name>.mp4 + <name>.json (transcript, part, made).

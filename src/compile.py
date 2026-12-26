@@ -12,8 +12,8 @@ from pathlib import Path
 
 import requests
 
-from . import music, captions, render, tts
-from .common import duration, env, log, run, slug
+from . import music, captions, host, render, tts
+from .common import duration, log, run, slug
 
 
 def _ts(sec: float) -> str:
@@ -61,13 +61,12 @@ def weekly(cfg: dict, state, workdir: Path) -> dict | None:
     if len(eps) < int(c.get("min_episodes", 4)):
         log(f"Weekly compilation skipped: only {len(eps)} new episodes")
         return None
-    repo = env("GITHUB_REPOSITORY")
     job = workdir / "compilation"
     job.mkdir(parents=True, exist_ok=True)
     files = []
     for p in eps:
         dst = job / p["file"]
-        r = requests.get(f"https://raw.githubusercontent.com/{repo}/media/{p['file']}", timeout=180)
+        r = requests.get(host.media_url(p["file"]), timeout=180)
         if r.status_code == 200 and len(r.content) > 10000:
             dst.write_bytes(r.content)
             files.append((p, dst))

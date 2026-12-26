@@ -1,4 +1,4 @@
-"""AI video clips made on Hamid's laptop (Wan 2.2 image-to-video, see laptop/ in the docs).
+"""AI video clips made on the owner's laptop (Wan 2.2 image-to-video, see laptop/ in the docs).
 
 The laptop draws and animates a planned script's shots overnight; the clips are stored on the repo's
 "laptop" branch as clips/<key>.mp4 (544x960, 16 fps), key = first 14 hex chars of sha1(shot scene).

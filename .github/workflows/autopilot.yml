@@ -8,7 +8,7 @@ on:
     - cron: "41 0 * * *"    # hand-written Short (scripts/shorts), ~7:40pm New York / 11:40am Melbourne (was the story series until 22 Dec 2026)
     - cron: "11 13 * * 6"   # Saturdays: the long YouTube video (watch hours), ~8-9am New York / midnight Melbourne
     - cron: "11 20 * * *"   # 1-minute trend video, every platform, ~3:10pm New York / 7:10am Melbourne
-    # Hamid's own Gemini reels (laptop ReelPrep -> reels branch) still post when one is waiting; otherwise these do nothing:
+    # The owner's own Gemini reels (laptop ReelPrep -> reels branch) still post when one is waiting; otherwise these do nothing:
     - cron: "41 2 * * *"    # Gemini FACT reel, ~9:41pm New York / 1:41pm Melbourne
     - cron: "41 19 * * *"   # Gemini STORY part, ~7:41pm London / 6:41am Melbourne
     - cron: "31 8 * * *"    # plan (7:31pm Melbourne, after Gemini resets): next standalone, TikTok and episode, all animated by the laptop from 9pm

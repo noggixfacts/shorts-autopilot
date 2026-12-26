@@ -1,4 +1,4 @@
-"""Reach research for Hamid's Gemini reels: real search demand + what is working right now, then
+"""Reach research for the owner's Gemini reels: real search demand + what is working right now, then
 per-platform titles, captions, hashtags and a first comment built from it.
 
 1. Keywords: the topic's 3 core search phrases, from the voiceover.
@@ -23,7 +23,7 @@ from . import llm
 from .common import env, log
 
 YT = "https://www.googleapis.com/youtube/v3"
-UA = {"User-Agent": "Mozilla/5.0 (noggix-shorts-autopilot reach research)"}
+UA = {"User-Agent": "Mozilla/5.0 (topic research)"}
 TAG = re.compile(r"#(\w{2,40})")
 
 

@@ -100,7 +100,7 @@ def youtube_shorts_data(cfg: dict) -> list[dict]:
     return out[:20]
 
 
-UA = {"User-Agent": "Mozilla/5.0 (noggix-shorts-autopilot trend research)"}
+UA = {"User-Agent": "Mozilla/5.0 (topic research)"}
 
 
 def free_signals() -> dict:

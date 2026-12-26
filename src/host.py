@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import base64
 import datetime as dt
+import hashlib
 import re
 import time
 from pathlib import Path
@@ -18,6 +19,7 @@ from .common import env, log
 
 API = "https://api.github.com"
 DATE_PREFIX = re.compile(r"^(\d{8})-")
+CODED = re.compile(r"^\d{8}-(plan-)?[0-9a-f]{14,16}\.\w+$")
 
 
 def _gh(method: str, path: str, **kw) -> requests.Response:
@@ -46,6 +48,27 @@ def _fit(p, max_mb: int = MAX_MB) -> None:
     tmp.replace(p)
 
 
+def public_name(name: str) -> str:
+    """The name a file is stored under in public: its date and a code, never its title."""
+    if CODED.match(name):            # already carries no title
+        return name
+    m = DATE_PREFIX.match(name)
+    day = m.group(1) if m else f"{dt.datetime.utcnow():%Y%m%d}"
+    return f"{day}-{hashlib.sha256(name.encode()).hexdigest()[:16]}{Path(name).suffix.lower()}"
+
+
+def media_url(name: str) -> str:
+    """Public link of a finished video. Files stored before 27 Dec 2026 still carry their old names."""
+    base = f"https://raw.githubusercontent.com/{env('GITHUB_REPOSITORY')}/media/"
+    new = base + public_name(name)
+    try:
+        if requests.head(new, timeout=30).status_code == 200:
+            return new
+    except requests.RequestException:
+        pass
+    return base + name
+
+
 def publish(paths: list[Path], cfg: dict) -> dict[str, str]:
     repo = env("GITHUB_REPOSITORY")
     keep = int(cfg.get("hosting", {}).get("keep_days", 14))
@@ -61,7 +84,7 @@ def publish(paths: list[Path], cfg: dict) -> dict[str, str]:
             if item["type"] == "blob" and m and m.group(1) >= cutoff:
                 tree.append({"path": item["path"], "mode": "100644", "type": "blob", "sha": item["sha"]})
 
-    names = {p.name for p in paths}
+    names = {public_name(p.name) for p in paths}
     tree = [t for t in tree if t["path"] not in names]
     for p in paths:
         _fit(p)
@@ -75,7 +98,7 @@ def publish(paths: list[Path], cfg: dict) -> dict[str, str]:
             time.sleep(60)
             _fit(p, 30 if attempt == 0 else 20)
         blob.raise_for_status()
-        tree.append({"path": p.name, "mode": "100644", "type": "blob", "sha": blob.json()["sha"]})
+        tree.append({"path": public_name(p.name), "mode": "100644", "type": "blob", "sha": blob.json()["sha"]})
 
     new = [t for t in tree if t["path"] in names]
     for attempt in range(5):         # GitHub sometimes can't see a just-uploaded file yet, or trips over an old one
@@ -99,7 +122,7 @@ def publish(paths: list[Path], cfg: dict) -> dict[str, str]:
 
     urls = {}
     for p in paths:
-        url = f"https://raw.githubusercontent.com/{repo}/media/{p.name}"
+        url = f"https://raw.githubusercontent.com/{repo}/media/{public_name(p.name)}"
         for _ in range(24):          # wait until the CDN serves it
             try:
                 if requests.head(url, timeout=20).status_code == 200:
@@ -124,10 +147,10 @@ def publish_release(path: Path, tag: str = "longform", keep_days: int = 30) -> s
     rel = r.json()
     old = (dt.datetime.utcnow() - dt.timedelta(days=keep_days)).isoformat()
     for a in rel.get("assets", []):
-        if a["name"] == path.name or a["created_at"] < old:
+        if a["name"] in (path.name, public_name(path.name)) or a["created_at"] < old:
             _gh("DELETE", f"/repos/{repo}/releases/assets/{a['id']}")
     with open(path, "rb") as f:
-        up = requests.post(f"https://uploads.github.com/repos/{repo}/releases/{rel['id']}/assets", params={"name": path.name},
+        up = requests.post(f"https://uploads.github.com/repos/{repo}/releases/{rel['id']}/assets", params={"name": public_name(path.name)},
                            headers={"Authorization": f"Bearer {env('GITHUB_TOKEN')}", "Content-Type": "video/mp4"},
                            data=f, timeout=900)
     up.raise_for_status()

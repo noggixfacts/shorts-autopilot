@@ -6,7 +6,7 @@ Kept by the weekly review. Newest week first. Each week: result, what we believe
 - `scripts/long/02-moon-is-leaving.yaml` goes out on Saturday 16 January (UTC). Shorts 24 to 28 follow from 17 January and 23b from 20 January.
   All stop on 22 January, the closest full Moon of 2027. Their dates hold them back; don't move, renumber or post them early.
 - They still count as "ready" in `--check`, so before 17 January aim for 18 ready *without* these six.
-- The free Moon guide is mentioned by the documentary only if Hamid has approved it and its file is online (`guide:` in the script).
+- The free Moon guide is mentioned by the documentary only if the owner has approved it and its file is online (`guide:` in the script).
 - Judge after 14 days: watch hours and subscribers from the documentary, and guide downloads
   (`gh api repos/noggixfacts/shorts-autopilot/releases/tags/moon-guide`, download_count). A paid pack is only worth making if people download the free one.
 - Every script needs a `theme:`. The weekly report compares themes and shows costs (config.yaml `costs`; never guess a price).

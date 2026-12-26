@@ -5,7 +5,7 @@
 2. An AI reviewer (Gemini, free tier) looks at five frames plus the title and caption and
    scores the hook, how well the pictures match the topic, and whether the claims are sound.
 
-A video that fails is still sent to Buffer, but as a draft for Hamid to check instead of
+A video that fails is still sent to Buffer, but as a draft for the owner to check instead of
 going live. If the AI reviewer is unavailable, only the technical checks decide.
 """
 from __future__ import annotations

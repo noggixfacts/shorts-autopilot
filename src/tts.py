@@ -364,7 +364,7 @@ def _even_pace(words: list[dict], out: Path) -> list[dict]:
 
 
 def _laptop_voice(text: str, out: Path, cfg: dict) -> list[dict] | None:
-    """Narration recorded overnight on Hamid's laptop (Qwen3-TTS, a natural storyteller voice)."""
+    """Narration recorded overnight on the owner's laptop (Qwen3-TTS, a natural storyteller voice)."""
     import subprocess
     from . import laptop
     wav = laptop.voice_for(text, out.parent)

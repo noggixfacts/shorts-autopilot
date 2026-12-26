@@ -47,7 +47,7 @@ laptop:
 review_mode: false
 
 # Every video is checked before posting (src/qc.py). A video that fails is saved as a
-# Buffer DRAFT for Hamid instead of going live.
+# Buffer DRAFT for the owner instead of going live.
 quality:
   min_seconds: 15
   max_seconds: 60
@@ -270,7 +270,7 @@ spend:
 # For the weekly review's cost line. null = price not known yet (read it off the bill, don't guess). Sales: {date, what, usd}.
 costs:
   monthly_usd: {"Cloudflare Workers Paid": 5}
-  monthly_aud: {"Buffer": 41}      # from Hamid, 26 Dec 2026
+  monthly_aud: {"Buffer": 41}      # from the owner, 26 Dec 2026
   sales: []
 
 # Extra picture source (account key in the POLLINATIONS_TOKEN secret, now with paid credit). Z-Image Turbo is the

@@ -3,7 +3,7 @@
 After every posting run and every planning run it
 1. retries a YouTube post that Buffer accepted but YouTube's daily upload limit refused,
 2. removes the Buffer drafts of held videos that have since been remade or posted,
-3. writes state/REPORT.md: growth, what went out, what was held and why, and anything Hamid should do.
+3. writes state/REPORT.md: growth, what went out, what was held and why, and anything the owner should do.
 
 Safety: only posts this system made itself (ids in state/history.json) are ever touched; a draft is deleted only
 if Buffer still calls it a draft, and only a post refused for the daily limit is sent again.
@@ -21,7 +21,7 @@ DELETE = "mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename ..
 RETRY_DAYS = 6        # older videos are no longer worth sending
 RETRY_GAP_H = 6       # leave YouTube alone this long after the last attempt
 MAX_TRIES = 4
-LIMIT_RAISED = "2026-12-22T06:00"     # Hamid verified the Buffer email and unlocked advanced features
+LIMIT_RAISED = "2026-12-22T06:00"     # the owner verified the Buffer email and unlocked advanced features
 
 
 def _now() -> dt.datetime:
@@ -79,11 +79,11 @@ def retry_youtube(cfg: dict, state, failed: list[dict]) -> str:
     if not p:
         return ""
     import requests
-    from .common import env
+    from .host import media_url
     from .publish import _gql, post_buffer, youtube_times
     if len(youtube_times()) >= 2:                          # old videos never take a slot from a new one
         return ""
-    url = f"https://raw.githubusercontent.com/{env('GITHUB_REPOSITORY')}/media/{p['file']}"
+    url = media_url(p["file"])
     if requests.head(url, timeout=30).status_code != 200:
         p["yt_tries"] = MAX_TRIES                      # the file is gone: stop trying
         return ""

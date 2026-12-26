@@ -104,7 +104,7 @@ def _cfg(cfg: dict) -> dict:
 
 def _finish(short: dict) -> dict:
     short["kind"] = "tiktok"
-    # 22 Dec 2026: posted everywhere, not only on TikTok (Hamid's request)
+    # 22 Dec 2026: posted everywhere, not only on TikTok (the owner's request)
     short["recipe"]["kind"] = "tiktok"
     return short
 

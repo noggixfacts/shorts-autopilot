@@ -107,7 +107,7 @@ def _gemini(prompt: str, cfg: dict, temperature: float, images, search: bool):
             all(f"gemini/{m}" in _DEAD for m in models):
         backup = os.environ.get("GEMINI_PRO_API_KEY", "").strip()
         if backup and backup != key:
-            # Hamid's second Google project has its own free daily quota: switch to it (voice and pictures
+            # The second Google project has its own free daily quota: switch to it (voice and pictures
             # follow, as they read GEMINI_API_KEY) and give every model another chance
             os.environ["GEMINI_API_KEY"] = backup
             for m in models:
