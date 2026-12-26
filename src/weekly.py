@@ -74,7 +74,11 @@ def costs() -> None:
     for name, usd in (cfg.get("monthly_usd") or {}).items():
         print(f"  {name}: " + (f"US${float(usd):.2f} a month" if usd is not None else "monthly price not filled in yet"))
         total += float(usd or 0)
-    print(f"  subscriptions known: US${total:.2f} a month (US${total * 12 / 52:.2f} a week)")
+    aud = {k: float(v) for k, v in (cfg.get("monthly_aud") or {}).items() if v is not None}
+    for name, v in aud.items():
+        print(f"  {name}: A${v:.2f} a month")
+    a = sum(aud.values())
+    print(f"  subscriptions: US${total:.2f} + A${a:.2f} a month (US${total * 12 / 52:.2f} + A${a * 12 / 52:.2f} a week)")
     sales = cfg.get("sales") or []
     print(f"SALES: {len(sales)} recorded, US${sum(float(s.get('usd', 0)) for s in sales):.2f}" if sales else "SALES: nothing on sale yet")
 
