@@ -224,22 +224,31 @@ WIKI = "https://en.wikipedia.org/w/api.php"
 UA = {"User-Agent": "FactLookup/1.0 (python-requests)"}
 
 
+def _wiki(params: dict) -> dict:
+    """One Wikipedia lookup; waits and tries again when Wikipedia asks us to slow down."""
+    for attempt in range(4):
+        r = requests.get(WIKI, headers=UA, timeout=20, params=params)
+        if r.status_code != 429 or attempt == 3:
+            break
+        wait = r.headers.get("Retry-After", "")
+        time.sleep(min(int(wait) if wait.isdigit() else 5 * (attempt + 1), 30))
+    r.raise_for_status()
+    return r.json()
+
+
 def _evidence(item: dict) -> str:
     """The parts of a few Wikipedia articles that bear on the comment (free, no key, no daily allowance)."""
     words = {w for w in re.findall(r"[a-z0-9]{4,}", (item["comment"] + " " + " ".join(item.get("search") or [])).lower())}
     out, seen = [], set()
     for q in (item.get("search") or [item["comment"]])[:3]:
-        r = requests.get(WIKI, headers=UA, timeout=20, params={
-            "action": "query", "list": "search", "srsearch": str(q)[:200], "srlimit": 2, "format": "json"})
-        r.raise_for_status()
-        for hit in r.json().get("query", {}).get("search", []):
+        found = _wiki({"action": "query", "list": "search", "srsearch": str(q)[:200], "srlimit": 2, "format": "json"})
+        for hit in found.get("query", {}).get("search", []):
             if hit["title"] in seen:
                 continue
             seen.add(hit["title"])
-            p = requests.get(WIKI, headers=UA, timeout=20, params={
-                "action": "query", "prop": "extracts", "explaintext": 1, "titles": hit["title"], "redirects": 1, "format": "json"})
-            p.raise_for_status()
-            text = next(iter(p.json()["query"]["pages"].values())).get("extract", "")
+            page = _wiki({"action": "query", "prop": "extracts", "explaintext": 1, "titles": hit["title"], "redirects": 1,
+                          "format": "json"})
+            text = next(iter(page["query"]["pages"].values())).get("extract", "")
             paras = [x.strip() for x in text.split("\n") if len(x.strip()) > 60]
             best = sorted(range(1, len(paras)), key=lambda i: -len(words & set(re.findall(r"[a-z0-9]{4,}", paras[i].lower()))))[:5]
             keep = [paras[i][:900] for i in [0] + sorted(best) if i < len(paras)]
