@@ -73,7 +73,7 @@ def with_guide(sc: dict) -> dict:
         return sc
     live = False
     try:
-        live = requests.head(g["url"], allow_redirects=True, timeout=30).status_code == 200
+        live = requests.get(g["url"], stream=True, timeout=30).status_code == 200
     except requests.RequestException:
         pass
     log(f"Free guide {g['key']}: {'online, mentioned' if live else 'not published, left out'}")

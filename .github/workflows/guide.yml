@@ -21,3 +21,14 @@ jobs:
         run: |
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --latest=false --title "$TITLE" --notes "A free printable guide from Noggix Facts: every night's Moon in 2027, all twelve full Moons, and a quiz. https://www.youtube.com/@noggixfacts"
           gh release upload "$TAG" "guides/$FILE" --clobber
+      - name: Check it opens without signing in, and that the documentary will mention it
+        run: |
+          pip install -q requests PyYAML numpy pillow
+          curl -sL -o /tmp/g.pdf -w "%{http_code} %{content_type}\n" "https://github.com/$GITHUB_REPOSITORY/releases/download/${{ inputs.tag }}/${{ inputs.file }}"
+          cmp /tmp/g.pdf "guides/${{ inputs.file }}"
+          python - <<'PY'
+          import re, requests, yaml
+          g = yaml.safe_load(open("scripts/long/02-moon-is-leaving.yaml"))["guide"]
+          assert requests.get(g["url"], stream=True, timeout=30).status_code == 200
+          print("guide link in the documentary works")
+          PY
