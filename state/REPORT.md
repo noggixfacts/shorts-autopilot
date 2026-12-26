@@ -1,17 +1,17 @@
 # Noggix Facts: daily report
 
-Updated 26 Dec 2026 02:14 UTC, written automatically after every run.
+Updated 26 Dec 2026 09:59 UTC, written automatically after every run.
 
 ## Needs you
 
-Nothing.
+- The last run had errors: plan: TikTok script failed the fact-check three times
 
 ## Growth
 
 - **Tiktok**: 20,551 views (+0 in a day, +14,411 in a week), 223 likes (+109 in a week)
-- **Instagram**: 5,348 views (+0 in a day, +3,629 in a week), 62 likes (+39 in a week)
-- **Youtube**: 20,436 views (+0 in a day, +20,289 in a week), 429 likes (+426 in a week)
-- YouTube subscribers: 47
+- **Instagram**: 7,309 views (+1,961 in a day, +5,590 in a week), 76 likes (+53 in a week)
+- **Youtube**: 21,519 views (+1,083 in a day, +21,372 in a week), 457 likes (+454 in a week)
+- YouTube subscribers: 48
 
 ## Last 48 hours
 
@@ -27,12 +27,8 @@ Nothing.
 
 ## Best videos (views, all platforms)
 
-- 8,497: [The Christmas Eve Moon hasn't been this close to Earth on that date si](https://www.youtube.com/shorts/UkuLkGo-GU0)
-- 7,763: [The Christmas Eve supermoon is the closest full Moon since January 201](https://www.tiktok.com/@noggix.facts/video/7721948525361253653?utm_campaign=tt4d_open_api&utm_source=7103819247981182978)
+- 8,585: [The Christmas Eve Moon hasn't been this close to Earth on that date si](https://www.youtube.com/shorts/UkuLkGo-GU0)
+- 7,867: [The Christmas Eve supermoon is the closest full Moon since January 201](https://www.tiktok.com/@noggix.facts/video/7721948525361253653?utm_campaign=tt4d_open_api&utm_source=7103819247981182978)
 - 6,056: [Ever wonder why years felt endless as a kid but disappear now? Here is](https://www.tiktok.com/@noggix.facts/video/7721872356792110344?utm_campaign=tt4d_open_api&utm_source=7103819247981182978)
-- 4,266: [The coldest place in the universe is a tower in Germany, and it only l](https://www.youtube.com/shorts/5BpLngjF7kA)
+- 4,473: [The coldest place in the universe is a tower in Germany, and it only l](https://www.youtube.com/shorts/5BpLngjF7kA)
 - 4,195: [Hot liquid and disposable linings interact in ways science is only beg](https://www.instagram.com/reel/DhOEX51ODHS/)
-
-## Upkeep this run
-
-- 3 replaced drafts removed from Buffer
