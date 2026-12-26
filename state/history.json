@@ -46,7 +46,8 @@
     "Dendritic Plateau Potentials",
     "What happens if you throw a ball in space",
     "What if Earth stopped spinning for one second",
-    "Northern Lights Southern Shift"
+    "Northern Lights Southern Shift",
+    "How long it would take to drive to space"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -1164,7 +1165,8 @@
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": [
         "AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS IN DEEP SPACE,' shows A gloved astronaut hand pointing up at a glowing red ball in space, with people in everyday clothes visible floating in the background.; 'HIT EACH OTHER.' shows First-person perspective of black robotic/spacesuit gloves reaching for a futuristic metal disc.; Frame 1 contains people in casual clothing floating in deep space.; Frame 11 shows garbled text drawn on the wrench.)"
-      ]
+      ],
+      "drafts_removed": true
     },
     {
       "date": "2026-12-25T21:14",
@@ -1192,6 +1194,38 @@
         "youtube": "ok:6b2edcbb73b72b98a4d60559",
         "instagram": "ok:6b2edcbe1190b2fe84bf8bd0",
         "facebook": "ok:6b2edcc873b72b98a4d60954"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": "passed"
+    },
+    {
+      "date": "2026-12-26T02:14",
+      "kind": "scratch",
+      "title": "What If You Could Drive Straight Up?",
+      "topic": "How long it would take to drive to space",
+      "file": "20261226-0156-how-long-it-would-take-to-drive-to-space-r2.mp4",
+      "results": {
+        "tiktok": "ok:6b2f22fb2b0a871074111143",
+        "instagram": "ok:6b2f22fb6a8dfd2bf7070726",
+        "facebook": "ok:6b2f22fc3b7750b7eacc8fbc"
+      },
+      "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
+      "quality": [
+        "AI review red flag (visual_match): frame 5: recognizable Porsche brand logo on the hood of the car; frame 6: recognizable BMW brand logo on the hood of the car",
+        "AI review: visual_match 5/10, polish 4/10 (Visible brand logos (Porsche, BMW) on cars in frames 5 and 6 violate channel policy.; Visual mismatch in frames 10 and 11: a giant whale in space is unrelated to the scientific facts provided.; Lack of visual consistency: the car model changes significantly in almost every frame, making it look like unedited AI output.)"
+      ]
+    },
+    {
+      "date": "2026-12-26T02:14",
+      "kind": "scratch",
+      "title": "What If You Threw a Ball in Space?",
+      "topic": "What happens if you throw a ball in space",
+      "file": "20261226-0145-what-happens-if-you-throw-a-ball-in-spac-r4.mp4",
+      "results": {
+        "tiktok": "ok:6b2f22fc3b7750b7eacc8fbe",
+        "youtube": "ok:6b2f23072b0a8710741113e6",
+        "instagram": "ok:6b2f230820526577bb980d4b",
+        "facebook": "ok:6b2f23122b0a871074111a1a"
       },
       "voice": "Gemini gemini-3.8-flash-tts (Fenrir)",
       "quality": "passed"
@@ -1237,156 +1271,144 @@
   },
   "held": [
     {
-      "title": "What If You Threw a Ball in Space?",
-      "tries": 1,
+      "title": "What If You Could Drive Straight Up?",
+      "tries": 0,
       "recipe": {
         "kind": "scratch",
         "idea": {
           "locked": true,
-          "facts": "Facts: Newton's third law; star collisions in galaxy mergers are vanishingly rare (NASA, Andromeda-Milky Way).",
-          "topic": "What happens if you throw a ball in space",
-          "hook_text": "Throwing a ball launches you backwards",
+          "facts": "Facts: space starts at 100 km (Karman line); space station ~400 km; Moon 384,400 km = 160 days at 100 km/h; Sun 149.6 million km = 171 years; Proxima Centauri 4.24 light years = about 46 million years at 100 km/h.",
+          "topic": "How long it would take to drive to space",
+          "hook_text": "Space is an hour away",
           "sentences": [
             {
-              "text": "Throw a ball in deep space, and you'll never stop moving again.",
-              "visual": "What happens if you throw a ball in space",
+              "text": "If your car could drive straight up, you'd be in space in an hour.",
+              "visual": "How long it would take to drive to space",
               "shots": [
                 {
-                  "words": "Throw a ball in deep space,",
-                  "scene": "first-person POV looking past a thick pressurized space glove launching a solid red ball forward into black starry space",
+                  "words": "If your car could drive straight up,",
+                  "scene": "a car seen from behind on a road that bends straight up into a starry sky",
                   "camera": "",
                   "fx": []
                 },
                 {
-                  "words": "and you'll never stop moving again.",
-                  "scene": "an astronaut drifting slowly backwards through the stars",
+                  "words": "you'd be in space in an hour.",
+                  "scene": "a car on a vertical road rising above the clouds with the curved blue edge of the Earth below",
                   "camera": "",
                   "fx": []
                 }
               ]
             },
             {
-              "text": "Not the ball. You.",
-              "visual": "What happens if you throw a ball in space",
+              "text": "That's all it is. A hundred kilometres. Some people drive further than that to work.",
+              "visual": "How long it would take to drive to space",
               "shots": [
                 {
-                  "words": "Not the ball. You.",
-                  "scene": "first-person POV looking down at one's own space-suit boots and chest drifting backwards through empty space",
+                  "words": "That's all it is. A hundred kilometres. Some people drive further than that to work.",
+                  "scene": "the thin glowing blue line of the atmosphere at the edge of the Earth against black space",
                   "camera": "",
                   "fx": []
                 }
               ]
             },
             {
-              "text": "The moment it leaves your hand, it pushes back on you just as hard. You drift away, slowly, backwards.",
-              "visual": "What happens if you throw a ball in space",
+              "text": "Keep going, and you'd pass the space station before lunch.",
+              "visual": "How long it would take to drive to space",
               "shots": [
                 {
-                  "words": "The moment it leaves your hand, it pushes back on",
-                  "scene": "a gloved hand letting go of a glowing red ball with a soft burst of light",
+                  "words": "Keep going, and you'd pass the space station before lunch.",
+                  "scene": "a car's windscreen view of a space station gliding past with the blue Earth below",
+                  "camera": "",
+                  "fx": []
+                }
+              ]
+            },
+            {
+              "text": "Then it gets quiet. The Moon is a hundred and sixty days away. No petrol stations. No bends.",
+              "visual": "How long it would take to drive to space",
+              "shots": [
+                {
+                  "words": "Then it gets quiet. The Moon is a hundred",
+                  "scene": "a lone pair of car headlights on a thin silver road stretching across black space towards a distant moon",
                   "camera": "",
                   "fx": []
                 },
                 {
-                  "words": "you just as hard. You drift away, slowly, backwards.",
-                  "scene": "wide side view of a single astronaut floating backwards in one direction while the red ball floats in the exact opposite direction",
+                  "words": "and sixty days away. No petrol stations. No bends.",
+                  "scene": "a dusty car parked on grey moon ground with the small blue Earth in the black sky",
                   "camera": "",
                   "fx": []
                 }
               ]
             },
             {
-              "text": "There's no air to slow you down. No ground. So you just keep going.",
-              "visual": "What happens if you throw a ball in space",
+              "text": "The Sun? A hundred and seventy one years. Six generations of your family would have to take turns at the wheel.",
+              "visual": "How long it would take to drive to space",
               "shots": [
                 {
-                  "words": "There's no air to slow you down. No ground. So you just keep going.",
-                  "scene": "a lone faceless astronaut seen from behind drifting across vast empty space without any planets or obstacles nearby",
+                  "words": "The Sun? A hundred and seventy one years. Six generations of your family would have to take turns at the wheel.",
+                  "scene": "an old rusted car driving towards a huge blazing sun in black space",
                   "camera": "",
                   "fx": []
                 }
               ]
             },
             {
-              "text": "And the ball? It'll outlive you. It could drift for millions of years without ever touching anything.",
-              "visual": "What happens if you throw a ball in space",
+              "text": "And the next star, the very closest one, would take forty six million years.",
+              "visual": "How long it would take to drive to space",
               "shots": [
                 {
-                  "words": "And the ball? It'll outlive you. It could",
-                  "scene": "a small red ball gliding past a giant ringed planet",
+                  "words": "And the next star, the very closest",
+                  "scene": "one faint red star far away in an enormous empty black sky",
                   "camera": "",
                   "fx": []
                 },
                 {
-                  "words": "drift for millions of years without ever touching anything.",
-                  "scene": "a tiny red ball drifting past a spiral galaxy",
+                  "words": "one, would take forty six million years.",
+                  "scene": "a rusted car frame drifting among millions of distant stars",
                   "camera": "",
                   "fx": []
                 }
               ]
             },
             {
-              "text": "Because space is far emptier than you think. When two whole galaxies collide, almost none of their stars actually hit each other.",
-              "visual": "What happens if you throw a ball in space",
+              "text": "If you'd left when whales still had legs, you'd only be pulling up now.",
+              "visual": "How long it would take to drive to space",
               "shots": [
                 {
-                  "words": "Because space is far emptier than you think. When two whole",
-                  "scene": "two spiral galaxies passing through each other in a blaze of light",
-                  "camera": "",
-                  "fx": []
-                },
-                {
-                  "words": "galaxies collide, almost none of their stars actually hit each other.",
-                  "scene": "two glowing stellar points gliding past one another separated by an enormous span of dark emptiness",
+                  "words": "If you'd left when whales still had legs, you'd only be pulling up now.",
+                  "scene": "a car pulling up and stopping at a bright star beside an original four-legged prehistoric land-whale creature on a cosmic path",
                   "camera": "",
                   "fx": []
                 }
               ]
             },
             {
-              "text": "So if you're ever out there, stuck, a few metres from your ship, don't swim. Grab a tool, a camera, anything you can spare.",
-              "visual": "What happens if you throw a ball in space",
+              "text": "Space isn't far. It's everything after it that is.",
+              "visual": "How long it would take to drive to space",
               "shots": [
                 {
-                  "words": "So if you're ever out there, stuck, a few metres from your",
-                  "scene": "first-person POV of gloved hands reaching out toward a sleek spaceship airlock hovering several meters away",
-                  "camera": "",
-                  "fx": []
-                },
-                {
-                  "words": "ship, don't swim. Grab a tool, a camera, anything you can spare.",
-                  "scene": "first-person POV looking down at a heavy metal wrench held tightly in a gloved space hand",
-                  "camera": "",
-                  "fx": []
-                }
-              ]
-            },
-            {
-              "text": "And throw it the other way.",
-              "visual": "What happens if you throw a ball in space",
-              "shots": [
-                {
-                  "words": "And throw it the other way.",
-                  "scene": "a single faceless astronaut seen from behind throwing the wrench away into the void and recoiling backwards toward the open hatch of the spaceship",
+                  "words": "Space isn't far. It's everything after it that is.",
+                  "scene": "a car parked on a hilltop at night under an enormous bright Milky Way",
                   "camera": "",
                   "fx": []
                 }
               ]
             }
           ],
-          "title": "What If You Threw a Ball in Space?",
-          "caption": "What if you threw a ball in deep space? It never slows down, and neither do you. How far do you think it gets?",
+          "title": "What If You Could Drive Straight Up?",
+          "caption": "What if you could drive straight up? Space is only an hour away. The next star is 46 million years. Where would you stop?",
           "hashtags": [
             "space",
             "whatif",
-            "physics",
-            "astronaut"
+            "universe",
+            "scale"
           ],
           "platform_hashtags": {
             "tiktok": [
               "whatif",
               "space",
-              "physics",
+              "universe",
               "spacetok",
               "learnontiktok"
             ],
@@ -1397,8 +1419,8 @@
             "instagram": [
               "whatif",
               "space",
-              "physics",
-              "astronaut",
+              "universe",
+              "astronomy",
               "science"
             ],
             "facebook": [
@@ -1410,36 +1432,36 @@
         },
         "ep": null,
         "used": [],
-        "seed_shift": 6000
+        "seed_shift": 3000
       },
       "problems": [
-        "AI review: visual_match 4/10, polish 5/10 (pictures don't match: 'THROWING A BALL LAUNCHES YOU BACKWARDS IN DEEP SPACE,' shows A gloved astronaut hand pointing up at a glowing red ball in space, with people in everyday clothes visible floating in the background.; 'HIT EACH OTHER.' shows First-person perspective of black robotic/spacesuit gloves reaching for a futuristic metal disc.; Frame 1 contains people in casual clothing floating in deep space.; Frame 11 shows garbled text drawn on the wrench.)"
+        "AI review red flag (visual_match): frame 5: recognizable Porsche brand logo on the hood of the car; frame 6: recognizable BMW brand logo on the hood of the car",
+        "AI review: visual_match 5/10, polish 4/10 (Visible brand logos (Porsche, BMW) on cars in frames 5 and 6 violate channel policy.; Visual mismatch in frames 10 and 11: a giant whale in space is unrelated to the scientific facts provided.; Lack of visual consistency: the car model changes significantly in almost every frame, making it look like unedited AI output.)"
       ],
       "bad_scenes": [
-        "first-person POV looking past a thick pressurized space glove launching a solid red ball forward into black starry space",
-        "two glowing stellar points gliding past one another separated by an enormous span of dark emptiness",
-        "first-person POV of gloved hands reaching out toward a sleek spaceship airlock hovering several meters away",
-        "first-person POV looking down at a heavy metal wrench held tightly in a gloved space hand"
+        "a lone pair of car headlights on a thin silver road stretching across black space towards a distant moon",
+        "a dusty car parked on grey moon ground with the small blue Earth in the black sky",
+        "a car pulling up and stopping at a bright star beside an original four-legged prehistoric land-whale creature on a cosmic path"
       ],
-      "date": "2026-12-25T18:21"
+      "date": "2026-12-26T02:14"
     }
   ],
   "last_run": {
-    "time": "2026-12-25T21:15",
-    "mode": "tiktok",
+    "time": "2026-12-26T02:14",
+    "mode": "crafted",
     "dry_run": false,
     "errors": [],
     "report": [
-      "Shorts Autopilot run 2026-12-25 21:10 UTC",
-      "• Northern Lights Southern Shift: Why the sky is breaking (tiktok)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261225-2044-northern-lights-southern-shift-tiktok.mp4",
-      "• What If Earth Stopped Spinning for One Second? (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261225-2056-what-if-earth-stopped-spinning-for-one-s-r3.mp4",
-      "Paid pictures today: Cloudflare ~97,600 neurons (~$0.96), Pollinations ~$0.25",
+      "Shorts Autopilot run 2026-12-26 02:13 UTC",
+      "• What If You Could Drive Straight Up? (scratch)\n  drafted: tiktok, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review red flag (visual_match): frame 5: recognizable Porsche brand logo on the hood of the car; frame 6: recognizable BMW brand logo on the hood of the car; AI review: visual_match 5/10, polish 4/10 (Visible brand logos (Porsche, BMW) on cars in frames 5 and 6 violate channel policy.; Visual mismatch in frames 10 and 11: a giant whale in space is unrelated to the scientific facts provided.; Lack of visual consistency: the car model changes significantly in almost every frame, making it look like unedited AI output.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261226-0156-how-long-it-would-take-to-drive-to-space-r2.mp4",
+      "• What If You Threw a Ball in Space? (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261226-0145-what-happens-if-you-throw-a-ball-in-spac-r4.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.20",
       "3 replaced drafts removed from Buffer"
     ],
     "insights": [
-      "facebook: 30 posts, reactions 622, comments 5, engagementRate 16.8, impressions 61973, reach 52650, shares 112, clicks 123",
-      "instagram: 34 posts, reactions 62, comments 2, engagementRate 123.68, views 5348, shares 3, saves 12, totalTimeWatched 1501.26, averageTimeWatched 400.19, reach 4361",
-      "tiktok: 46 posts, reactions 223, comments 5, engagementRate 140.36, views 20551, shares 17, reach 19426, totalTimeWatched 2471.52, averageTimeWatched 348.34",
+      "facebook: 31 posts, reactions 629, comments 5, engagementRate 17.85, impressions 63264, reach 53756, shares 115, clicks 125",
+      "instagram: 36 posts, reactions 62, comments 2, engagementRate 123.68, views 5348, shares 3, saves 12, totalTimeWatched 1501.26, averageTimeWatched 400.19, reach 4361",
+      "tiktok: 48 posts, reactions 223, comments 5, engagementRate 140.36, views 20551, shares 17, reach 19426, totalTimeWatched 2471.52, averageTimeWatched 348.34",
       "youtube: 32 posts, reactions 429, comments 18, engagementRate 70.36, views 20436",
       "top: youtube 8045 views - The Christmas Eve Moon hasn't been this close to Earth on th",
       "top: tiktok 6056 views - Ever wonder why years felt endless as a kid but disappear no",
@@ -1451,107 +1473,74 @@
       "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
     ],
     "log": [
-      "[20:44:24] Using the planned TikTok script",
-      "[20:44:24] TikTok video: Northern Lights Southern Shift: Why the sky is breaking (trend: The Physics of the Northern Lights' Southern Shift, 241 words)",
-      "[20:44:24] Laptop: switched off in config.yaml; everything is made in the cloud",
-      "[20:44:42] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[20:44:56] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[20:44:57] Gemini voice: word timings matched 100% of the script",
-      "[20:44:57] Voice pace evened: last quarter 3.4 -> 3.0 words/s (opening 2.9)",
-      "[20:44:58] Voice pauses tightened: 12 cut, 2.5s shorter",
-      "[20:44:58] Pollinations zimage: today's spending cap reached",
-      "[20:44:58] Pollinations flux: today's spending cap reached",
-      "[20:45:00] Pollinations zimage: today's spending cap reached",
-      "[20:45:00] Pollinations flux: today's spending cap reached",
-      "[20:45:03] Pollinations zimage: today's spending cap reached",
-      "[20:45:03] Pollinations flux: today's spending cap reached",
-      "[20:45:07] Pollinations zimage: today's spending cap reached",
-      "[20:45:07] Pollinations flux: today's spending cap reached",
-      "[20:45:10] Pollinations zimage: today's spending cap reached",
-      "[20:45:10] Pollinations flux: today's spending cap reached",
-      "[20:45:12] Pollinations zimage: today's spending cap reached",
-      "[20:45:12] Pollinations flux: today's spending cap reached",
-      "[20:45:15] Pollinations zimage: today's spending cap reached",
-      "[20:45:15] Pollinations flux: today's spending cap reached",
-      "[20:45:18] Pollinations zimage: today's spending cap reached",
-      "[20:45:18] Pollinations flux: today's spending cap reached",
-      "[20:45:21] Pollinations zimage: today's spending cap reached",
-      "[20:45:21] Pollinations flux: today's spending cap reached",
-      "[20:45:24] Pollinations zimage: today's spending cap reached",
-      "[20:45:24] Pollinations flux: today's spending cap reached",
-      "[20:45:27] Pollinations zimage: today's spending cap reached",
-      "[20:45:27] Pollinations flux: today's spending cap reached",
-      "[20:45:30] Pollinations zimage: today's spending cap reached",
-      "[20:45:30] Pollinations flux: today's spending cap reached",
-      "[20:45:32] Pollinations zimage: today's spending cap reached",
-      "[20:45:32] Pollinations flux: today's spending cap reached",
-      "[20:45:35] Pollinations zimage: today's spending cap reached",
-      "[20:45:35] Pollinations flux: today's spending cap reached",
-      "[20:45:38] Pollinations zimage: today's spending cap reached",
-      "[20:45:38] Pollinations flux: today's spending cap reached",
-      "[20:45:40] Depth model loaded",
-      "[20:48:19] Standalone pictures: 15 drawn for 15 shots, animated",
-      "[20:50:31] Music: wonder (The script and glowing scientific visuals evoke deep awe at the beauty and protective power of Earth's magnetic shield interacting with space.)",
-      "[20:54:48] Retrying a held video: What If Earth Stopped Spinning for One Second?",
-      "[20:56:54] 1 rejected shot scenes rewritten",
-      "[20:57:20] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[20:57:30] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[20:57:30] Gemini voice: word timings matched 98% of the script",
-      "[20:57:30] Voice pace evened: last quarter 2.6 -> 2.5 words/s (opening 2.4)",
-      "[20:57:31] Voice pauses tightened: 18 cut, 6.7s shorter",
-      "[20:57:31] Pollinations zimage: today's spending cap reached",
-      "[20:57:31] Pollinations flux: today's spending cap reached",
-      "[20:57:33] Pollinations zimage: today's spending cap reached",
-      "[20:57:33] Pollinations flux: today's spending cap reached",
-      "[20:57:36] Pollinations zimage: today's spending cap reached",
-      "[20:57:36] Pollinations flux: today's spending cap reached",
-      "[20:57:38] Pollinations zimage: today's spending cap reached",
-      "[20:57:38] Pollinations flux: today's spending cap reached",
-      "[20:57:42] Pollinations zimage: today's spending cap reached",
-      "[20:57:42] Pollinations flux: today's spending cap reached",
-      "[20:57:45] Pollinations zimage: today's spending cap reached",
-      "[20:57:45] Pollinations flux: today's spending cap reached",
-      "[20:57:48] Pollinations zimage: today's spending cap reached",
-      "[20:57:48] Pollinations flux: today's spending cap reached",
-      "[20:57:51] Pollinations zimage: today's spending cap reached",
-      "[20:57:51] Pollinations flux: today's spending cap reached",
-      "[20:57:53] Pollinations zimage: today's spending cap reached",
-      "[20:57:53] Pollinations flux: today's spending cap reached",
-      "[20:57:55] Pollinations zimage: today's spending cap reached",
-      "[20:57:55] Pollinations flux: today's spending cap reached",
-      "[20:57:58] Pollinations zimage: today's spending cap reached",
-      "[20:57:58] Pollinations flux: today's spending cap reached",
-      "[20:58:00] Pollinations zimage: today's spending cap reached",
-      "[20:58:00] Pollinations flux: today's spending cap reached",
-      "[20:58:03] Pollinations zimage: today's spending cap reached",
-      "[20:58:03] Pollinations flux: today's spending cap reached",
-      "[20:59:36] Standalone pictures: 13 drawn for 13 shots, animated",
-      "[21:02:14] Music: wonder (The script explores an awe-inspiring planetary thought experiment designed to spark scientific curiosity and cosmic perspective rather than pure horror.)",
-      "[21:05:02] Speech check: 3.0 words/s (end 3.2), 1 missing, 0 extra words",
-      "[21:07:37] AI review: {'hook': 6, 'visual_match': 6, 'polish': 6, 'accuracy': 6} verdict=post problems=[]",
-      "[21:07:37] Quality check passed: Northern Lights Southern Shift: Why the sky is breaking",
-      "[21:07:47] Speech check: 2.8 words/s (end 3.0), 0 missing, 0 extra words",
-      "[21:10:19] AI review: {'hook': 6, 'visual_match': 6, 'polish': 6, 'accuracy': 6} verdict=post problems=[]",
-      "[21:10:19] Quality check passed: What If Earth Stopped Spinning for One Second?",
-      "[21:13:26] 20261225-2044-northern-lights-southern-shift-tiktok.mp4: 61 MB is too big to host; re-encoded at 4179 kbps",
-      "[21:13:48] Posting: Northern Lights Southern Shift: Why the sky is breaking",
-      "[21:13:49] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[21:14:00]   tiktok: posted (6b2edc8d1190b2fe84bf80e1)",
-      "[21:14:02]   youtube: posted (6b2edc989150bd720a676eed)",
-      "[21:14:13]   instagram: posted (6b2edc9b6a8dfd2bf7efbce1)",
-      "[21:14:24]   facebook: posted (6b2edca620526577bb80c017)",
-      "[21:14:24] Posting: What If Earth Stopped Spinning for One Second?",
-      "[21:14:35]   tiktok: posted (6b2edcb09150bd720a677d36)",
-      "[21:14:37]   youtube: posted (6b2edcbb73b72b98a4d60559)",
-      "[21:14:48]   instagram: posted (6b2edcbe1190b2fe84bf8bd0)",
-      "[21:14:58]   facebook: posted (6b2edcc873b72b98a4d60954)",
-      "[21:14:58] Shorts Autopilot run 2026-12-25 21:10 UTC\n• Northern Lights Southern Shift: Why the sky is breaking (tiktok)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261225-2044-northern-lights-southern-shift-tiktok.mp4\n• What If Earth Stopped Spinning for One Second? (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopi",
-      "[21:15:01] Insights: 142 posts tracked; views by platform {'facebook': 0, 'youtube': 20436.0, 'instagram': 5348.0, 'tiktok': 20551.0}; YouTube {'subscribers': 47, 'views': 20963, 'videos': 31}",
-      "[21:15:01] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[21:15:01] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[21:15:01] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[21:15:03] YouTube: 3 of the 3 posts per 24 hours used or booked; next free slot 26 Dec 18:24 UTC",
-      "[21:15:05] Upkeep: 3 replaced drafts removed from Buffer"
+      "[01:40:21] Hand-written Short: What If You Could Drive Straight Up? (07-drive-to-space)",
+      "[01:40:21] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[01:40:44] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:40:50] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[01:40:50] Gemini voice: word timings matched 88% of the script",
+      "[01:40:50] Voice pauses tightened: 6 cut, 1.3s shorter",
+      "[01:41:24] Picture came out blank or almost black; drawing it again",
+      "[01:41:42] Depth model loaded",
+      "[01:42:30] Standalone pictures: 11 drawn for 11 shots, animated",
+      "[01:42:51] Music: wonder (The script and visual style focus on the awe-inspiring scale of the cosmos and the scientific beauty of space exploration.)",
+      "[01:44:10] Retrying a held video: What If You Threw a Ball in Space?",
+      "[01:45:03] 4 rejected shot scenes rewritten",
+      "[01:45:28] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:45:34] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[01:45:34] Gemini voice: word timings matched 98% of the script",
+      "[01:45:34] Voice pace evened: last quarter 3.0 -> 2.5 words/s (opening 2.5)",
+      "[01:45:35] Voice pauses tightened: 12 cut, 2.5s shorter",
+      "[01:46:22] Picture came out blank or almost black; drawing it again",
+      "[01:47:34] Standalone pictures: 13 drawn for 13 shots, animated",
+      "[01:48:07] Music: wonder (The script and visual style explore the awe-inspiring physics and vast emptiness of deep space with a tone of scientific curiosity.)",
+      "[01:49:38] Speech check: 2.6 words/s (end 2.6), 0 missing, 0 extra words",
+      "[01:50:23] AI review: {'hook': 8, 'visual_match': 4, 'polish': 6, 'accuracy': 5} verdict=hold problems=['Frame 10 features a whale breaching in the ocean, which is completely unrelated to driving through space.', \"Frame 7 claims 'SEVENTY ONE YEARS' when driving to the Sun takes 171 years at 100 km/h.\", 'Frames 11 and 12 reuse almost the exact same visual shot.']",
+      "[01:50:23] Quality check FAILED: What If You Could Drive Straight Up? -> ['black screen for over a second', \"AI review: visual_match 4/10, accuracy 5/10 (Frame 10 features a whale breaching in the ocean, which is completely unrelated to driving through space.; Frame 7 claims 'SEVENTY ONE YEARS' when driving to the Sun takes 171 years at 100 km/h.; Frames 11 and 12 reuse almost the exact same visual shot.)\"]",
+      "[01:50:23] Repairing 'What If You Could Drive Straight Up?' (attempt 1): ['black screen for over a second', \"AI review: visual_match 4/10, accuracy 5/10 (Frame 10 features a whale breaching in the ocean, which is completely unrelated to driving through space.; Frame 7 claims 'SEVENTY ONE YEARS' when driving to the Sun takes 171 years at 100 km/h.; Frames 11 and 12 reuse almost the exact same visual shot.)\"]",
+      "[01:51:09] 1 rejected shot scenes rewritten",
+      "[01:51:31] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:51:36] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[01:51:36] Gemini voice: word timings matched 88% of the script",
+      "[01:51:37] Voice pauses tightened: 7 cut, 1.2s shorter",
+      "[01:52:12] Picture came out blank or almost black; drawing it again",
+      "[01:53:16] Standalone pictures: 11 drawn for 11 shots, animated",
+      "[01:53:46] Music: wonder (The script and visuals evoke a deep sense of awe and curiosity about space and cosmic distances.)",
+      "[01:55:09] Speech check: 2.8 words/s (end 2.8), 1 missing, 0 extra words",
+      "[01:56:39] AI review: {'hook': 8, 'visual_match': 9, 'polish': 8, 'accuracy': 6} verdict=hold problems=[\"Fact error in frame 7 caption: states 'SEVENTY ONE YEARS' instead of 171 years to reach the Sun at 100 km/h.\"]",
+      "[01:56:39] Quality check FAILED: What If You Could Drive Straight Up? -> ['black screen for over a second']",
+      "[01:56:39] Repairing 'What If You Could Drive Straight Up?' (attempt 2): ['black screen for over a second']",
+      "[01:57:02] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[01:57:07] Gemini voice: trimmed extra speech (\"Symthosiles' speech for the transcript below. The audio prof\" at the start, 0 words at the end)",
+      "[01:57:07] Gemini voice: word timings matched 86% of the script",
+      "[01:57:07] Voice pauses tightened: 12 cut, 2.9s shorter",
+      "[01:57:45] Picture came out blank or almost black; drawing it again",
+      "[01:58:52] Standalone pictures: 11 drawn for 11 shots, animated",
+      "[02:02:07] Music: wonder (The script and visuals focus on the awe-inspiring scale of the universe and the scientific curiosity of space travel.)",
+      "[02:03:32] Speech check: 2.7 words/s (end 2.8), 3 missing, 1 extra words",
+      "[02:07:26] AI review: {'hook': 8, 'visual_match': 5, 'polish': 4, 'accuracy': 10} verdict=hold problems=['Visible brand logos (Porsche, BMW) on cars in frames 5 and 6 violate channel policy.', 'Visual mismatch in frames 10 and 11: a giant whale in space is unrelated to the scientific facts provided.', 'Lack of visual consistency: the car model changes significantly in almost every frame, making it look like unedited AI output.', 'Repetitive visuals: frames 7/8 and 10/11 are nearly identical.']",
+      "[02:07:26] Quality check FAILED: What If You Could Drive Straight Up? -> ['AI review red flag (visual_match): frame 5: recognizable Porsche brand logo on the hood of the car; frame 6: recognizable BMW brand logo on the hood of the car', 'AI review: visual_match 5/10, polish 4/10 (Visible brand logos (Porsche, BMW) on cars in frames 5 and 6 violate channel policy.; Visual mismatch in frames 10 and 11: a giant whale in space is unrelated to the scientific facts provided.; Lack of visual consistency: the car model changes significantly in almost every frame, making it look like unedited AI output",
+      "[02:07:32] Speech check: 2.6 words/s (end 2.8), 1 missing, 0 extra words",
+      "[02:13:58] AI review minor flags (not blocking): frame 11: garbled letters drawn on the wrench; frame 11: visual mismatch (caption says camera, image shows wrench)",
+      "[02:13:58] AI review: {'hook': 8, 'visual_match': 7, 'polish': 6, 'accuracy': 10} verdict=hold problems=[\"Frame 11 caption mismatch: the text says 'A CAMERA' but the image shows a wrench.\", 'Garbled AI-generated text visible on the wrench in frame 11.']",
+      "[02:13:58] Quality check passed: What If You Threw a Ball in Space?",
+      "[02:14:18] Posting: What If You Could Drive Straight Up?",
+      "[02:14:19] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[02:14:19]   tiktok: drafted (6b2f22fb2b0a871074111143)",
+      "[02:14:20]   instagram: drafted (6b2f22fb6a8dfd2bf7070726)",
+      "[02:14:20]   facebook: drafted (6b2f22fc3b7750b7eacc8fbc)",
+      "[02:14:20] Posting: What If You Threw a Ball in Space?",
+      "[02:14:31]   tiktok: posted (6b2f22fc3b7750b7eacc8fbe)",
+      "[02:14:31]   youtube: booked for 26 Dec 18:24 UTC (3 posts per 24 hours)",
+      "[02:14:31]   youtube: posted (6b2f23072b0a8710741113e6)",
+      "[02:14:42]   instagram: posted (6b2f230820526577bb980d4b)",
+      "[02:14:52]   facebook: posted (6b2f23122b0a871074111a1a)",
+      "[02:14:52] Shorts Autopilot run 2026-12-26 02:13 UTC\n• What If You Could Drive Straight Up? (scratch)\n  drafted: tiktok, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review red flag (visual_match): frame 5: recognizable Porsche brand logo on the hood of the car; frame 6: recognizable BMW brand logo on the hood of the car; AI review: visual_match 5/10, polish 4/10 (Visible brand logos (Porsche, BMW) on cars in frames 5 and 6 violate channel policy.; Visual mismatch in frames 10 and 11: a giant whale in space is unrelated to the scientific facts provided.",
+      "[02:14:54] Insights: 147 posts tracked; views by platform {'facebook': 0, 'instagram': 5348.0, 'tiktok': 20551.0, 'youtube': 20436.0}; YouTube {'subscribers': 47, 'views': 20963, 'videos': 31}",
+      "[02:14:54] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[02:14:54] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[02:14:54] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[02:14:56] YouTube: 4 of the 3 posts per 24 hours used or booked; next free slot 26 Dec 21:17 UTC",
+      "[02:14:57] Upkeep: 3 replaced drafts removed from Buffer"
     ]
   },
   "standalone_count": 17,
@@ -1900,9 +1889,9 @@
     }
   },
   "spend": {
-    "date": "2026-12-25",
-    "cf_neurons": 97600,
-    "poll_usd": 0.25
+    "date": "2026-12-26",
+    "cf_neurons": 0,
+    "poll_usd": 0.2
   },
   "planned": {
     "episode": {
@@ -2671,10 +2660,11 @@
     "03-coldest-place",
     "04-point-nemo",
     "05-ball-in-space",
-    "06-earth-stops"
+    "06-earth-stops",
+    "07-drive-to-space"
   ],
   "long_used": [
     "01-experiments-that-broke-reality"
   ],
-  "crafted_last": "2026-12-25T17:26:45.946181"
+  "crafted_last": "2026-12-26T01:44:10.821399"
 }
