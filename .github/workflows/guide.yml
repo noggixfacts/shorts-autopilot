@@ -1,0 +1,23 @@
+name: Publish guide
+# Puts a free guide from guides/ online as a release file, where GitHub counts its downloads. Started by hand only.
+on:
+  workflow_dispatch:
+    inputs:
+      tag: {description: "Release tag", required: true, default: "moon-guide"}
+      file: {description: "File name in guides/", required: true, default: "Noggix-Moon-Guide-2027.pdf"}
+      title: {description: "Release title", required: true, default: "Free Moon guide 2027"}
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          FILE: ${{ inputs.file }}
+          TITLE: ${{ inputs.title }}
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --latest=false --title "$TITLE" --notes "A free printable guide from Noggix Facts: every night's Moon in 2027, all twelve full Moons, and a quiz. https://www.youtube.com/@noggixfacts"
+          gh release upload "$TAG" "guides/$FILE" --clobber
