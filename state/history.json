@@ -1447,32 +1447,24 @@
     }
   ],
   "last_run": {
-    "time": "2026-12-26T12:53",
-    "mode": "llmtest",
-    "dry_run": true,
+    "time": "2026-12-26T13:59",
+    "mode": "longform",
+    "dry_run": false,
     "errors": [],
     "report": [
-      "gemini text: OK {'ok': True}",
-      "gemini vision: OK {'colour': 'red'}",
-      "gemma text: OK {'ok': True}",
-      "gemma vision: OK {'colour': '...'}",
-      "groq text: OK {'ok': True}",
-      "groq vision: groq/meta-llama/llama-4-scout-17b-16e-instruct: HTTP 404 {\"error\":{\"message\":\"The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not",
-      "openrouter text: openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is tempor",
-      "openrouter vision: openrouter: no model for this request",
-      "claude text: claude: no key",
-      "claude vision: claude: no key",
-      "github text: github/openai/gpt-4o-mini: bad response Expecting value: line 1 column 1 (char 0)",
-      "github vision: github/openai/gpt-4o-mini: bad response Expecting value: line 1 column 1 (char 0)",
-      "cerebras text: cerebras: no key",
-      "cerebras vision: cerebras: no key",
-      "mistral text: mistral: no key",
-      "mistral vision: mistral: no key",
-      "cloudflare text: OK {'ok': True}",
-      "cloudflare vision: OK {'colour': 'red'}"
+      "Long video waits for the next run: opening or ending unusable"
     ],
     "log": [
-      "[12:53:49] gemini text: OK {'ok': True}\ngemini vision: OK {'colour': 'red'}\ngemma text: OK {'ok': True}\ngemma vision: OK {'colour': '...'}\ngroq text: OK {'ok': True}\ngroq vision: groq/meta-llama/llama-4-scout-17b-16e-instruct: HTTP 404 {\"error\":{\"message\":\"The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not\nopenrouter text: openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemma-4-31b-it:free is tempor\nopenrouter vision: openrouter: no model for this request\nclaude text: claude: no k"
+      "[13:50:30] Long-form chapter 'Life From Rotting Broth': ok ",
+      "[13:50:57] Long-form chapter 'The Phantom Fire Element': ok ",
+      "[13:51:27] Long-form chapter 'The Missing Ghost Planet': ok ",
+      "[13:51:43] Long-form chapter 'The Empty Cosmic Wind': ok ",
+      "[13:55:54] Long-form chapter 'The Solid Sphere Shatters': fix ['Rutherford did not personally perform the scintillation counting; the observations were conducted by Geiger and Marsden.', 'The atom is approximately 99.999999999999% empty space; 99.999% is a significant understatement of the actual void.', \"The ",
+      "[13:57:00] Long-form chapter 'The Permanent Ocean Floor': fix [\"Bruce Heezen's dismissal of Tharp's discovery is famously recorded as 'girl talk', not 'mere gossip'.\", \"In geological terms, the feature is a 'rift valley'; a 'trench' specifically refers to a subduction zone, which is the opposite tectonic proce",
+      "[13:58:21] Long-form chapter 'The Quiet Eternal Cosmos': fix ['By 1929, Hubble had already proven (in 1924–1925) that Andromeda and other spiral nebulae were distant galaxies outside the Milky Way, so astronomers no longer believed the Milky Way was the entire universe by 1929.']",
+      "[13:58:53] Long-form chapter 'The Left-Handed Universe': fix ['The National Bureau of Standards laboratory where the experiment took place was located in Washington, D.C. in 1956, not Maryland (the move to Gaithersburg, MD occurred in the 1960s).']",
+      "[13:59:19] Long-form chapter 'The Illusion of Local Reality': ok ",
+      "[13:59:35] Long video waits for the next run: opening or ending unusable"
     ]
   },
   "standalone_count": 17,
