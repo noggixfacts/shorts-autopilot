@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T21:14Z",
+ "updated": "2026-12-26T02:14Z",
  "posts": [
   {
-   "id": "6b2edcc873b72b98a4d60954",
+   "id": "6b2f23122b0a871074111a1a",
    "platform": "facebook",
    "channel": "Noggix Facts",
-   "sent": "2026-12-25T21:14",
-   "title": "What if Earth stopped spinning for just one second? You wouldn't stop with it. Where on Ea",
-   "link": "https://facebook.com/1389127560959948_122108081247583838",
+   "sent": "2026-12-26T02:14",
+   "title": "What if you threw a ball in deep space? It never slows down, and neither do you. How far d",
+   "link": "https://facebook.com/1389127560959948_122108130639583838",
    "metrics": {
     "reactions": 0,
     "comments": 0,
@@ -17,7 +17,83 @@
     "shares": 0,
     "clicks": 0
    },
+   "updated": "2026-12-26T02:14"
+  },
+  {
+   "id": "6b2edc9b6a8dfd2bf7efbce1",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-25T21:17",
+   "title": "The Northern Lights are appearing farther south this December. Here’s the science behind t",
+   "link": "https://www.instagram.com/reel/DhYt9wKSDXm/",
+   "metrics": {},
    "updated": "2026-12-25T21:14"
+  },
+  {
+   "id": "6b2edcb09150bd720a677d36",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-25T21:16",
+   "title": "What if Earth stopped spinning for just one second? You wouldn't stop with it. Where on Ea",
+   "link": "https://tiktok.com/@noggix.facts/video/7723353083408928052",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-25T21:14"
+  },
+  {
+   "id": "6b2edcbe1190b2fe84bf8bd0",
+   "platform": "instagram",
+   "channel": "noggixfacts",
+   "sent": "2026-12-25T21:15",
+   "title": "What if Earth stopped spinning for just one second? You wouldn't stop with it. Where on Ea",
+   "link": "https://www.instagram.com/reel/DhYuCBdvmQ7/",
+   "metrics": {},
+   "updated": "2026-12-25T21:14"
+  },
+  {
+   "id": "6b2edc8d1190b2fe84bf80e1",
+   "platform": "tiktok",
+   "channel": "noggix.facts",
+   "sent": "2026-12-25T21:15",
+   "title": "The Northern Lights are appearing farther south this December. Here’s the science behind t",
+   "link": "https://tiktok.com/@noggix.facts/video/7723352874616507668",
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "updated": "2026-12-25T21:13"
+  },
+  {
+   "id": "6b2edcc873b72b98a4d60954",
+   "platform": "facebook",
+   "channel": "Noggix Facts",
+   "sent": "2026-12-25T21:14",
+   "title": "What if Earth stopped spinning for just one second? You wouldn't stop with it. Where on Ea",
+   "link": "https://www.facebook.com/reel/1877786659922003/",
+   "metrics": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.48,
+    "impressions": 208,
+    "reach": 179,
+    "shares": 0,
+    "clicks": 0
+   },
+   "updated": "2026-12-25T23:22"
   },
   {
    "id": "6b2edcbb73b72b98a4d60559",
@@ -25,14 +101,14 @@
    "channel": "Noggix Facts",
    "sent": "2026-12-25T21:14",
    "title": "What if Earth stopped spinning for just one second? You wouldn't stop with it. Where on Ea",
-   "link": "https://www.youtube.com/watch?v=vk3v3zgKilw",
+   "link": "https://www.youtube.com/shorts/vk3v3zgKilw",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-25T21:14"
+   "updated": "2026-12-25T21:15"
   },
   {
    "id": "6b2edca620526577bb80c017",
@@ -40,17 +116,17 @@
    "channel": "Noggix Facts",
    "sent": "2026-12-25T21:14",
    "title": "The Northern Lights are appearing farther south this December. Here’s the science behind t",
-   "link": "https://facebook.com/1389127560959948_122108081157583838",
+   "link": "https://www.facebook.com/reel/1679098120681634/",
    "metrics": {
-    "reactions": 0,
+    "reactions": 1,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 0,
-    "reach": 0,
+    "engagementRate": 0.41,
+    "impressions": 243,
+    "reach": 242,
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T21:14"
+   "updated": "2026-12-25T23:22"
   },
   {
    "id": "6b2edc989150bd720a676eed",
@@ -58,14 +134,14 @@
    "channel": "Noggix Facts",
    "sent": "2026-12-25T21:14",
    "title": "The Northern Lights are appearing farther south this December. Here’s the science behind t",
-   "link": "https://www.youtube.com/watch?v=xhbtRNOtHk8",
+   "link": "https://www.youtube.com/shorts/xhbtRNOtHk8",
    "metrics": {
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
     "views": 0
    },
-   "updated": "2026-12-25T21:14"
+   "updated": "2026-12-25T21:15"
   },
   {
    "id": "6b2eb413b153ef714d455d07",
@@ -131,13 +207,20 @@
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 0.4,
-    "impressions": 251,
-    "reach": 242,
+    "engagementRate": 0.38,
+    "impressions": 264,
+    "reach": 251,
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22",
+   "by_age": {
+    "24": {
+     "reactions": 1,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "id": "6b2d8a5661e424a9f8bb365d",
@@ -201,15 +284,22 @@
    "title": "Point Nemo is so remote that the closest people to you are often astronauts. Could you spe",
    "link": "https://www.facebook.com/reel/1800055721090979/",
    "metrics": {
-    "reactions": 0,
+    "reactions": 1,
     "comments": 0,
-    "engagementRate": 0,
-    "impressions": 333,
-    "reach": 299,
+    "engagementRate": 0.24,
+    "impressions": 419,
+    "reach": 375,
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22",
+   "by_age": {
+    "24": {
+     "reactions": 1,
+     "comments": 0,
+     "shares": 0
+    }
+   }
   },
   {
    "id": "6b2d56c361e424a9f8a927e5",
@@ -310,12 +400,19 @@
     "reactions": 19,
     "comments": 0,
     "engagementRate": 0.58,
-    "impressions": 4304,
-    "reach": 3411,
+    "impressions": 4316,
+    "reach": 3419,
     "shares": 3,
     "clicks": 3
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22",
+   "by_age": {
+    "24": {
+     "reactions": 19,
+     "comments": 0,
+     "shares": 3
+    }
+   }
   },
   {
    "id": "6b2c362aa67e7d5caa4d21da",
@@ -386,12 +483,12 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 213,
+    "impressions": 214,
     "reach": 199,
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22",
+   "updated": "2026-12-25T23:22",
    "by_age": {
     "24": {
      "reactions": 0,
@@ -491,12 +588,12 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 227,
+    "impressions": 228,
     "reach": 208,
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22",
+   "updated": "2026-12-25T23:22",
    "by_age": {
     "24": {
      "reactions": 0,
@@ -596,12 +693,12 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "impressions": 250,
+    "impressions": 251,
     "reach": 244,
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22",
+   "updated": "2026-12-25T23:22",
    "by_age": {
     "24": {
      "reactions": 0,
@@ -698,15 +795,15 @@
    "title": "The Christmas Eve Moon hasn't been this close to Earth on that date since 1787. Look east ",
    "link": "https://www.facebook.com/reel/1962946004677745/",
    "metrics": {
-    "reactions": 573,
+    "reactions": 577,
     "comments": 5,
-    "engagementRate": 1.53,
-    "impressions": 52603,
-    "reach": 44642,
-    "shares": 106,
-    "clicks": 119
+    "engagementRate": 1.52,
+    "impressions": 53320,
+    "reach": 45228,
+    "shares": 109,
+    "clicks": 121
    },
-   "updated": "2026-12-25T00:22",
+   "updated": "2026-12-25T23:22",
    "by_age": {
     "24": {
      "reactions": 34,
@@ -756,14 +853,19 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0.48,
-    "impressions": 208,
+    "impressions": 209,
     "reach": 188,
     "shares": 0,
     "clicks": 1
    },
-   "updated": "2026-12-25T00:22",
+   "updated": "2026-12-25T23:22",
    "by_age": {
     "24": {
+     "reactions": 0,
+     "comments": 0,
+     "shares": 0
+    },
+    "72": {
      "reactions": 0,
      "comments": 0,
      "shares": 0
@@ -903,15 +1005,20 @@
    "metrics": {
     "reactions": 13,
     "comments": 0,
-    "engagementRate": 4.89,
-    "impressions": 327,
-    "reach": 292,
+    "engagementRate": 4.85,
+    "impressions": 330,
+    "reach": 294,
     "shares": 3,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22",
+   "updated": "2026-12-25T23:22",
    "by_age": {
     "24": {
+     "reactions": 13,
+     "comments": 0,
+     "shares": 3
+    },
+    "72": {
      "reactions": 13,
      "comments": 0,
      "shares": 3
@@ -1091,7 +1198,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22",
+   "updated": "2026-12-25T23:22",
    "by_age": {
     "72": {
      "reactions": 0,
@@ -1193,7 +1300,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22",
+   "updated": "2026-12-25T23:22",
    "by_age": {
     "72": {
      "reactions": 1,
@@ -1284,13 +1391,13 @@
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 0.38,
-    "impressions": 264,
-    "reach": 238,
+    "engagementRate": 0.37,
+    "impressions": 269,
+    "reach": 242,
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22",
+   "updated": "2026-12-25T23:22",
    "by_age": {
     "72": {
      "reactions": 1,
@@ -1522,7 +1629,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22"
   },
   {
    "id": "6b2765f8e61f4fa77bef62ea",
@@ -1540,7 +1647,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22"
   },
   {
    "id": "6b2655f0a35e6e409db69d08",
@@ -1829,7 +1936,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22",
+   "updated": "2026-12-25T23:22",
    "by_age": {
     "168": {
      "reactions": 2,
@@ -1962,7 +2069,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22",
+   "updated": "2026-12-25T23:22",
    "by_age": {
     "168": {
      "reactions": 0,
@@ -2211,7 +2318,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22",
+   "updated": "2026-12-25T23:22",
    "by_age": {
     "168": {
      "reactions": 0,
@@ -2236,7 +2343,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22",
+   "updated": "2026-12-25T23:22",
    "by_age": {
     "168": {
      "reactions": 5,
@@ -2627,7 +2734,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22"
   },
   {
    "id": "6b2765f8e61f4fa77bef62ec",
@@ -2645,7 +2752,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22"
   },
   {
    "id": "6b2765f8e61f4fa77bef62f1",
@@ -2663,7 +2770,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22"
   },
   {
    "id": "6b2765f8e61f4fa77bef62f0",
@@ -2681,7 +2788,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22"
   },
   {
    "id": "6b1cb3656424bceeb2f24ac5",
@@ -2845,7 +2952,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22"
   },
   {
    "id": "6b1aee60469d3ea2d4f25223",
@@ -2917,7 +3024,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22"
   },
   {
    "id": "6b2765f8e61f4fa77bef62ef",
@@ -2935,7 +3042,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22"
   },
   {
    "id": "6b1a15931299f579c176757c",
@@ -3124,7 +3231,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22"
   },
   {
    "id": "6b165a3d66486dea50ad5596",
@@ -3196,7 +3303,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22"
   },
   {
    "id": "6b2765f7e61f4fa77bef62e4",
@@ -3214,7 +3321,7 @@
     "shares": 0,
     "clicks": 0
    },
-   "updated": "2026-12-25T00:22"
+   "updated": "2026-12-25T23:22"
   }
  ],
  "history": [
@@ -3950,6 +4057,56 @@
      "reach": 19426.0,
      "totalTimeWatched": 2471.52,
      "averageTimeWatched": 348.34
+    }
+   },
+   "youtube_channel": {
+    "subscribers": 47,
+    "views": 20963,
+    "videos": 31
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "totals": {
+    "facebook": {
+     "posts": 31,
+     "reactions": 629.0,
+     "comments": 5.0,
+     "engagementRate": 17.85,
+     "impressions": 63264.0,
+     "reach": 53756.0,
+     "shares": 115.0,
+     "clicks": 125.0
+    },
+    "instagram": {
+     "posts": 36,
+     "reactions": 62.0,
+     "comments": 2.0,
+     "engagementRate": 123.68,
+     "views": 5348.0,
+     "shares": 3.0,
+     "saves": 12.0,
+     "totalTimeWatched": 1501.26,
+     "averageTimeWatched": 400.19,
+     "reach": 4361.0
+    },
+    "tiktok": {
+     "posts": 48,
+     "reactions": 223.0,
+     "comments": 5.0,
+     "engagementRate": 140.36,
+     "views": 20551.0,
+     "shares": 17.0,
+     "reach": 19426.0,
+     "totalTimeWatched": 2471.52,
+     "averageTimeWatched": 348.34
+    },
+    "youtube": {
+     "posts": 32,
+     "reactions": 429.0,
+     "comments": 18.0,
+     "engagementRate": 70.36,
+     "views": 20436.0
     }
    },
    "youtube_channel": {
