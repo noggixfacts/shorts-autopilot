@@ -66,4 +66,6 @@ def make(cfg: dict, state, workdir: Path) -> dict | None:
     state.data.setdefault("crafted_used", []).append(key)
     state.data["crafted_last"] = dt.datetime.utcnow().isoformat()
     state.add_topic(d["topic"])
+    if short:
+        short.update(theme=d.get("theme", ""), source=d.get("facts", "")[:600])
     return short

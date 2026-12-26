@@ -1,0 +1,31 @@
+# Facts: Moon turns once per orbit (27.3 days), so one face points at us (NASA); Luna 3, 7 Oct 1959, 29 photographs, film developed on board, sent by radio (NASA, Astronomy magazine); maria ~31% of near side, ~1% of far side (Wikipedia); thicker crust, cause debated; far side gets as much sunlight.
+topic: The side of the Moon nobody had seen
+theme: space
+from: "2027-01-17"
+until: "2027-01-22"
+hook: "Half the Moon was a secret"
+title: "Nobody Had Seen the Moon's Other Side Until 1959"
+caption: "Until 1959, nobody had seen the far side of the Moon. A Soviet probe took film, developed it in space and radioed it home. Which side do you prefer?"
+lines:
+- t: "For all of history, half the Moon was a secret. Then, in 1959, a machine flew behind it with a roll of film."
+  s: ["a moon in space with one half brightly lit and the other half lost in darkness", "a small cylinder-shaped 1950s space probe flying behind a huge dark moon"]
+- t: "The Moon turns once every time it goes round us. So you only ever get the one face."
+  s: ["the blue Earth in black space with a moon circling it on a thin ring of light", "an ancient stone temple under a full moon"]
+- t: "Luna 3 went round the back. It took twenty nine photographs, and developed them on board, in a tiny automatic darkroom."
+  s: ["a strip of photographic film glowing in the red light of a tiny darkroom"]
+- t: "Then it sent them home by radio."
+  s: ["a huge steel dish antenna pointing at the moon at night"]
+- t: "People expected more of the same. But the dark patches, the ones that make the face, were almost all missing."
+  s: ["the familiar near side of the moon with its large dark smooth plains", "the far side of the moon, pale and covered completely in craters with almost no dark plains"]
+- t: "On our side, they cover nearly a third. Back there, it's about one percent. And scientists still can't agree on the reason."
+  s: ["two moons side by side, one with large dark plains and one pale and covered in craters"]
+- t: "It isn't a dark side, though. It gets just as much sun as ours."
+  s: ["bright sunlight raking across a rugged field of craters under a black sky"]
+- t: "It was never hiding. It just never turned round."
+  s: ["a lone person seen from behind on a hill, looking up at a full moon"]
+hashtags: [moon, farside, space, astronomy]
+platform_hashtags:
+  tiktok: [moon, space, history, spacetok, learnontiktok]
+  youtube: [moon, space]
+  instagram: [moon, farsideofthemoon, space, astronomy, history]
+  facebook: [moon, space]

@@ -198,7 +198,7 @@ def _long(cfg: dict, state: State, args, work) -> int:
                 state.data.setdefault("long_used", []).append(s["key"])
                 state.data.pop("long_ready", None)
                 state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": "longform", "title": s["title"],
-                                "topic": s.get("topic", ""), "file": s["file"], "results": res, "voice": s.get("voice", ""),
+                                "theme": s.get("theme", ""), "source": s.get("source", ""), "topic": s.get("topic", ""), "file": s["file"], "results": res, "voice": s.get("voice", ""),
                                 "quality": "passed", "thumb": s.get("thumb", "")})
     except longform.NotReady as e:
         report.append(f"Long video waits for the next run: {e}")
@@ -546,7 +546,7 @@ def main() -> int:
                 pcfg = dict(pcfg, platforms={p: r for p, r in pcfg["platforms"].items() if p in s["only_platforms"]})
             results = publish.post_everywhere(s, url, pcfg)
             state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": s["kind"],
-                            "title": s["title"], "topic": s.get("topic", ""), "file": s["path"].name, "results": results, "voice": s.get("voice", ""),
+                            "title": s["title"], "theme": s.get("theme", ""), "source": s.get("source", ""), "topic": s.get("topic", ""), "file": s["path"].name, "results": results, "voice": s.get("voice", ""),
                             "quality": "passed" if passed else problems})
             ok = [p for p, r in results.items() if r.startswith("ok")]
             bad = [p for p, r in results.items() if not r.startswith("ok")]

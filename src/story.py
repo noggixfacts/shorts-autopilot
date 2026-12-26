@@ -263,7 +263,11 @@ def _spend_today() -> dict:
     import datetime as _dt
     day = _dt.datetime.utcnow().strftime("%Y-%m-%d")
     if SPEND.get("date") != day:
+        past = dict(SPEND.get("days") or {})          # one line per finished day, for the weekly cost report
+        if SPEND.get("date"):
+            past[SPEND["date"]] = [SPEND.get("cf_neurons", 0), round(SPEND.get("poll_usd", 0.0), 4)]
         SPEND.clear()
+        SPEND["days"] = dict(sorted(past.items())[-120:])
         SPEND.update(date=day, cf_neurons=0, poll_usd=0.0)
     return SPEND
 

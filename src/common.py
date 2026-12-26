@@ -94,9 +94,22 @@ class State:
             self.data["sources_used"].append(source_id)
 
     def add_post(self, record: dict) -> None:
+        record["theme"] = record.get("theme") or theme_of(f"{record.get('topic', '')} {record.get('title', '')}")
         self.data["posts"].append(record)
         self.data["posts"] = self.data["posts"][-500:]
 
     def save(self) -> None:
         STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
         STATE_FILE.write_text(json.dumps(self.data, indent=2, ensure_ascii=False), encoding="utf-8")
+
+
+THEMES = [("space", r"moon|space|star|planet|solar|sun\b|orbit|astronaut|galax|meteor|eclipse|universe|comet|aurora|northern lights|quadrantid"),
+          ("body and mind", r"brain|sleep|hypnic|body|heart|memory|time flies|ageing|\bage\b|microplastic|polymer|skin|dendrit"),
+          ("animals", r"animal|deer|shrimp|fish|bird|insect|whale|spider|octopus|dinosaur"),
+          ("earth and nature", r"earth|ocean|tsunami|volcano|weather|desert|storm|ice|frost|sunset|island|krakatoa|nemo")]
+
+
+def theme_of(text: str) -> str:
+    """A rough subject label for videos whose script doesn't name one, so the weekly review can compare subjects."""
+    import re
+    return next((name for name, words in THEMES if re.search(r"(?i)\b(?:" + words + ")", text or "")), "everyday science")

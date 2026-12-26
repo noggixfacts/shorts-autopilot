@@ -1,5 +1,6 @@
 # Facts: first place to enter the new year is Kiritimati, Kiribati (UTC+14), the last are Baker and Howland Islands (UTC-12), uninhabited: 26 hours apart; American Samoa (UTC-11) is the last inhabited place, 25 hours after; Samoa (UTC+13) is ~130 km+ away across the date line and 24 hours ahead; Kiribati's eastern islands skipped a day at the turn of 1994/95 when it moved the date line.
 topic: New Year takes 26 hours to cross the Earth
+theme: timely
 from: "2026-12-29"
 until: "2027-01-01"
 hook: "Midnight happens for 26 hours"

@@ -12,7 +12,7 @@ import sys
 
 import yaml
 
-from .common import ROOT
+from .common import ROOT, theme_of
 
 STATE = ROOT / "state"
 
@@ -25,13 +25,16 @@ def videos() -> list[dict]:
     """One row per posted video with each platform's numbers."""
     posts = {p["id"]: p for p in _load("insights.json").get("posts", [])}
     hist = _load("history.json")
-    crafted = set()
+    crafted, themes = set(), {}
     for f in (ROOT / "scripts" / "shorts").glob("*.yaml"):
-        crafted.add(str((yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("title", "")).lower())
+        d = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+        crafted.add(str(d.get("title", "")).lower())
+        themes[str(d.get("title", "")).lower()] = d.get("theme", "")
     rows = []
     for v in hist.get("posts", []):
         kind = "hand-written" if v["title"].lower() in crafted else v["kind"]
-        row = {"date": v["date"][:16], "kind": kind, "title": v["title"], "on": {}}
+        row = {"date": v["date"][:16], "kind": kind, "title": v["title"], "on": {},
+               "theme": v.get("theme") or themes.get(v["title"].lower()) or theme_of(f"{v.get('topic', '')} {v['title']}")}
         for plat, r in (v.get("results") or {}).items():
             p = posts.get(str(r)[3:]) if str(r).startswith("ok:") else None
             if p:
@@ -54,6 +57,28 @@ def _med(xs: list) -> str:
     return f"{st.median(xs):.0f} (n={len(xs)})" if xs else "-"
 
 
+def costs() -> None:
+    """What the channel cost: paid pictures from the daily log, subscriptions from config.yaml `costs`. Sales go in there too."""
+    cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8")).get("costs") or {}
+    sp = _load("history.json").get("spend") or {}
+    days = dict(sp.get("days") or {})
+    if sp.get("date"):
+        days[sp["date"]] = [sp.get("cf_neurons", 0), sp.get("poll_usd", 0.0)]
+    lo = (dt.datetime.utcnow().date() - dt.timedelta(days=6)).isoformat()
+    week = {d: v for d, v in days.items() if d >= lo}
+    cf = sum(max(n - 10000, 0) * 0.011 / 1000 for n, _ in week.values())
+    poll = sum(p for _, p in week.values())
+    print(f"\nCOSTS, last 7 days: pictures about US${cf + poll:.2f} (Cloudflare {cf:.2f}, Pollinations {poll:.2f}; "
+          f"{len(week)} of 7 days logged, estimates)")
+    total = 0.0
+    for name, usd in (cfg.get("monthly_usd") or {}).items():
+        print(f"  {name}: " + (f"US${float(usd):.2f} a month" if usd is not None else "monthly price not filled in yet"))
+        total += float(usd or 0)
+    print(f"  subscriptions known: US${total:.2f} a month (US${total * 12 / 52:.2f} a week)")
+    sales = cfg.get("sales") or []
+    print(f"SALES: {len(sales)} recorded, US${sum(float(s.get('usd', 0)) for s in sales):.2f}" if sales else "SALES: nothing on sale yet")
+
+
 def report() -> None:
     now, rows = dt.datetime.utcnow(), videos()
     def week(k: int) -> list[dict]:
@@ -72,12 +97,16 @@ def report() -> None:
             g = [r for r in w if r["kind"] == kind]
             print(f"  [{kind}] {len(g)} videos: " + "  ".join(f"{p} 24h {_med([_views(r, p, '24') for r in g])}, now {_med([_views(r, p, 'now') for r in g])}"
                                                                for p in ("youtube", "tiktok")))
+        for theme in sorted({r["theme"] for r in w}):
+            g = [r for r in w if r["theme"] == theme]
+            print(f"  <{theme}> {len(g)} videos: " + "  ".join(f"{p} 24h {_med([_views(r, p, '24') for r in g])}" for p in ("youtube", "tiktok")))
         for r in w:
             cells = []
             for plat, d in r["on"].items():
                 m = d["now"]
                 cells.append(f"{plat[:2]} {m.get('views', '-')}v {m.get('averageTimeWatched', '-')}s {m.get('shares', '-')}sh {m.get('reactions', '-')}li")
             print(f"    {r['date'][5:]} {r['kind']:12} {r['title'][:58]:58} | " + " | ".join(cells))
+    costs()
 
 
 def check() -> int:
@@ -95,6 +124,8 @@ def check() -> int:
                 why.append("first line must be '# Facts: ...' with the checked facts")
             if not 80 <= words <= 150:
                 why.append(f"{words} words (80 to 150)")
+            if d.get("theme") not in ("space", "timely", "body and mind", "animals", "earth and nature", "everyday science"):
+                why.append("theme missing (space, timely, body and mind, animals, earth and nature, everyday science)")
             if len(d["title"]) > 70:
                 why.append(f"title {len(d['title'])} characters (70 at most)")
             if len(str(d["hook"]).split()) > 7:

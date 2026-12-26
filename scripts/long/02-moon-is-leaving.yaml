@@ -1,0 +1,198 @@
+# Hand-written and fact-checked 26 Dec 2026 (sources at the bottom). Goes out on Saturday 16 Jan 2027 (UTC), six days before the closest full Moon of the year.
+from: "2027-01-16"
+until: "2027-01-21"
+title: "The Moon Is Leaving Us (and 9 Other Strange Truths)"
+thumb: "IT'S LEAVING US"
+thumb_scene: "an enormous cratered full moon on the right side drifting away into black space, a fine trail of silver dust between it and the edge of a small glowing blue Earth, empty dark space on the left half"
+topic: "The Moon"
+theme: space
+category: "27"
+description: |
+  The Moon looks like the one thing that never changes. It's drifting away, it rings when you hit it, and it holds one of the coldest places ever measured. On 22 January 2027 it's the closest full Moon of the year.
+tags: ["moon", "moon documentary", "space documentary", "supermoon 2027", "facts about the moon"]
+hashtags: ["moon", "space", "astronomy"]
+# The guide is only mentioned (this text on top of the description, and the line marked `needs`) once it is published.
+guide:
+  key: moon-guide
+  url: "https://github.com/noggixfacts/shorts-autopilot/releases/download/moon-guide/Noggix-Moon-Guide-2027.pdf"
+  text: "Free 2027 Moon guide (every full Moon, what to look for, and a quiz):"
+chapters:
+- name: "The oldest thing you've ever seen"
+  number: 0
+  mood: mystery
+  lines:
+  - t: "On a clear night, somewhere on Earth, a laser is fired at the Moon. About two and a half seconds later, a few specks of that light come back. And they carry the same message they've carried for more than fifty years."
+    s: ["a thin bright green laser beam rising from an observatory dome towards a full moon", "a full moon hanging in a black sky with one tiny green glint on its surface"]
+  - t: "It's further away than it was last time."
+    s: ["a full moon drifting back into deep black space, seen from above the clouds"]
+    k: "FURTHER THAN LAST TIME"
+  - t: "The Moon looks like the one thing in your life that never changes. The same Moon your great grandparents saw. The same Moon the dinosaurs saw. Only, it wasn't. Theirs was closer, and their days were shorter."
+    s: ["an old stone farmhouse under a huge full moon", "long-necked dinosaurs walking beside a lake under an enormous full moon"]
+  - t: "Here are ten strange truths about the Moon. By the last one, I don't think you'll look at it the same way. And if you're watching this in January 2027, you'll have a very good reason to go outside and check."
+    s: ["a lone person seen from behind on a dark hill, looking up at a full moon", "a full moon rising behind the jagged black treetops of a pine forest"]
+- name: "It was made in a crash"
+  number: 1
+  mood: epic
+  lines:
+  - t: "Go back four and a half billion years. There's no Moon. There's a young Earth, half molten. And there's something else, about the size of Mars, on nearly the same path around the Sun."
+    s: ["a young molten Earth glowing with rivers of lava in black space", "a dark red rocky planet approaching a glowing molten planet"]
+  - t: "They hit. Most scientists think that's how the Moon began. Not a gentle birth. A collision so violent that rock turned to vapour, and a ring of wreckage was thrown into orbit."
+    s: ["two planets colliding in a colossal burst of molten rock and light", "a glowing ring of molten rubble circling a burning young Earth"]
+    k: "4.5 BILLION YEARS AGO"
+  - t: "Out of that wreckage, the Moon came together. And it was close. Perhaps more than ten times closer than it is now. Nobody was there to see it, but it would have filled the sky like a second world."
+    s: ["glowing molten boulders clumping together into a small round moon", "a gigantic glowing orange moon filling the whole sky above an ocean of lava"]
+  - t: "That's why the rocks the astronauts brought home look so strangely familiar. In many ways they match our own. The Moon isn't a visitor that we caught. It's family."
+    s: ["a grey moon rock under a bright lamp on a dark laboratory bench", "a grey moon rock and a dark Earth rock side by side on black velvet"]
+    k: "THE MOON IS FAMILY"
+- name: "It has been slowing down your day"
+  number: 2
+  mood: wonder
+  lines:
+  - t: "Seventy million years ago, a shellfish lived on a warm, shallow seabed. It did nothing remarkable. It just grew one thin layer of shell, every single day."
+    s: ["a warm shallow turquoise prehistoric sea full of strange cone-shaped shells", "one large ridged cone-shaped shell on a sunlit seabed"]
+  - t: "In 2020, scientists cut into one of those shells with a laser, and counted the layers. They expected about three hundred and sixty five in a year. They found three hundred and seventy two."
+    s: ["a fine red laser line crossing a polished slice of fossil shell", "extreme close view of hundreds of thin golden layers inside a cut fossil shell"]
+    k: "372 DAYS IN A YEAR"
+  - t: "The year wasn't longer. The days were shorter. The Earth was spinning faster, and late in the age of dinosaurs, they lived through days of just twenty three and a half hours."
+    s: ["a blue Earth spinning quickly with streaks of cloud", "a tyrannosaur on a hilltop against a fast-setting sun"]
+  - t: "The brake is the Moon. It pulls up the tides, the tides drag against the turning Earth, and the Earth loses a little of its spin. If you've ever wished there were more hours in the day, the Moon has been working on it. It's just very, very slow."
+    s: ["a huge smooth bulge of ocean on one side of the Earth facing the moon", "dark waves dragging back across a wide beach under a full moon"]
+    k: "THE MOON IS THE BRAKE"
+- name: "It's leaving"
+  number: 3
+  mood: tension
+  lines:
+  - t: "The spin that the Earth loses doesn't vanish. It goes to the Moon, and it pushes the Moon outwards. We know exactly how fast, because of something Neil Armstrong and Buzz Aldrin left behind."
+    s: ["a moon slowly spiralling outwards from a blue Earth on a widening path of faint light", "an Apollo lunar lander standing on a grey plain under a black sky"]
+  - t: "It's a panel about the size of a small suitcase, covered in special mirrors. Fire a laser at it, and the light comes straight back to where it started. Time the trip, and you can measure the distance to the Moon almost to the millimetre."
+    s: ["a square metal panel studded with round glass prisms standing on grey moon dust", "a bright green beam striking a panel of glass prisms and bouncing straight back"]
+  - t: "It's still working. No batteries. No repairs. Of all the Apollo experiments, the mirrors are the only one still sending back results."
+    s: ["a dusty metal panel of glass prisms on the moon with the small blue Earth above the horizon"]
+    k: "STILL WORKING SINCE 1969"
+  - t: "And the answer is three point eight centimetres a year. That's roughly how fast your fingernails grow. Since the day those mirrors were set down, the Moon has slipped away by more than two metres. You've been growing apart at the speed of your own hands."
+    s: ["a full moon slightly smaller than its own faint ghostly outline", "an old bootprint in grey moon dust with a black starry sky behind it"]
+    k: "3.8 CENTIMETRES A YEAR"
+- name: "It was hiding half of itself"
+  number: 4
+  mood: mystery
+  lines:
+  - t: "Every person who ever lived on Earth, until recently, had seen only one side of the Moon. It turns once in the time it takes to go round us once, so the same face always points at you. The other side was a complete mystery."
+    s: ["a full moon above ancient stone pyramids", "a moon in space with one half brightly lit and the other half lost in darkness"]
+  - t: "Then, in October 1959, a Soviet probe called Luna 3 flew behind it. It had no digital camera, because they didn't exist. It carried film. It took twenty nine pictures, developed them on board in a tiny darkroom, and sent them home by radio."
+    s: ["a small cylinder-shaped 1950s space probe flying behind a dark moon", "a strip of photographic film glowing in the red light of a tiny darkroom"]
+    k: "A DARKROOM BEHIND THE MOON"
+  - t: "Everyone expected more of the same. Instead, the dark plains we see from here, the ones that make the face, were almost completely missing. They cover nearly a third of our side. On the far side, it's about one percent."
+    s: ["the familiar near side of the moon with its large dark smooth plains", "the far side of the moon, pale and covered completely in craters with almost no dark plains"]
+    k: "NEAR SIDE 31%. FAR SIDE 1%."
+  - t: "The crust over there is thicker, and scientists are still arguing about the reason. It isn't a dark side, by the way. It gets just as much sunlight as ours. And in April 2026, four people flew around it, further from home than any human had ever been. They looked down on places no human eye had seen."
+    s: ["bright sunlight raking across a rugged field of craters on the far side of the moon", "a white capsule-shaped spacecraft passing over a cratered moon with a tiny blue Earth far behind"]
+- name: "It rings like a bell"
+  number: 5
+  mood: eerie
+  lines:
+  - t: "In November 1969, the crew of Apollo 12 did something that sounds like vandalism. They'd finished with their lunar lander. So they dropped it on the Moon, on purpose, at about six thousand kilometres an hour."
+    s: ["the top half of an Apollo lunar lander falling towards a cratered grey surface", "a bright flash and a spray of dust on a grey lunar plain"]
+  - t: "They'd left an instrument behind to listen. On Earth, a shake like that would be over in minutes. On the Moon, it built, and built, for about seven minutes. And then it kept going, for almost an hour."
+    s: ["a small round scientific instrument wrapped in silver foil on the lunar surface", "slow ripples spreading out through grey moon dust from a distant impact"]
+    k: "IT RANG FOR ALMOST AN HOUR"
+  - t: "Some people decided the Moon must be hollow. It isn't. The answer is that it's dry. On Earth, water in the rock soaks up the shaking. The Moon's crust is bone dry and shattered, so the vibration just bounces around inside, with nothing to stop it."
+    s: ["a cutaway of the moon showing solid cracked grey rock deep beneath its surface", "a field of dry shattered grey boulders under harsh white sunlight"]
+  - t: "And it shakes without our help. In five years, those instruments picked up twenty eight strong, shallow moonquakes, some above magnitude five. So whoever builds the first house there will want to ask about the foundations."
+    s: ["a cliff of grey rock on the moon with boulders tumbling down it", "a small dome-shaped base on the lunar surface under a black sky"]
+- name: "It has the deepest cold ever measured nearby"
+  number: 6
+  mood: eerie
+  lines:
+  - t: "At midday on the Moon, the ground is hotter than boiling water. But near the poles, there are craters so deep that sunlight has never touched the bottom. Not once, in perhaps billions of years."
+    s: ["a blazing white sun over a scorched grey lunar plain", "a gigantic crater with a sunlit rim and a floor of absolute blackness"]
+  - t: "In 2009, a spacecraft measured one of them, a crater named Hermite. Minus two hundred and forty nine degrees Celsius. At the time, it was the coldest place anyone had measured in the solar system. Colder than anything measured on Pluto."
+    s: ["a spacecraft with solar panels passing over a pitch-black crater near the moon's pole", "a small distant icy planet in weak sunlight at the edge of the solar system"]
+    k: "MINUS 249°C"
+  - t: "And in that cold, something survives that shouldn't be there at all. The same year, NASA crashed a rocket into another of those dark craters, and flew through the cloud that came up. There was ice in it. Real water ice, on a world we'd called bone dry."
+    s: ["an empty rocket stage falling into a black crater", "a glittering plume of ice crystals rising out of a dark crater into sunlight"]
+    k: "WATER ICE ON THE MOON"
+  - t: "It may have been sitting in the dark since before there were fish. One day, somebody might drink it."
+    s: ["a clear glass of water on a metal table by a round window with the lunar surface outside"]
+- name: "It smells"
+  number: 7
+  mood: playful
+  lines:
+  - t: "You can't smell the Moon while you're standing on it. There's no air. But the dust clings to everything, and when the Apollo astronauts climbed back in and took off their helmets, they noticed something. They kept describing the same smell."
+    s: ["an astronaut seen from behind climbing a ladder into a lunar lander, white suit grey with dust", "a thick coating of dark grey dust on a white space suit sleeve"]
+  - t: "Spent gunpowder. Like somebody had just let off a firework in the room."
+    s: ["a drift of grey smoke in a shaft of light inside a small metal cabin"]
+    k: "IT SMELLS OF GUNPOWDER"
+  - t: "On Apollo 17, Harrison Schmitt breathed some in, and his nose swelled up. He called it lunar hay fever. It's the first recorded case of anyone having an allergic sort of reaction to another world."
+    s: ["fine grey dust floating in the sunlit cabin of an old spacecraft"]
+  - t: "Here's the odd part. Back on Earth, in a laboratory, Moon dust doesn't smell of anything. Whatever made that smell, it was gone by the time it got home. Hardly anybody alive has ever smelled it."
+    s: ["a sealed glass jar of dark grey dust on a white laboratory bench", "a line of bootprints crossing a grey plain to the horizon"]
+    k: "BACK HOME, NO SMELL AT ALL"
+- name: "It fits the Sun exactly"
+  number: 8
+  mood: wonder
+  lines:
+  - t: "The Sun is about four hundred times wider than the Moon. It's also about four hundred times further away. So in our sky, they look almost exactly the same size."
+    s: ["a colossal blazing sun with a tiny grey moon in front of it", "a sun and a full moon side by side in a twilight sky, exactly the same size"]
+    k: "400× WIDER. 400× FURTHER."
+  - t: "There's no law of nature that says it should be so. It's a coincidence. And it's the only reason that, now and then, the Moon can slide in front of the Sun and cover it completely, leaving nothing but a ring of white fire."
+    s: ["a total solar eclipse, a black disc surrounded by a glowing white corona", "a wide landscape plunged into twilight in the middle of the day, orange light all around the horizon"]
+  - t: "But remember, the Moon is leaving. A long time ago it was too big. One day it'll be too small. In roughly six hundred million years, the Earth will see its last total eclipse. After that, never again."
+    s: ["a small dark moon crossing in front of the sun and leaving a wide bright ring around it"]
+    k: "THE LAST ONE IS COMING"
+  - t: "You happen to be alive in the window when it works. The next one crosses southern Spain and North Africa on the second of August 2027. If you can get there, get there."
+    s: ["a crowd of people seen from behind on a beach, watching a total solar eclipse over the sea"]
+    k: "2 AUGUST 2027"
+- name: "It lifts the ground beneath you"
+  number: 9
+  mood: mystery
+  lines:
+  - t: "Everybody knows the Moon moves the sea. Far fewer people know that it moves the land. The solid ground under your bed is rising and falling, twice a day, by as much as thirty centimetres in some parts of the world."
+    s: ["a harbour at low tide with boats lying on wet sand", "a small house on a green hill that gently swells beneath it like a slow wave"]
+    k: "THE GROUND RISES TOO"
+  - t: "You never feel it, because everything around you is going up and down as well. Your house. The road. The whole city."
+    s: ["a whole city at night riding on a vast slow swell of land"]
+  - t: "And there's a bigger job it does without any thanks. The Earth is tilted, and that tilt gives you seasons. The Moon's pull helps to hold it steady. Mars has no large moon, and over millions of years, its tilt has swung wildly."
+    s: ["a tilted blue Earth held on a fine silver thread by the moon", "a red planet lying almost on its side in space"]
+  - t: "So the next time you notice that spring has turned up roughly when it was supposed to, part of the credit belongs to a grey rock in the sky."
+    s: ["a pale daytime moon above a field of spring blossom"]
+- name: "You've been seeing it wrong"
+  number: 10
+  mood: warm
+  lines:
+  - t: "Think of the biggest Moon you've ever seen. I'm fairly sure it was near the horizon. Huge, orange, sitting on the rooftops."
+    s: ["an enormous deep orange full moon sitting on the horizon behind a row of small houses at dusk"]
+  - t: "It wasn't bigger. Your brain did that. Hold out your arm, and you can cover the Moon with the tip of your little finger. Do it when it's low, and do it again when it's high. It's the same size, every time. People have argued about the cause for more than two thousand years, and they still don't fully agree."
+    s: ["a small full moon high above a dark valley at midnight", "a huge moon on the horizon and a small moon high in the sky above the same quiet town"]
+    k: "YOUR BRAIN MADE IT BIGGER"
+  - t: "But on the twenty second of January 2027, there's something real to see. That's the closest full Moon of the whole year, about three hundred and fifty seven thousand kilometres away. A little bigger. A little brighter. Look east around sunset, and there it'll be."
+    s: ["a brilliant full moon rising over a calm sea at dusk", "a lone person seen from behind on a jetty, watching a huge moon rise over the water"]
+    k: "22 JANUARY 2027"
+- name: "What the Moon has been telling us"
+  number: 0
+  mood: warm
+  lines:
+  - t: "Put those ten together, and the Moon stops being a lamp in the sky. It's a piece of a lost world. It set the length of your day. It steadies your seasons. It lifts the floor under your feet. And it's quietly walking away."
+    s: ["a full moon with faint cracks of golden light glowing across its surface", "a small bright moon far away above a wide dark ocean"]
+  - t: "I think that's the part that stays with me. We call things permanent when they change slower than we do. The Moon was never still. We just don't live long enough to notice."
+    s: ["star trails turning slowly above an ancient stone circle with a moon in the sky"]
+    k: "NOTHING IS STILL"
+  - t: "So go outside this month, and look at it properly. You won't see a bigger full Moon all year."
+    s: ["a family seen from behind on a hillside at dusk, looking up at a full moon"]
+  - t: "And there's a free guide to every full Moon of 2027 in the description. There's a Moon calendar to print, and a quiz to test yourself with."
+    needs: moon-guide
+    s: ["a paper calendar page with round moons drawn on it lying on a wooden table by a dark window"]
+  - t: "Then come back and tell me. Which of the ten surprised you most? And if you'd like the next one, subscribe, and I'll see you there."
+    s: ["a quiet garden at night washed in silver moonlight", "a full moon sinking slowly behind a dark mountain ridge"]
+sources:
+- "NASA Science: Moon facts; Supermoons (22 Jan 2027, 12:17 UTC); Moon phases"
+- "EarthSky / Fred Espenak: full supermoon table (22 Jan 2027: 357,644 km)"
+- "AGU, 9 Mar 2020 (de Winter et al., Paleoceanography and Paleoclimatology): 372 days, 23.5 hours"
+- "Eos, 'Seeing the Light'; JPL, 'The Apollo experiment that keeps on giving': reflectors, 3.8 cm a year"
+- "Astronomy magazine, Oct 2020; NASA SVS 4109: Luna 3"
+- "Wikipedia, Far side of the Moon: maria 1% and 31.2%"
+- "NASA, 6 Apr 2026: Artemis II distance record"
+- "NASA Apollo 12 Preliminary Science Report (Passive Seismic Experiment); Univ. of Notre Dame, 2006: 28 shallow quakes, up to 5.5"
+- "NASA Science, Hermite Crater: -249 C; NASA LCROSS results, 2009-2010"
+- "NASA Science, 2006: The mysterious smell of moondust"
+- "Smithsonian NASM; NPR, 2017: last total solar eclipse"
+- "Laskar et al., Nature 361 (1993): the Moon and Earth's tilt; NOAA/USGS: solid Earth tides"

@@ -1,0 +1,31 @@
+# Facts: Apollo astronauts said moondust in the cabin smelled of spent gunpowder (Duke, Cernan, Schmitt); Schmitt's "lunar dust hay fever", first recorded; back on Earth moondust has no smell; cause unknown, one idea is a reaction with the cabin's oxygen (NASA Science, 30 Jan 2006).
+topic: What the Moon smells like
+theme: space
+from: "2027-01-17"
+until: "2027-01-22"
+hook: "The Moon has a smell"
+title: "The Moon Has a Smell, and One Man Was Allergic to It"
+caption: "Apollo astronauts said Moon dust smells like spent gunpowder. Back on Earth, the smell was gone. What did you expect the Moon to smell of?"
+lines:
+- t: "The Moon has a smell. And one of the astronauts who found out was allergic to it."
+  s: ["a brilliant full moon filling the sky above dark treetops", "an astronaut in a dust-covered white space suit, seen from behind, on a grey lunar plain"]
+- t: "You can't smell it while you're out there. There's no air. But the dust sticks to everything, so they carried it in on their suits."
+  s: ["a line of bootprints crossing a grey plain to a black horizon", "a thick coating of dark grey dust on the leg of a white space suit"]
+- t: "Then the helmets came off."
+  s: ["a round white space helmet covered in grey dust resting inside a small metal cabin"]
+- t: "It smelled of burnt gunpowder. As if somebody had just let off a firework in the room."
+  s: ["a drift of grey smoke in a shaft of light inside a small metal cabin", "the last glowing sparks of a firework fading in a smoky night sky"]
+- t: "On Apollo 17, Harrison Schmitt breathed some in, and his nose blocked up. He called it hay fever."
+  s: ["fine grey dust floating in the sunlit cabin of an old spacecraft"]
+- t: "They brought hundreds of kilos of Moon home. And in the lab, it smells of nothing."
+  s: ["a sealed glass jar of dark grey dust on a white laboratory bench"]
+- t: "Nobody's sure what made the smell. One idea is that the fresh dust reacted with the oxygen in the cabin, and by the time it landed here, that was over."
+  s: ["glowing particles swirling around a jagged grain of moon dust", "a cone-shaped capsule under three striped parachutes above the ocean"]
+- t: "So the Moon has a smell. You just have to go there to get it."
+  s: ["a full moon above a quiet road at night with one parked car"]
+hashtags: [moon, apollo, space, nasa]
+platform_hashtags:
+  tiktok: [moon, space, nasa, spacetok, didyouknow]
+  youtube: [moon, space]
+  instagram: [moon, apollo, nasa, space, astronomy]
+  facebook: [moon, space]

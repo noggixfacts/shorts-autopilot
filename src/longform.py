@@ -16,6 +16,7 @@ import subprocess
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
+import requests
 import yaml
 
 from . import music, render, tts
@@ -50,11 +51,36 @@ def _cfg(cfg: dict) -> dict:
 
 # ------------------------------------------------------------------ scripts
 def next_script(state) -> tuple[str, dict] | None:
-    used = set(state.data.get("long_used") or [])
+    """The next unused script. `from` holds one back until its week, `until` drops it afterwards, and a script
+    that is tied to a date goes before one that isn't."""
+    used, today, evergreen = set(state.data.get("long_used") or []), dt.datetime.utcnow().date().isoformat(), None
     for f in sorted(SCRIPTS.glob("*.yaml")):
-        if f.stem not in used:
-            return f.stem, yaml.safe_load(f.read_text(encoding="utf-8"))
-    return None
+        if f.stem in used:
+            continue
+        d = yaml.safe_load(f.read_text(encoding="utf-8"))
+        if str(d.get("from") or "") > today or (d.get("until") and str(d["until"]) < today):
+            continue
+        if d.get("until"):
+            return f.stem, d
+        evergreen = evergreen or (f.stem, d)
+    return evergreen
+
+
+def with_guide(sc: dict) -> dict:
+    """Mention the free guide only when its file really is online."""
+    g = sc.get("guide")
+    if not g:
+        return sc
+    live = False
+    try:
+        live = requests.head(g["url"], allow_redirects=True, timeout=30).status_code == 200
+    except requests.RequestException:
+        pass
+    log(f"Free guide {g['key']}: {'online, mentioned' if live else 'not published, left out'}")
+    sc = dict(sc, chapters=[dict(ch, lines=[x for x in ch["lines"] if live or x.get("needs") != g["key"]]) for ch in sc["chapters"]])
+    if live:
+        sc["description"] = f"{g['text']} {g['url']}\n\n{str(sc.get('description', '')).strip()}"
+    return sc
 
 
 OUTLINE = """You plan a 12-minute YouTube science documentary for the faceless channel "{channel}".
@@ -370,6 +396,7 @@ def make(cfg: dict, state, workdir: Path) -> dict:
     c = _cfg(cfg)
     picked = next_script(state)
     key, sc = picked if picked else write_script(c, state)
+    sc = with_guide(sc)
     log(f"Long-form: {sc['title']} ({key})")
     job = workdir / f"long-{slug(key)}"
     job.mkdir(parents=True, exist_ok=True)
@@ -460,7 +487,8 @@ def make(cfg: dict, state, workdir: Path) -> dict:
     return {"kind": "longform", "path": final, "title": str(sc["title"])[:100], "caption": caption, "thumb": thumb,
             "topic": sc.get("topic") or sc["title"], "voice": tts.LAST_VOICE, "hashtags": sc.get("hashtags") or [],
             "platform_hashtags": {"youtube": sc.get("hashtags") or []}, "yt_type": "regularVideo",
-            "yt_category": str(sc.get("category", "27")), "ai_images": True, "key": key, "seconds": duration(final),
+            "yt_category": str(sc.get("category", "27")), "ai_images": True, "key": key, "seconds": duration(final), "theme": sc.get("theme", ""),
+            "source": "; ".join(str(s) for s in sc.get("sources") or [])[:600],
             "chapters": chapters}
 
 

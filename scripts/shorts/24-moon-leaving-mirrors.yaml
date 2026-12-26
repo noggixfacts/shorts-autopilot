@@ -1,0 +1,31 @@
+# Facts: Apollo 11 retroreflector still in use, the only Apollo surface experiment still giving data (Eos, JPL); round trip ~2.5 s; Moon recedes 3.8 cm a year (Eos); 57.5 years x 3.8 cm = 2.2 m; caused by tides passing Earth's spin to the Moon (NASA).
+topic: The mirrors that show the Moon is leaving
+theme: space
+from: "2027-01-17"
+until: "2027-01-22"
+hook: "The Moon is leaving us"
+title: "Apollo Left Mirrors on the Moon. They Caught It Leaving"
+caption: "Apollo 11's mirrors are still working, and they show the Moon moving away from us by 3.8 cm every year. Did you know it was leaving?"
+lines:
+- t: "In 1969, two men left a mirror on the Moon. It's still there, and it's caught the Moon doing something."
+  s: ["a square metal panel studded with round glass prisms standing on grey moon dust, small blue Earth above the horizon", "a brilliant full moon hanging in a black sky above a dark mountain ridge"]
+- t: "On Earth, astronomers fire a laser at it. Two and a half seconds later, a tiny bit of that light comes back."
+  s: ["a thin bright green laser beam rising from an observatory dome towards a full moon", "a bright green beam striking a panel of round glass prisms on a grey dusty plain"]
+- t: "Time the trip, and you know how far away the Moon is, almost to the millimetre."
+  s: ["a thin line of green light stretching through black space between the blue Earth and the moon"]
+- t: "And every year, the answer gets bigger."
+  s: ["a cratered moon drifting back into deep black space"]
+- t: "By three point eight centimetres. That's about how fast your fingernails grow."
+  s: ["a full moon slightly smaller than its own faint ghostly outline in a dark sky"]
+- t: "The tides are doing it. They drag on the spinning Earth, slow it down a little, and push the Moon further out."
+  s: ["a huge smooth bulge of ocean on the side of the Earth facing the moon", "dark waves dragging back across a wide beach under a full moon"]
+- t: "Since that mirror was set down, the Moon has moved more than two metres away from you."
+  s: ["an old bootprint in grey moon dust under a black sky"]
+- t: "It's been leaving your whole life. It's just very polite about it."
+  s: ["a lone person seen from behind on a beach at night, looking at a small distant moon over the sea"]
+hashtags: [moon, apollo11, space, astronomy]
+platform_hashtags:
+  tiktok: [moon, apollo11, space, spacetok, learnontiktok]
+  youtube: [moon, space]
+  instagram: [moon, apollo11, space, astronomy, science]
+  facebook: [moon, space]

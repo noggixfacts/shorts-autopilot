@@ -1,0 +1,29 @@
+# Facts: Apollo 12 ascent stage hit the Moon 20 Nov 1969 at ~3,750 mph (6,000 km/h); signal built for ~7 minutes, lasted nearly an hour (NASA Preliminary Science Report: ~55 min); crust dry and fractured, so little damping; not hollow; 28 shallow quakes in 5 years, up to 5.5 (Notre Dame / NASA).
+topic: The Moon rang like a bell
+theme: space
+from: "2027-01-17"
+until: "2027-01-22"
+hook: "NASA hit the Moon. It rang."
+title: "NASA Crashed Into the Moon and It Rang for an Hour"
+caption: "In 1969 the crew of Apollo 12 dropped their empty lander on the Moon, and it shook for almost an hour. What did you think was inside it?"
+lines:
+- t: "In 1969, NASA crashed a spacecraft into the Moon on purpose. And the Moon rang, for almost an hour."
+  s: ["the top half of an empty Apollo lunar lander falling towards a cratered grey surface", "slow ripples spreading out through grey moon dust from a distant impact"]
+- t: "It was the lander from Apollo 12. The crew had finished with it, so they let it fall, at six thousand kilometres an hour."
+  s: ["a small silver spacecraft above a cratered moon with the lunar lander drifting away from it", "a bright flash and a tall spray of dust on a grey lunar plain"]
+- t: "They'd left an instrument on the ground to listen. On Earth, a shake like that is over in minutes."
+  s: ["a small round scientific instrument wrapped in silver foil standing on the lunar surface"]
+- t: "Up there, it got stronger for seven minutes. Then it faded so slowly that it took most of an hour."
+  s: ["a giant bronze bell glowing against a black starry sky", "rings of pale light spreading slowly across a dark cratered moon"]
+- t: "Some people decided the Moon must be hollow. It isn't."
+  s: ["a cutaway of the moon showing solid cracked grey rock all the way down"]
+- t: "It's dry. On Earth, water in the rock soaks up the shaking. The Moon's crust is bone dry and full of cracks, so the shaking just keeps bouncing around."
+  s: ["water trickling through dark layered rock deep underground", "a field of dry shattered grey boulders under harsh white sunlight"]
+- t: "So yes, the Moon rang like a bell. The last thing it needs is a noisy neighbour."
+  s: ["a full moon glowing softly above a sleeping village at night"]
+hashtags: [moon, nasa, apollo, space]
+platform_hashtags:
+  tiktok: [moon, nasa, space, spacetok, learnontiktok]
+  youtube: [moon, nasa]
+  instagram: [moon, nasa, apollo, space, astronomy]
+  facebook: [moon, space]

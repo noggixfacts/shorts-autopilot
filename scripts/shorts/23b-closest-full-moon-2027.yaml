@@ -1,0 +1,29 @@
+# Facts: full 22 Jan 2027 12:17 UTC at 357,644 km, the closest full Moon of 2027 (EarthSky/Espenak, checked with an ephemeris); farthest is 18 July 2027, 405,979 km, 48,300 km further = nearly four Earth widths (12,742 km); up to 14% wider and 30% brighter than the farthest (NASA). 22 Jan 2027 is a Friday. In the Americas it's full before dawn on Friday.
+topic: Closest full Moon of 2027
+theme: timely
+from: "2027-01-20"
+until: "2027-01-22"
+hook: "Friday's Moon is 2027's biggest"
+title: "Friday's Full Moon Is the Closest of 2027"
+caption: "The closest full Moon of 2027 is this Friday, 22 January. Look east around sunset. Where will you be watching from?"
+lines:
+- t: "This Friday's full Moon is the closest one you'll get in the whole of 2027."
+  s: ["a colossal bright full moon rising behind the dark outline of a city at dusk", "a colossal full moon rising out of a calm sea with a small sailing boat in front of it"]
+- t: "It's about three hundred and fifty seven thousand kilometres away. In July, the full Moon will be nearly fifty thousand further."
+  s: ["a gigantic cratered moon in the foreground with the blue Earth behind it", "a small pale full moon high above a warm summer meadow at night"]
+- t: "That's a gap you could almost fit four Earths into."
+  s: ["four blue Earths side by side in a row in black space"]
+- t: "So how much bigger will it look? Honestly, less than people tell you. Next to the smallest full Moon, it's about fourteen percent wider."
+  s: ["two full moons side by side in a black sky, one slightly larger than the other"]
+- t: "The brightness is the part you'll notice. Up to thirty percent more light."
+  s: ["a snowy forest path lit silver by bright moonlight with sharp black tree shadows"]
+- t: "So here's what to do. Look east, around sunset. Then turn round, and look at your shadow."
+  s: ["a glowing orange full moon on the horizon at the end of a long straight country road", "the long sharp shadow of a lone person stretching across silver moonlit grass"]
+- t: "If it's cloudy, Thursday and Saturday are almost as good. After that, they only get further away, until the summer."
+  s: ["a bright full moon breaking through torn silver clouds"]
+hashtags: [supermoon, fullmoon, moon, astronomy]
+platform_hashtags:
+  tiktok: [supermoon, fullmoon, moon, astronomy, spacetok]
+  youtube: [supermoon, fullmoon]
+  instagram: [supermoon, fullmoon, wolfmoon, moon, astronomy]
+  facebook: [supermoon, fullmoon]

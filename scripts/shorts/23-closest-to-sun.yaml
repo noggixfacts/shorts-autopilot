@@ -1,5 +1,6 @@
 # Facts: Earth is closest to the Sun on 3 January 2027 (147.1 million km), farthest on 5 July (152.1 million km): 5 million km difference, about 13 times the distance to the Moon; sunlight ~7% stronger in January; seasons come from the 23.4 degree tilt; Earth moves fastest then, so northern winter is about 4-5 days shorter than northern summer.
 topic: Earth is closest to the Sun in January
+theme: timely
 from: "2027-01-02"
 until: "2027-01-04"
 hook: "5 million km closer to the Sun"

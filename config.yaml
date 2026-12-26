@@ -267,6 +267,11 @@ spend:
   pollinations_daily_usd: 0.25     # ~60 Z-Image pictures a day at most; $5 lasts 20+ days even at the cap
   pollinations_usd_per_picture: {"zimage": 0.004, "flux": 0.002}
 
+# For the weekly review's cost line. null = price not known yet (read it off the bill, don't guess). Sales: {date, what, usd}.
+costs:
+  monthly_usd: {"Buffer": null, "Cloudflare Workers Paid": 5}
+  sales: []
+
 # Extra picture source (account key in the POLLINATIONS_TOKEN secret, now with paid credit). Z-Image Turbo is the
 # sharpest free model there; Flux is the backup. Paid-only models (gptimage, seedream, nanobanana) are skipped.
 pollinations:
