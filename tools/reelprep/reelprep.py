@@ -40,7 +40,6 @@ WORK = HERE / "work"
 POSTED = HERE / "3 - Posted"
 GIT = HERE.parent / "tools" / "git" / "cmd" / "git.exe"
 REPO_URL = "https://github.com/noggixfacts/shorts-autopilot.git"
-HISTORY_URL = "https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/main/state/history.json"
 FONTS = HERE / "fonts"
 VIDEO_EXT = {".mp4", ".mov", ".m4v", ".webm", ".mkv"}
 
@@ -311,13 +310,23 @@ def _rmtree(path: Path) -> None:
         shutil.rmtree(path, onerror=onerr)
 
 
+def _history() -> dict:
+    """The channel's post log, read with the laptop's GitHub sign-in (so it also works on a private project)."""
+    d = WORK / "history"
+    _rmtree(d)
+    d.mkdir(parents=True)
+    _git("init", "-q", cwd=d)
+    _git("fetch", "-q", "--depth", "1", REPO_URL, "main", cwd=d)
+    text = _git("show", "FETCH_HEAD:state/history.json", cwd=d).stdout
+    _rmtree(d)
+    return json.loads(text)
+
+
 def sync() -> None:
     """Move reels the cloud has posted to "3 - Posted" and upload the rest for posting."""
-    import urllib.request
     POSTED.mkdir(exist_ok=True)
     try:
-        with urllib.request.urlopen(HISTORY_URL + f"?t={int(time.time())}", timeout=30) as r:
-            hist = json.load(r)
+        hist = _history()
         posted = {p.get("reel") for p in hist.get("posts", []) if p.get("kind") == "reel"}
         for v in sorted(READY.glob("*.mp4")):
             if v.name in posted:

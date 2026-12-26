@@ -20,7 +20,7 @@ STRUCTURES = [
     "POV: put the viewer inside the situation ('You are...')",
     "Question: open with a 'why' question and answer it with a twist",
     # the three shapes breaking out on tiny channels in Dec 2026 (vidIQ, 22 Dec):
-    "What if: one impossible change to the real world ('What if the Moon vanished tonight?'), then what would really "
+    "What if: one impossible change to the real world ('What if the sky went dark tonight?'), then what would really "
     "happen, step by step, each step bigger than the last",
     "The -est: the single coldest / loneliest / roundest / oldest thing ever found, named late, with the real number",
     "Scale: put something huge or tiny next to an everyday object, then zoom until the viewer loses their footing",
