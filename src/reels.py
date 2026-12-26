@@ -251,7 +251,7 @@ def run(cfg: dict, state: State, dry_run: bool = False, kind: str = "story") -> 
     if dry_run:
         return [f"• (dry run) reel {video.name}: {short['title']} | youtube_due={short.get('youtube_due')} | {dur:.0f}s {fmt} | platforms={pcfg['platforms']}\n"
                 + "\n".join(f"  [{p}] {t}" for p, t in short["texts"].items()) + f"\n  [first comment] {short['first_comment']}"]
-    url = host.publish([dst], cfg)[dst.name]
+    url = host.publish([dst], cfg, ai={dst} if publish.needs_ai_label(short, pcfg) else None)[dst.name]
     results = publish.post_everywhere(short, url, pcfg)
     state.add_post({"date": dt.datetime.utcnow().isoformat(timespec="minutes"), "kind": "reel", "reel": video.name, "reel_kind": kind,
                     "source": meta.get("source"), "keywords": ev.get("keywords"),

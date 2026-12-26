@@ -529,7 +529,7 @@ def main() -> int:
 
     report = [f"Shorts Autopilot run {dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC"]
     if shorts and not args.dry_run:
-        urls = host.publish([s["path"] for s in shorts], cfg)
+        urls = host.publish([s["path"] for s in shorts], cfg, ai={s["path"] for s in shorts if publish.needs_ai_label(s, cfg)})
         for s in shorts:
             url = urls[s["path"].name]
             log(f"Posting: {s['title']}")

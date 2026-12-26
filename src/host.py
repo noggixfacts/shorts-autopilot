@@ -15,6 +15,7 @@ from pathlib import Path
 
 import requests
 
+from .ailabel import mark
 from .common import env, log
 
 API = "https://api.github.com"
@@ -69,7 +70,8 @@ def media_url(name: str) -> str:
     return base + name
 
 
-def publish(paths: list[Path], cfg: dict) -> dict[str, str]:
+def publish(paths: list[Path], cfg: dict, ai: set[Path] | None = None) -> dict[str, str]:
+    """Store files and return their links. Videos listed in `ai` get the AI mark inside the file."""
     repo = env("GITHUB_REPOSITORY")
     keep = int(cfg.get("hosting", {}).get("keep_days", 14))
     cutoff = (dt.datetime.utcnow() - dt.timedelta(days=keep)).strftime("%Y%m%d")
@@ -88,6 +90,8 @@ def publish(paths: list[Path], cfg: dict) -> dict[str, str]:
     tree = [t for t in tree if t["path"] not in names]
     for p in paths:
         _fit(p)
+        if p in (ai or ()):
+            mark(p)
         for attempt in range(3):
             blob = _gh("POST", f"/repos/{repo}/git/blobs",
                        json={"content": base64.b64encode(p.read_bytes()).decode(), "encoding": "base64"})
@@ -97,6 +101,8 @@ def publish(paths: list[Path], cfg: dict) -> dict[str, str]:
             log(f"Hosting {p.name} ({p.stat().st_size / 1e6:.0f} MB) refused: {blob.text[:200]}")
             time.sleep(60)
             _fit(p, 30 if attempt == 0 else 20)
+            if p in (ai or ()):          # re-encoding drops the mark
+                mark(p)
         blob.raise_for_status()
         tree.append({"path": public_name(p.name), "mode": "100644", "type": "blob", "sha": blob.json()["sha"]})
 

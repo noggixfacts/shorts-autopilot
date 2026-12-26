@@ -178,7 +178,7 @@ clips:
   use_internet_archive_fallback: true
 
 facebook:
-  graph_version: "v23.0"
+  graph_version: "v26.0"     # first version checked to document the AI label field (is_ai_generated)
 
 hosting:
   keep_days: 14              # how long finished videos stay downloadable for Buffer

@@ -117,13 +117,17 @@ def _plan_youtube(short: dict, cfg: dict) -> None:
         short.pop("youtube_due", None)
 
 
+def needs_ai_label(short: dict, cfg: dict) -> bool:
+    # the documentary look can pass for real, so AI pictures carry the platforms' AI label (label_cartoon_ai)
+    return ((bool(cfg.get("label_ai_generated", True)) and short["kind"] == "scratch")
+            or (bool(short.get("ai_images")) and bool(cfg.get("label_cartoon_ai", True))))
+
+
 def post_buffer(service: str, short: dict, url: str, cfg: dict) -> str:
     channel_id = buffer_channels().get(service)
     if not channel_id:
         raise RuntimeError(f"No {service} channel connected in Buffer")
-    # the documentary look can pass for real, so AI pictures carry the platforms' AI label (label_cartoon_ai)
-    ai = ((bool(cfg.get("label_ai_generated", True)) and short["kind"] == "scratch")
-          or (bool(short.get("ai_images")) and bool(cfg.get("label_cartoon_ai", True))))
+    ai = needs_ai_label(short, cfg)
     meta: dict = {}
     if service == "youtube":
         meta = {"youtube": {"title": short["title"][:100], "categoryId": str(short.get("yt_category") or cfg["youtube"]["category_id"]),
@@ -136,6 +140,7 @@ def post_buffer(service: str, short: dict, url: str, cfg: dict) -> str:
         # since 2 Dec 2026 Meta stops recommending realistic AI video that carries no AI label
         meta = {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": ai}}
     elif service == "facebook":
+        # Buffer has no AI switch for Facebook: the mark inside the file (ailabel.py) is all it can carry
         meta = {"facebook": {"type": short.get("fb_type") or "reel"}}
     if service == "instagram" and short.get("first_comment") and cfg.get("first_comments", True):   # FB Reels: no first comment
         meta[service]["firstComment"] = short["first_comment"]       # paid Buffer plans
@@ -177,7 +182,8 @@ def post_facebook(short: dict, url: str, cfg: dict) -> str:
     state = "DRAFT" if cfg.get("review_mode", True) else "PUBLISHED"
     for _ in range(3):
         fin = requests.post(base, data={"upload_phase": "finish", "video_id": vid, "video_state": state,
-                                        "description": ((short.get("texts") or {}).get("facebook") or short["text"])[:2000], "access_token": token},
+                                        "description": ((short.get("texts") or {}).get("facebook") or short["text"])[:2000], "access_token": token,
+                                        **({"is_ai_generated": "true"} if needs_ai_label(short, cfg) else {})},
                             timeout=60).json()
         if fin.get("success"):
             return vid
