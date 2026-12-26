@@ -47,7 +47,8 @@
     "What happens if you throw a ball in space",
     "What if Earth stopped spinning for one second",
     "Northern Lights Southern Shift",
-    "How long it would take to drive to space"
+    "How long it would take to drive to space",
+    "What if you fell into a hole through the Earth"
   ],
   "sources_used": [
     "yt:6zuREbM6YTQ",
@@ -1447,62 +1448,44 @@
     }
   ],
   "last_run": {
-    "time": "2026-12-26T09:59",
-    "mode": "plan",
-    "dry_run": false,
-    "errors": [
-      "plan: TikTok script failed the fact-check three times"
+    "time": "2026-12-26T11:10",
+    "mode": "crafted",
+    "dry_run": true,
+    "errors": [],
+    "report": [
+      "Shorts Autopilot run 2026-12-26 11:10 UTC",
+      "• (dry run) What If You Fell Through the Whole Earth? -> out/20261226-1101-what-if-you-fell-into-a-hole-through-the.mp4",
+      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.24"
     ],
-    "report": [],
+    "insights": [
+      "facebook: 31 posts, reactions 629, comments 5, engagementRate 17.85, impressions 63264, reach 53756, shares 115, clicks 125",
+      "instagram: 37 posts, reactions 76, comments 2, engagementRate 125.5, views 7325, shares 3, saves 13, totalTimeWatched 1994.41, averageTimeWatched 448.66, reach 5826",
+      "tiktok: 49 posts, reactions 245, comments 5, engagementRate 147.89, views 21411, shares 17, reach 20168, totalTimeWatched 2674.04, averageTimeWatched 385.1",
+      "youtube: 32 posts, reactions 457, comments 18, engagementRate 85.98, views 21519",
+      "top: youtube 8133 views - The Christmas Eve Moon hasn't been this close to Earth on th",
+      "top: tiktok 6056 views - Ever wonder why years felt endless as a kid but disappear no",
+      "top: youtube 5380 views - The Christmas Eve supermoon is the closest full Moon since J",
+      "top: tiktok 3363 views - Hot liquid and disposable linings interact in ways science i",
+      "top: tiktok 2446 views - The Christmas Eve supermoon is the closest full Moon since J",
+      "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
+      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
+    ],
     "log": [
-      "[09:11:35] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:11:35] Reddit explainlikeimfive unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:11:35] Reddit NoStupidQuestions unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:11:35] Reddit popular unavailable: Expecting value: line 1 column 1 (char 0)",
-      "[09:11:35] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30, news_headlines_today 20, science_news_today 15, technology_news_today 15, season_and_calendar 3",
-      "[09:12:49] Gemini daily quota used up on the first key; switching to the backup key",
-      "[09:14:02] Gemini daily quota used up; using the other AI providers for the rest of this run",
-      "[09:14:02] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
-      "[09:17:52] AI answer from gemma",
-      "[09:17:52] Trends on YouTube Shorts (today's real trend data): ['The Record-Breaking December Supermoon', \"Voyager 1's Impossible Comeback\", 'The 450-Million-Year-Old Supervolcano', \"The Curiosity Rover's Endurance Record\", 'The End of Toilet Paper?', 'The Mystery of the Pre-Big Bang Era', \"James Webb Telescope's Greatest 'Gifts'\", \"AI's Ability to Find Hidden History in Old Photos\"]",
-      "[09:17:52] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:19:32] AI answer from gemma",
-      "[09:19:32] Trends on TikTok (today's real trend data): ['The 450-Million-Year-Old Supervolcano', \"Voyager 1's Impossible Journey\", 'The Celestial Christmas Tree', 'The Invention Replacing Toilet Paper', \"James Webb's 5 Years of Cosmic Gifts\", 'The Mystery of the Pre-Big Bang Era', 'Curiosity Rover: The Martian Survivor', 'Global Festive Folklore']",
-      "[09:19:32] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
-      "[09:23:03] AI answer from groq",
-      "[09:23:03] Trends on Instagram Reels (today's real trend data): ['Artificial Intelligence breakthroughs trending in the US', 'Astronauts perform a 6‑hour spacewalk to repair the ISS cooling system', 'December 2026 supermoon – the closest full moon of the year', 'Voyager 1 begins sending science data again after a light‑day distance', 'The rise of digital payments: National Payments Corporation of India (NPCI)', '5 years of the James Webb Space Telescope – gifts to astronomy', 'NASA’s holiday ‘Christmas tree’ image – how a nebula looks like festive lights', 'AI‑powered smart pendant that runs e",
-      "[09:24:11] AI answer from groq",
-      "[09:24:11] Cross-platform picks: The New Toilet Paper Alternative That's Going Global (YT 9/TT 8/IG 8); Voyager 1's Unexpected Signal: How a 45‑Year‑Old Spacecraft Still Talks to Us (YT 8/TT 7/IG 7); The 450‑Million‑Year‑Old Supervolcano Beneath England: Hidden Danger (YT 7/TT 6/IG 6); AI‑Powered Smart Pendant That Does Your Errands (YT 8/TT 9/IG 8); The Record‑Breaking December Supermoon: Why It Looks So Huge (YT 9/TT 8/IG 9); Why Your Phone Battery Drains Faster in Cold Weather (YT 8/TT 8/IG 7)",
-      "[09:24:56] Writers' room: groq's TikTok draft unusable",
-      "[09:25:28] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[09:27:29] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
-      "[09:29:20] AI answer from groq",
-      "[09:29:20] TikTok script too short (8 words); writing again",
-      "[09:30:25] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[09:31:56] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
-      "[09:31:56] Writers' room: only groq answered; using its TikTok",
-      "[09:34:17] AI answer from gemma",
-      "[09:34:17] Hook guard: rewrite unusable (''); keeping the original opener",
-      "[09:39:51] AI answer from groq",
-      "[09:39:51] TikTok fact-check: reject ['Voyager 1 was launched in 1977, making it about 49 years old in 2026, not 47 years.', 'There is no documented recent event where Voyager 1 \"just woke up\" after hours of silence; it transmits continuously with occasional brief gaps.', 'The claim that a silence was due to a \"scheduled restart of its memory storage tape\" is inaccurate; Voyager\\'s digital tape recorder has not been used for decades and no such scheduled restart has been reported.', 'The statement that Voyager 1 is \"mapping the first uncharted region of our galaxy\" is misleading; it is measuri",
-      "[09:40:07] Writers' room: groq's TikTok draft unusable",
-      "[09:40:37] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[09:45:20] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
-      "[09:48:36] AI answer from gemma",
-      "[09:52:38] AI answer from groq",
-      "[09:52:38] TikTok fact-check: reject ['There is no scientifically established supervolcano beneath the ocean off the coast of England that is 450\\u202fmillion years old; no peer‑reviewed research confirms such a structure.', \"The claim that scientists “uncovered debris from a monster that hasn't breathed in 450\\u202fmillion years” is vague and unsubstantiated; no specific study or discovery is cited.\", 'The statement that the eruption “changed the entire planet” is an overstatement not supported by evidence for a single event of that age and location.', 'The script suggests the debris traveled",
-      "[09:53:28] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
-      "[09:57:13] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
-      "[09:57:13] Writers' room: only groq answered; using its TikTok",
-      "[09:59:44] AI answer from groq",
-      "[09:59:44] TikTok fact-check: reject ['Voyager 1 does not send live video; it transmits scientific data.', 'Voyager 1 distance is about 15\\u202fbillion miles, not 24\\u202fbillion miles.', 'Voyager 1 is powered by radioisotope thermoelectric generators, not batteries, and they are not completely dead.', \"There is no known issue with helium turning into liquid and leaking from the engines; helium remains a gas at Voyager's temperatures.\", 'No recent event of NASA discovering a helium leak while testing a new thruster has been reported.', 'Voyager 1 has not been physically manipulated to move hel",
-      "[09:59:44] Planning failed: TikTok script failed the fact-check three times",
-      "[09:59:46] Insights: 149 posts tracked; views by platform {'tiktok': 20551.0, 'instagram': 7309.0, 'facebook': 0, 'youtube': 21519.0}; YouTube {'subscribers': 48, 'views': 21215, 'videos': 31}",
-      "[09:59:46] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:59:46] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:59:46] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[09:59:48] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[09:59:48] YouTube: 4 of the 3 posts per 24 hours used or booked; next free slot 26 Dec 21:17 UTC"
+      "[11:01:56] Hand-written Short: What If You Fell Through the Whole Earth? (08-hole-through-earth)",
+      "[11:01:56] Laptop: switched off in config.yaml; everything is made in the cloud",
+      "[11:02:18] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
+      "[11:02:23] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
+      "[11:02:24] Gemini voice: word timings matched 89% of the script",
+      "[11:02:24] Voice pauses tightened: 4 cut, 0.6s shorter",
+      "[11:03:20] Depth model loaded",
+      "[11:04:02] Standalone pictures: 11 drawn for 11 shots, animated",
+      "[11:09:35] Music: wonder (The script explores an awe-inspiring physics thought experiment that perfectly matches scientific curiosity and the cinematic documentary visuals.)",
+      "[11:10:53] Shorts Autopilot run 2026-12-26 11:10 UTC\n• (dry run) What If You Fell Through the Whole Earth? -> out/20261226-1101-what-if-you-fell-into-a-hole-through-the.mp4\nPaid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.24",
+      "[11:10:56] Insights: 149 posts tracked; views by platform {'tiktok': 21411.0, 'instagram': 7325.0, 'facebook': 0, 'youtube': 21519.0}; YouTube {'subscribers': 48, 'views': 21215, 'videos': 31}",
+      "[11:10:56] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[11:10:56] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[11:10:56] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
     ]
   },
   "standalone_count": 17,
@@ -1854,7 +1837,7 @@
   "spend": {
     "date": "2026-12-26",
     "cf_neurons": 0,
-    "poll_usd": 0.2
+    "poll_usd": 0.244
   },
   "planned": {
     "episode": {
@@ -2624,10 +2607,11 @@
     "04-point-nemo",
     "05-ball-in-space",
     "06-earth-stops",
-    "07-drive-to-space"
+    "07-drive-to-space",
+    "08-hole-through-earth"
   ],
   "long_used": [
     "01-experiments-that-broke-reality"
   ],
-  "crafted_last": "2026-12-26T01:44:10.821399"
+  "crafted_last": "2026-12-26T11:10:53.794033"
 }
