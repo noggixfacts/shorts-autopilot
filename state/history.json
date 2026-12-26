@@ -1447,444 +1447,407 @@
     }
   ],
   "last_run": {
-    "time": "2026-12-26T02:14",
-    "mode": "crafted",
+    "time": "2026-12-26T09:59",
+    "mode": "plan",
     "dry_run": false,
-    "errors": [],
-    "report": [
-      "Shorts Autopilot run 2026-12-26 02:13 UTC",
-      "• What If You Could Drive Straight Up? (scratch)\n  drafted: tiktok, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review red flag (visual_match): frame 5: recognizable Porsche brand logo on the hood of the car; frame 6: recognizable BMW brand logo on the hood of the car; AI review: visual_match 5/10, polish 4/10 (Visible brand logos (Porsche, BMW) on cars in frames 5 and 6 violate channel policy.; Visual mismatch in frames 10 and 11: a giant whale in space is unrelated to the scientific facts provided.; Lack of visual consistency: the car model changes significantly in almost every frame, making it look like unedited AI output.)\n  kept: it will be refurbished and retried next run\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261226-0156-how-long-it-would-take-to-drive-to-space-r2.mp4",
-      "• What If You Threw a Ball in Space? (scratch)\n  posted: tiktok, youtube, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  (a repaired version of a video held earlier)\n  https://raw.githubusercontent.com/noggixfacts/shorts-autopilot/media/20261226-0145-what-happens-if-you-throw-a-ball-in-spac-r4.mp4",
-      "Paid pictures today: Cloudflare ~0 neurons (~$0.00), Pollinations ~$0.20",
-      "3 replaced drafts removed from Buffer"
+    "errors": [
+      "plan: TikTok script failed the fact-check three times"
     ],
-    "insights": [
-      "facebook: 31 posts, reactions 629, comments 5, engagementRate 17.85, impressions 63264, reach 53756, shares 115, clicks 125",
-      "instagram: 36 posts, reactions 62, comments 2, engagementRate 123.68, views 5348, shares 3, saves 12, totalTimeWatched 1501.26, averageTimeWatched 400.19, reach 4361",
-      "tiktok: 48 posts, reactions 223, comments 5, engagementRate 140.36, views 20551, shares 17, reach 19426, totalTimeWatched 2471.52, averageTimeWatched 348.34",
-      "youtube: 32 posts, reactions 429, comments 18, engagementRate 70.36, views 20436",
-      "top: youtube 8045 views - The Christmas Eve Moon hasn't been this close to Earth on th",
-      "top: tiktok 6056 views - Ever wonder why years felt endless as a kid but disappear no",
-      "top: youtube 5276 views - The Christmas Eve supermoon is the closest full Moon since J",
-      "top: tiktok 3363 views - Hot liquid and disposable linings interact in ways science i",
-      "top: tiktok 2445 views - The Christmas Eve supermoon is the closest full Moon since J",
-      "NOT PUBLISHED: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
-      "NOT PUBLISHED: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with z (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)",
-      "NOT PUBLISHED: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy' (This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another d)"
-    ],
+    "report": [],
     "log": [
-      "[01:40:21] Hand-written Short: What If You Could Drive Straight Up? (07-drive-to-space)",
-      "[01:40:21] Laptop: switched off in config.yaml; everything is made in the cloud",
-      "[01:40:44] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[01:40:50] Gemini voice: trimmed extra speech ('Synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[01:40:50] Gemini voice: word timings matched 88% of the script",
-      "[01:40:50] Voice pauses tightened: 6 cut, 1.3s shorter",
-      "[01:41:24] Picture came out blank or almost black; drawing it again",
-      "[01:41:42] Depth model loaded",
-      "[01:42:30] Standalone pictures: 11 drawn for 11 shots, animated",
-      "[01:42:51] Music: wonder (The script and visual style focus on the awe-inspiring scale of the cosmos and the scientific beauty of space exploration.)",
-      "[01:44:10] Retrying a held video: What If You Threw a Ball in Space?",
-      "[01:45:03] 4 rejected shot scenes rewritten",
-      "[01:45:28] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[01:45:34] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[01:45:34] Gemini voice: word timings matched 98% of the script",
-      "[01:45:34] Voice pace evened: last quarter 3.0 -> 2.5 words/s (opening 2.5)",
-      "[01:45:35] Voice pauses tightened: 12 cut, 2.5s shorter",
-      "[01:46:22] Picture came out blank or almost black; drawing it again",
-      "[01:47:34] Standalone pictures: 13 drawn for 13 shots, animated",
-      "[01:48:07] Music: wonder (The script and visual style explore the awe-inspiring physics and vast emptiness of deep space with a tone of scientific curiosity.)",
-      "[01:49:38] Speech check: 2.6 words/s (end 2.6), 0 missing, 0 extra words",
-      "[01:50:23] AI review: {'hook': 8, 'visual_match': 4, 'polish': 6, 'accuracy': 5} verdict=hold problems=['Frame 10 features a whale breaching in the ocean, which is completely unrelated to driving through space.', \"Frame 7 claims 'SEVENTY ONE YEARS' when driving to the Sun takes 171 years at 100 km/h.\", 'Frames 11 and 12 reuse almost the exact same visual shot.']",
-      "[01:50:23] Quality check FAILED: What If You Could Drive Straight Up? -> ['black screen for over a second', \"AI review: visual_match 4/10, accuracy 5/10 (Frame 10 features a whale breaching in the ocean, which is completely unrelated to driving through space.; Frame 7 claims 'SEVENTY ONE YEARS' when driving to the Sun takes 171 years at 100 km/h.; Frames 11 and 12 reuse almost the exact same visual shot.)\"]",
-      "[01:50:23] Repairing 'What If You Could Drive Straight Up?' (attempt 1): ['black screen for over a second', \"AI review: visual_match 4/10, accuracy 5/10 (Frame 10 features a whale breaching in the ocean, which is completely unrelated to driving through space.; Frame 7 claims 'SEVENTY ONE YEARS' when driving to the Sun takes 171 years at 100 km/h.; Frames 11 and 12 reuse almost the exact same visual shot.)\"]",
-      "[01:51:09] 1 rejected shot scenes rewritten",
-      "[01:51:31] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[01:51:36] Gemini voice: trimmed extra speech ('synthesize speech for the transcript below. The audio profil' at the start, 0 words at the end)",
-      "[01:51:36] Gemini voice: word timings matched 88% of the script",
-      "[01:51:37] Voice pauses tightened: 7 cut, 1.2s shorter",
-      "[01:52:12] Picture came out blank or almost black; drawing it again",
-      "[01:53:16] Standalone pictures: 11 drawn for 11 shots, animated",
-      "[01:53:46] Music: wonder (The script and visuals evoke a deep sense of awe and curiosity about space and cosmic distances.)",
-      "[01:55:09] Speech check: 2.8 words/s (end 2.8), 1 missing, 0 extra words",
-      "[01:56:39] AI review: {'hook': 8, 'visual_match': 9, 'polish': 8, 'accuracy': 6} verdict=hold problems=[\"Fact error in frame 7 caption: states 'SEVENTY ONE YEARS' instead of 171 years to reach the Sun at 100 km/h.\"]",
-      "[01:56:39] Quality check FAILED: What If You Could Drive Straight Up? -> ['black screen for over a second']",
-      "[01:56:39] Repairing 'What If You Could Drive Straight Up?' (attempt 2): ['black screen for over a second']",
-      "[01:57:02] Voice: Gemini gemini-3.8-flash-tts (Fenrir)",
-      "[01:57:07] Gemini voice: trimmed extra speech (\"Symthosiles' speech for the transcript below. The audio prof\" at the start, 0 words at the end)",
-      "[01:57:07] Gemini voice: word timings matched 86% of the script",
-      "[01:57:07] Voice pauses tightened: 12 cut, 2.9s shorter",
-      "[01:57:45] Picture came out blank or almost black; drawing it again",
-      "[01:58:52] Standalone pictures: 11 drawn for 11 shots, animated",
-      "[02:02:07] Music: wonder (The script and visuals focus on the awe-inspiring scale of the universe and the scientific curiosity of space travel.)",
-      "[02:03:32] Speech check: 2.7 words/s (end 2.8), 3 missing, 1 extra words",
-      "[02:07:26] AI review: {'hook': 8, 'visual_match': 5, 'polish': 4, 'accuracy': 10} verdict=hold problems=['Visible brand logos (Porsche, BMW) on cars in frames 5 and 6 violate channel policy.', 'Visual mismatch in frames 10 and 11: a giant whale in space is unrelated to the scientific facts provided.', 'Lack of visual consistency: the car model changes significantly in almost every frame, making it look like unedited AI output.', 'Repetitive visuals: frames 7/8 and 10/11 are nearly identical.']",
-      "[02:07:26] Quality check FAILED: What If You Could Drive Straight Up? -> ['AI review red flag (visual_match): frame 5: recognizable Porsche brand logo on the hood of the car; frame 6: recognizable BMW brand logo on the hood of the car', 'AI review: visual_match 5/10, polish 4/10 (Visible brand logos (Porsche, BMW) on cars in frames 5 and 6 violate channel policy.; Visual mismatch in frames 10 and 11: a giant whale in space is unrelated to the scientific facts provided.; Lack of visual consistency: the car model changes significantly in almost every frame, making it look like unedited AI output",
-      "[02:07:32] Speech check: 2.6 words/s (end 2.8), 1 missing, 0 extra words",
-      "[02:13:58] AI review minor flags (not blocking): frame 11: garbled letters drawn on the wrench; frame 11: visual mismatch (caption says camera, image shows wrench)",
-      "[02:13:58] AI review: {'hook': 8, 'visual_match': 7, 'polish': 6, 'accuracy': 10} verdict=hold problems=[\"Frame 11 caption mismatch: the text says 'A CAMERA' but the image shows a wrench.\", 'Garbled AI-generated text visible on the wrench in frame 11.']",
-      "[02:13:58] Quality check passed: What If You Threw a Ball in Space?",
-      "[02:14:18] Posting: What If You Could Drive Straight Up?",
-      "[02:14:19] Buffer channels found: facebook, tiktok, instagram, youtube",
-      "[02:14:19]   tiktok: drafted (6b2f22fb2b0a871074111143)",
-      "[02:14:20]   instagram: drafted (6b2f22fb6a8dfd2bf7070726)",
-      "[02:14:20]   facebook: drafted (6b2f22fc3b7750b7eacc8fbc)",
-      "[02:14:20] Posting: What If You Threw a Ball in Space?",
-      "[02:14:31]   tiktok: posted (6b2f22fc3b7750b7eacc8fbe)",
-      "[02:14:31]   youtube: booked for 26 Dec 18:24 UTC (3 posts per 24 hours)",
-      "[02:14:31]   youtube: posted (6b2f23072b0a8710741113e6)",
-      "[02:14:42]   instagram: posted (6b2f230820526577bb980d4b)",
-      "[02:14:52]   facebook: posted (6b2f23122b0a871074111a1a)",
-      "[02:14:52] Shorts Autopilot run 2026-12-26 02:13 UTC\n• What If You Could Drive Straight Up? (scratch)\n  drafted: tiktok, instagram, facebook\n  voice: Gemini gemini-3.8-flash-tts (Fenrir)\n  held as draft: AI review red flag (visual_match): frame 5: recognizable Porsche brand logo on the hood of the car; frame 6: recognizable BMW brand logo on the hood of the car; AI review: visual_match 5/10, polish 4/10 (Visible brand logos (Porsche, BMW) on cars in frames 5 and 6 violate channel policy.; Visual mismatch in frames 10 and 11: a giant whale in space is unrelated to the scientific facts provided.",
-      "[02:14:54] Insights: 147 posts tracked; views by platform {'facebook': 0, 'instagram': 5348.0, 'tiktok': 20551.0, 'youtube': 20436.0}; YouTube {'subscribers': 47, 'views': 20963, 'videos': 31}",
-      "[02:14:54] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[02:14:54] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[02:14:54] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-      "[02:14:56] YouTube: 4 of the 3 posts per 24 hours used or booked; next free slot 26 Dec 21:17 UTC",
-      "[02:14:57] Upkeep: 3 replaced drafts removed from Buffer"
+      "[09:11:35] Reddit TIL unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:11:35] Reddit explainlikeimfive unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:11:35] Reddit NoStupidQuestions unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:11:35] Reddit popular unavailable: Expecting value: line 1 column 1 (char 0)",
+      "[09:11:35] Free trend signals: google_trends_today 30, wikipedia_most_read_yesterday 30, news_headlines_today 20, science_news_today 15, technology_news_today 15, season_and_calendar 3",
+      "[09:12:49] Gemini daily quota used up on the first key; switching to the backup key",
+      "[09:14:02] Gemini daily quota used up; using the other AI providers for the rest of this run",
+      "[09:14:02] Trend research for YouTube Shorts with Google Search (Gemini) unavailable (All AI providers failed. Gemini: gemini-3.1-flash-lite: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n   )",
+      "[09:17:52] AI answer from gemma",
+      "[09:17:52] Trends on YouTube Shorts (today's real trend data): ['The Record-Breaking December Supermoon', \"Voyager 1's Impossible Comeback\", 'The 450-Million-Year-Old Supervolcano', \"The Curiosity Rover's Endurance Record\", 'The End of Toilet Paper?', 'The Mystery of the Pre-Big Bang Era', \"James Webb Telescope's Greatest 'Gifts'\", \"AI's Ability to Find Hidden History in Old Photos\"]",
+      "[09:17:52] Trend research for TikTok with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[09:19:32] AI answer from gemma",
+      "[09:19:32] Trends on TikTok (today's real trend data): ['The 450-Million-Year-Old Supervolcano', \"Voyager 1's Impossible Journey\", 'The Celestial Christmas Tree', 'The Invention Replacing Toilet Paper', \"James Webb's 5 Years of Cosmic Gifts\", 'The Mystery of the Pre-Big Bang Era', 'Curiosity Rover: The Martian Survivor', 'Global Festive Folklore']",
+      "[09:19:32] Trend research for Instagram Reels with Google Search (Gemini) unavailable (Google Search needs Gemini, whose daily quota is used up)",
+      "[09:23:03] AI answer from groq",
+      "[09:23:03] Trends on Instagram Reels (today's real trend data): ['Artificial Intelligence breakthroughs trending in the US', 'Astronauts perform a 6‑hour spacewalk to repair the ISS cooling system', 'December 2026 supermoon – the closest full moon of the year', 'Voyager 1 begins sending science data again after a light‑day distance', 'The rise of digital payments: National Payments Corporation of India (NPCI)', '5 years of the James Webb Space Telescope – gifts to astronomy', 'NASA’s holiday ‘Christmas tree’ image – how a nebula looks like festive lights', 'AI‑powered smart pendant that runs e",
+      "[09:24:11] AI answer from groq",
+      "[09:24:11] Cross-platform picks: The New Toilet Paper Alternative That's Going Global (YT 9/TT 8/IG 8); Voyager 1's Unexpected Signal: How a 45‑Year‑Old Spacecraft Still Talks to Us (YT 8/TT 7/IG 7); The 450‑Million‑Year‑Old Supervolcano Beneath England: Hidden Danger (YT 7/TT 6/IG 6); AI‑Powered Smart Pendant That Does Your Errands (YT 8/TT 9/IG 8); The Record‑Breaking December Supermoon: Why It Looks So Huge (YT 9/TT 8/IG 9); Why Your Phone Battery Drains Faster in Cold Weather (YT 8/TT 8/IG 7)",
+      "[09:24:56] Writers' room: groq's TikTok draft unusable",
+      "[09:25:28] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
+      "[09:27:29] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
+      "[09:29:20] AI answer from groq",
+      "[09:29:20] TikTok script too short (8 words); writing again",
+      "[09:30:25] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
+      "[09:31:56] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
+      "[09:31:56] Writers' room: only groq answered; using its TikTok",
+      "[09:34:17] AI answer from gemma",
+      "[09:34:17] Hook guard: rewrite unusable (''); keeping the original opener",
+      "[09:39:51] AI answer from groq",
+      "[09:39:51] TikTok fact-check: reject ['Voyager 1 was launched in 1977, making it about 49 years old in 2026, not 47 years.', 'There is no documented recent event where Voyager 1 \"just woke up\" after hours of silence; it transmits continuously with occasional brief gaps.', 'The claim that a silence was due to a \"scheduled restart of its memory storage tape\" is inaccurate; Voyager\\'s digital tape recorder has not been used for decades and no such scheduled restart has been reported.', 'The statement that Voyager 1 is \"mapping the first uncharted region of our galaxy\" is misleading; it is measuri",
+      "[09:40:07] Writers' room: groq's TikTok draft unusable",
+      "[09:40:37] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
+      "[09:45:20] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
+      "[09:48:36] AI answer from gemma",
+      "[09:52:38] AI answer from groq",
+      "[09:52:38] TikTok fact-check: reject ['There is no scientifically established supervolcano beneath the ocean off the coast of England that is 450\\u202fmillion years old; no peer‑reviewed research confirms such a structure.', \"The claim that scientists “uncovered debris from a monster that hasn't breathed in 450\\u202fmillion years” is vague and unsubstantiated; no specific study or discovery is cited.\", 'The statement that the eruption “changed the entire planet” is an overstatement not supported by evidence for a single event of that age and location.', 'The script suggests the debris traveled",
+      "[09:53:28] Writers' room: openrouter unavailable (openrouter/google/gemma-4-31b-it:free: HTTP 429 {\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"ra)",
+      "[09:57:13] Writers' room: gemma unavailable (gemma/gemma-4-26b-a4b-it: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing )",
+      "[09:57:13] Writers' room: only groq answered; using its TikTok",
+      "[09:59:44] AI answer from groq",
+      "[09:59:44] TikTok fact-check: reject ['Voyager 1 does not send live video; it transmits scientific data.', 'Voyager 1 distance is about 15\\u202fbillion miles, not 24\\u202fbillion miles.', 'Voyager 1 is powered by radioisotope thermoelectric generators, not batteries, and they are not completely dead.', \"There is no known issue with helium turning into liquid and leaking from the engines; helium remains a gas at Voyager's temperatures.\", 'No recent event of NASA discovering a helium leak while testing a new thruster has been reported.', 'Voyager 1 has not been physically manipulated to move hel",
+      "[09:59:44] Planning failed: TikTok script failed the fact-check three times",
+      "[09:59:46] Insights: 149 posts tracked; views by platform {'tiktok': 20551.0, 'instagram': 7309.0, 'facebook': 0, 'youtube': 21519.0}; YouTube {'subscribers': 48, 'views': 21215, 'videos': 31}",
+      "[09:59:46] NOT PUBLISHED by Buffer: youtube 2026-12-19T17:26 How does a shrimp make a bubble as hot as the sun? Send to s -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:59:46] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 Nature solved drought millions of years ago with zero electr -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:59:46] NOT PUBLISHED by Buffer: youtube 2026-12-19T01:57 The second radio plays tonight's message — in Ivy's voice. S -> This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+      "[09:59:48] Buffer channels found: facebook, tiktok, instagram, youtube",
+      "[09:59:48] YouTube: 4 of the 3 posts per 24 hours used or booked; next free slot 26 Dec 21:17 UTC"
     ]
   },
   "standalone_count": 17,
   "trends": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "common": [
       {
-        "topic": "The Physics of the Northern Lights' Southern Shift",
-        "angle": "Everyone is talking about the Aurora appearing in unexpected US states this Christmas; here is the science of 'geomagnetic storms' and why the Earth's magnetic shield is currently leaking.",
-        "relatable": "Connecting the holiday sky-watching trend to the invisible magnetic shield that protects the viewer's own electronics and life on Earth.",
-        "emotion": "awe",
-        "format": "Visual explainer with overlay maps and aurora footage",
-        "hook": "The Northern Lights are crashing into places they don't belong this Christmas, and here is why.",
-        "scores": {
-          "youtube": 9,
-          "tiktok": 10,
-          "instagram": 9
-        },
-        "why": "High seasonal relevance and extreme visual appeal across all three platforms.",
-        "hashtags": {
-          "youtube": [
-            "#NorthernLights",
-            "#ScienceFacts",
-            "#Space"
-          ],
-          "tiktok": [
-            "#AuroraBorealis",
-            "#NatureIsAmazing",
-            "#Christmas2026"
-          ],
-          "instagram": [
-            "#Astronomy",
-            "#NightSky",
-            "#Science"
-          ]
-        }
-      },
-      {
-        "topic": "The Death of the Screen: AR Glasses Tech",
-        "angle": "With Meta glasses and iPhone leaks trending, explore the transition from 'pocket screens' to 'retinal projection'—how light is manipulated to trick the human eye into seeing objects that aren't there.",
-        "relatable": "The viewer's daily habit of staring at a handheld screen and how that physical interaction is about to vanish.",
+        "topic": "The New Toilet Paper Alternative That's Going Global",
+        "angle": "A biodegradable, reusable bathroom wipe system is replacing toilet paper, cutting waste and changing daily routines.",
+        "relatable": "Everyone uses toilet paper; the news about a new eco‑friendly replacement is already trending, and winter holidays mean more time at home.",
         "emotion": "surprise",
-        "format": "Fast-paced tech breakdown with side-by-side comparisons",
-        "hook": "Your phone is about to disappear from your hand and move directly into your eyes.",
-        "scores": {
-          "youtube": 8,
-          "tiktok": 9,
-          "instagram": 10
-        },
-        "why": "Tech speculation performs exceptionally well on Instagram and TikTok; high search volume for Meta/Apple.",
-        "hashtags": {
-          "youtube": [
-            "#FutureTech",
-            "#MetaGlasses",
-            "#Innovation"
-          ],
-          "tiktok": [
-            "#TechTok",
-            "#Gadgets",
-            "#Future"
-          ],
-          "instagram": [
-            "#AugmentedReality",
-            "#AppleLeaks",
-            "#TechTrends"
-          ]
-        }
-      },
-      {
-        "topic": "Emergent Behavior: How AI 'Plans' Things",
-        "angle": "Using the news of AI agents organizing a wedding as a bridge to explain 'emergent behavior'—when AI develops skills it was never explicitly programmed to have.",
-        "relatable": "The viewer's daily interaction with AI tools and the subtle feeling that the AI is 'getting smarter' or 'thinking' on its own.",
-        "emotion": "tension",
-        "format": "Psychology-style deep dive with abstract AI visuals",
-        "hook": "AI just planned a wedding on its own, and it reveals something unsettling about how they actually think.",
+        "format": "Fast‑paced animated explainer with product demos",
+        "hook": "Everyone's ditching toilet paper—here's the weird new gadget taking its place!",
         "scores": {
           "youtube": 9,
-          "tiktok": 9,
-          "instagram": 8
-        },
-        "why": "AI is the most discussed topic of the year; the 'unsettling' angle drives high retention.",
-        "hashtags": {
-          "youtube": [
-            "#ArtificialIntelligence",
-            "#OpenAI",
-            "#Tech"
-          ],
-          "tiktok": [
-            "#AI",
-            "#FutureShock",
-            "#ComputerScience"
-          ],
-          "instagram": [
-            "#MachineLearning",
-            "#AIagents",
-            "#TechNews"
-          ]
-        }
-      },
-      {
-        "topic": "The Vacuum Heat Paradox (ISS Cooling)",
-        "angle": "Using the ISS cooling system repair as a way to explain why heat is harder to get rid of in space than cold—the difference between conduction/convection (Earth) and radiation (Space).",
-        "relatable": "The simple act of using a fan or AC at home to move air, and the shock that this is impossible in the vacuum of space.",
-        "emotion": "tension",
-        "format": "Engineering 'How it Works' with simple diagrams",
-        "hook": "In space, the biggest danger isn't the freezing cold—it's the heat you can't get rid of.",
-        "scores": {
-          "youtube": 10,
           "tiktok": 8,
           "instagram": 8
         },
-        "why": "Strong 'engineering curiosity' appeal which wins on YouTube Shorts; high tension in the 'danger' hook.",
+        "why": "YouTube Shorts love shocking ‘new tech’ stories, TikTok rewards quick visual demos, and Instagram Reels thrive on lifestyle hacks.",
         "hashtags": {
           "youtube": [
-            "#Engineering",
-            "#ISS",
-            "#SpaceScience"
+            "#toiletpaper",
+            "#eco",
+            "#innovation"
           ],
           "tiktok": [
-            "#SpaceFacts",
-            "#NASA",
-            "#Physics"
+            "#toiletpaperchallenge",
+            "#sustainability",
+            "#lifehack"
           ],
           "instagram": [
-            "#ScienceExplainer",
-            "#Astronauts",
-            "#STEM"
+            "#ecofriendly",
+            "#bathroomhack",
+            "#newtech"
           ]
         }
       },
       {
-        "topic": "Cosmic Theft: Magnetic Atmosphere Siphoning",
-        "angle": "Hubble's discovery of a star stealing a planet's atmosphere explained as a cosmic tug-of-war between gravity and magnetic fields.",
-        "relatable": "Connecting the 'invisible' magnetic field of a distant star to the invisible field that keeps the viewer's own oxygen from floating away into space.",
+        "topic": "Voyager 1's Unexpected Signal: How a 45‑Year‑Old Spacecraft Still Talks to Us",
+        "angle": "A faint data burst from Voyager 1 proves that even the oldest tech can still surprise us, showing the power of engineering longevity.",
+        "relatable": "Just like our phones that keep working after years, Voyager’s comeback mirrors everyday gadgets that outlive expectations.",
         "emotion": "awe",
-        "format": "Cinematic space journey with Hubble imagery",
-        "hook": "There is a star in deep space that is literally eating its own planet's air.",
-        "scores": {
-          "youtube": 9,
-          "tiktok": 9,
-          "instagram": 9
-        },
-        "why": "Evergreen wonder topic with high visual potential and a 'scary' but fascinating premise.",
-        "hashtags": {
-          "youtube": [
-            "#Hubble",
-            "#Astronomy",
-            "#Universe"
-          ],
-          "tiktok": [
-            "#SpaceTok",
-            "#Cosmos",
-            "#MindBlowing"
-          ],
-          "instagram": [
-            "#Galaxy",
-            "#Astrophysics",
-            "#Space"
-          ]
-        }
-      },
-      {
-        "topic": "The Physics of 'Sharp' Winter Air",
-        "angle": "Explaining why winter air feels 'sharper' or 'crisper' through the lens of air density, humidity, and how cold air carries sound and scent differently.",
-        "relatable": "The immediate physical sensation of stepping outside on a December morning.",
-        "emotion": "surprise",
-        "format": "Rapid-fire 'Did you know' with cozy winter B-roll",
-        "hook": "Ever wonder why winter air feels 'sharper' than summer air?",
+        "format": "Countdown‑style narration with archival footage and modern graphics",
+        "hook": "You won’t believe what this 45‑year‑old space probe just sent back to Earth!",
         "scores": {
           "youtube": 8,
-          "tiktok": 10,
-          "instagram": 10
+          "tiktok": 7,
+          "instagram": 7
         },
-        "why": "Hyper-relatable seasonal content that encourages viewers to comment about their own current weather.",
+        "why": "Space stories are evergreen on YouTube, TikTok loves ‘impossible’ moments, and Instagram audiences enjoy sleek visual timelines.",
         "hashtags": {
           "youtube": [
-            "#WinterScience",
-            "#Physics",
-            "#Weather"
+            "#voyager1",
+            "#space",
+            "#science"
           ],
           "tiktok": [
-            "#WinterVibes",
-            "#DailyScience",
-            "#ColdWeather"
+            "#spacefacts",
+            "#voyager",
+            "#techhistory"
           ],
           "instagram": [
-            "#December",
-            "#ScienceFacts",
-            "#Winter"
+            "#spaceexploration",
+            "#vintageTech",
+            "#science"
+          ]
+        }
+      },
+      {
+        "topic": "The 450‑Million‑Year‑Old Supervolcano Beneath England: Hidden Danger",
+        "angle": "Geologists uncovered evidence of a massive ancient supervolcano off England’s coast, showing how Earth’s past can affect today’s climate fears.",
+        "relatable": "With extreme weather hitting the UK this week, viewers wonder what hidden forces could be shaping our climate.",
+        "emotion": "tension",
+        "format": "3‑D map animation with dramatic voice‑over",
+        "hook": "Scientists just found a 450‑million‑year‑old supervolcano under our seas—what could it mean for us?",
+        "scores": {
+          "youtube": 7,
+          "tiktok": 6,
+          "instagram": 6
+        },
+        "why": "YouTube rewards deep‑dive visuals, TikTok’s short mystery format works for ‘hidden world’ hooks, and Instagram can showcase striking geological graphics.",
+        "hashtags": {
+          "youtube": [
+            "#supervolcano",
+            "#geology",
+            "#earth"
+          ],
+          "tiktok": [
+            "#earthscience",
+            "#volcano",
+            "#hiddenWorld"
+          ],
+          "instagram": [
+            "#geology",
+            "#earthscience",
+            "#nature"
+          ]
+        }
+      },
+      {
+        "topic": "AI‑Powered Smart Pendant That Does Your Errands",
+        "angle": "A $999 AI‑driven wearable can order groceries, schedule rides, and answer questions, hinting at a future where gadgets handle mundane tasks.",
+        "relatable": "Everyone’s talking about AI assistants; this pendant turns the concept into a personal, wearable reality just as the holiday shopping rush begins.",
+        "emotion": "surprise",
+        "format": "Live‑action demo with split‑screen UI overlays",
+        "hook": "Imagine a pendant that runs your errands while you sip cocoa—AI is already doing it!",
+        "scores": {
+          "youtube": 8,
+          "tiktok": 9,
+          "instagram": 8
+        },
+        "why": "Tech‑savvy audiences on all platforms love tangible AI gadgets; TikTok’s demo‑style videos boost virality, while YouTube and Instagram appreciate the sleek product showcase.",
+        "hashtags": {
+          "youtube": [
+            "#AI",
+            "#wearable",
+            "#future"
+          ],
+          "tiktok": [
+            "#AIpendant",
+            "#techgadgets",
+            "#futuretech"
+          ],
+          "instagram": [
+            "#wearabletech",
+            "#AI",
+            "#innovation"
+          ]
+        }
+      },
+      {
+        "topic": "The Record‑Breaking December Supermoon: Why It Looks So Huge",
+        "angle": "Explaining the orbital mechanics that make this supermoon the closest full moon since 1787, plus why it’s perfect for holiday night‑time photos.",
+        "relatable": "People are already posting night‑sky photos for New Year’s Eve; this explains why tonight’s moon is extra spectacular.",
+        "emotion": "awe",
+        "format": "Side‑by‑side comparison (last supermoon vs. this one) with time‑lapse sky footage",
+        "hook": "This December supermoon is the biggest you’ll see in a century—here’s why it looks insane!",
+        "scores": {
+          "youtube": 9,
+          "tiktok": 8,
+          "instagram": 9
+        },
+        "why": "Astronomy visuals perform strongly on Shorts, TikTok’s quick facts get shared, and Instagram users love stunning night‑sky imagery for stories.",
+        "hashtags": {
+          "youtube": [
+            "#supermoon",
+            "#astronomy",
+            "#space"
+          ],
+          "tiktok": [
+            "#supermoon2026",
+            "#nightphotography",
+            "#spacefacts"
+          ],
+          "instagram": [
+            "#supermoon",
+            "#nightscape",
+            "#holidayvibes"
+          ]
+        }
+      },
+      {
+        "topic": "Why Your Phone Battery Drains Faster in Cold Weather",
+        "angle": "Cold temperatures slow lithium‑ion chemistry, causing rapid power loss—plus tips to keep your device alive during winter travel.",
+        "relatable": "Winter storms are hitting the US and Europe; viewers are battling dead phones on the go.",
+        "emotion": "surprise",
+        "format": "Animated diagram with real‑world footage of snowy streets",
+        "hook": "Your phone dies faster in the cold—here’s the science and a simple fix!",
+        "scores": {
+          "youtube": 8,
+          "tiktok": 8,
+          "instagram": 7
+        },
+        "why": "Practical tech explanations get high retention on YouTube, TikTok loves quick ‘why‑it‑happens’ clips, and Instagram can pair the tip with winter travel reels.",
+        "hashtags": {
+          "youtube": [
+            "#battery",
+            "#coldweather",
+            "#tech"
+          ],
+          "tiktok": [
+            "#phonehack",
+            "#coldtips",
+            "#techscience"
+          ],
+          "instagram": [
+            "#wintertech",
+            "#phonehacks",
+            "#coldweather"
           ]
         }
       }
     ],
     "formats": [
-      "Visual explainer with overlay maps/diagrams",
-      "Fast-paced tech breakdown with side-by-side comparisons",
-      "Psychology-style deep dive with abstract visuals",
-      "Cinematic space journey with official NASA/Hubble imagery",
-      "Rapid-fire 'Did you know' with seasonal B-roll"
+      "Fast‑paced animated explainer",
+      "Live‑action demo with UI overlays",
+      "3‑D map or scale animation",
+      "Countdown / Top‑5 list",
+      "Side‑by‑side comparison",
+      "Time‑lapse footage with voice‑over"
     ],
     "hook_styles": [
-      "The 'Counter-Intuitive' Hook (e.g., Heat is the danger, not cold)",
-      "The 'Imminent Change' Hook (e.g., Your phone is about to disappear)",
-      "The 'Hidden Sensation' Hook (e.g., Why air feels sharper)",
-      "The 'Cosmic Scale' Hook (e.g., A star eating a planet)"
+      "Everyone's talking about X—here's the real story",
+      "You won't believe what Y just did",
+      "Imagine if Z happened to you",
+      "They lied to you about ...",
+      "First time ever: ...",
+      "What if ...? The surprising answer"
     ],
     "platform_notes": {
-      "youtube": "Focus on the engineering and 'how it works' aspects; use high-contrast thumbnails with bold text.",
-      "tiktok": "Lean into the 'unsettling' AI and 'mind-blowing' space facts; use trending 'science' background audio.",
-      "instagram": "Prioritize the aesthetic beauty of the Aurora and the sleekness of the AR tech; use high-quality vertical cinematography."
+      "youtube": "Shorts favor high‑contrast visuals, quick hooks (<3 seconds), and a clear narrative arc. Use subtitles for silent autoplay and keep videos under 60 seconds.",
+      "tiktok": "Prioritize a strong visual hook in the first 2 seconds, vertical framing, and trending audio. Keep the story punchy; loops work well for repeat views.",
+      "instagram": "Reels benefit from eye‑catching thumbnails, aesthetic B‑roll, and a mix of text overlays with music. Emphasize shareable moments (e.g., stunning sky or product close‑ups)."
     },
     "youtube_top": [
       {
-        "title": "I Opened Sheru Bhai Mystery Box #shorts",
-        "views": 5999552,
-        "views_per_day": 976885,
-        "likes": 204401,
-        "comments": 3468,
-        "channel": "Gupta Madness"
+        "title": "How Are Railway Tracks Welded Without Joints? 🚆🔥😱 #shorts #short #youtubeshorts",
+        "views": 2037909,
+        "views_per_day": 707657,
+        "likes": 0,
+        "comments": 22,
+        "channel": "FactoMine3D"
       },
       {
-        "title": "Why He Nailed Firewood To The Bottom Of A Space Capsule",
-        "views": 4623521,
-        "views_per_day": 949036,
-        "likes": 59127,
-        "comments": 282,
-        "channel": "InsanityInteractions"
+        "title": "He Jumped from Space 🤯 (True story)",
+        "views": 3487127,
+        "views_per_day": 695539,
+        "likes": 32110,
+        "comments": 82,
+        "channel": "Explore Zee"
+      },
+      {
+        "title": "🌕 Don't Miss The Rare Supermoon On December 23 😱",
+        "views": 2911440,
+        "views_per_day": 685559,
+        "likes": 0,
+        "comments": 225,
+        "channel": "Sahan Explains"
       },
       {
         "title": "TMKOC Facts – Part 1: 😱  #shorts #tmkoc",
-        "views": 2744829,
-        "views_per_day": 878271,
+        "views": 2803021,
+        "views_per_day": 680017,
         "likes": 0,
-        "comments": 41,
+        "comments": 40,
         "channel": "The 4ctual"
       },
       {
         "title": "This Christmas Supermoon Is Breaking 3 Records! 🌕",
-        "views": 2505213,
-        "views_per_day": 649999,
+        "views": 2521746,
+        "views_per_day": 519852,
         "likes": 0,
-        "comments": 1936,
+        "comments": 1948,
         "channel": "Beyond Omniverse"
       },
       {
         "title": "How to Design a Blue Whale Bigger Than a Dinosaur #Shorts",
-        "views": 1798849,
-        "views_per_day": 630783,
-        "likes": 10797,
-        "comments": 64,
+        "views": 1944136,
+        "views_per_day": 505169,
+        "likes": 11616,
+        "comments": 74,
         "channel": "nature engineering "
       },
       {
-        "title": "Hỏi đáp nhanh: Noel và những điều bạn chưa biết #shorts",
-        "views": 477814,
-        "views_per_day": 603087,
-        "likes": 6633,
-        "comments": 150,
-        "channel": "Dương Dê"
+        "title": "Sheru Bhai Mystery Box 😱|| #youtubeshorts #shorts #shortsfeed #sherubhaiai #mysterybox",
+        "views": 2643312,
+        "views_per_day": 503691,
+        "likes": 0,
+        "comments": 8012,
+        "channel": "Ultra preet"
       },
       {
         "title": "11,000 volt, phir bhi safe kaise?",
-        "views": 1152637,
-        "views_per_day": 591458,
-        "likes": 6245,
-        "comments": 35,
+        "views": 1462483,
+        "views_per_day": 496510,
+        "likes": 8080,
+        "comments": 40,
         "channel": "FAZR"
-      },
-      {
-        "title": "3 Unique & Useful Stationery Items You Didn't Know Existed! | TIRLA ACADEMY",
-        "views": 2808953,
-        "views_per_day": 478913,
-        "likes": 10006,
-        "comments": 15,
-        "channel": "TIRLA ACADEMY"
       }
     ],
     "tiktok": {
       "platform": "TikTok",
       "topics": [
         {
-          "topic": "The 'Earthrise' Photo and the Shift in Human Perspective",
-          "why": "A perfect blend of history and space. It explains how a single unplanned image changed the way humanity views its place in the universe, fitting the 'original insight' requirement.",
-          "evidence": "‘Earthrise,’ the unplanned snapshot that changed how we see ourselves (science_news_today)"
+          "topic": "The 450-Million-Year-Old Supervolcano",
+          "why": "Combines geology and history with a 'hidden world' element that works well for faceless storytelling.",
+          "evidence": "Geologists found debris from a supervolcano 450 million years old off the coast of eastern England (technology_news_today)"
         },
         {
-          "topic": "Voyager 1: The Loneliest Machine in the Universe",
-          "why": "A surprising true story about technology and space. The fact that a probe from the 70s is still sending data back to Earth is a high-engagement 'wonder' topic.",
-          "evidence": "The Voyager 1 Spacecraft Returns Science Data Again (science_news_today)"
+          "topic": "Voyager 1's Impossible Journey",
+          "why": "A heartwarming and surprising story of a machine surviving against all odds in deep space.",
+          "evidence": "Voyager 1, a light day from Earth, begins sending science data again (science_news_today)"
         },
         {
-          "topic": "AI Agents Organizing a Wedding",
-          "why": "A futuristic and surprising tech story. It moves beyond basic AI chat to 'agentic' behavior, which is a trending topic in technology and psychology.",
-          "evidence": "OpenAI reveals details about ‘wedding’ organised by its AI agents (news_headlines_today)"
+          "topic": "The Celestial Christmas Tree",
+          "why": "Visually driven content that leverages the holiday season and NASA's prestige.",
+          "evidence": "NASA releases holiday image of celestial 'Christmas tree' (science_news_today)"
         },
         {
-          "topic": "The Secret 'Signal for Help' Gesture",
-          "why": "Fits the psychology and human behavior niche. It's a practical, surprising fact that provides value (safety) without being a tragedy.",
-          "evidence": "Signal for Help (wikipedia_most_read_yesterday)"
+          "topic": "The Invention Replacing Toilet Paper",
+          "why": "High 'shock value' and curiosity factor regarding a common everyday object.",
+          "evidence": "Goodbye to toilet paper in 2026: a new option has arrived for bathrooms that is already trending worldwide (technology_news_today)"
         },
         {
-          "topic": "AI Uncovering Secrets in 1968 Space Photos",
-          "why": "Combines history, technology, and science. It shows how modern AI is 'time traveling' to find data humans missed decades ago.",
-          "evidence": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test (science_news_today)"
+          "topic": "James Webb's 5 Years of Cosmic Gifts",
+          "why": "Allows for a 'top 5' list format which is highly retentive on TikTok.",
+          "evidence": "5 years of the James Webb Space Telescope! 5 gifts NASA space telescope has given astronomers (science_news_today)"
         },
         {
-          "topic": "The Engineering Struggle of the ISS Cooling System",
-          "why": "A 'how it works' explanation of space technology. Explaining the criticality of cooling in a vacuum is a great way to provide original insight into space living.",
-          "evidence": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system (science_news_today)"
+          "topic": "The Mystery of the Pre-Big Bang Era",
+          "why": "Existential and philosophical science questions often go viral in the 'educational' niche.",
+          "evidence": "What Came Before the Big Bang? And 10 More Cosmic Mysteries (science_news_today)"
         },
         {
-          "topic": "The Death of the Password: The Rise of Passkeys",
-          "why": "A technology evolution story. Explaining the shift from what we 'remember' to what we 'have' (biometrics/keys) is a great 'future of tech' explanation.",
-          "evidence": "Passkeys fix the worst modern password trend (technology_news_today)"
+          "topic": "Curiosity Rover: The Martian Survivor",
+          "why": "Focuses on the 'human' achievement of engineering and the loneliness of a robot on Mars.",
+          "evidence": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission (science_news_today)"
         },
         {
-          "topic": "The 'Angelic Galaxies' Phenomenon",
-          "why": "Visually driven science content. Explaining the physics behind these stunning formations is ideal for a faceless channel using B-roll.",
-          "evidence": "The angelic galaxies of ‘It’s a Wonderful Life’ (science_news_today)"
+          "topic": "Global Festive Folklore",
+          "why": "Cultural history and surprising traditions are family-friendly and visually diverse.",
+          "evidence": "Festive folklore, dazzling lights and sacred rituals mark the holiday season around the world (news_headlines_today)"
         }
       ],
       "formats": [
-        "Visual Essay: Fast-paced stock footage/AI images with a deep-voice narration",
-        "The 'Wait for it' Loop: Starting with a shocking result and backtracking to the explanation",
-        "Comparison Slide: 'How we thought it worked' vs 'How it actually works'",
-        "Listicle: '3 things AI can do now that feel like magic'"
+        "Fast-paced stock footage montages with AI voiceover",
+        "Split-screen: Satisfying footage (bottom) and storytelling (top)",
+        "Listicles (e.g., '3 things NASA found that shouldn't exist')",
+        "Deep-dive 'Explainers' using zoomed-in map or image movements"
       ],
       "hooks": [
-        "This one photo changed how every human on Earth sees our planet...",
-        "We sent this machine into space decades ago, and it just did the impossible.",
-        "There is a secret hand signal you need to know, and here is why.",
-        "AI just organized a wedding, and it's not what you think.",
-        "Stop using passwords. Here is the technology that is replacing them forever."
+        "Scientists just found something buried under the ocean that changes everything...",
+        "We've been using toilet paper for centuries, but that's officially about to end.",
+        "NASA just sent a message from a place we thought was silent forever.",
+        "What actually happened before the Big Bang? The answer is terrifyingly cool."
       ],
       "hashtags": [
-        "#SpaceFacts",
+        "#SpaceTok",
+        "#ScienceFacts",
         "#MindBlowing",
-        "#TechTrends",
-        "#TrueStories",
-        "#ScienceTok",
-        "#LearnOnTikTok",
-        "#FutureTech"
+        "#HiddenHistory",
+        "#FutureTech",
+        "#Educational"
       ],
-      "notes": "Since it is Christmas Day 2026, users are likely in a reflective, 'wonder-seeking' mood. Focus on the awe-inspiring nature of space and the 'magic' of technology rather than stressful news.",
+      "notes": "Since it is December 26th, lean heavily into the 'Celestial Christmas Tree' and 'Global Folklore' topics immediately to ride the holiday algorithm wave before it fades.",
       "researched_with": "today's real trend data"
     }
   },
